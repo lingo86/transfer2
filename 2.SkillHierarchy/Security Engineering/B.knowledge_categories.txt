@@ -1,0 +1,234 @@
+# This file lists knowledge-domain subcategories and their constituent skills per seniority level for a job profile. Each line shows a subcategory with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+Security Practices: [HIGH] Data Privacy, Threat Modeling
+security_general: [HIGH] Cybersecurity (Generic Cybersecurity Term), Security (Generic Security Term)
+CS Fundamentals: [HIGH] Problem Solving
+infrastructure_general: [MID] Networking (Generic Networking Term)
+Microservices Patterns: [MID] System Integration
+Data Analysis Practices: [MID] Data Analysis
+Authentication & Authorization Concepts: [MID] Zero Trust
+Data Visualization Practices: [MID] Dashboarding
+
+## JUNIOR LEVEL
+
+Security Practices: [HIGH] Data Privacy, Secure Coding, Threat Modeling, Secure API Design
+security_general: [HIGH] Security (Generic Security Term), Application Security (Generic AppSec Term), IAM/Identity and Access Management (Generic IAM Term), Cybersecurity (Generic Cybersecurity Term)
+SRE Practices: [HIGH] Incident Management, Troubleshooting, Site Reliability Engineering (SRE), Root Cause Analysis
+CS Fundamentals: [HIGH] Problem Solving, Data Structures, Algorithms
+Encryption & Cryptography: [MID] Encryption, Cryptography, PKI, SSL/TLS, DRM
+CI/CD Practices: [MID] Continuous Integration, Continuous Deployment
+Architecture Styles: [MID] Microservices, Cloud-Native Design
+Specialized Testing: [MID] Security Testing, Penetration Testing, API Testing, Mobile Testing
+Compliance Standards: [MID] OWASP, GDPR, PCI DSS
+programming_general: [MID] Debugging (General Debugging Skill), Performance Optimization (Generic Optimization Term), Design Patterns (Generic Design Pattern Term)
+Development Process - Agile Methodologies: [MID] Agile, Scrum
+System Design Practices: [MID] Distributed Systems, System Design
+Development Process - Lifecycle: [MID] SDLC
+Data Visualization Practices: [MID] Dashboarding, Report Generation
+devops_general: [MID] DevOps (Generic DevOps Term), CI/CD (Generic CI/CD Term), Source Control Management (Generic VCS Term), Operations (Generic Ops Term), Metrics (Generic Metrics Term), Observability (Generic Observability Term)
+REST API Practices: [MID] REST, API Integration, REST API Design
+Data Analysis Practices: [MID] Data Analysis, Pattern Recognition
+testing_general: [MID] Automation Frameworks (Generic Test Framework Term), Testing (Generic Testing Term)
+Authentication & Authorization Concepts: [MID] Authentication, Authorization, RBAC, SSO, MFA
+ai_ml_general: [LOW] Generative AI/GenAI (Generic GenAI Term), LLMs/Large Language Models (Generic LLM Term), AI tools (Generic AI Tooling Term)
+api_general: [LOW] APIs (Generic API Term), Web API/Web APIs (Generic Web API Term), API Development (Generic API Development Term)
+Cloud Deployment Models: [LOW] Multi-Cloud, Public Cloud
+Testing Practices: [LOW] Test Automation
+Observability Practices: [LOW] Log Analytics, Telemetry
+LLM Practices: [LOW] Prompt Engineering, Agentic AI, LLM APIs
+Operational Frameworks: [LOW] DevSecOps, Secret Management
+Development Process - Practices: [LOW] Code Reviews, TDD
+infrastructure_general: [LOW] Networking (Generic Networking Term), Storage (Generic Storage Term)
+architecture_general: [LOW] Reliability (Generic Reliability Term)
+Non-REST API Protocols: [LOW] GraphQL
+Data Pipeline Concepts: [LOW] Data Pipelines
+Scaling Strategies: [LOW] Caching
+Storage & Network Concepts: [LOW] CDN
+Testing Types: [LOW] Manual Testing
+frontend_general: [LOW] Web Applications (Generic Web App Term), Web Development (Generic Web Dev Term)
+MLOps Practices: [LOW] Model Evaluation
+Programming Paradigms: [LOW] OOP
+Resilience Patterns: [LOW] Application Resiliency, Scalability
+Device Driver Development: [LOW] Linux device drivers
+Web Security Vulnerabilities: [LOW] XSS
+
+## MID LEVEL
+
+security_general: [HIGH] IAM/Identity and Access Management (Generic IAM Term), Security (Generic Security Term), Application Security (Generic AppSec Term), Cybersecurity (Generic Cybersecurity Term)
+CI/CD Practices: [HIGH] Continuous Integration, Continuous Deployment, IaC, GitOps, Release Management
+CS Fundamentals: [HIGH] Problem Solving, Data Structures, Algorithms
+Development Process - Agile Methodologies: [HIGH] Agile, Scrum, SAFe
+SRE Practices: [HIGH] Troubleshooting, Incident Management, Site Reliability Engineering (SRE), Root Cause Analysis, Problem Management
+Encryption & Cryptography: [MID] Encryption, Cryptography, SSL/TLS, PKI
+Security Practices: [MID] Threat Modeling, Secure Coding, Secure API Design, Data Privacy
+Authentication & Authorization Concepts: [MID] Authentication, RBAC, Authorization, SSO, MFA, Zero Trust, ACLs
+Architecture Styles: [MID] Microservices, Cloud-Native Design, API-First Design, Serverless
+System Design Practices: [MID] Distributed Systems, System Design, Distributed System Design, Cloud Architecture, Data Architecture, High-Level Design (HLD), Low-Level Design (LLD), OOAD
+Observability Practices: [MID] Logging, Monitoring, Alerting, Performance Analysis, Log Analytics, Profiling, Instrumentation, Telemetry
+Specialized Testing: [MID] Security Testing, Penetration Testing, Mobile Testing, SAST, API Testing, Accessibility Testing, DAST
+REST API Practices: [MID] REST, REST API Design, Rate Limiting, API Integration, API Documentation
+Programming Paradigms: [MID] OOP, Asynchronous Programming/async/await
+ai_ml_general: [MID] Artificial Intelligence/AI (Generic AI Term), Generative AI/GenAI (Generic GenAI Term), LLMs/Large Language Models (Generic LLM Term), Machine Learning (Generic ML Term), AI tools (Generic AI Tooling Term), AI/ML (Generic AI/ML Term), CLI (Generic Command Line Term)
+Development Process - Practices: [MID] Code Reviews, TDD, POC Development, Design Thinking, Rapid Prototyping
+Compliance Standards: [MID] OWASP, SOC 2, GDPR, PCI DSS, FIPS, FedRAMP, CWE
+Development Process - Lifecycle: [MID] SDLC, Requirements Analysis, Change Management
+api_general: [MID] APIs (Generic API Term), Web API/Web APIs (Generic Web API Term), API Development (Generic API Development Term), Web Services (Generic Web Services Term)
+programming_general: [MID] Debugging (General Debugging Skill), Performance Optimization (Generic Optimization Term), Design Patterns (Generic Design Pattern Term), Exception Handling (Error Handling Concept)
+devops_general: [MID] CI/CD (Generic CI/CD Term), DevOps (Generic DevOps Term), Metrics (Generic Metrics Term), Observability (Generic Observability Term), Operations (Generic Ops Term), Build Processes (Generic Build Term), Source Control Management (Generic VCS Term), Workflows (Generic Workflow Term)
+Testing Levels: [MID] Unit Testing, Integration Testing, End-to-End Testing
+testing_general: [MID] Automation Frameworks (Generic Test Framework Term), Testing (Generic Testing Term), Web Testing (Generic Web Testing Term)
+Testing Practices: [MID] Test Automation, Test Case Design, Code Coverage, Continuous Testing, Defect Tracking
+UI/UX Practices: [LOW] UX Design, Usability, UI Design
+Resilience Patterns: [LOW] Scalability, Application Resiliency
+architecture_general: [LOW] Software Architecture (Generic Architecture Term), Full-Stack Development (Generic Full-Stack Term), Middleware (Generic Middleware Term), Reliability (Generic Reliability Term), Architectural Design Patterns (Generic Pattern Term)
+Operational Frameworks: [LOW] DevSecOps, Secret Management, ITIL
+infrastructure_general: [LOW] SaaS (Service Delivery Model), Networking (Generic Networking Term), IaaS (Service Delivery Model), PaaS/Platform as a Service (Service Delivery Model), Data Storage (Generic Data Storage Term)
+Scaling Strategies: [LOW] Caching, Load Balancing, Horizontal Scaling, Autoscaling, Capacity Planning
+Non-REST API Protocols: [LOW] GraphQL, gRPC, SOAP, Webhooks, WebSockets
+Data Analysis Practices: [LOW] Data Analysis, Data Interpretation
+Cloud Deployment Models: [LOW] Public Cloud, Private Cloud, Hybrid Cloud
+Deployment Strategies: [LOW] Deployment Strategies, Configuration Management
+Resilience & Availability: [LOW] High Availability (HA), Fault Tolerance, Failover
+frontend_general: [LOW] Web Development (Generic Web Dev Term), Web Applications (Generic Web App Term)
+Performance & Load Testing: [LOW] Performance Engineering, Performance Testing
+Data Visualization Practices: [LOW] Dashboarding, Report Generation, Data Visualization
+NLP Techniques: [LOW] NLP, Information Retrieval, Tokenization
+Data Pipeline Concepts: [LOW] Data Pipelines
+ML Techniques: [VERY LOW] Anomaly Detection
+Microservices Patterns: [VERY LOW] System Integration
+Testing Types: [VERY LOW] UI Testing, Model-Based Testing, Functional Testing, Regression Testing
+DB Programming: [VERY LOW] Stored Procedures, Indexing
+LLM Practices: [VERY LOW] Embeddings, Agentic AI, LLM APIs, Multi-Agent Architectures, Agent Orchestration, RAG, Prompt Engineering, AI evaluation frameworks
+Accessibility: [VERY LOW] A11y Best Practices
+Storage & Network Concepts: [VERY LOW] Distributed Storage, CDN, Edge Network
+Web Security Vulnerabilities: [VERY LOW] XSS, CSRF
+DB Design: [VERY LOW] Schema Design, Data Modeling
+Device Driver Development: [VERY LOW] Device Drivers, Linux device drivers
+Memory & Systems Programming: [VERY LOW] Memory Management
+Architecture Patterns: [VERY LOW] Event-Driven (EDA)
+Concurrency Concepts: [VERY LOW] Multi-Threading, Parallel Processing, Concurrency
+ML Paradigms: [VERY LOW] Active Learning, Supervised Learning, Unsupervised Learning
+Analytics Types: [VERY LOW] Behavioral Analytics
+DB Operations: [VERY LOW] Query Optimization
+MLOps Practices: [VERY LOW] Model Evaluation, MLOps
+Messaging & Integration Patterns: [VERY LOW] Enterprise Integration Patterns
+database_general: [VERY LOW] Query Systems (Generic Query Term)
+Mobile Development Practices: [VERY LOW] Mobile App Development
+DL Architectures: [VERY LOW] Neural Networks
+
+## SENIOR LEVEL
+
+security_general: [HIGH] IAM/Identity and Access Management (Generic IAM Term), Security (Generic Security Term), Application Security (Generic AppSec Term), Cybersecurity (Generic Cybersecurity Term)
+Security Practices: [HIGH] Threat Modeling, Secure Coding, Secure API Design, Data Privacy, DB Security, Anonymization
+CI/CD Practices: [HIGH] Continuous Integration, Continuous Deployment, IaC, GitOps
+CS Fundamentals: [HIGH] Problem Solving, Data Structures, Algorithms, Complexity Analysis
+SRE Practices: [HIGH] Troubleshooting, Incident Management, Root Cause Analysis, Problem Management, Site Reliability Engineering (SRE), SLOs, FinOps
+System Design Practices: [HIGH] Distributed Systems, System Design, Distributed System Design, Cloud Architecture, High-Level Design (HLD), OOAD, Low-Level Design (LLD)
+Authentication & Authorization Concepts: [MID] Authentication, Authorization, SSO, RBAC, MFA, Zero Trust
+Development Process - Agile Methodologies: [MID] Agile, Scrum, Kanban
+devops_general: [MID] CI/CD (Generic CI/CD Term), DevOps (Generic DevOps Term), Observability (Generic Observability Term), Workflows (Generic Workflow Term), Metrics (Generic Metrics Term), Source Control Management (Generic VCS Term), Operations (Generic Ops Term)
+Architecture Styles: [MID] Microservices, Cloud-Native Design, Serverless, SOA, Modular
+api_general: [MID] APIs (Generic API Term), API Development (Generic API Development Term), Web Services (Generic Web Services Term), Web API/Web APIs (Generic Web API Term)
+Compliance Standards: [MID] FIPS, SOC 2, OWASP, PCI DSS, GDPR, CWE, HIPAA, FedRAMP
+ai_ml_general: [MID] LLMs/Large Language Models (Generic LLM Term), AI/ML (Generic AI/ML Term), Artificial Intelligence/AI (Generic AI Term), Machine Learning (Generic ML Term), Generative AI/GenAI (Generic GenAI Term), CLI (Generic Command Line Term), AI tools (Generic AI Tooling Term)
+Encryption & Cryptography: [MID] PKI, Cryptography, Encryption, SSL/TLS, RSA
+Observability Practices: [MID] Monitoring, Logging, Alerting, Log Analytics, Performance Analysis, Telemetry, Distributed Tracing, Instrumentation, Profiling
+programming_general: [MID] Debugging (General Debugging Skill), Performance Optimization (Generic Optimization Term), Design Patterns (Generic Design Pattern Term)
+Development Process - Lifecycle: [MID] SDLC, Requirements Analysis, Change Management, Impact Analysis, ALM, STLC
+Operational Frameworks: [MID] DevSecOps, Secret Management, ITIL, AIOps
+REST API Practices: [MID] REST, REST API Design, API Integration, API Lifecycle Management, API Versioning, API Documentation
+Testing Practices: [MID] Test Automation, Defect Tracking, Benchmarking, Continuous Testing
+Development Process - Practices: [MID] Code Reviews, TDD, Rapid Prototyping, POC Development, Shift Left, BDD
+Specialized Testing: [MID] Security Testing, Penetration Testing, SAST, DAST, API Testing, Mobile Testing, Accessibility Testing, Cross-Browser Testing
+architecture_general: [MID] Software Architecture (Generic Architecture Term), Full-Stack Development (Generic Full-Stack Term), Reliability (Generic Reliability Term), Architectural Design Patterns (Generic Pattern Term), Middleware (Generic Middleware Term)
+Testing Levels: [LOW] Unit Testing, End-to-End Testing, Integration Testing, System Testing
+Performance & Load Testing: [LOW] Performance Engineering
+Resilience Patterns: [LOW] Scalability, Application Resiliency
+infrastructure_general: [LOW] SaaS (Service Delivery Model), Networking (Generic Networking Term), Storage (Generic Storage Term), IaaS (Service Delivery Model), PaaS/Platform as a Service (Service Delivery Model), Data Storage (Generic Data Storage Term)
+Programming Paradigms: [LOW] OOP, Reactive Programming
+Data Visualization Practices: [LOW] Report Generation, Dashboarding, Data Visualization
+DB Operations: [LOW] Query Optimization, DB Administration, Database Performance Tuning
+Resilience & Availability: [LOW] High Availability (HA), Fault Tolerance, Failover, Disaster Recovery, Backup & Recovery
+Cloud Deployment Models: [LOW] Private Cloud, Multi-Cloud, Public Cloud, Hybrid Cloud
+ML Techniques: [LOW] Anomaly Detection, Fraud Detection
+Deployment Strategies: [LOW] Deployment Strategies, Configuration Management, Blue-Green Deployment
+Storage & Network Concepts: [LOW] CDN, Distributed Storage
+Data Pipeline Concepts: [LOW] Data Pipelines, Data Transformation, Data Processing
+Messaging & Integration Patterns: [LOW] Stream Processing, Pub/Sub, Event-Driven Messaging, Message Queuing
+Memory & Systems Programming: [LOW] Socket Programming, Memory Management, Garbage Collection
+Non-REST API Protocols: [LOW] gRPC, SOAP, GraphQL
+MLOps Practices: [LOW] MLOps, Model Deployment, Model Monitoring, Model Evaluation, Model Versioning
+etl_general: [LOW] Data Engineering (Generic Data Engineering Term)
+Architecture Patterns: [LOW] Event-Driven (EDA)
+DB Programming: [VERY LOW] Indexing, Stored Procedures
+UI/UX Practices: [VERY LOW] Usability, UX Design
+testing_general: [VERY LOW] Automation Frameworks (Generic Test Framework Term)
+Frontend Rendering Concepts: [VERY LOW] Responsive Design
+frontend_general: [VERY LOW] Web Development (Generic Web Dev Term), Web Applications (Generic Web App Term)
+Testing Types: [VERY LOW] Functional Testing, Model-Based Testing
+Data Quality & Governance: [VERY LOW] Data Governance, Data Warehousing
+Scaling Strategies: [VERY LOW] Load Balancing
+Code Principles: [VERY LOW] SOLID
+Quality Engineering: [VERY LOW] Software Validation
+NLP Techniques: [VERY LOW] Tokenization, NLP
+AI Governance: [VERY LOW] AI Governance, Responsible AI, GenAI Ethics
+LLM Practices: [VERY LOW] LLM APIs, Embeddings, Agentic AI, Agent Orchestration, Multi-Agent Architectures, Prompt Engineering, RAG, AI evaluation frameworks
+Data Analysis Practices: [VERY LOW] Data Analysis
+Mobile Development Practices: [VERY LOW] Mobile App Development
+Microservices Patterns: [VERY LOW] System Integration
+Concurrency Concepts: [VERY LOW] Concurrency
+Mobile Architecture Patterns: [VERY LOW] MVC
+Statistical & Mathematical Foundations: [VERY LOW] Statistics
+ML Paradigms: [VERY LOW] Supervised Learning, Unsupervised Learning
+DL Architectures: [VERY LOW] Neural Networks
+
+## STAFF LEVEL
+
+CI/CD Practices: [HIGH] Continuous Integration, Continuous Deployment, IaC, Release Management
+System Design Practices: [HIGH] Distributed Systems, System Design, Distributed System Design, Cloud Architecture, OOAD, High-Level Design (HLD), Low-Level Design (LLD)
+security_general: [HIGH] Security (Generic Security Term), IAM/Identity and Access Management (Generic IAM Term), Application Security (Generic AppSec Term), Cybersecurity (Generic Cybersecurity Term)
+Architecture Styles: [HIGH] Microservices, Cloud-Native Design, Serverless, SOA
+Security Practices: [HIGH] Secure Coding, Threat Modeling, Secure API Design, DB Security
+ai_ml_general: [MID] Machine Learning (Generic ML Term), Artificial Intelligence/AI (Generic AI Term), LLMs/Large Language Models (Generic LLM Term), AI tools (Generic AI Tooling Term), Generative AI/GenAI (Generic GenAI Term), AI/ML (Generic AI/ML Term)
+SRE Practices: [MID] Troubleshooting, Incident Management, Site Reliability Engineering (SRE), Root Cause Analysis, Problem Management
+Authentication & Authorization Concepts: [MID] SSO, Authentication, Authorization, Zero Trust, MFA, RBAC, ACLs
+Operational Frameworks: [MID] DevSecOps, Secret Management
+devops_general: [MID] CI/CD (Generic CI/CD Term), DevOps (Generic DevOps Term), Metrics (Generic Metrics Term), Workflows (Generic Workflow Term), Operations (Generic Ops Term)
+Programming Paradigms: [MID] OOP, Reactive Programming
+Development Process - Practices: [MID] Code Reviews, POC Development, Rapid Prototyping
+api_general: [MID] Web API/Web APIs (Generic Web API Term), APIs (Generic API Term), API Development (Generic API Development Term), Web Services (Generic Web Services Term)
+Development Process - Agile Methodologies: [MID] Agile, Scrum
+CS Fundamentals: [MID] Problem Solving, Algorithms, Data Structures
+Development Process - Lifecycle: [MID] SDLC, Change Management, ALM
+programming_general: [MID] Debugging (General Debugging Skill), Performance Optimization (Generic Optimization Term), Design Patterns (Generic Design Pattern Term)
+Resilience Patterns: [MID] Scalability, Application Resiliency
+architecture_general: [MID] Software Architecture (Generic Architecture Term)
+REST API Practices: [MID] REST, REST API Design, API Integration
+Cloud Deployment Models: [LOW] Multi-Cloud, Private Cloud, Hybrid Cloud
+Non-REST API Protocols: [LOW] GraphQL
+Deployment Strategies: [LOW] Deployment Strategies, Configuration Management
+Encryption & Cryptography: [LOW] SSL/TLS, PKI, Encryption, Cryptography
+Observability Practices: [LOW] Monitoring, Performance Analysis, Telemetry, Logging, Log Analytics, Distributed Tracing, Alerting, Instrumentation
+Scaling Strategies: [LOW] Horizontal Scaling, Autoscaling
+Specialized Testing: [LOW] Security Testing, Penetration Testing, DAST, SAST
+Mobile Development Practices: [LOW] Cross-Platform Development
+infrastructure_general: [LOW] SaaS (Service Delivery Model), Data Storage (Generic Data Storage Term), PaaS/Platform as a Service (Service Delivery Model), IaaS (Service Delivery Model), Networking (Generic Networking Term)
+Compliance Standards: [LOW] PCI DSS, HIPAA, FIPS, SOC 2
+Data Quality & Governance: [LOW] Data Governance, Data Quality
+Microservices Patterns: [LOW] System Integration
+Resilience & Availability: [LOW] High Availability (HA)
+Concurrency Concepts: [LOW] Multi-Threading
+UI/UX Practices: [LOW] UI Design, UX Design, Component Architecture
+Data Visualization Practices: [LOW] Data Visualization, Dashboarding
+ML Techniques: [LOW] Fraud Detection
+Testing Practices: [LOW] Test Automation
+Testing Levels: [LOW] End-to-End Testing
+DB Operations: [LOW] Query Optimization, Database Performance Tuning
+Data Pipeline Concepts: [LOW] Data Pipelines, Data Processing
+Storage & Network Concepts: [LOW] CDN
+Performance & Load Testing: [LOW] Performance Engineering
+Memory & Systems Programming: [LOW] IPC/Inter-Process Communication
+analytics_general: [LOW] Data Science (Generic Data Science Term)
+DB Design: [LOW] Schema Design, Data Modeling, ORM

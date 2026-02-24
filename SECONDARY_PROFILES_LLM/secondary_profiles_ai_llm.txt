@@ -1,0 +1,28 @@
+================================================================================
+SECONDARY PROFILES: AI & LLM Applications
+================================================================================
+
+Differentiator: DEPTH OF AI SPECIALIZATION
+
+Core variants:
+  LLM Application Developer  — LangChain, RAG, agents, vector DBs, prompt engineering
+  ML/DL Engineer              — PyTorch, TensorFlow, model training, fine-tuning, MLOps
+  Conversational / Voice AI   — Chatbots, voice assistants, NLP, speech processing
+  AI-Integrated SWE           — Backend/fullstack engineers on AI-product teams;
+                                AI is a feature, not the primary expertise
+
+Auxiliary tags (layered on any variant):
+  Cloud & Containers        — AWS, Azure, GCP, Docker, Kubernetes, Terraform
+  Frontend / UI             — React, Angular, Next.js (AI-facing interfaces)
+  Backend & Data Layer      — Databases, messaging, data pipelines
+  DevOps / CI/CD            — Version control, CI/CD, monitoring
+  AI Governance & Ethics    — Responsible AI, safety, compliance
+  Enterprise AI Platforms   — Amazon Bedrock, Azure AI Foundry
+
+Shared baseline (across all variants and tags):
+  Languages: Python, Java, JavaScript/TypeScript, Go, C/C++, C#
+  Frameworks: Python web frameworks, Java microservice frameworks
+  Tools: Git, API gateways, API documentation
+  Knowledge: AI/ML fundamentals, System Design, CS Fundamentals,
+    Microservices, DevOps, CI/CD, MLOps, NLP, Data Pipelines,
+    REST APIs, Agile, Security, Observability, LLM Practices

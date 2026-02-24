@@ -1,0 +1,415 @@
+================================================================================
+    /industries/banking-traditional-finance — Banking & Traditional Finance
+       Established banks, NBFCs, and traditional financial institutions
+================================================================================
+
+WHAT IS BANKING & TRADITIONAL FINANCE?
+
+This is the tech arm of old money. Banking & Traditional Finance covers
+established banks, NBFCs (Non-Banking Financial Companies), insurance
+firms, asset management companies, and other legacy financial institutions
+that are building or modernizing their technology capabilities. Think
+companies like Goldman Sachs, JP Morgan, Barclays, Deutsche Bank, HSBC,
+and on the Indian side, ICICI's tech operations, HDFC's digital banking
+division, and Bajaj Finance's engineering teams.
+
+This is NOT fintech — these aren't startups disrupting finance. These are
+the incumbents trying to keep up. The engineering work is a mix of
+building new digital products and modernizing decades-old legacy systems.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Banking & Traditional Finance is defined by one number: 84%. That's the
+share of hiring controlled by a single employer class — MNC Non-Tech. No
+other industry in the Indian market has this level of concentration.
+Companies like Goldman Sachs, JP Morgan, Barclays, and Morgan Stanley
+aren't just the biggest employers here — they ARE the industry. GCCs
+(captive engineering centers of global banks) add another ~15%. Together,
+these two classes account for virtually 100% of meaningful hiring.
+Startups, WITCH, MAANG, and Indian product companies are negligible.
+
+The role mix reflects banking's twin needs: building new systems and
+maintaining old ones. Backend (~21%) and Fullstack (~17%) are the product
+development backbone. Domain-Specific Development at ~11% — more than
+double the market-wide ~5% — captures the regulatory, compliance, and
+financial protocol work unique to banking. Data Engineering at ~8% (above
+market-wide ~6%) reflects the massive data infrastructure banks need. AI
+at ~6% is close to market average but growing.
+
+The seniority profile is the most senior-skewed of any industry we track.
+Staff-level at ~14% is more than double the market-wide ~6%. Senior at
+~35% is above average. Mid-level at ~43% is well below the market's ~52%.
+Banks hire experienced engineers because the systems are complex, the
+stakes are high, and the regulatory environment demands maturity. This
+is not a fresher-friendly industry.
+
+But here's the trade-off: salaries are among the highest in the market.
+Bangalore's median of ~₹58L is 81% above the market-wide ₹32L — second
+only to Cloud Infrastructure. Banks pay exceptionally well because the
+work demands domain expertise and the employers are global financial
+institutions competing for talent.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC NON-TECH  ·  ~84% of Banking hiring                           │
+│  Companies like Goldman Sachs, JP Morgan, Barclays, Morgan Stanley,│
+│  Deutsche Bank, HSBC, UBS, Credit Suisse                           │
+│                                                                      │
+│  Backend ~21%  ·  Fullstack ~17%  ·  Data Eng ~9%                  │
+│  Domain-Specific ~9%  ·  DevOps ~9%  ·  AI/LLM ~7%               │
+│  Enterprise Platforms ~6%  ·  Generalist SWE ~5%  ·  QA ~5%      │
+│                                                                      │
+│  This is the industry. The role mix is the broadest of any single  │
+│  class because banks need everything: backend engineers for trading │
+│  systems, fullstack developers for digital banking, data engineers │
+│  for risk analytics, DevOps for infrastructure, and domain         │
+│  engineers for regulatory compliance. AI/LLM at ~7% is the         │
+│  highest of any class here — banks are investing in AI for fraud   │
+│  detection, credit scoring, and automated compliance. Generalist   │
+│  SWE at ~5% reflects their pattern of hiring strong engineers      │
+│  first and assigning teams later. Security at ~2% is present —    │
+│  financial institutions care about security more than most. This   │
+│  class has been consistently dominant, hovering between 70-95%     │
+│  of weekly hiring.                                                 │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  GCC  ·  ~15% of Banking hiring                                    │
+│  Captive engineering centers: think Goldman Sachs GCC Bangalore,   │
+│  JP Morgan's India tech hub, Barclays Technology Centre India      │
+│                                                                      │
+│  Backend ~25%  ·  Fullstack ~21%  ·  Generalist SWE ~9%           │
+│  Data Eng ~9%  ·  DevOps ~9%  ·  Domain ~6%  ·  Mobile ~5%       │
+│                                                                      │
+│  GCCs in banking are the premium play. Backend + Fullstack          │
+│  together are ~46%, the most product-engineering-oriented profile  │
+│  in the industry. Generalist SWE at ~9% is nearly double the      │
+│  industry average — these centers hire engineers with strong        │
+│  fundamentals and then plug them into global teams. Mobile at ~5%  │
+│  is above average, reflecting consumer banking app development.    │
+│  AI/LLM at just ~3% is surprisingly low — the AI work at GCCs    │
+│  may happen at headquarters rather than India centers. QA at ~4%  │
+│  is also low — GCCs prefer engineers who test their own code.     │
+│  GCC share has been growing in recent months, signaling banks are │
+│  expanding their India engineering footprint.                      │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  ESTABLISHED SME  ·  ~12% of Banking hiring                        │
+│  Indian financial software companies: core banking vendors,        │
+│  compliance tool builders, and banking platform providers          │
+│                                                                      │
+│  Domain-Specific ~30%  ·  Fullstack ~15%  ·  Ent Platforms ~15%   │
+│  Backend ~14%  ·  QA ~10%  ·  Frontend ~6%                        │
+│                                                                      │
+│  Domain-Specific at ~30% is the defining feature — 3x the          │
+│  industry average. These SMEs build core banking software,          │
+│  payment processing modules, regulatory reporting tools, and       │
+│  compliance engines for banks. Enterprise Platforms at ~15% is     │
+│  also high — think Temenos, Finacle, and Oracle Banking            │
+│  configurations. The work is deeply domain-specific and less       │
+│  about modern product engineering. AI/LLM is under 1%, DevOps     │
+│  is just ~2%. This class is the traditional banking tech vendor,  │
+│  not the digital transformation arm. Accessible but lower-growth  │
+│  than MNC Non-Tech or GCC roles.                                  │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  EVERYTHING ELSE  ·  ~4% combined                                  │
+│                                                                      │
+│  Funded Startups (~1%), MNC Tech (~1%), Soonicorns (~1%), and     │
+│  everyone else — combined under 4%. MAANG is completely absent.   │
+│  WITCH is completely absent. Indian Product Large is essentially   │
+│  zero. This is not an industry where product companies, services  │
+│  firms, or big tech operate. It belongs to banks and the companies │
+│  that serve banks.                                                 │
+└──────────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: ROLE DEMAND — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BACKEND DEVELOPMENT  ·  ~21%
+
+Above market-wide ~19%. Backend in banking means trading system APIs,
+payment processing engines, risk calculation services, and core banking
+middleware. MNC Non-Tech (~21%) and GCCs (~25%) are the primary employers.
+At mid (~22%), senior (~23%), and staff (~19%) levels, backend is
+consistently the #1 or #2 profile. At junior level, backend is ~17%, the
+#2 junior role. Java dominates banking backend work — Spring Boot, Kafka
+for event streaming, and Oracle/PostgreSQL databases. Python is gaining
+for analytics and automation but Java remains king. Stable, strong
+demand with a clear career trajectory.
+
+FULLSTACK DEVELOPMENT  ·  ~17%
+
+Above market-wide ~14%. GCCs lead at ~21%, MNC Non-Tech at ~17%. Fullstack
+in banking means digital banking portals, customer-facing web apps,
+internal operations dashboards, and trading interfaces. At staff level,
+fullstack is the #1 profile at ~23% — the highest staff share of any role
+in this industry. This tells you something important: banks value
+engineers who can own a complete digital product end-to-end, and they
+reward it at the highest levels. At junior level, fullstack is ~9%.
+
+DOMAIN-SPECIFIC DEVELOPMENT  ·  ~11%
+
+More than double the market-wide ~5%. This is banking's unique role: KYC/
+AML compliance systems, trade settlement engines, regulatory reporting
+frameworks, risk calculation models, and payment protocol implementations.
+Established SMEs lead at ~30% (building these systems as products),
+while MNC Non-Tech is at ~9% (building them in-house). At senior level,
+Domain-Specific is ~12%. At staff level, ~8%. This is a genuine career
+track that commands premium compensation because the knowledge is hard
+to acquire and harder to replace. If you develop deep regulatory and
+financial domain expertise, you become a rare asset.
+
+DATA ENGINEERING  ·  ~8%
+
+Above market-wide ~6%. Banks generate and process enormous amounts of
+financial data — transactions, market data, risk metrics, regulatory
+reports. MNC Non-Tech (~9%) and GCCs (~9%) hire equally. At staff level,
+Data Engineering is ~9%. The work involves Kafka-based streaming
+pipelines, data warehouses for risk analytics, and real-time market data
+processing. A strong track, especially if combined with financial domain
+knowledge.
+
+DEVOPS & PLATFORM ENGINEERING  ·  ~8%
+
+Right at market average. MNC Non-Tech (~9%), GCC (~9%), and a few MNC
+Tech employers drive the demand. DevOps in banking means managing
+infrastructure for systems that cannot go down — trading platforms,
+payment rails, and core banking systems with SLAs measured in
+milliseconds. At senior level, DevOps is ~11%. At staff level, ~9%.
+Genuine engineering work with high reliability requirements.
+
+ENTERPRISE PLATFORMS  ·  ~7%
+
+Below market-wide ~10%, but concentrated in Established SMEs (~15%) and
+MNC Non-Tech (~6%). This is Temenos, Finacle, Oracle Banking, and SAP
+configuration — the traditional banking technology stack. Not growing,
+not shrinking. A viable career in banking tech operations but not in
+modern product engineering.
+
+AI & LLM APPLICATIONS  ·  ~6%
+
+Just below market-wide ~7%. MNC Non-Tech leads at ~7%. But here's the
+remarkable signal: at junior level, AI/LLM is the #1 profile at ~22%.
+At staff level, it jumps to ~13%. Banks are investing heavily in AI for
+fraud detection, automated compliance, credit risk assessment, and
+customer service automation. The junior share suggests banks are actively
+hiring young AI talent — a rare entry point in an otherwise senior-heavy
+industry. This is likely the fastest-growing role in banking tech.
+
+QA & TESTING  ·  ~6%
+
+Well below market-wide ~9%. Banking relies on rigorous testing but doesn't
+build large dedicated QA teams — engineers are expected to test their own
+code, and automated testing is embedded in the development process. At
+entry level, QA is ~36% (tiny sample), making it one of the few entry
+paths. At staff level, it's just ~2%.
+
+GENERALIST SOFTWARE ENGINEER  ·  ~4%
+
+Above market-wide ~3%. GCCs at ~9% drive this — banks hire strong
+generalist engineers and then assign them to specific teams. At junior
+level, Generalist SWE is ~7%. This is the MAANG-style hiring pattern
+adopted by bank GCCs.
+
+NOTABLE GAPS
+
+Systems & Embedded at ~2% is far below market-wide ~9%. Banking is pure
+software — no hardware, no firmware.
+
+Mobile at ~3% is low but present. Consumer banking apps exist but aren't
+a major hiring category in India — much of this work may happen at
+headquarters or through fintech partners.
+
+Security at ~1% is below market-wide ~1%, which is surprising for
+financial institutions. Security may be handled by specialized teams or
+outsourced to cybersecurity firms.
+
+Data Analytics at ~1% is thin. Analysts in banking are usually on the
+business side, not engineering.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: SENIORITY STRUCTURE — WHO HAS A CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-Level:     ~43%  — Well below market-wide ~52%. Banking has less
+                         mid-level concentration than any other major
+                         industry, because the weight shifts upward.
+
+  Senior-Level:  ~35%  — Above market-wide ~33%. Banks want experience.
+                         The combination of regulatory complexity, legacy
+                         systems, and high stakes means they prefer proven
+                         engineers over promising ones.
+
+  Staff-Level:   ~14%  — More than DOUBLE the market-wide ~6%. This is
+                         the single most striking number in this industry.
+                         Banking has the deepest technical leadership layer
+                         of any industry we track. Staff roles skew
+                         fullstack (~23%), backend (~19%), and AI/LLM
+                         (~13%).
+
+  Junior-Level:   ~8%  — Right at market average (~8%). But don't be
+                         misled — these junior roles are at global banks
+                         that typically recruit from tier 1 colleges.
+
+  Entry-Level:    ~1%  — Below market-wide ~2%. Genuine entry-level
+                         roles are scarce in formal postings.
+
+WHAT THIS MEANS FOR FRESHERS
+
+Banking & Traditional Finance is the hardest major industry for freshers
+to break into. Not because the junior share is low (it's average at ~8%),
+but because ~84% of employers are global banks that recruit through
+structured programs targeting IITs, NITs, and BITS. Tier 2/3 graduates
+are at a significant disadvantage for direct entry.
+
+The junior role mix is unusual: AI/LLM at ~22% leads — banks are actively
+hiring young AI talent. Backend at ~17% follows. Fullstack (~9%), DevOps
+(~9%), and Domain-Specific (~8%) round out the top five. Enterprise
+Platforms and Generalist SWE at ~7% each offer additional entry points.
+
+At entry level (tiny sample), QA (~36%) and Domain-Specific (~36%)
+dominate — these are the trainee positions at banking software vendors.
+
+Your most realistic entry paths:
+
+Path 1 — GCC graduate programs: Companies like Goldman Sachs, JP Morgan,
+and Barclays run structured engineering programs that hire from campuses.
+If your college has these connections, this is the highest-ROI path. The
+GCC's generalist SWE share (~9%) means they hire for fundamentals, not
+specific roles.
+
+Path 2 — Established SMEs for domain work: Banking software vendors hire
+Domain-Specific and Enterprise Platforms roles more accessibly. The pay
+will be lower and the work less modern, but it gets you into banking tech.
+
+Path 3 — Enter through fintech, lateral into banking later: Fintech's
+backend and domain skills transfer directly to banking roles after 2-3
+years. This is the most reliable path for tier 2/3 engineers.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: WHERE THE JOBS ARE — CITY CONCENTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Bangalore:   ~52% of Banking postings
+               Median salary ~₹58L. Range ₹8L–₹112L.
+               Below market-wide Bangalore concentration of ~65%. Banking
+               is more geographically distributed than most tech
+               industries. The median of ~₹58L is extraordinary — 81%
+               above the market-wide ₹32L, and the second-highest of any
+               industry we've analyzed (behind Cloud Infrastructure).
+               The floor of ₹8L means even junior roles pay well above
+               typical fresher salaries. Global bank engineering centers
+               dominate.
+
+  Hyderabad:   ~12% of Banking postings
+               Median salary ~₹36L. Range ₹14L–₹88L.
+               Above market share (~9%). The ₹14L salary floor confirms
+               minimal junior hiring. Companies like JP Morgan and HSBC
+               have significant Hyderabad engineering operations.
+
+  Pune:        ~11% of Banking postings
+               Median salary ~₹29L. Range ₹7L–₹88L.
+               Above market share (~8%). Pune is a traditional banking
+               tech hub. The ₹29L median matches the market-wide Pune
+               figure, suggesting a more balanced seniority mix than
+               Hyderabad or Bangalore.
+
+  Mumbai:      ~9% of Banking postings
+               Median salary ~₹36L. Range ₹7L–₹101L.
+               Well above its market-wide share of ~4%. Mumbai is India's
+               financial capital, and it shows — banking tech actually
+               has a meaningful Mumbai presence, unlike nearly every other
+               tech industry. The ₹101L ceiling confirms senior GCC and
+               bank roles exist here. One of the few industries where
+               Mumbai is worth targeting.
+
+  Chennai:     ~8% of Banking postings
+               Median salary ~₹49L. Range ₹13L–₹83L.
+               Above market share (~6%). The ₹49L median is high —
+               likely driven by senior roles at specific bank engineering
+               centers. The ₹13L floor means no entry-level hiring.
+
+  Delhi NCR:   ~8% of Banking postings
+               Median salary ~₹55L. Range ₹7L–₹93L.
+               Above market share (~7%). The ₹55L median is the second
+               highest after Bangalore. Gurgaon hosts several bank tech
+               offices. The wide salary range (₹7L-₹93L) suggests some
+               junior hiring alongside senior roles.
+
+NOTE ON SALARIES: Banking & Traditional Finance pays a massive premium
+across every city. Bangalore at ₹58L (vs ₹32L market), Mumbai at ₹36L
+(vs ₹29L), Delhi at ₹55L (vs ₹31L) — the premium ranges from 25% to
+80% depending on city. This reflects the global-bank employer base,
+senior seniority skew, and the specialized nature of financial engineering.
+But these medians are heavily blended — a fresher at a banking SME in
+Pune might earn ₹7-10L while a staff engineer at a Goldman Sachs GCC
+in Bangalore earns ₹100L+.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. BE REALISTIC: THIS IS A HARD INDUSTRY TO CRACK FROM TIER 2/3.
+   ~84% of hiring is by global banks that recruit heavily from tier 1
+   colleges. The seniority skew (staff at ~14%, double the market average)
+   means fewer junior slots relative to experienced hires. If your college
+   doesn't have Goldman Sachs or JP Morgan visiting campus, your path
+   here is indirect.
+
+2. IF YOU CAN GET A GCC GRADUATE PROGRAM SLOT, TAKE IT.
+   GCC roles at ~15% of banking hiring are the premium entry. Companies
+   like Goldman Sachs, JP Morgan, and Barclays run structured programs.
+   The Generalist SWE share at ~9% means they hire for DSA and
+   problem-solving fundamentals, not specific domain knowledge. If your
+   college has these placements, prioritize them — the salary premium is
+   massive and the career trajectory is exceptional.
+
+3. AI/LLM IS THE SURPRISE ENTRY DOOR.
+   AI is the #1 junior profile at ~22% and climbs to ~13% at staff level.
+   Banks are racing to build AI capabilities for fraud detection,
+   compliance automation, and credit risk. Learn applied ML (classification,
+   anomaly detection, NLP), LLM integration, and basic financial concepts.
+   This is the one area where banks may look beyond traditional campus
+   hiring to find AI-capable engineers.
+
+4. USE FINTECH OR BANKING SMES AS YOUR STEPPING STONE.
+   If direct entry to a global bank is unrealistic, target fintech
+   companies (Razorpay, Pine Labs-type firms) or banking SMEs that build
+   core banking software. After 2-3 years of backend work with financial
+   domain exposure, you become competitive for lateral moves into bank
+   GCCs and MNC Non-Tech roles. The domain knowledge is what makes you
+   hireable — not just the coding skill.
+
+5. LEARN JAVA — IT'S NON-NEGOTIABLE IN BANKING.
+   Java is the dominant backend language in traditional finance. Spring
+   Boot, Kafka, and Oracle databases are the standard stack. Go and Python
+   are emerging but Java is still the primary requirement at 80%+ of
+   banking backend roles. Build strong Java fundamentals alongside DSA.
+
+6. TARGET BANGALORE, BUT DON'T IGNORE MUMBAI.
+   Bangalore at ~52% has the most volume. But Mumbai at ~9% is one of the
+   few industries where it's a legitimate tech hub — bank headquarters
+   and GCC offices give Mumbai real engineering presence. Delhi NCR at
+   ~8% with a ₹55L median is also compelling. Pune and Hyderabad are
+   viable mid-career options.
+
+7. THE LONG GAME: STAFF-LEVEL ROLES AT ~14% MEAN A DEEP IC CAREER.
+   Banking has the most generous staff-level share of any industry at
+   ~14% — more than double the market average. If you can get in and
+   build 5-7 years of experience, the IC career ladder goes remarkably
+   deep. Staff roles concentrate in fullstack (~23%), backend (~19%),
+   and AI (~13%). Banks value and retain senior technical talent with
+   compensation that rivals MAANG.
+
+================================================================================
+                              END OF CONTENT
+================================================================================

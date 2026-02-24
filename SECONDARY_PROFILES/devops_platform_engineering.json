@@ -1,0 +1,174 @@
+{
+  "primary_profile": "DevOps & Platform Engineering",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["CI/CD Practices", "System Design Practices", "devops_general", "CS Fundamentals", "Architecture Styles", "SRE Practices", "programming_general", "Observability Practices", "Development Process - Agile Methodologies", "ai_ml_general", "Resilience Patterns", "Development Process - Practices", "infrastructure_general", "Deployment Strategies", "Resilience & Availability", "architecture_general", "security_general", "api_general", "Testing Practices", "Development Process - Lifecycle", "Scaling Strategies", "REST API Practices", "Security Practices", "Programming Paradigms", "Cloud Deployment Models", "Operational Frameworks", "Testing Levels"],
+    "Programming Languages": ["Python", "JVM Languages", "Golang", "Shell & Scripting Languages", "Systems Languages", "Web Languages", "Microsoft Ecosystem Languages"],
+    "Systems & Infrastructure": ["Unix Systems", "_general", "Application Protocols"],
+    "Version Control": ["Git Platforms & Tools"],
+    "Project Management & Collaboration": ["Issue Tracking"],
+    "Networking & Telecom": ["_general"],
+    "Monitoring & Observability": ["Metrics & Monitoring - Open Source"],
+    "Infrastructure as Code": ["Configuration Management"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "devops_cloud_native",
+        "name": "Cloud Platform / Kubernetes Engineer",
+        "description": "Roles centered on cloud-native infrastructure — Kubernetes, Docker, cloud services (AWS/Azure/GCP), Terraform, service mesh. Building and managing container orchestration platforms.",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": ["Kubernetes Distribution & Managed Services", "Container Runtimes", "Kubernetes Tooling", "Service Mesh", "_general"] },
+          { "category": "Infrastructure as Code", "subcategories": ["Multi-Cloud Provisioning", "Cloud Provisioning - AWS"] }
+        ],
+        "defining_skills_hint": ["Kubernetes", "Docker", "AWS", "Azure", "GCP", "Terraform", "Helm", "EKS", "OpenShift", "Istio", "Argo CD", "CloudFormation"],
+        "additional_categories": {
+          "Knowledge": ["Encryption & Cryptography", "Authentication & Authorization Concepts"],
+          "Monitoring & Observability": ["Metrics & Monitoring - Cloud Native", "Metrics & Monitoring - Commercial", "Log Analytics Platforms", "_general", "Distributed Tracing", "APM"],
+          "Containerization & Orchestration": ["Container Orchestration - Non-K8s"],
+          "Artifact & Package Management": ["Artifact Repositories"]
+        }
+      },
+      {
+        "id": "devops_sre",
+        "name": "SRE / Observability Engineer",
+        "description": "Roles focused on site reliability, monitoring, observability, incident management, and system performance — Prometheus, Grafana, Datadog, SLOs, on-call",
+        "defining_categories": [
+          { "category": "Monitoring & Observability", "subcategories": null }
+        ],
+        "defining_knowledge": ["SRE Practices", "Observability Practices", "Operational Frameworks"],
+        "defining_skills_hint": ["Prometheus", "Grafana", "Datadog", "Splunk", "OpenTelemetry", "ELK Stack", "Dynatrace", "CloudWatch", "Incident Management", "SRE", "SLOs", "Monitoring", "Alerting", "Distributed Tracing"],
+        "additional_categories": {
+          "Knowledge": ["DB Operations", "Performance & Load Testing", "Data Visualization Practices", "Data Analysis Practices"]
+        }
+      },
+      {
+        "id": "devops_cicd",
+        "name": "CI/CD / Build Engineer",
+        "description": "Roles focused on build pipelines, release engineering, CI/CD platforms, GitOps, artifact management",
+        "defining_categories": [
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Version Control", "subcategories": null },
+          { "category": "Artifact & Package Management", "subcategories": null }
+        ],
+        "defining_skills_hint": ["Jenkins", "GitHub Actions", "GitLab CI/CD", "Azure DevOps", "Argo CD", "JFrog Artifactory", "Release Management", "GitOps"],
+        "additional_categories": {
+          "Knowledge": ["testing_general"],
+          "Systems & Infrastructure": ["Build Systems"]
+        }
+      },
+      {
+        "id": "devops_infra_sysadmin",
+        "name": "Infrastructure / Systems Engineer",
+        "description": "Roles focused on traditional infrastructure — Linux/Unix administration, OS internals, networking, bare-metal/VM management, configuration management. Not cloud-native-first.",
+        "defining_categories": [
+          { "category": "Systems & Infrastructure", "subcategories": ["Unix Systems", "Linux Internals", "Windows Platforms", "_general", "Virtualization", "Web Servers", "Load Balancers"] },
+          { "category": "Infrastructure as Code", "subcategories": ["Configuration Management"] }
+        ],
+        "exclusions_hint": "Low presence of Containerization & Orchestration and Cloud Platforms",
+        "defining_skills_hint": ["Linux", "Unix", "Windows", "PowerShell", "Ansible", "Chef", "Puppet", "VMware", "Nginx", "Apache", "Operating Systems"],
+        "additional_categories": {
+          "Knowledge": ["DB Operations"],
+          "Systems & Infrastructure": ["Linux Distributions", "Storage Systems", "Windows Internals"],
+          "Networking & Telecom": ["Transport Protocols"],
+          "Monitoring & Observability": ["Log Analytics Platforms"],
+          "Project Management & Collaboration": ["_general"]
+        }
+      },
+      {
+        "id": "devops_network",
+        "name": "Network Engineer",
+        "description": "Roles focused on networking — TCP/IP, routing, DNS, load balancing, network security. Often overlaps with systems infrastructure but distinct hire.",
+        "defining_categories": [
+          { "category": "Networking & Telecom", "subcategories": ["_general", "Transport Protocols", "Routing Protocols", "Network Management Protocols"] }
+        ],
+        "defining_skills_hint": ["TCP/IP", "DNS", "Routing", "Networks", "Load Balancing", "Firewalls"],
+        "note": "Small cluster (2.6%) but zero overlap with Cloud+K8s cluster.",
+        "additional_categories": {
+          "Knowledge": ["Memory & Systems Programming"],
+          "Systems & Infrastructure": ["Linux Internals", "Storage Systems"],
+          "Networking & Telecom": ["Network Overlay & Segmentation", "Network Security & Tunneling", "Network Hardware"],
+          "Monitoring & Observability": ["Metrics & Monitoring - Commercial"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_cloud_services",
+        "name": "Cloud Platform Services",
+        "description": "Specific cloud services beyond umbrella terms — S3, Lambda, EC2, VPC, RDS",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": ["aws_platform_services", "azure_platform_services", "gcp_platform_services"] }
+        ]
+      },
+      {
+        "id": "aux_database_admin",
+        "name": "Database Administration",
+        "description": "Database management, performance tuning — DevOps roles with DBA overlap",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_security",
+        "name": "Security / DevSecOps",
+        "description": "Security tools, IAM, encryption, DevSecOps practices",
+        "defining_categories": [
+          { "category": "Security Tools & Practices", "subcategories": null },
+          { "category": "Authentication & Authorization", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_messaging",
+        "name": "Messaging & Event Streaming",
+        "description": "Kafka, RabbitMQ — infrastructure for event-driven systems",
+        "defining_categories": [
+          { "category": "Messaging & Event Streaming", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_app_development",
+        "name": "Application Development Overlap",
+        "description": "Java/Spring, React, Node.js — DevOps roles with significant app dev component",
+        "defining_categories": [
+          { "category": "Java Ecosystem", "subcategories": null },
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null },
+          { "category": ".NET Ecosystem", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_big_data_infra",
+        "name": "Big Data Infrastructure",
+        "description": "Spark, Hadoop — DevOps for data platforms",
+        "defining_categories": [
+          { "category": "Big Data Processing", "subcategories": null },
+          { "category": "Data Warehouses & Lakehouse", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_ai_ml_infra",
+        "name": "AI / LLM / ML Infrastructure",
+        "description": "MLOps, LLM deployment — DevOps supporting AI/ML workloads",
+        "defining_categories": [
+          { "category": "LLM & AI Application Development", "subcategories": null },
+          { "category": "Deep Learning & ML Frameworks", "subcategories": null },
+          { "category": "MLOps & ML Infrastructure", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If Cloud Platforms + Containerization & Orchestration both in top categories -> devops_cloud_native.",
+    "step_2": "If Monitoring & Observability dominates (cat_1 or strong cat_2) with SRE/observability skills -> devops_sre.",
+    "step_3": "If CI/CD dominates with build/release engineering focus -> devops_cicd.",
+    "step_4": "If Networking & Telecom in top categories -> devops_network.",
+    "step_5": "If Systems & Infrastructure dominates without strong cloud/K8s presence -> devops_infra_sysadmin.",
+    "step_6": "Tag auxiliary profiles independently.",
+    "note": "Cloud+K8s and Systems+Networking have ZERO overlap in top 3 — confirming non-interchangeability. SRE and CI/CD can co-occur with cloud_native as auxiliary context but the primary hire intent differs."
+  },
+  "ignored": {
+    "Knowledge": ["Non-REST API Protocols", "Data Pipeline Concepts", "Architecture Patterns", "Messaging & Integration Patterns", "Concurrency Concepts", "DB Design", "frontend_general", "Storage & Network Concepts", "LLM Practices", "MLOps Practices", "Compliance Standards", "Microservices Patterns", "NLP Techniques", "DB Programming"],
+    "note": "Subcategories with scattered low presence or insufficient significance across profiles"
+  }
+}

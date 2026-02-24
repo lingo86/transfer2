@@ -1,0 +1,31 @@
+================================================================================
+SECONDARY PROFILES: Backend Development
+================================================================================
+
+Differentiator: LANGUAGE ECOSYSTEM
+
+Core variants:
+  Java / Spring           — Spring Boot, Hibernate, Maven, Kafka, JUnit
+  C# / .NET               — ASP.NET Core, Entity Framework, Azure-heavy
+  Node.js / JS Backend    — Express, NestJS, TypeScript server-side
+  Python Backend          — Django, Flask, FastAPI
+  Go Backend              — High-performance, cloud-native microservices
+  Language-Agnostic       — Architecture/infra-focused; no single ecosystem dominates
+
+Auxiliary tags (layered on any variant):
+  Messaging & Event-Driven  — Kafka, RabbitMQ, SQS
+  Cloud & Containers        — AWS, Azure, GCP, Docker, Kubernetes, Terraform
+  Frontend Overlap          — React, Angular, Vue (leaning fullstack)
+  DevOps / CI/CD            — Jenkins, GitHub Actions, Prometheus, Grafana
+  API Design & Integration  — REST, GraphQL, gRPC, API gateways, Swagger
+  Auth & Security           — OAuth, JWT, SSO
+  Big Data                  — Spark, Hadoop
+  AI / LLM Integration      — LLM capabilities in backend services
+
+Shared baseline (across all variants and tags):
+  Languages: Java, Python, JavaScript/TypeScript, C/C++
+  Data: Relational DBs, SQL, NoSQL (document, key-value, wide-column), search engines
+  Tools: Git, issue tracking, Unix systems
+  Knowledge: Microservices, System Design, CS Fundamentals, REST APIs,
+    CI/CD, Agile, Observability, Concurrency, DB Design/Operations,
+    Security, Resilience, Scaling, Auth, Encryption

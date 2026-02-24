@@ -1,0 +1,162 @@
+{
+  "primary_profile": "Data Science & ML",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["ai_ml_general", "MLOps Practices", "CS Fundamentals", "programming_general", "NLP Techniques", "DL Architectures", "Data Pipeline Concepts", "System Design Practices", "ML Paradigms", "Development Process - Practices", "Data Analysis Practices", "devops_general", "ML Techniques", "CI/CD Practices", "Development Process - Agile Methodologies", "architecture_general", "Observability Practices", "Statistical & Mathematical Foundations", "Speech & Audio Processing", "Computer Vision Techniques", "Development Process - Lifecycle"],
+    "Programming Languages": ["Python", "JVM Languages", "Systems Languages", "Statistical & Scientific Languages"],
+    "Version Control": ["Git Platforms & Tools"],
+    "Python Ecosystem": ["Python ML Libraries", "Python Data Science Libraries"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "dsml_nlp",
+        "name": "NLP / NLU",
+        "description": "Roles focused on natural language processing — text analytics, NER, information retrieval, semantic search, language understanding",
+        "defining_categories": [
+          {
+            "category": "Deep Learning & ML Frameworks",
+            "subcategories": ["Deep Learning Frameworks", "NLP Libraries"]
+          }
+        ],
+        "defining_knowledge": ["NLP Techniques"],
+        "defining_skills_hint": ["NLP", "NLU", "NER", "Text Analytics", "Information Retrieval", "Semantic Search", "HuggingFace"]
+      },
+      {
+        "id": "dsml_cv",
+        "name": "Computer Vision",
+        "description": "Roles focused on image processing, video analytics, and visual recognition systems",
+        "defining_categories": [
+          {
+            "category": "Deep Learning & ML Frameworks",
+            "subcategories": ["Deep Learning Frameworks", "Computer Vision Libraries"]
+          }
+        ],
+        "defining_knowledge": ["Computer Vision Techniques"],
+        "defining_skills_hint": ["Computer Vision", "Image Processing", "OpenCV", "Video Analytics", "CV Algorithms", "CNN"]
+      },
+      {
+        "id": "dsml_genai_llm",
+        "name": "GenAI / LLM Applications",
+        "description": "Roles focused on building applications with LLMs — RAG, agents, prompt engineering, fine-tuning, LLM frameworks",
+        "defining_categories": [
+          {
+            "category": "LLM & AI Application Development",
+            "subcategories": ["LLM Application Frameworks", "LLM Providers & APIs", "_general"]
+          }
+        ],
+        "defining_knowledge": ["LLM Practices"],
+        "defining_skills_hint": ["LangChain", "LangGraph", "LlamaIndex", "RAG", "Prompt Engineering", "Agentic AI", "LLM Fine-Tuning", "LLM APIs", "OpenAI GPT", "Vector Databases"]
+      },
+      {
+        "id": "dsml_classical_ml",
+        "name": "Classical ML / Statistical Modeling",
+        "description": "Roles centered on traditional ML techniques — classification, regression, clustering, recommendation systems, feature engineering, scikit-learn",
+        "defining_categories": [
+          {
+            "category": "Python Ecosystem",
+            "subcategories": ["Python ML Libraries", "Python Data Science Libraries"]
+          }
+        ],
+        "defining_knowledge": ["ML Techniques", "ML Paradigms", "Statistical & Mathematical Foundations"],
+        "defining_skills_hint": ["Scikit-learn", "Feature Engineering", "Classification", "Regression", "Clustering", "Decision Trees", "Recommendation Systems", "Anomaly Detection", "XGBoost", "Statistics", "Statistical Modeling"],
+        "exclusions": ["LLM & AI Application Development"],
+        "additional_categories": {
+          "Knowledge": ["Resilience Patterns", "Testing Practices", "analytics_general"],
+          "Systems & Infrastructure": ["_general"]
+        }
+      },
+      {
+        "id": "dsml_speech_audio",
+        "name": "Speech & Audio Processing",
+        "description": "Roles focused on speech recognition, audio processing, and signal processing",
+        "defining_knowledge": ["Speech & Audio Processing"],
+        "defining_skills_hint": ["Speech Processing", "Signal Processing"],
+        "note": "Small cluster (~4%) but a hiring manager would not substitute with CV or NLP",
+        "additional_categories": {
+          "Knowledge": ["security_general", "UI/UX Practices", "infrastructure_general"]
+        }
+      },
+      {
+        "id": "dsml_edge_embedded_ml",
+        "name": "Edge / Embedded ML",
+        "description": "ML roles targeting edge devices, embedded systems, RTOS, model optimization for constrained environments",
+        "defining_categories": [
+          { "category": "Embedded & IoT", "subcategories": null },
+          {
+            "category": "Deep Learning & ML Frameworks",
+            "subcategories": ["ML Model Optimization & Inference"]
+          }
+        ],
+        "defining_skills_hint": ["Embedded Systems", "ONNX", "RTOS", "IoT", "NVIDIA CUDA"],
+        "note": "Small cluster (~3%) but fundamentally different deployment context",
+        "additional_categories": {
+          "Knowledge": ["infrastructure_general"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_dl_frameworks",
+        "name": "Deep Learning Frameworks",
+        "description": "PyTorch, TensorFlow, Keras, JAX — framework proficiency that spans multiple core profiles",
+        "defining_categories": [
+          { "category": "Deep Learning & ML Frameworks", "subcategories": ["Deep Learning Frameworks", "GPU & Accelerator Computing"] }
+        ]
+      },
+      {
+        "id": "aux_mlops",
+        "name": "MLOps & ML Infrastructure",
+        "description": "MLflow, Kubeflow, SageMaker, model versioning, experiment tracking, distributed training",
+        "defining_categories": [
+          { "category": "MLOps & ML Infrastructure", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_big_data",
+        "name": "Big Data Processing",
+        "description": "Spark, Hadoop, PySpark — large-scale data processing capability",
+        "defining_categories": [
+          { "category": "Big Data Processing", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cloud_infra",
+        "name": "Cloud & Container Infrastructure",
+        "description": "AWS/Azure/GCP, Docker, Kubernetes — cloud deployment capability",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_data_engineering",
+        "name": "Data Engineering Overlap",
+        "description": "Databases, ETL, data pipelines — DE skills adjacent to the ML role",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null },
+          { "category": "ETL & Data Integration", "subcategories": null },
+          { "category": "Data Warehouses & Lakehouse", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_app_development",
+        "name": "Application Development",
+        "description": "Web frameworks, APIs, React — building user-facing ML applications",
+        "defining_categories": [
+          { "category": "Python Ecosystem", "subcategories": ["Python Web Frameworks"] },
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "Assign ONE core profile based on the dominant domain signal. NLP Techniques -> nlp. Computer Vision Techniques -> cv. LLM Practices + LLM Application Frameworks -> genai_llm. Speech & Audio -> speech_audio. Embedded & IoT + Model Optimization -> edge_embedded_ml. If none of the above dominate and classical ML Techniques/Paradigms are present -> classical_ml.",
+    "step_2": "If NLP + LLM both strong: prefer genai_llm if LLM frameworks (LangChain, RAG, agents) dominate, prefer nlp if traditional NLP techniques (NER, text analytics) dominate.",
+    "step_3": "Tag all matching auxiliary profiles independently (zero or more)."
+  },
+  "ignored": {
+    "Knowledge": ["SRE Practices", "Architecture Styles", "DB Design", "api_general", "Data Visualization Practices", "Testing Types", "Testing Levels", "Concurrency Concepts", "Data Quality & Governance", "AI Governance", "Scaling Strategies", "etl_general", "testing_general", "Programming Paradigms", "Resilience & Availability"],
+    "note": "Subcategories with scattered low presence across profiles or insufficient total counts"
+  }
+}

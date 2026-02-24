@@ -1,0 +1,226 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL): Frontend Development
+================================================================================
+
+CORE TECHNOLOGIES — FRAMEWORK SPECIALIZATION (49% React, 25% Multi-Framework,
+                                               14% Angular, 11% Agnostic, 2% Vue)
+--------------------------------------------------------------------------------
+
+Frontend roles are defined by which UI framework you specialize in. This isn't
+just about library choice—it shapes your component architecture patterns, state
+management approach, testing strategies, and career trajectory. Companies hire
+for specific frameworks, not generic 'frontend' skills.
+
+React Developer Ecosystem (49.2% of postings):
+  Core React
+    • React, React Hooks
+  
+  React Meta-Frameworks
+    • Next.js
+  
+  React State Management
+    • Redux/Redux Toolkit, MobX, Zustand, Recoil
+  
+  React Testing
+    • React Testing Library, Jest, Enzyme
+  
+  React Redux Middleware
+    • Redux Saga, Redux Thunk
+  
+  React Data Fetching
+    • React Query, RTK Query, SWR
+
+
+Angular Developer Ecosystem (13.5% of postings):
+  Core Angular
+    • Angular, AngularJS, Angular CLI, Angular Material
+  
+  Angular State Management
+    • NgRx, RxJS
+
+
+Vue Developer Ecosystem (1.8% of postings):
+  Core Vue
+    • Vue.js
+  
+  Vue State Management
+    • Vuex, Pinia
+
+
+Multi-Framework Developer Ecosystem (24.6% of postings):
+  React + Angular + Vue Combined
+    • React (99%), Angular (89%), Vue (55%)
+    • Redux/Redux Toolkit, NgRx, Vuex
+    • Next.js, React Testing Library, Jest
+
+
+Framework-Agnostic Developer Ecosystem (10.8% of postings):
+  Web Fundamentals
+    • HTML/HTML5, CSS/CSS3, JavaScript, DOM, AJAX
+  
+  CSS Preprocessors
+    • Sass/SCSS, Less
+  
+  Legacy Frontend
+    • jQuery, Backbone.js
+  
+  UI Component Libraries
+    • Bootstrap, Tailwind CSS, MUI
+  
+  JavaScript Testing Frameworks
+    • Jest, Mocha, Jasmine
+
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS
+--------------------------------------------------------------------------------
+
+Every frontend role expects fluency in these technologies regardless of which
+framework you specialize in. These aren't framework-specific—they're the
+foundation of web development itself.
+
+Web Languages (79% of postings):
+JavaScript and TypeScript are non-negotiable. TypeScript has become the
+professional standard—most modern teams won't hire frontend developers who
+can't work with typed code. Plain JavaScript still appears, but TypeScript
+knowledge is what differentiates junior from mid-level developers.
+
+Web Fundamentals (61% of postings):
+HTML5, CSS3, and the DOM are the raw materials of the web. Even with React or
+Angular, you're ultimately producing HTML and styling with CSS. Many bootcamp
+grads can use frameworks but struggle with browser fundamentals—responsive
+design, CSS Grid, Flexbox, and understanding how the browser actually renders
+your components.
+
+UI Component Libraries (14% of postings):
+Bootstrap, Tailwind CSS, and Material UI provide pre-built components and
+utility classes. Not every role requires these, but they're common enough that
+familiarity helps you move faster when building production interfaces.
+
+CSS Preprocessors (11% of postings):
+Sass/SCSS and Less add programming features to CSS—variables, mixins, nesting.
+Less common now with CSS variables and modern tooling, but still present in
+many codebases, especially enterprise applications.
+
+Git (40% of postings):
+Version control through Git and platforms like GitHub, GitLab, or Bitbucket is
+universal. This isn't optional—it's how professional teams collaborate and
+manage code.
+
+JavaScript Build Tools (21% of postings):
+Webpack, Vite, and Babel transform and bundle your code for production. You
+don't always configure these yourself (frameworks handle it), but understanding
+the build process is part of professional frontend work.
+
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION
+--------------------------------------------------------------------------------
+
+These specialized capabilities layer onto any framework stack. Companies hire
+combinations: 'React + Testing + CI/CD' or 'Angular + Node.js Backend + Cloud.'
+Your auxiliary skills determine which roles you're qualified for.
+
+Frontend Testing (51% of postings):
+Testing is no longer someone else's job. Modern frontend roles expect you to
+write unit tests with Jest, end-to-end tests with Cypress or Playwright, and
+integration tests. Testing frameworks dominate (55% of testing roles), with UI
+automation tools like Selenium and Cypress appearing in 31% of positions.
+Lighthouse and web performance auditing show up in about 10% of roles focused
+on optimization.
+
+CI/CD & DevOps (41% of postings):
+Frontend developers increasingly own their deployment pipeline. Jenkins, GitHub
+Actions, and Azure DevOps handle continuous integration. Docker and Kubernetes
+appear in about 29% of postings, especially for teams running containerized
+applications. You're not becoming a DevOps engineer, but you need to understand
+how your code gets built, tested, and deployed.
+
+Cloud Infrastructure (26% of postings):
+AWS, Azure, and GCP appear when frontend developers need to deploy applications,
+configure CDNs, or work with cloud services. About 88% of cloud-related frontend
+roles just need general cloud platform knowledge. Jamstack platforms like Vercel
+and Netlify show up in about 2% of postings for modern static site deployments.
+
+Node.js Backend (22% of postings):
+Node.js runtime appears in 95% of these roles, with Express.js and other
+frameworks in about 20%. This isn't fullstack work—it's frontend developers who
+also handle API layers, build tools, or server-side rendering. Common in
+smaller teams where roles are less specialized.
+
+Database (18% of postings):
+SQL and relational databases (36% and 35% respectively) appear when frontend
+developers work closer to data. MongoDB and document stores show up in 28% of
+database-related frontend roles. This is less common than in fullstack positions
+but still present in product teams.
+
+Mobile / Cross-Platform (9% of postings):
+React Native dominates cross-platform mobile (56% of mobile-related postings),
+followed by native iOS and Android development platforms. This is more common in
+product companies where one team owns web and mobile interfaces.
+
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+Frontend Performance & Rendering (46%)
+  • Core Web Vitals, Lazy Loading, Code Splitting, Tree Shaking,
+    Performance Optimization, Rendering Optimization
+
+CS Fundamentals (45%)
+  • Problem Solving, Data Structures, Algorithms
+
+Frontend Rendering Concepts (39%)
+  • Responsive Design, State Management, SSR, CSR, SSG, Hydration
+
+Development Process - Agile Methodologies (34%)
+  • Agile, Scrum, Kanban
+
+UI/UX Practices (34%)
+  • UI Design, UX Design, Component Architecture, Design Systems, Wireframes,
+    Usability
+
+Development Process - Practices (33%)
+  • Code Reviews, TDD, Rapid Prototyping, BDD, POC Development
+
+CI/CD Practices (27%)
+  • Continuous Integration, Continuous Deployment, Release Management
+
+REST API Practices (25%)
+  • REST, REST API Design, API Integration, API Documentation
+
+Specialized Testing (19%)
+  • Cross-Browser Testing, Accessibility Testing, Visual Regression Testing,
+    Mobile Testing
+
+Testing Levels (18%)
+  • Unit Testing, Integration Testing, End-to-End Testing
+
+Non-REST API Protocols (17%)
+  • GraphQL, WebSockets, Server-Sent Events
+
+Accessibility (15%)
+  • A11y Best Practices, WCAG, ARIA, Screen Reader Compatibility,
+    Keyboard Navigation
+
+Frontend Architecture Patterns (12%)
+  • Micro Frontends, Redux/Flux, Component-Based Architecture, Atomic Design
+
+System Design Practices (12%)
+  • System Design, Scalability, Distributed Systems
+
+Programming Paradigms (11%)
+  • OOP, Functional Programming, Reactive Programming
+
+SRE Practices (11%)
+  • Troubleshooting, Performance Analysis, Monitoring
+
+Architecture Styles (11%)
+  • Microservices, Serverless, JAMstack
+
+Testing Practices (11%)
+  • Test Automation, Test Case Design
+
+Observability Practices (8%)
+  • Logging, Monitoring, Error Tracking, Performance Monitoring

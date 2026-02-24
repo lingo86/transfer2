@@ -1,0 +1,134 @@
+# Industry-tag-level job market snapshot for sports_fitness. All counts are per job posting. A posting with multiple industry tags counts in each tag file. Cross-tabulations show seniority vs profile and company class vs profile overlap. Includes city-wise salary distributions, weekly trends, and top companies in this industry.
+
+Total postings: 12
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION (12 postings)
+============================================================
+    Mobile Development: 4 (33.3%)
+    Fullstack Development: 3 (25.0%)
+    QA & Testing: 2 (16.7%)
+    Data Engineering: 1 (8.3%)
+    Backend Development: 1 (8.3%)
+    Data Science & ML: 1 (8.3%)
+
+============================================================
+SENIORITY DISTRIBUTION (12 postings)
+============================================================
+    MID LEVEL: 11 (91.7%)
+    ENTRY LEVEL: 1 (8.3%)
+
+============================================================
+CITY × SALARY DISTRIBUTION (12 postings)
+============================================================
+
+  Delhi NCR: 6 postings (50.0%)
+    Salary data available: 6 postings
+    Min salary range: 10.0 - 24.0 LPA
+    Max salary range: 19.0 - 48.0 LPA
+    Estimated salary — median: 36.0, avg: 32.3, min: 14.0, max: 36.0 LPA
+
+  Bangalore: 3 postings (25.0%)
+    Salary data available: 3 postings
+    Min salary range: 10.0 - 10.0 LPA
+    Max salary range: 15.0 - 15.0 LPA
+    Estimated salary — median: 12.0, avg: 12.0, min: 12.0, max: 12.0 LPA
+
+  Hyderabad: 2 postings (16.7%)
+    Salary data available: 2 postings
+    Min salary range: 9.0 - 22.0 LPA
+    Max salary range: 18.0 - 45.0 LPA
+    Estimated salary — median: 24.0, avg: 24.0, min: 14.0, max: 34.0 LPA
+
+  Chennai: 1 postings (8.3%)
+    Salary data available: 1 postings
+    Min salary range: 8.0 - 8.0 LPA
+    Max salary range: 17.0 - 17.0 LPA
+    Estimated salary — median: 13.0, avg: 13.0, min: 13.0, max: 13.0 LPA
+
+============================================================
+COMPANY CLASS DISTRIBUTION (12 postings)
+============================================================
+    SOONICORN: 7 (58.3%)
+    LALA: 3 (25.0%)
+    ESTABLISHED_SME: 2 (16.7%)
+
+============================================================
+SENIORITY × PRIMARY PROFILE
+============================================================
+
+  MID LEVEL (11 postings, 91.7% of industry):
+    Fullstack Development 27.3%, Mobile Development 27.3%, QA & Testing 18.2%, Data Engineering 9.1%, Backend Development 9.1%, Data Science & ML 9.1%
+
+  ENTRY LEVEL (1 postings, 8.3% of industry):
+    Mobile Development 100.0%
+
+============================================================
+COMPANY CLASS × PRIMARY PROFILE
+============================================================
+
+  SOONICORN (7 postings, 58.3% of industry):
+    Mobile Development 57.1%, Fullstack Development 28.6%, QA & Testing 14.3%
+
+  LALA (3 postings, 25.0% of industry):
+    QA & Testing 33.3%, Data Science & ML 33.3%, Fullstack Development 33.3%
+
+  ESTABLISHED_SME (2 postings, 16.7% of industry):
+    Data Engineering 50.0%, Backend Development 50.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: COMPANY CLASS
+============================================================
+
+  2025-W49 (3 postings):
+    LALA 100.0%
+
+  2026-W02 (2 postings):
+    ESTABLISHED_SME 50.0%, SOONICORN 50.0%
+
+  2026-W05 (5 postings):
+    SOONICORN 100.0%
+
+  2026-W06 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2026-W07 (1 postings):
+    SOONICORN 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2025-W49 (3 postings):
+    QA & Testing 33.3%, Data Science & ML 33.3%, Fullstack Development 33.3%
+
+  2026-W02 (2 postings):
+    Data Engineering 50.0%, Fullstack Development 50.0%
+
+  2026-W05 (5 postings):
+    Mobile Development 60.0%, QA & Testing 20.0%, Fullstack Development 20.0%
+
+  2026-W06 (1 postings):
+    Backend Development 100.0%
+
+  2026-W07 (1 postings):
+    Mobile Development 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: SENIORITY
+============================================================
+
+  2025-W49 (3 postings):
+    MID LEVEL 100.0%
+
+  2026-W02 (2 postings):
+    MID LEVEL 100.0%
+
+  2026-W05 (5 postings):
+    MID LEVEL 80.0%, ENTRY LEVEL 20.0%
+
+  2026-W06 (1 postings):
+    MID LEVEL 100.0%
+
+  2026-W07 (1 postings):
+    MID LEVEL 100.0%

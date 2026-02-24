@@ -1,0 +1,24 @@
+================================================================================
+SECONDARY PROFILES: Data Analytics & BI
+================================================================================
+
+Differentiator: BI PLATFORM / TOOL STACK
+
+Core variants:
+  Power BI / Microsoft BI   — Power BI, DAX, Power Query, SSRS, SSAS
+  Oracle BI / EPM           — OBIEE, Oracle Analytics Cloud, Oracle EPM
+  Cloud DWH & Analytics     — Snowflake, Redshift, BigQuery, Synapse, Databricks
+  SQL / Database-Heavy      — SQL, stored procedures, query optimization, reporting layer
+  Other BI Platforms        — Tableau, Qlik, SAP BI, Looker, MicroStrategy
+
+Auxiliary tags (layered on any variant):
+  ETL & Data Integration    — ETL pipelines, CDC, data orchestration
+  Programming / Scripting   — Python, R for data manipulation and automation
+  Data Governance & Modeling — Dimensional modeling, data quality, governance
+  DevOps / Engineering      — Git, CI/CD, containers (engineering-oriented BI)
+
+Shared baseline (across all variants and tags):
+  Data: SQL, relational databases, cloud data warehouses
+  Tools: Office/productivity tools, cloud platforms
+  Knowledge: Data Visualization, DB Design, CS Fundamentals, Data Analysis,
+    Data Pipelines, Agile, DB Programming, Data Quality & Governance

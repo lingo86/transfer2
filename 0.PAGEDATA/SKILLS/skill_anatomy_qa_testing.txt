@@ -1,0 +1,299 @@
+================================================================================
+DOCUMENT 1: SKILL ANATOMY (4-LAYER MODEL)
+================================================================================
+Primary Profile: QA & Testing
+Target Audience: Fresh Graduates
+
+================================================================================
+CORE TECHNOLOGIES — TESTING SPECIALIZATIONS (100%)
+================================================================================
+
+QA & Testing divides into five specialized tracks, with test automation
+dominating at nearly 70% of all roles. Manual QA opportunities (30.2% at entry)
+decline significantly at higher levels as automation becomes essential.
+
+--------------------------------------------------------------------------------
+Distribution Across Specializations:
+--------------------------------------------------------------------------------
+  Test Automation Engineer         69.0%
+  Manual / Functional QA            15.6%
+  Performance Test Engineer          8.5%
+  Mobile QA Engineer                 3.6%
+  Embedded / Systems QA              3.2%
+
+Note: Entry-level opportunities concentrate in automation (62.8%) and manual
+testing (30.2%). Mobile and embedded paths have limited entry points (under 5%
+combined) but grow moderately at senior levels.
+
+--------------------------------------------------------------------------------
+
+Test Automation Engineer Ecosystem (69.0% of postings):
+
+  The dominant QA track, focusing on automated testing of web applications and
+  APIs. This is the primary entry path and remains central throughout careers.
+
+  Web UI Automation (66.9%)
+    • Selenium, Playwright, Cypress, WebdriverIO, Puppeteer, TestCafe
+    • Protractor (legacy Angular), Watir
+    
+  API Testing (27.5%)
+    • REST Assured, SoapUI, Karate, SmartBear ReadyAPI
+    
+  BDD Frameworks (23.1%)
+    • Cucumber, Robot Framework, SpecFlow, Behave, FitNesse
+    
+  Commercial & Cloud Testing (10.0%)
+    • Katalon, Tricentis Tosca, Mabl, Ranorex
+    • BrowserStack, Sauce Labs, LambdaTest (cloud platforms)
+
+
+Performance Test Engineer Ecosystem (8.5% of postings):
+
+  Specializes in load testing, stress testing, and performance validation.
+  Entry opportunities are minimal (2.3%) but grow to 20.8% at staff level.
+
+  Open Source Performance Tools (75.3%)
+    • Apache JMeter, Gatling, k6, Locust
+    
+  Commercial Performance Tools (43.5%)
+    • Micro Focus LoadRunner, NeoLoad, BlazeMeter
+
+
+Mobile QA Engineer Ecosystem (3.6% of postings):
+
+  Mobile-specific testing across iOS and Android platforms. Limited entry
+  opportunities (0%) with growth starting at junior level.
+
+  Mobile Automation (83.3%)
+    • Appium (cross-platform), Detox
+    
+  Android Testing (42.3%)
+    • Espresso, UIAutomator2, Android Studio
+    • ADB, Logcat for debugging
+    
+  iOS Testing (32.1%)
+    • XCUITest, XCTest, Xcode tooling
+
+
+Manual / Functional QA Ecosystem (15.6% of postings):
+
+  Traditional manual testing with strong entry presence (30.2%) but declining
+  importance at senior levels (3.8% at staff). Often a stepping stone to
+  automation.
+
+  Process & Management
+    • Test case design, exploratory testing
+    • Test management platforms: TestRail, Zephyr, Xray
+    • Jira for issue tracking
+
+
+Embedded / Systems QA Ecosystem (3.2% of postings):
+
+  Hardware-adjacent and safety-critical testing. Specialized niche with steady
+  4-7% presence across seniority levels.
+
+  Systems & Operating Systems
+    • Linux/Unix (40.8%), Windows, macOS
+    • Linux internals, network analysis (Wireshark)
+    
+  Embedded Technologies
+    • Automotive: CANalyzer, Vector CANoe, AUTOSAR standards
+    • RTOS, serial protocols (CAN Bus, UART, LIN)
+    • Safety-critical testing tools
+
+
+================================================================================
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (100% baseline)
+================================================================================
+
+These technical foundations cut across all testing specializations, forming
+the baseline capability set for QA engineers regardless of their track.
+
+--------------------------------------------------------------------------------
+
+Programming Languages (53.8%):
+
+  Java and the JVM ecosystem (38.6%) dominate test automation, particularly
+  for Selenium, Appium, and REST Assured frameworks. Python (34.5%) is the
+  second pillar, used across automation, scripting, and data-driven testing.
+  These two languages form the essential programming baseline for QA engineers.
+
+Unix/Linux Proficiency (11.0%):
+
+  Basic Linux/Unix knowledge supports test environment setup, log analysis,
+  and working with CI/CD pipelines. More critical in embedded and systems QA
+  but increasingly relevant as testing shifts to containerized environments.
+
+Testing Expertise & Process (82.0% aggregate):
+
+  Testing practices (81.8%) — test automation, test case design, defect
+  tracking, continuous testing — form the professional foundation. Knowledge
+  of testing types (44.4%) like functional, regression, and exploratory
+  testing plus generic testing terminology (44.2%) including frameworks and
+  ISTQB concepts are universal. Specialized testing (38.5%) encompasses API,
+  mobile, security, and accessibility testing. Testing levels (26.9%) cover
+  unit, integration, system, and end-to-end scope. Performance and load
+  testing knowledge (25.7%) appears across roles, not just in dedicated
+  performance engineering.
+
+Software Development Practices (81.0% aggregate):
+
+  CI/CD practices (41.6%) are increasingly central as testing integrates into
+  pipelines. Agile methodologies (38.7%) frame team collaboration. CS
+  fundamentals (35.8%) provide problem-solving foundations. SDLC knowledge
+  (24.7%) covers development lifecycle and test processes. SRE practices
+  (23.8%) bring operational thinking to quality engineering. Programming
+  fundamentals (21.0%) include debugging and design patterns. DevOps awareness
+  (16.4%) reflects the shift-left testing movement. Development practices
+  (14.5%) cover TDD, BDD, and code reviews.
+
+System Design & Architecture (25.3% aggregate):
+
+  System design practices (11.0%) help QA engineers understand distributed
+  systems and test architecture. AI/ML awareness (9.6%) is emerging for test
+  optimization and intelligent testing. Architecture styles (7.8%) like
+  microservices shape testing strategies. Programming paradigms (6.5%)
+  influence how tests are structured and organized.
+
+
+================================================================================
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (variable %)
+================================================================================
+
+Auxiliary capabilities layer onto core testing specializations, creating
+hybrid roles and expanding the scope of what QA engineers can validate.
+
+--------------------------------------------------------------------------------
+
+CI/CD Integration (57.9% of postings):
+
+  Modern QA engineering centers on integrating tests into CI/CD pipelines. This
+  cluster encompasses CI/CD platforms (58.8%) like Jenkins, GitHub Actions,
+  GitLab CI/CD, Azure DevOps, and Bamboo. Version control (40.2%) with Git is
+  nearly universal. This capability grows from just 11.6% at entry level to
+  75.5% at staff level, reflecting the shift from manual test execution to
+  automated pipeline integration.
+
+Database Testing (33.4% of postings):
+
+  Data validation and database testing become increasingly important with
+  experience. SQL knowledge (70.0% within this cluster) is the baseline.
+  Relational databases (23.4%) include MySQL, PostgreSQL, Oracle, and SQL
+  Server. NoSQL databases (10.0% documents, 3.3% key-value, 3.2% wide-column)
+  expand testing scope. This capability grows from 20.9% at entry to 37.7% at
+  staff level.
+
+Cloud & Containers (28.7% of postings):
+
+  Testing in cloud-native environments requires familiarity with cloud
+  platforms (75.8% within cluster) — primarily AWS, with some Azure and GCP.
+  Container knowledge (46.5% Docker, 41.4% Kubernetes) supports testing
+  containerized applications. This cluster grows dramatically from 14.0% at
+  entry to 52.8% at staff level.
+
+Monitoring & Observability (15.2% of postings):
+
+  Performance monitoring and log analysis extend testing into production
+  observation. Open-source tools (21.4%) include Prometheus and Grafana. APM
+  solutions (16.6%) like Dynatrace and AppDynamics provide application
+  insights. Log analytics platforms (12.7%) like Splunk and Kibana enable
+  deep investigation. This capability matters more at senior levels (30.2% at
+  staff) for performance testing and production validation.
+
+Security Testing (9.8% of postings):
+
+  Specialized security testing knowledge encompasses penetration testing,
+  vulnerability scanning, and security validation. This cluster appears in
+  9.4% of junior roles, grows to 10.6% at senior, and reaches 18.9% at staff
+  level where security expertise differentiates senior QA leaders.
+
+Healthcare/Regulated Domains (1.3% of postings):
+
+  Compliance-driven QA in healthcare settings with specialized standards. Small
+  niche but consistent across levels for those working in regulated industries.
+
+
+================================================================================
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+================================================================================
+
+Professional knowledge areas representing QA methodologies, frameworks, and
+engineering practices. Listed by aggregate prevalence.
+
+--------------------------------------------------------------------------------
+
+Testing Practices (81.8%):
+  Test automation, test case design, defect tracking, continuous testing, code
+  coverage, page object model. The core testing craft.
+
+Testing Types (44.4%):
+  Manual, functional, regression, exploratory, UI, smoke, contract, A/B
+  testing. Different testing approaches.
+
+Testing General (44.2%):
+  Automation frameworks, testing terminology, web testing, ISTQB certification.
+  Professional testing language.
+
+CI/CD Practices (41.6%):
+  Continuous integration, continuous deployment, release management, IaC.
+  Testing in modern delivery pipelines.
+
+Development Process - Agile (38.7%):
+  Agile, Scrum, Kanban, SAFe, Waterfall. Team collaboration frameworks.
+
+Specialized Testing (38.5%):
+  API testing, mobile testing, security testing, accessibility testing,
+  penetration testing, cross-browser testing.
+
+CS Fundamentals (35.8%):
+  Problem solving, algorithms, data structures, complexity analysis.
+  Analytical foundations.
+
+Testing Levels (26.9%):
+  Integration, unit, end-to-end, system, UAT, component testing. Scope of
+  validation.
+
+Performance & Load Testing (25.7%):
+  Performance testing, load testing, stress testing, performance engineering.
+  Validating at scale.
+
+Development Process - Lifecycle (24.7%):
+  SDLC, STLC, requirements analysis, ALM, change management. Project lifecycle.
+
+SRE Practices (23.8%):
+  Troubleshooting, root cause analysis, incident management, chaos
+  engineering, FinOps. Operational quality.
+
+Programming General (21.0%):
+  Debugging, design patterns, performance optimization. Coding fundamentals.
+
+DevOps General (16.4%):
+  CI/CD, DevOps culture, metrics, build processes, observability. Modern
+  engineering practices.
+
+Development Process - Practices (14.5%):
+  TDD, code reviews, BDD, shift left, design thinking. Quality-focused
+  development.
+
+System Design Practices (11.0%):
+  System design, distributed systems, cloud architecture. Understanding what
+  you're testing.
+
+AI/ML General (9.6%):
+  AI awareness, GenAI, LLMs, AI tools. Emerging in testing contexts.
+
+Architecture Styles (7.8%):
+  Microservices, cloud-native, layered architectures. Modern system patterns.
+
+Programming Paradigms (6.5%):
+  OOP, reactive programming, async patterns. Code organization principles.
+
+Observability Practices (4.2% aggregate):
+  Monitoring, logging, telemetry, distributed tracing. Seeing into systems.
+
+Quality Engineering (3.7% aggregate):
+  Software validation, FMEA. Formal quality frameworks.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

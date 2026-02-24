@@ -1,0 +1,27 @@
+================================================================================
+SECONDARY PROFILES: Frontend Development
+================================================================================
+
+Differentiator: FRAMEWORK SPECIALIZATION
+
+Core variants:
+  React Developer       — React, Redux, Next.js, Hooks, Zustand
+  Angular Developer     — Angular, NgRx, RxJS, Angular Material
+  Vue Developer         — Vue.js, Vuex, Nuxt.js, Pinia
+  Multi-Framework       — 2+ frameworks; enterprise/consulting contexts
+  Framework-Agnostic    — HTML/CSS/JS core, no specific framework
+
+Auxiliary tags (layered on any variant):
+  Node.js Backend       — Node.js, Express.js
+  Frontend Testing      — Jest, Cypress, Playwright, Jasmine
+  CI/CD & DevOps        — Jenkins, GitHub Actions, Docker, Kubernetes
+  Cloud Infrastructure  — AWS, Azure, GCP
+  Mobile / Cross-Platform — React Native
+  Database              — SQL, MongoDB
+
+Shared baseline (across all variants and tags):
+  Languages: JavaScript, TypeScript, HTML/CSS, Java (secondary)
+  Tools: Git, Webpack/Vite, npm/Yarn
+  Knowledge: CS Fundamentals, Agile, REST APIs, UI/UX Practices,
+    Testing, Accessibility, Frontend Architecture, System Design,
+    CI/CD Practices, Performance Optimization

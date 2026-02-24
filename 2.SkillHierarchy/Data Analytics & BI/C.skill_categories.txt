@@ -1,0 +1,115 @@
+# This file lists skill categories, subcategories, and their constituent skills per seniority level for a job profile. Each line shows a category>subcategory pair with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+Programming Languages > Python: [VERY HIGH] Python
+Programming Languages > Web Languages: [HIGH] JavaScript, TypeScript
+Project Management & Collaboration > Office & Productivity: [HIGH] Microsoft Excel
+Databases > SQL Dialects: [HIGH] SQL
+
+## JUNIOR LEVEL
+
+Programming Languages > Web Languages: [HIGH] JavaScript, TypeScript
+Programming Languages > Python: [HIGH] Python
+Business Intelligence & Visualization > Enterprise BI Platforms: [HIGH] Power BI, Tableau
+Business Intelligence & Visualization > BI Query Languages: [MID] DAX
+Business Intelligence & Visualization > Open Source BI: [MID] Apache Superset
+Business Intelligence & Visualization > Planning & Analytics Platforms: [MID] Klipfolio
+Business Intelligence & Visualization > Web & Product Analytics: [MID] Adobe Analytics, Google Analytics, Google Tag Manager
+Business Intelligence & Visualization > Digital Experience Analytics: [MID] Medallia Decibel, Qualtrics
+Project Management & Collaboration > Office & Productivity: [HIGH] Microsoft Excel, Microsoft PowerPoint, Microsoft 365/Office 365, Outlook
+ETL & Data Integration > Low-Code ETL: [MID] Power Query
+Databases > SQL Dialects: [MID] SQL
+Databases > Cloud-Native Relational Databases: [MID] Azure SQL Database
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [MID] Google BigQuery
+CAD & Engineering Software > CAD Tools: [MID] Autodesk AutoCAD, NX
+Enterprise Systems > Adobe Marketing & Experience: [MID] Adobe Target, Adobe Launch (Tags), AEP Web SDK
+Enterprise Systems > Marketing Platforms: [MID] Marketo
+Frontend Frameworks & Libraries > Legacy Frontend: [MID] jQuery
+
+## MID LEVEL
+
+Business Intelligence & Visualization > Enterprise BI Platforms: [VERY HIGH] Power BI, Tableau, Qlik Sense, MicroStrategy, IBM Cognos, TIBCO Spotfire
+Business Intelligence & Visualization > BI Query Languages: [HIGH] DAX, MDX
+Business Intelligence & Visualization > Microsoft BI Stack: [MID] Power BI Service, SQL Server Reporting Services, SQL Server Analysis Services, Azure Analysis Services
+Business Intelligence & Visualization > Oracle BI Stack: [LOW] Oracle BI Publisher, Oracle OBIEE, Oracle Analytics Cloud, Oracle Planning Cloud, Oracle EPM, Oracle Transactional BI
+Business Intelligence & Visualization > Planning & Analytics Platforms: [LOW] Anaplan, Palantir Foundry, Celonis
+Business Intelligence & Visualization > Web & Product Analytics: [LOW] Adobe Analytics, Google Analytics, Adobe CJA, Google Tag Manager
+Business Intelligence & Visualization > SAP BI Stack: [LOW] SAP Analytics Cloud, SAP BusinessObjects
+Business Intelligence & Visualization > Open Source BI: [VERY LOW] Eclipse BIRT
+Business Intelligence & Visualization > Qlik Ecosystem: [VERY LOW] Qlik Automations
+Business Intelligence & Visualization > Google BI: [VERY LOW] Google Cloud Looker
+Business Intelligence & Visualization > Digital Experience Analytics: [VERY LOW] Medallia Decibel, Qualtrics
+Databases > SQL Dialects: [HIGH] SQL, PL/SQL, T-SQL
+Databases > Relational Databases: [MID] Microsoft SQL Server, Oracle Database, IBM Db2, MySQL, PostgreSQL, Microsoft Access
+Databases > Cloud-Native Relational Databases: [LOW] Azure SQL Database, Google Cloud Spanner, Amazon RDS
+Databases > Enterprise Databases: [VERY LOW] SAP Sybase ASE
+Databases > Analytical Databases: [VERY LOW] Teradata, Amazon Athena
+Databases > SQL Server Tools: [VERY LOW] SQL Server Management Studio (SSMS)
+ETL & Data Integration > Low-Code ETL: [MID] Power Query, SQL Server Integration Services, Tableau Prep
+ETL & Data Integration > ETL Platforms: [LOW] Azure Data Factory
+Programming Languages > Python: [MID] Python
+Programming Languages > Statistical & Scientific Languages: [LOW] R, SAS, MATLAB
+Programming Languages > Web Languages: [LOW] JavaScript
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#, VBA, Visual Basic
+Programming Languages > JVM Languages: [LOW] Java
+Programming Languages > Shell & Scripting Languages: [VERY LOW] Unix Shell
+Programming Languages > Systems Languages: [VERY LOW] Rust, C/C++
+Cloud Platforms > azure_platform_services: [VERY LOW] Azure Data Lake Storage (Analytical Storage)
+Project Management & Collaboration > Office & Productivity: [MID] Microsoft Excel, Microsoft PowerPoint, Microsoft 365/Office 365, Outlook
+Project Management & Collaboration > Issue Tracking: [LOW] Jira
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Eclipse
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [MID] Snowflake, Databricks, Azure Synapse Analytics, Amazon Redshift, Microsoft Fabric, Google BigQuery
+
+## SENIOR LEVEL
+
+Business Intelligence & Visualization > Enterprise BI Platforms: [VERY HIGH] Power BI, Tableau, Qlik Sense, IBM Cognos, TIBCO Spotfire, MicroStrategy, Amazon QuickSight
+Business Intelligence & Visualization > Microsoft BI Stack: [HIGH] Power BI Service, SQL Server Reporting Services, SQL Server Analysis Services, Azure Analysis Services, Power BI Embedded
+Business Intelligence & Visualization > BI Query Languages: [HIGH] DAX, MDX
+Business Intelligence & Visualization > Oracle BI Stack: [LOW] Oracle Analytics Cloud
+Business Intelligence & Visualization > Open Source BI: [LOW] Apache Superset, Eclipse BIRT
+Business Intelligence & Visualization > Google BI: [LOW] Google Cloud Looker
+Business Intelligence & Visualization > Web & Product Analytics: [VERY LOW] Google Analytics, Google Tag Manager, Google Analytics for Firebase
+Business Intelligence & Visualization > Qlik Ecosystem: [VERY LOW] Qlik NPrinting, Qlik Management Console, Qlik Cloud
+Business Intelligence & Visualization > Planning & Analytics Platforms: [VERY LOW] Palantir Foundry
+Databases > SQL Dialects: [VERY HIGH] SQL, PL/SQL, T-SQL
+Databases > Relational Databases: [HIGH] Microsoft SQL Server, IBM Db2, Oracle Database, PostgreSQL, MySQL
+Databases > Analytical Databases: [LOW] Amazon Athena
+Databases > Enterprise Databases: [LOW] SAP Sybase ASE
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas
+Databases > Cloud-Native Relational Databases: [VERY LOW] Azure SQL Database
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [HIGH] Azure Synapse Analytics, Databricks, Snowflake, Amazon Redshift, Google BigQuery, Microsoft Fabric
+Data Warehouses & Lakehouse > Data Lake Table Formats: [LOW] Delta Lake
+ETL & Data Integration > Low-Code ETL: [MID] Power Query, SQL Server Integration Services, Tableau Prep
+ETL & Data Integration > ETL Platforms: [MID] Azure Data Factory, Talend, SAP BusinessObjects Data Services, Apache Sqoop, AWS Glue
+Cloud Platforms > azure_platform_services: [LOW] Azure Data Lake Storage (Analytical Storage), Azure Functions (Serverless Compute), Azure App Service (PaaS)
+Cloud Platforms > aws_platform_services: [LOW] Amazon S3 (Object Storage)
+Programming Languages > Python: [MID] Python
+Programming Languages > Statistical & Scientific Languages: [MID] R, SAS
+Programming Languages > Web Languages: [LOW] JavaScript
+Programming Languages > JVM Languages: [LOW] Java, Groovy, Scala
+Programming Languages > Microsoft Ecosystem Languages: [LOW] VBA, C#
+Programming Languages > Systems Languages: [VERY LOW] C/C++
+Project Management & Collaboration > Office & Productivity: [MID] Microsoft Excel, Microsoft 365/Office 365, Microsoft PowerPoint
+Project Management & Collaboration > Issue Tracking: [LOW] Jira
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Visual Studio
+Version Control > Git Platforms & Tools: [MID] Git
+
+## STAFF LEVEL
+
+Programming Languages > JVM Languages: [HIGH] Java
+Programming Languages > Web Languages: [HIGH] JavaScript
+Programming Languages > Python: [HIGH] Python
+Databases > Relational Databases: [HIGH] Oracle Database, PostgreSQL
+Databases > NoSQL Key-Value Stores: [HIGH] Redis
+Databases > SQL Dialects: [HIGH] SQL
+ETL & Data Integration > ETL Platforms: [HIGH] Azure Data Factory
+Java Ecosystem > Java Microservice Frameworks: [HIGH] Spring Boot
+Frontend Frameworks & Libraries > Web Fundamentals: [HIGH] HTML/HTML5, CSS/CSS3
+Messaging & Event Streaming > Kafka ecosystem tools: [HIGH] Kafka Streams
+Messaging & Event Streaming > Event Streaming Platforms: [HIGH] Apache Kafka
+Containerization & Orchestration > PaaS Platforms: [HIGH] VMware Tanzu Application Service/Cloud Foundry
+Cloud Platforms > azure_platform_services: [HIGH] Azure Data Lake Storage (Analytical Storage)
+Business Intelligence & Visualization > Enterprise BI Platforms: [HIGH] Power BI
+Business Intelligence & Visualization > BI Query Languages: [HIGH] DAX
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [HIGH] Microsoft Fabric, Azure Synapse Analytics

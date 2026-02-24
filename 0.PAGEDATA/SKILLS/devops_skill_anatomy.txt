@@ -1,0 +1,286 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL) — DEVOPS & PLATFORM ENGINEERING
+================================================================================
+
+DevOps and Platform Engineering roles sit at the infrastructure layer, building
+and operating the systems that enable software delivery at scale. You're the
+bridge between development and operations, automating deployment pipelines,
+managing cloud infrastructure, ensuring system reliability, and providing the
+platforms that development teams build upon.
+
+Success requires both systems-level technical depth and a mindset focused on
+automation, observability, and continuous improvement.
+
+
+CORE TECHNOLOGIES — INFRASTRUCTURE SPECIALIZATIONS (100% of postings)
+--------------------------------------------------------------------------------
+
+The DevOps market is heavily cloud-native (45%), followed by CI/CD specialists
+(22%), SRE/Observability engineers (16%), Infrastructure/SysAdmin roles (14%),
+and Network Engineers (2%).
+
+Cloud Platform / K8s Engineer Ecosystem (45.1% of postings):
+  Containerization & Orchestration
+    • Kubernetes, Amazon EKS, Red Hat OpenShift, Google Kubernetes Engine,
+      Azure Kubernetes Service, Docker, kubectl, Helm, Amazon ECS, Istio,
+      Linkerd, Envoy Proxy
+
+  Infrastructure as Code
+    • Terraform, AWS CloudFormation, Ansible, Chef, Puppet, ARM Templates,
+      Pulumi
+
+  Cloud Platforms
+    • AWS, Azure, GCP, AWS Lambda, Amazon S3, Amazon EC2, Azure Functions,
+      Google Cloud Functions, Amazon RDS, Azure App Service
+
+  Monitoring & Observability
+    • Prometheus, Grafana, Amazon CloudWatch, Azure Monitor, Datadog, New Relic,
+      Dynatrace, Splunk, ELK Stack, Jaeger, Zipkin, OpenTelemetry
+
+
+SRE / Observability Ecosystem (15.9% of postings):
+  Metrics & Monitoring
+    • Prometheus, Grafana, Datadog, New Relic, Dynatrace, AppDynamics, Amazon
+      CloudWatch, Azure Monitor
+
+  Log Analytics
+    • Splunk, ELK Stack (Elasticsearch, Logstash, Kibana), Graylog, Loki,
+      Fluentd
+
+  Distributed Tracing & APM
+    • Jaeger, Zipkin, OpenTelemetry, Dynatrace, New Relic, AppDynamics
+
+  Incident Management
+    • PagerDuty, Opsgenie, VictorOps
+
+
+CI/CD / Build Engineer Ecosystem (22.4% of postings):
+  CI/CD Platforms
+    • Jenkins, GitHub Actions, GitLab CI/CD, Azure DevOps, CircleCI, TeamCity,
+      Bamboo, Travis CI, Argo CD, Flux CD
+
+  Build & Artifact Management
+    • Maven, Gradle, npm, Yarn, JFrog Artifactory, Nexus, Docker Registry
+
+  Version Control
+    • Git, GitHub, GitLab, Bitbucket, Azure Repos
+
+
+Infrastructure / Systems Ecosystem (14.2% of postings):
+  Unix/Linux Systems
+    • Linux, Ubuntu, RHEL, CentOS, Debian, Unix, AIX
+
+  Configuration Management
+    • Ansible, Chef, Puppet, SaltStack
+
+  Virtualization & Storage
+    • VMware, KVM, Hyper-V, SAN, NAS, Ceph
+
+  Web Servers & Load Balancing
+    • NGINX, Apache, HAProxy, F5
+
+
+Network Engineer Ecosystem (2.4% of postings):
+  Routing & Protocols
+    • BGP, OSPF, EIGRP, TCP/IP, DNS, DHCP
+
+  Network Hardware & Security
+    • Cisco, Juniper, Palo Alto, Fortinet, VPN, VLAN, SDN, VxLAN
+
+  Network Monitoring
+    • Wireshark, Nagios, SolarWinds
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (67% mention)
+--------------------------------------------------------------------------------
+
+Python dominates DevOps programming (49%), followed by Java (31%), Shell/Bash
+scripting (24%), and Go (23%). These aren't equal—Python powers automation and
+tooling, Go builds cloud-native tools, while Java and Shell support legacy
+systems and scripting tasks. C/C++ (12%), JavaScript (12%), and C# (8%) appear
+in specialized contexts.
+
+Linux and Unix systems knowledge (23%) is foundational, with protocols like
+HTTP, SSH, and DNS (7%) forming the networking baseline. Git version control
+(22%) and issue tracking tools like Jira (5%) are universal expectations.
+
+Monitoring fundamentals with Prometheus and Grafana (19%) span all DevOps roles,
+while Ansible and other configuration management tools (17%) automate system
+setup and maintenance.
+
+Knowledge foundations center on CI/CD practices (56%)—continuous integration,
+deployment, and infrastructure as code—which define modern DevOps workflows.
+SRE practices (50%) including incident management, SLOs, and troubleshooting
+form the operational backbone. Observability (42%) through monitoring, logging,
+and distributed tracing provides visibility into system health.
+
+System design for distributed systems and cloud architectures (38%) informs
+infrastructure decisions. DevOps general concepts (34%) cover automation,
+metrics, and operational workflows. CS fundamentals (31%) provide algorithmic
+thinking for optimization problems. Programming practices (27%) and architecture
+styles like microservices (23%) bridge infrastructure and application layers.
+
+Testing automation (21%), SDLC processes (20%), and infrastructure concepts
+(20%) complete the professional baseline. Deployment strategies (15%), security
+fundamentals (12%), and resilience patterns (12%) round out essential knowledge.
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (76% mention)
+--------------------------------------------------------------------------------
+
+Application Development Overlap (75.8% of postings):
+Most DevOps roles require application development context. Java ecosystem tools
+like Spring Boot, Maven, and JUnit (14%) appear frequently. JavaScript/Node.js
+(9%), React (7%), and .NET (5%) represent frontend and backend frameworks that
+DevOps engineers deploy and support. Understanding these stacks helps optimize
+pipelines and troubleshoot deployment issues.
+
+Cloud Platform Services (45.9% of postings):
+Beyond basic cloud usage, specific AWS services like Lambda, S3, EC2, RDS, and
+EKS (25%), Azure services including Functions, App Service, and AKS (8%), and
+GCP offerings like Cloud Functions and GKE (3%) require deep expertise. These
+platform-specific skills differentiate generalists from cloud specialists.
+
+Database Administration (33.4% of postings):
+DevOps engineers manage database infrastructure. PostgreSQL, MySQL, Oracle,
+and SQL Server (41%), along with SQL proficiency (28%), form the relational
+baseline. MongoDB, DynamoDB, and other NoSQL systems (21%), Redis caching (13%),
+and Elasticsearch (11%) handle specialized data needs. Cloud-native databases
+like Amazon RDS and Aurora (18%) simplify operations.
+
+Security / DevSecOps (29.3% of postings):
+Security integration includes IAM and identity providers like Okta and Active
+Directory (29%), privileged access tools like HashiCorp Vault and AWS Secrets
+Manager (12%), OAuth and SAML protocols (10%), and security scanning with
+SonarQube, Snyk, and vulnerability scanners (26%). Network security, encryption,
+and SIEM platforms complete the security toolkit.
+
+Messaging & Event Streaming (13.2% of postings):
+Apache Kafka dominates event streaming (64%), with cloud messaging services
+like Amazon SQS/SNS and Azure Service Bus (22%), and message brokers like
+RabbitMQ and ActiveMQ (22%) supporting asynchronous architectures and data
+pipelines.
+
+AI/ML Infrastructure (12.5% of postings):
+Emerging ML infrastructure includes LLM platforms and APIs (26%), deep learning
+frameworks like TensorFlow and PyTorch (23%), and MLOps tools for experiment
+tracking and model deployment (13%). GPU computing, distributed training, and
+model serving infrastructure support AI workloads.
+
+Big Data Infrastructure (8.1% of postings):
+Apache Spark and Hadoop (33%), stream processing with Flink and Kafka Streams
+(16%), and cloud data warehouses like Snowflake and BigQuery (25%) power
+large-scale data processing. Data lake formats like Delta Lake and Iceberg (3%)
+enable modern data architectures.
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+CI/CD Practices (56.2%)
+Continuous integration, deployment pipelines, infrastructure as code, GitOps,
+and release management define modern DevOps delivery workflows.
+
+SRE Practices (50.2%)
+Troubleshooting, incident management, root cause analysis, SLOs, error budgets,
+and site reliability engineering ensure production system uptime.
+
+Observability Practices (41.8%)
+Monitoring, logging, distributed tracing, performance analysis, alerting, and
+instrumentation provide visibility into complex distributed systems.
+
+System Design Practices (38.1%)
+Distributed systems, cloud architecture, high/low-level design, and data
+architecture inform scalable infrastructure decisions.
+
+DevOps General Concepts (33.9%)
+Automation, metrics, observability, operations, build processes, and workflow
+orchestration shape daily DevOps work.
+
+CS Fundamentals (31.4%)
+Algorithms, data structures, and problem-solving skills optimize infrastructure
+performance and troubleshoot complex issues.
+
+Programming General Concepts (27.0%)
+Debugging, performance optimization, design patterns, and error handling apply
+to infrastructure code and automation scripts.
+
+Architecture Styles (23.4%)
+Microservices, cloud-native design, serverless, and API-first architectures
+influence platform engineering decisions.
+
+Testing Practices (20.8%)
+Test automation, continuous testing, code coverage, and defect tracking ensure
+infrastructure code quality and reliability.
+
+Development Process - Lifecycle (20.1%)
+SDLC, change management, requirements analysis, and impact assessment bridge
+infrastructure and development teams.
+
+Infrastructure General Concepts (20.0%)
+Networking, storage, service delivery models (IaaS/PaaS/SaaS), and data
+storage fundamentals underpin all infrastructure work.
+
+Development Process - Agile Methodologies (17.9%)
+Agile, Scrum, Kanban, and Lean practices structure DevOps team workflows and
+iterative infrastructure improvements.
+
+Deployment Strategies (15.3%)
+Blue-green deployments, canary releases, configuration management, and rollback
+procedures minimize deployment risks.
+
+AI & ML General Concepts (13.2%)
+Emerging AI capabilities, GenAI, LLMs, and ML infrastructure appear increasingly
+in DevOps contexts as AI adoption grows.
+
+Development Process - Practices (13.1%)
+Code reviews, TDD, shift-left testing, and POC development ensure infrastructure
+code quality and collaboration.
+
+Resilience & Availability (12.8%)
+High availability, disaster recovery, backup strategies, and fault tolerance
+protect critical production systems.
+
+Security General Concepts (12.4%)
+Application security, IAM, and general security principles integrate into
+DevOps workflows as DevSecOps practices.
+
+Resilience Patterns (11.9%)
+Scalability, circuit breakers, and application resiliency patterns handle
+failures gracefully in distributed systems.
+
+Architecture General Concepts (11.4%)
+Software architecture, reliability patterns, and full-stack understanding
+inform platform design decisions.
+
+API Design & Integration (9.9%)
+REST APIs, web services, and API development connect infrastructure services
+and enable platform extensibility.
+
+Scaling Strategies (8.4%)
+Autoscaling, horizontal scaling, load balancing, caching, and capacity planning
+handle growing system demands.
+
+REST API Practices (7.2%)
+REST conventions, API design, integration patterns, and versioning expose
+infrastructure capabilities programmatically.
+
+Operational Frameworks (7.1%)
+ITIL, secret management, and DevSecOps frameworks structure operational
+processes and security integration.
+
+Security Practices (5.9%)
+Secure coding, threat modeling, and data privacy practices harden infrastructure
+against attacks.
+
+Cloud Deployment Models (5.3%)
+Multi-cloud, hybrid cloud, and cloud strategy decisions shape infrastructure
+architecture and vendor relationships.
+
+Programming Paradigms (5.0%)
+Object-oriented, asynchronous, and functional programming paradigms appear in
+infrastructure code and automation.
+
+Testing Levels (4.8%)
+Unit, integration, system, and end-to-end testing validate infrastructure code
+at multiple layers of abstraction.

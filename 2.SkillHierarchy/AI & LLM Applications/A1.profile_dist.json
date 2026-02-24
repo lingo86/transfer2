@@ -1,0 +1,91 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "AI & LLM Applications",
+  "core_distribution": {
+    "aggregate": {
+      "ai_llm_app_builder": "46.3%",
+      "ai_swe_integration": "43.8%",
+      "ai_ml_engineer": "7.1%",
+      "ai_conversational": "2.6%"
+    },
+    "ENTRY LEVEL": {
+      "ai_llm_app_builder": "53.3%",
+      "ai_swe_integration": "41.7%",
+      "ai_ml_engineer": "1.7%"
+    },
+    "JUNIOR LEVEL": {
+      "ai_llm_app_builder": "62.4%",
+      "ai_swe_integration": "29.3%",
+      "ai_ml_engineer": "5.4%",
+      "ai_conversational": "2.9%"
+    },
+    "MID LEVEL": {
+      "ai_swe_integration": "47.8%",
+      "ai_llm_app_builder": "42.5%",
+      "ai_ml_engineer": "5.8%",
+      "ai_conversational": "3.8%"
+    },
+    "SENIOR LEVEL": {
+      "ai_llm_app_builder": "46.1%",
+      "ai_swe_integration": "41.9%",
+      "ai_ml_engineer": "10.6%",
+      "ai_conversational": "1.3%"
+    },
+    "STAFF LEVEL": {
+      "ai_llm_app_builder": "52.5%",
+      "ai_swe_integration": "42.0%",
+      "ai_ml_engineer": "4.9%",
+      "ai_conversational": "0.6%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_backend_data": "81.3%",
+      "aux_devops_cicd": "63.2%",
+      "aux_cloud_containers": "61.5%",
+      "aux_frontend": "35.6%",
+      "aux_enterprise_ai": "27.6%",
+      "aux_ai_governance": "11.5%"
+    },
+    "ENTRY LEVEL": {
+      "aux_backend_data": "78.3%",
+      "aux_cloud_containers": "46.7%",
+      "aux_devops_cicd": "41.7%",
+      "aux_enterprise_ai": "26.7%",
+      "aux_frontend": "21.7%",
+      "aux_ai_governance": "3.3%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_backend_data": "83.9%",
+      "aux_cloud_containers": "60.5%",
+      "aux_devops_cicd": "56.1%",
+      "aux_frontend": "41.5%",
+      "aux_enterprise_ai": "34.6%",
+      "aux_ai_governance": "15.1%"
+    },
+    "MID LEVEL": {
+      "aux_backend_data": "80.6%",
+      "aux_devops_cicd": "69.1%",
+      "aux_cloud_containers": "59.6%",
+      "aux_frontend": "36.2%",
+      "aux_enterprise_ai": "22.0%",
+      "aux_ai_governance": "10.9%"
+    },
+    "SENIOR LEVEL": {
+      "aux_backend_data": "80.8%",
+      "aux_cloud_containers": "60.1%",
+      "aux_devops_cicd": "55.6%",
+      "aux_frontend": "35.2%",
+      "aux_enterprise_ai": "32.0%",
+      "aux_ai_governance": "11.7%"
+    },
+    "STAFF LEVEL": {
+      "aux_cloud_containers": "89.5%",
+      "aux_backend_data": "87.7%",
+      "aux_devops_cicd": "70.4%",
+      "aux_enterprise_ai": "40.7%",
+      "aux_frontend": "30.9%",
+      "aux_ai_governance": "14.2%"
+    }
+  }
+}

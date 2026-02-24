@@ -1,0 +1,92 @@
+================================================================================
+        /industries/consumer-apps-lifestyle — Consumer Apps / Lifestyle
+    B2C mobile apps for personal use: spiritual/devotional, dating,
+    astrology, habit tracking, and general lifestyle applications
+================================================================================
+
+WHAT IS CONSUMER APPS / LIFESTYLE?
+
+This covers B2C mobile apps built for personal, everyday use — dating apps,
+astrology and devotional platforms, habit trackers, wellness tools, and
+general lifestyle utilities. Think Shaadi.com, DevDham (spiritual apps),
+Hinge, or Headspace. The defining trait: these are direct-to-consumer
+mobile products where the end user is an individual, not a business. In
+India, this includes a growing niche of devotional and astrology apps
+alongside the more familiar dating and wellness categories.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Consumer Apps & Lifestyle is barely a blip on India's engineering hiring
+radar. With only a couple dozen tracked postings, this is not a job market
+you can plan a career around. The data here is directional at best — a
+single company posting a batch of roles can swing every percentage wildly.
+
+What the tiny sample does tell us: this is a QA-and-mobile-heavy space. QA
+leads at roughly a quarter of postings — far above the market average of
+~9%. Mobile development is ~19%, nearly 7x the market-wide ~3%. Fullstack
+and backend fill out the rest. There's virtually no demand for DevOps,
+frontend specialists, AI/LLM, enterprise platforms, or data engineering
+at any meaningful volume.
+
+The employer mix is startup-and-unicorn-driven. A single unicorn accounts
+for about a third of all postings, with small shops, SMEs, and funded
+startups splitting the remainder. No MAANG, no WITCH, no MNC Non-Tech,
+no GCC presence. This is purely an Indian consumer product ecosystem.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT LITTLE WE KNOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ROLES: QA & Testing (~27%) is the top profile — dominated by a unicorn
+that's clearly investing in product quality. Mobile (~19%) and Fullstack
+(~19%) tie for second. Backend is ~15%. Everything else is in single
+digits or absent. No AI/LLM, no security, no systems engineering demand.
+
+SENIORITY: Mid-level is ~46%, senior ~27%. The notable outlier: entry-level
+is ~15%, which is dramatically higher than the market-wide ~2%. Junior is
+~12%. Together, entry + junior account for roughly a quarter of postings.
+For a tiny industry, this is unusually fresher-accessible — though the
+absolute number of openings is still in the single digits.
+
+EMPLOYERS: One unicorn (~35%), small shops (~23%), established SMEs (~19%),
+and funded startups (~15%). That's it. The entire industry is four to five
+companies hiring.
+
+CITIES: Chennai holds half the postings — unusual, since Chennai is only
+~6% of the broader market. This is almost certainly driven by a single
+company's headquarters. Bangalore has ~38%. Delhi NCR and Pune are
+negligible. The Chennai median of ~₹40L is misleading — likely skewed by
+senior QA roles at the unicorn. Bangalore's median of ~₹12L is a more
+realistic reflection of what junior/mid roles actually pay.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. DO NOT TARGET THIS AS AN INDUSTRY — TARGET SPECIFIC COMPANIES.
+   There is no "consumer lifestyle tech job market" to speak of. There are
+   individual companies (Swiggy, Urban Company, Practo, etc.) that happen
+   to fall in this bucket. Apply to those companies directly through their
+   careers pages. Don't search for "lifestyle tech jobs."
+
+2. IF YOU WANT IN, BUILD MOBILE + QA SKILLS.
+   Mobile and QA together are nearly half the (tiny) hiring pool. Flutter
+   or React Native plus test automation (Appium, Selenium) covers both
+   tracks. These are consumer-facing products — mobile-first is the rule.
+
+3. USE E-COMMERCE OR FINTECH AS YOUR STAGING GROUND.
+   Both have overlapping tech stacks (mobile apps, real-time systems,
+   consumer UX) but vastly more hiring volume. Get your experience there,
+   then lateral into lifestyle consumer apps if the domain excites you.
+
+4. THE ENTRY-LEVEL SIGNAL IS REAL BUT FRAGILE.
+   About a quarter of roles are junior or entry-level, which is much higher
+   than the market average. But we're talking about a handful of actual
+   openings. One company's hiring freeze could eliminate the entire
+   fresher pipeline overnight. Don't count on it.
+
+================================================================================
+                              END OF CONTENT
+================================================================================

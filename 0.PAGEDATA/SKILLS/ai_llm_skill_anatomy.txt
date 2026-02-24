@@ -1,0 +1,176 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL) — AI & LLM APPLICATIONS
+================================================================================
+
+AI and LLM application developers build intelligent systems powered by large
+language models and machine learning. You integrate cutting-edge AI capabilities
+into production applications, design retrieval-augmented generation pipelines,
+build autonomous agents, and deploy models at scale.
+
+Success requires combining AI expertise with software engineering discipline—
+building systems that are not just intelligent, but reliable, scalable, and
+maintainable in production.
+
+
+CORE TECHNOLOGIES — AI SPECIALIZATION DEPTH (100% of postings)
+--------------------------------------------------------------------------------
+
+The AI/LLM market splits into four specialization levels: LLM Application
+Developers (43%), ML/DL Engineers (30%), Conversational/Voice AI specialists
+(15%), and AI-Integrated Software Engineers (12%) who work on AI-product teams
+without deep AI expertise.
+
+LLM Application Developer Ecosystem (42.9% of postings):
+  LLM Application Frameworks
+    • LangChain, LangGraph, LlamaIndex, Haystack, CrewAI, AutoGen, DSPy
+
+  LLM Providers & APIs
+    • OpenAI GPT-4, Anthropic Claude, Google Gemini, Azure OpenAI, Amazon
+      Bedrock, Cohere, Mistral AI
+
+  Vector Databases
+    • Pinecone, ChromaDB, Weaviate, Milvus, Qdrant, Faiss
+
+  LLM Serving & Inference
+    • vLLM, Ollama, TGI, LiteLLM
+
+  LLM Observability
+    • LangSmith, Langfuse, Arize Phoenix
+
+
+ML/DL Engineer Ecosystem (30.4% of postings):
+  Deep Learning Frameworks
+    • PyTorch, TensorFlow, Keras, JAX
+
+  GPU & Accelerator Computing
+    • NVIDIA CUDA, TensorRT, DeepSpeed, Horovod
+
+  MLOps & Infrastructure
+    • MLflow, Weights & Biases, Kubeflow, SageMaker, Vertex AI
+
+
+Conversational / Voice AI Ecosystem (14.7% of postings):
+  NLP Libraries
+    • HuggingFace Transformers, spaCy, NLTK
+
+  Speech Processing
+    • Whisper, Kaldi, speech recognition frameworks
+
+  Chatbot Platforms
+    • Dialogflow, Rasa, chatbot development tools
+
+
+AI-Integrated SWE Ecosystem (12.1% of postings):
+  Backend Frameworks
+    • Spring Boot, Express.js, FastAPI, Django
+
+  Standard Software Stack
+    • Focus on software engineering with AI as a feature
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (77% mention)
+--------------------------------------------------------------------------------
+
+Python dominates at 72%, with core ML libraries (26%) and data science tools
+(17%) standard. JavaScript/TypeScript (19%), Java (19%), C/C++ (14%), Go (10%),
+and C# (6%) support various deployment contexts.
+
+Cloud platforms (56%): AWS, Azure, GCP services. Docker (44%) and Kubernetes
+(39%) containerize AI workloads. Git (15%) and APIs (extensive) are baseline.
+
+Databases: SQL (39%), relational databases (12%), NoSQL (11%), search engines
+(8%), Redis (7%). Vector databases increasingly common.
+
+Knowledge: AI/ML fundamentals (72%)—neural networks, optimization, evaluation.
+MLOps (57%) including experiment tracking, model versioning, deployment. NLP
+techniques (34%), ML techniques (27%), deep learning architectures (20%).
+
+CS fundamentals (39%), system design (18%), programming practices (25%), data
+pipelines (22%). CI/CD (16%), Agile (10%), observability (9%).
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (76% mention)
+--------------------------------------------------------------------------------
+
+Cloud & Infrastructure (56.3% of postings):
+AWS, Azure, GCP (76%). Docker (44%), Kubernetes (39%). Terraform (9%) for IaC.
+
+Backend & Data Layer (42.0% of postings):
+Python web frameworks (32%), React (18%), Node.js (9%). SQL databases (39%),
+data warehouses (12%), ETL platforms (4%).
+
+DevOps / CI/CD (23.2% of postings):
+Git platforms (38%), CI/CD tools (22%), monitoring (10%).
+
+Frontend / UI (20.5% of postings):
+React (67%), web fundamentals (49%), UI for AI interfaces.
+
+AI Governance & Ethics (7.1% of postings):
+Responsible AI, safety frameworks, compliance.
+
+Enterprise AI Platforms (6.3% of postings):
+Amazon Bedrock, Azure AI Foundry, enterprise AI services.
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+AI & ML General Concepts (72.3%)
+Neural networks, optimization, loss functions, evaluation metrics.
+
+MLOps Practices (56.7%)
+Model versioning, experiment tracking, A/B testing, monitoring, deployment.
+
+CS Fundamentals (39.3%)
+Algorithms, data structures, complexity analysis.
+
+NLP Techniques (34.0%)
+Tokenization, embeddings, NER, semantic search, language modeling.
+
+ML Techniques (26.7%)
+Classification, regression, clustering, feature engineering.
+
+Programming General Concepts (25.4%)
+Design patterns, debugging, performance optimization.
+
+ML Paradigms (24.2%)
+Supervised, unsupervised, reinforcement, transfer learning.
+
+Data Pipeline Concepts (22.4%)
+ETL, data transformation, feature stores.
+
+DL Architectures (19.9%)
+Transformers, CNNs, RNNs, GANs, attention mechanisms.
+
+Statistical & Mathematical Foundations (19.6%)
+Probability, statistics, linear algebra, calculus.
+
+Computer Vision Techniques (18.1%)
+Object detection, segmentation, image classification.
+
+System Design Practices (17.9%)
+Distributed systems, scalability, cloud architecture.
+
+CI/CD Practices (16.4%)
+Automated testing, continuous training, deployment pipelines.
+
+Data Analysis Practices (15.1%)
+Exploratory analysis, visualization, statistical testing.
+
+Development Process - Practices (14.1%)
+Code reviews, documentation, collaboration.
+
+DevOps General Concepts (11.8%)
+Infrastructure automation, monitoring, operations.
+
+Architecture General Concepts (11.8%)
+Software architecture, component integration.
+
+Development Process - Agile Methodologies (10.3%)
+Scrum, Kanban, iterative development.
+
+Observability Practices (8.8%)
+Monitoring, logging, alerting, performance analysis.
+
+Speech & Audio Processing (7.6%)
+Speech recognition, audio features, signal processing.

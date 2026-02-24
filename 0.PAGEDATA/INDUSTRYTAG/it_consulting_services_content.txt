@@ -1,0 +1,412 @@
+================================================================================
+        /industries/it-consulting-services — IT Consulting & Services
+     Technology consulting, system integration, and managed services
+================================================================================
+
+WHAT IS IT CONSULTING & SERVICES?
+
+This is the industry that most Indian engineers end up in by default — even
+if they don't realize it. IT Consulting & Services covers companies that
+build, integrate, and manage technology systems for other businesses. This
+includes system integrators, managed service providers, technology consulting
+firms, and implementation partners. Think TCS, Infosys, Wipro, Cognizant,
+but also Accenture, Deloitte's tech arm, IBM's consulting wing, and
+thousands of mid-size firms that configure SAP, Salesforce, Oracle, and
+ServiceNow for enterprise clients.
+
+If a company's primary revenue comes from billing engineer-hours to clients
+rather than selling its own product, it likely falls here. This is India's
+largest tech employment engine — and also the most debated one.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IT Consulting & Services is an Enterprise-Platforms-first industry. That's
+the single most important thing to understand. Enterprise Platforms — SAP,
+Salesforce, ServiceNow, Oracle ERP — leads at ~18% of all roles, nearly
+double the market-wide ~10%. This is not a coding-heavy industry in the way
+SaaS or fintech are. A huge portion of the work is configuring, customizing,
+and integrating enterprise software, not building products from scratch.
+
+Backend (~16%) and Fullstack (~13%) follow, both slightly below their
+market-wide averages (~19% and ~14% respectively). QA is at ~10%, right
+at the market norm. DevOps is ~8%, also in line. But the real story is
+what's missing: AI/LLM at ~5% is below the market's ~7%, Security is a
+near-invisible ~0.4%, and Data Science is just ~1%. This industry runs on
+implementation and maintenance, not innovation.
+
+The employer landscape is dominated by exactly the companies you'd expect:
+MNC Tech (~26%), MNC Non-Tech (~26%), and WITCH (~22%) together control
+roughly three-quarters of all hiring. Established SMEs (~18%) fill the
+rest. MAANG, startups, unicorns, and GCCs are essentially absent — each
+under 2%. This is not where product companies hire. This is where services
+companies hire. The recent trend is notable: MNC Non-Tech's share has been
+climbing substantially, driven by companies like Deloitte, Accenture, and
+large consulting firms expanding their India tech operations.
+
+Demand is steady and large. IT Consulting represents one of the biggest
+single pools of engineering postings in the market. It's not glamorous,
+but it's massive.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC TECH  ·  ~26% of IT Consulting hiring                         │
+│  IBM, Cisco, Oracle, SAP, Dell, VMware, Qualcomm                   │
+│                                                                      │
+│  Enterprise Platforms ~23%  ·  Backend ~17%  ·  Fullstack ~14%     │
+│  DevOps ~8%  ·  Data Engineering ~8%                               │
+│                                                                      │
+│  The single largest employer class, and their role mix explains    │
+│  what IT Consulting actually is: nearly a quarter of their roles   │
+│  are Enterprise Platforms. These are SAP consultants, Salesforce   │
+│  admins, Oracle implementation specialists. Backend and Fullstack  │
+│  are present but secondary. QA at just ~5% is notably low — MNC   │
+│  Tech in consulting relies on WITCH and SME partners for testing. │
+│  Data Engineering at ~8% is above average, reflecting the growing │
+│  data integration and migration work these firms handle.           │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC NON-TECH  ·  ~26% of IT Consulting hiring                     │
+│  Deloitte, Accenture, McKinsey, Goldman Sachs, Barclays            │
+│                                                                      │
+│  Enterprise Platforms ~32%  ·  Fullstack ~15%  ·  Backend ~15%     │
+│  AI/LLM ~7%  ·  Frontend ~6%                                      │
+│                                                                      │
+│  This is where Enterprise Platforms hits its peak: nearly a third  │
+│  of all MNC Non-Tech roles in consulting are platform work. That's │
+│  Salesforce implementations for consulting firms, SAP rollouts for │
+│  banks, ServiceNow deployments for insurers. The AI/LLM share at  │
+│  ~7% is the highest of any employer class in this industry —       │
+│  consulting firms are racing to add AI capabilities to their       │
+│  client offerings. This class has been growing its share            │
+│  significantly in recent months, becoming the dominant employer     │
+│  class in the most recent weeks. If you enter IT Consulting today, │
+│  there's a strong chance you'll land at a Deloitte or Accenture.  │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  WITCH  ·  ~22% of IT Consulting hiring                            │
+│  TCS, Infosys, Wipro, HCL, Cognizant, Tech Mahindra               │
+│                                                                      │
+│  QA ~18%  ·  DevOps ~13%  ·  Backend ~12%  ·  Generalist SWE ~10% │
+│  Fullstack ~9%  ·  Enterprise Platforms ~8%                        │
+│                                                                      │
+│  The WITCH role mix is the most distinctive in this industry. QA   │
+│  at ~18% is nearly double the industry average — these companies   │
+│  run massive testing operations for their clients. DevOps at ~13%  │
+│  is also well above average. Generalist SWE at ~10% is telling:   │
+│  WITCH companies hire engineers first, then assign them to         │
+│  projects. Enterprise Platforms at ~8% is surprisingly low for a   │
+│  consulting industry — that work goes to MNC Tech and Non-Tech.   │
+│  WITCH's share has been declining from its earlier highs, giving   │
+│  way to MNC Non-Tech's expansion. But at ~22%, they remain a      │
+│  massive employer. For freshers from tier 2/3 colleges, WITCH is  │
+│  still the highest-probability first landing spot in this industry.│
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  ESTABLISHED SME  ·  ~18% of IT Consulting hiring                  │
+│  Mid-size Indian IT firms, boutique consulting, niche integrators  │
+│                                                                      │
+│  Backend ~21%  ·  QA ~14%  ·  Fullstack ~13%  ·  Systems ~11%     │
+│  Enterprise Platforms ~9%                                          │
+│                                                                      │
+│  The most backend-heavy class in this industry at ~21%. These are  │
+│  companies that do real development work alongside consulting —    │
+│  building custom solutions, maintaining legacy systems, and doing  │
+│  modernization projects. Systems & Embedded at ~11% is also high, │
+│  pointing to firmware and embedded consulting work. QA at ~14%     │
+│  reflects their role as testing partners for larger firms. If WITCH│
+│  is "mass hiring," SMEs are "project-specific hiring." You'll get │
+│  more varied work, but less job security and brand recognition.    │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  SOONICORN + LALA + GCC + STARTUP_FUNDED  ·  ~8% combined          │
+│                                                                      │
+│  Soonicorns (~3%): Backend-heavy, some QA and systems work.        │
+│  These are likely consulting-adjacent product companies.            │
+│                                                                      │
+│  Lala (~2%): Small shops doing enterprise integration and custom   │
+│  development. Fullstack-heavy with meaningful enterprise platform  │
+│  and domain-specific work.                                         │
+│                                                                      │
+│  GCC (~2%): Backend-dominant. Walmart Labs, Target India types     │
+│  doing in-house consulting-style integration work.                 │
+│                                                                      │
+│  Funded Startups (~1%): Backend-heavy, with an unusual ~5%         │
+│  security engineering share — the highest in the industry.         │
+│                                                                      │
+│  MAANG, Unicorns, and Early Startups are essentially zero. This   │
+│  industry is not where product companies or big tech operate.      │
+└──────────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: ROLE DEMAND — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ENTERPRISE PLATFORMS  ·  ~18%
+
+The defining role of IT Consulting, and nearly double the market-wide ~10%.
+This is SAP, Salesforce, ServiceNow, Oracle ERP — configuring, customizing,
+and deploying enterprise software for clients. MNC Non-Tech leads at ~32%
+(consulting firms doing implementations), MNC Tech at ~23% (the platform
+vendors themselves). At the junior level, Enterprise Platforms is the #1
+profile at ~20%, which means it's the most common entry point for freshers
+in this industry. At staff level, it stays strong at ~16%. Here's the
+honest truth: Enterprise Platforms is a viable career, it pays decently, and
+there's enormous demand. But it's not traditional software engineering. If
+you want to write code, this isn't it. If you want stable employment in
+tech, this is a defensible bet.
+
+BACKEND DEVELOPMENT  ·  ~16%
+
+Below the market-wide ~19%, but still the second-largest profile. Backend in
+IT Consulting means building custom APIs, middleware, and integration layers
+for client systems. Established SMEs (~21%), GCCs (~30%), and Funded
+Startups (~31%) lean heavily backend. At senior and staff level, backend
+climbs to ~20% — it has a real career trajectory. However, backend work in
+consulting is often maintenance and modernization of legacy systems, not
+greenfield product development. Manage your expectations accordingly.
+
+FULLSTACK DEVELOPMENT  ·  ~13%
+
+Right at the market average of ~14%. Fullstack in consulting means building
+client-facing portals, internal dashboards, and end-to-end solutions. MNC
+Non-Tech (~15%), MNC Tech (~14%), and Established SMEs (~13%) all hire at
+similar rates. At the staff level, fullstack jumps to ~18%, making it the
+#2 staff profile. This is one of the better roles in consulting for career
+growth — you get breadth of exposure and the work is closer to "real"
+engineering than Enterprise Platforms.
+
+QA & TESTING  ·  ~10%
+
+Right at market average (~9%). But the within-industry distribution is
+stark: WITCH at ~18% accounts for a disproportionate share of all QA hiring.
+This is the bulk-testing model — WITCH companies run massive QA operations
+for enterprise clients. At junior level, QA is ~12%, making it the third
+most common entry role. By staff level, it craters to ~3%. The pattern is
+identical to what we see market-wide: QA is an entry funnel, not a career
+destination. If you enter through QA at a WITCH company, start planning
+your pivot to SDET, DevOps, or backend within your first year.
+
+DEVOPS & PLATFORM ENGINEERING  ·  ~8%
+
+At market average (~8%). Concentrated in WITCH (~13%) and MNC Tech (~8%).
+DevOps in consulting means managing CI/CD pipelines, cloud infrastructure,
+and deployment automation for client environments. It's legitimate
+engineering work, and at ~11% of junior roles, it's a realistic entry
+point. However, DevOps in consulting often means managing a client's
+infrastructure rather than building your own — less architectural ownership
+than you'd get at a product company.
+
+SYSTEMS & EMBEDDED ENGINEERING  ·  ~7%
+
+Below market-wide ~9%, but present. Concentrated in Established SMEs (~11%),
+Soonicorns (~12%), and Lala shops (~12%). This is firmware consulting,
+embedded systems integration, and hardware-software co-design work for
+manufacturing and telecom clients. A niche but stable track.
+
+AI & LLM APPLICATIONS  ·  ~5%
+
+Below the market-wide ~7%. AI in consulting is a newer play — firms are
+adding AI capabilities to their service offerings. MNC Non-Tech leads at
+~7%, as consulting firms like Deloitte and Accenture build AI practices.
+At staff level, AI/LLM is ~10%, suggesting leadership roles are forming.
+But at junior level, it's just ~5%. AI in consulting is more about
+advising clients than building AI products. If you want hands-on AI
+engineering, product companies are a better bet.
+
+DOMAIN-SPECIFIC DEVELOPMENT  ·  ~4%
+
+Just below market-wide ~5%. This includes industry-specific software:
+telecom billing systems, insurance claim processors, supply chain tools.
+Concentrated in Established SMEs (~5%) and Lala shops (~9%). A niche
+track that depends heavily on which client you're staffed to.
+
+NOTABLE GAPS
+
+Security Engineering at ~0.4% is a third of the market-wide ~1.2%. IT
+Consulting barely hires security engineers — that work is done by
+specialized cybersecurity firms or in-house at product companies.
+
+Data Science & ML at ~1% is below the market's ~1.6%. Consulting firms
+use data engineers and AI application engineers, not research scientists.
+
+Data Analytics & BI at ~0.8% is minimal. The analysis work in consulting
+is done by business analysts, not engineering hires.
+
+Mobile Development at ~3% is close to market average but not a consulting
+strength. If mobile is your profile, look elsewhere.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: SENIORITY STRUCTURE — WHO HAS A CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-Level:     ~58%  — Well above market-wide ~52%. IT Consulting is
+                         overwhelmingly a mid-level industry. The bulk of
+                         the work is executing on client projects, and that
+                         means 3-7 years experience engineers.
+
+  Senior-Level:  ~33%  — Right at market average. Senior roles exist but
+                         the ratio of mid-to-senior is more lopsided here
+                         than in product industries.
+
+  Junior-Level:   ~6%  — Below market-wide ~8%. Despite consulting's
+                         reputation as a "mass hirer of freshers," the data
+                         shows junior-level roles are actually a smaller
+                         share here than the market average.
+
+  Staff-Level:    ~3%  — About half the market-wide ~6%. IT Consulting has
+                         a thin technical leadership layer. The career path
+                         at senior levels typically moves into management or
+                         client-facing roles, not deeper IC work.
+
+  Entry-Level:   ~0.5% — Well below market-wide ~2%. Genuine entry-level
+                         roles are almost non-existent in the formal
+                         postings data. WITCH companies hire freshers
+                         through campus drives and training programs, which
+                         may not fully appear in job postings.
+
+WHAT THIS MEANS FOR FRESHERS
+
+The paradox of IT Consulting: it's the industry that hires the most
+freshers in absolute terms, yet entry-level and junior roles are a
+smaller share of its postings than the market average. The explanation
+is that WITCH companies hire freshers through campus drives and training
+batches — not through individual job postings. So the data here
+understates the actual fresher intake.
+
+That said, if you're applying through job portals (not campus placement),
+here's what the junior pipeline looks like. Enterprise Platforms at ~20%
+is the #1 junior profile — these are SAP and Salesforce trainee roles.
+Backend (~12%) and QA (~12%) are next. DevOps at ~11% and Systems at ~8%
+round out the top five. Generalist SWE at ~7% reflects WITCH's "hire
+first, assign later" model.
+
+The realistic entry path for tier 2/3 freshers: WITCH campus drives for
+generalist or QA roles, or Established SMEs for backend and enterprise
+platform positions. MNC Tech and MNC Non-Tech junior roles exist but
+tend to go to tier 1 college graduates.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: WHERE THE JOBS ARE — CITY CONCENTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Bangalore:   ~68% of IT Consulting postings
+               Median salary ~₹28L. Range ₹4L–₹115L.
+               Even more Bangalore-concentrated than the market-wide ~65%.
+               Every major employer class — MNC Tech, MNC Non-Tech, WITCH,
+               SMEs — has massive Bangalore operations. The median of ₹28L
+               is below the market-wide Bangalore median of ₹32L. This
+               tells you something: consulting pays less than product
+               companies in the same city. The ceiling of ₹115L is also
+               lower than the ₹200L you'd see in SaaS or fintech.
+
+  Pune:        ~8% of IT Consulting postings
+               Median salary ~₹29L. Range ₹4L–₹88L.
+               Right at market share. Pune's IT parks host large WITCH
+               delivery centers and MNC Tech offices. Salary is on par
+               with Bangalore, which makes Pune a cost-of-living win.
+
+  Hyderabad:   ~8% of IT Consulting postings
+               Median salary ~₹29L. Range ₹7L–₹88L.
+               Similar to Pune in share and salary. Microsoft, IBM, and
+               Deloitte have significant Hyderabad operations for
+               consulting work. The floor of ₹7L (higher than Bangalore's
+               ₹4L) suggests fewer truly entry-level roles here.
+
+  Chennai:     ~7% of IT Consulting postings
+               Median salary ~₹28L. Range ₹3L–₹83L.
+               Slightly above market share (~6%). Chennai is a traditional
+               IT services hub — TCS, Infosys, Cognizant all have large
+               delivery centers. The salary range starting at ₹3L confirms
+               the presence of entry-level WITCH hiring.
+
+  Mumbai:      ~4% of IT Consulting postings
+               Median salary ~₹29L. Range ₹7L–₹88L.
+               Above market-wide share of ~4%. Mumbai's financial sector
+               drives consulting demand — think Accenture and Deloitte
+               serving banking clients. The median is respectable but the
+               volume is limited. Mumbai's high cost of living erodes the
+               salary advantage.
+
+  Delhi NCR:   ~4% of IT Consulting postings
+               Median salary ~₹31L. Range ₹7L–₹109L.
+               The highest median salary of any city in this industry,
+               and the highest ceiling at ₹109L. Gurgaon and Noida host
+               consulting offices serving government and enterprise
+               clients. Smaller volume but better pay.
+
+  Kolkata:     ~1%. Minimal presence. Median ~₹24L. Budget delivery
+               center operations at best.
+
+NOTE ON SALARIES: IT Consulting salaries are notably compressed compared to
+the broader market. Bangalore's median of ₹28L vs the market-wide ₹32L is
+a ~12% discount. Pune and Hyderabad show similar patterns. The salary
+ceiling is also dramatically lower — ₹115L in Bangalore vs ₹200L in the
+broader market. Consulting's pay structure rewards breadth and tenure, not
+deep technical specialization. Expect slower salary growth compared to
+product companies.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THIS INDUSTRY WILL HIRE YOU — BUT KNOW WHAT YOU'RE GETTING INTO.
+   IT Consulting is the most accessible industry for tier 2/3 freshers,
+   mainly through WITCH campus drives. You will get a job. The question is
+   whether it's the right career foundation. Be honest with yourself: if
+   you need a paycheck immediately, this works. If you have the option to
+   hold out for a product company, the long-term ROI is usually better.
+
+2. ENTERPRISE PLATFORMS IS THE PATH OF LEAST RESISTANCE.
+   It's the #1 junior profile at ~20%. Learning Salesforce Admin,
+   SAP ABAP/Fiori, or ServiceNow can get you employed quickly. The demand
+   is real and consistent. The downside: it's not traditional software
+   engineering, and pivoting from Enterprise Platforms to backend or
+   fullstack later is harder than the reverse.
+
+3. IF YOU WANT A CODING CAREER, TARGET BACKEND OR FULLSTACK AT AN SME.
+   Established SMEs have the highest backend share (~21%) in this industry.
+   A backend role at a mid-size consulting firm gives you actual coding
+   experience — building APIs, writing business logic, working with
+   databases. Far more transferable than an Enterprise Platforms role at a
+   WITCH company.
+
+4. AVOID THE QA TRAP AT WITCH COMPANIES.
+   QA at WITCH is ~18% of roles, and it's the easiest path in. But QA at
+   these companies is often manual testing with limited automation exposure.
+   At staff level, QA drops to ~3%. The career ceiling is low. If you
+   do enter through QA, immediately invest in automation tools (Selenium,
+   Cypress, API testing) and plan your move to SDET or DevOps within a year.
+
+5. BANGALORE IS THE DEFAULT, BUT PUNE OFFERS BETTER VALUE.
+   Bangalore has ~68% of the roles but Pune matches it on salary at ~₹29L
+   median with significantly lower living costs. For your first 2-3 years
+   in consulting, Pune or Hyderabad give you more savings and similar
+   career exposure.
+
+6. THE MID-CAREER EXIT: PLAN TO LEAVE CONSULTING WITHIN 3-4 YEARS.
+   The staff-level share in IT Consulting is ~3% — half the market average.
+   The technical career ladder is thin. After 3-4 years, you should be
+   targeting a move to a product company (SaaS, fintech, e-commerce) where
+   the IC career path goes deeper and salaries scale faster. Use consulting
+   to build breadth, then move to a product company for depth.
+
+7. AI IS COMING TO CONSULTING — BUT AS A CLIENT SERVICE, NOT ENGINEERING.
+   AI/LLM is ~5% of roles, concentrated in MNC Non-Tech consulting firms.
+   Most of this is advising clients on AI adoption, not building AI systems.
+   If you want genuine AI engineering work, consulting is the wrong place.
+   But if you develop AI skills while in consulting, you become valuable to
+   the firms racing to build AI practices — and that gives you leverage for
+   your next move.
+
+================================================================================
+                              END OF CONTENT
+================================================================================

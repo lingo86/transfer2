@@ -1,0 +1,459 @@
+================================================================================
+                   /levels/senior — SENIOR-LEVEL SOFTWARE ENGINEER
+                           (6-10 Years Experience)
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  LEVEL CLASSIFICATION · 6–10 YEARS EXPERIENCE
+
+  Senior-Level Software Engineer
+
+  You drive systems, not just features. The market pays accordingly.
+
+  Senior-level is the second-largest segment of the job market — roughly
+  a third of all postings. The dynamics shift here: depth beats breadth,
+  architecture matters, and companies are paying for judgment, not just
+  output. Median salaries jump significantly from mid-level, but so do
+  expectations. You're no longer evaluated on what you can build — you're
+  evaluated on what you choose to build, and why.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: ROLE LANDSCAPE AT SENIOR LEVEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Backend Development (~21%) pulls further ahead — its highest share at
+  any level. The market's appetite for senior backend engineers is
+  structurally insatiable. If you've been doing backend for 6+ years,
+  you're in the strongest position of any specialization.
+
+  Systems & Embedded (~11%) is over-indexed vs overall (~10%). This is
+  where the role hits its stride — deep firmware, kernel, and
+  infrastructure work that demands years of accumulated expertise.
+  Hardware/semiconductor companies and MNC Tech are the primary buyers.
+
+  DevOps & Platform Engineering (~9%) grows from mid-level's ~7%. At
+  senior, this starts looking like Platform Engineering and SRE. The
+  scope shifts from "manage pipelines" to "design infrastructure
+  strategy." Cloud infrastructure, cybersecurity, and social media
+  companies concentrate their senior DevOps hiring.
+
+  Enterprise Platforms (~8%) drops from mid-level's ~13%. The peak has
+  passed. Senior EP roles exist but they're architect-level — fewer
+  positions, higher bar, concentrated in IT consulting and cloud infra.
+
+  QA & Testing (~8%) continues its decline from junior (~15%) and mid
+  (~10%). The squeeze is real. Senior QA is almost entirely SDET,
+  test architecture, or test platform work. Manual QA has effectively
+  disappeared at this level.
+
+  Data Engineering (~6%) grows meaningfully from mid-level's ~5%. Senior
+  data engineers are in demand at GCCs, retail, e-commerce, and banking.
+  T1 Global companies (Uber, Stripe) dedicate ~20% of their senior
+  hiring to data engineering.
+
+  AI & LLM Applications (~6%) holds steady. At senior, these are
+  architecture and production-grade AI roles — not the experimental
+  junior/mid work. Soonicorns and early startups still concentrate AI
+  hiring, but the nature of the work shifts from integration to system
+  design.
+
+  Security Engineering (~1.5%) finally registers at market average. The
+  payoff for years of building security expertise arrives here —
+  cybersecurity companies dedicate ~15% of their senior hiring to
+  security roles.
+
+  Generalist Software Engineer (~2%) continues declining. At senior,
+  "generalist" mostly means staff-augmentation or consulting bench roles.
+
+  Frontend Development (~4%) is at its thinnest. At senior, frontend
+  largely folds into fullstack or specializes into design systems and
+  performance engineering.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  The employer mix shifts significantly at senior. MNC Tech and WITCH
+  gain share; MAANG's window narrows; startups and small shops recede.
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC TECH (LEGACY)  ·  ~28% of senior market  (vs ~25% overall)     │
+  │  IBM, Cisco, Oracle, Qualcomm, VMware etc.                          │
+  │                                                                      │
+  │  ▲ OVER-INDEXED — peaks at senior. These companies prefer           │
+  │  experienced engineers and this is where they hire heaviest.         │
+  │                                                                      │
+  │  Systems & Embedded ~17%  |  Backend ~17%  |  Fullstack ~13%        │
+  │  Enterprise Platforms ~11%  |  DevOps ~10%                          │
+  │                                                                      │
+  │  The broadest and most balanced role distribution at senior.         │
+  │  Systems & Embedded is the standout — legacy MNCs are the primary   │
+  │  employer for senior embedded engineers. DevOps at ~10% is also     │
+  │  strong, driven by infrastructure modernization.                     │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  ESTABLISHED SME  ·  ~22% of senior market                          │
+  │                                                                      │
+  │  Backend ~25%  |  Fullstack ~17%  |  QA ~10%                        │
+  │  Systems & Embedded ~10%  |  Domain-Specific ~6%                    │
+  │                                                                      │
+  │  Consistent across all levels. Backend-dominant, with a meaningful  │
+  │  Domain-Specific slice (~6%) that reflects complex business logic   │
+  │  in scaled companies. SMEs at senior offer real architectural       │
+  │  ownership — you're often the most senior engineer in the room.     │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC NON-TECH  ·  ~14% of senior market  (vs ~19% overall)          │
+  │                                                                      │
+  │  ▼ Under-indexed — these companies hired heavily at mid. At senior, │
+  │  fewer but more specialized roles.                                   │
+  │                                                                      │
+  │  Backend ~22%  |  Fullstack ~20%  |  Enterprise Platforms ~13%      │
+  │  QA ~9%  |  DevOps ~8%  |  Data Engineering ~7%                    │
+  │                                                                      │
+  │  EP share drops from ~28% at mid to ~13% at senior. The implementer│
+  │  army shrinks; what remains are architects and technical leads.      │
+  │  Data Engineering grows to ~7% — financial institutions need senior │
+  │  engineers to manage complex data pipelines.                         │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  WITCH  ·  ~13% of senior market  (vs ~9% overall)                  │
+  │                                                                      │
+  │  ▲ OVER-INDEXED — the biggest shift in the entire employer          │
+  │  landscape. WITCH bounces back at senior.                            │
+  │                                                                      │
+  │  Backend ~16%  |  QA ~13%  |  Fullstack ~12%  |  DevOps ~11%       │
+  │  Systems & Embedded ~10%  |  Enterprise Platforms ~9%               │
+  │                                                                      │
+  │  WITCH's share drops from entry (~campus) to mid (~9%), then        │
+  │  rebounds at senior (~13%). Why? These companies need experienced   │
+  │  leads to run client delivery teams. The roles are more diverse     │
+  │  than at mid — still QA-heavy but Backend and DevOps are now        │
+  │  meaningful slices. Senior WITCH roles often come with team lead    │
+  │  responsibilities and client-facing work.                            │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  SOONICORN  ·  ~7% of senior market                                  │
+  │                                                                      │
+  │  Backend ~22%  |  Fullstack ~16%  |  AI/LLM ~14%                    │
+  │  Systems & Embedded ~11%  |  QA ~9%                                 │
+  │                                                                      │
+  │  AI/LLM at ~14% remains among the highest of any class. Systems &  │
+  │  Embedded at ~11% is new at senior — soonicorns with hardware or    │
+  │  infrastructure products need deep expertise. The AI play continues │
+  │  from mid to senior at soonicorns, but the work shifts from         │
+  │  integration to architecture.                                        │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  GCC  ·  ~4% of senior market  (vs ~4% overall)                     │
+  │                                                                      │
+  │  Backend ~30%  |  Fullstack ~16%  |  DevOps ~15%                    │
+  │  AI/LLM ~8%  |  Enterprise Platforms ~7%  |  Data Engineering ~6%  │
+  │                                                                      │
+  │  DevOps at ~15% is the standout — well above market average. GCCs  │
+  │  need senior platform engineers to run global infrastructure. Data  │
+  │  Engineering drops from mid-level's ~12% to ~6% — GCCs value       │
+  │  mid-level data engineers more, senior data engineers less. The     │
+  │  emphasis shifts to DevOps and architecture at senior.               │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  FUNDED STARTUPS  ·  ~3% of senior market                            │
+  │                                                                      │
+  │  Fullstack ~24%  |  Backend ~22%  |  QA ~9%  |  AI/LLM ~7%         │
+  │                                                                      │
+  │  Fullstack overtakes Backend at senior — funded startups want        │
+  │  senior engineers who can work across the stack. Data Analytics &   │
+  │  BI at ~3% is the highest of any company class at any level — a    │
+  │  niche pocket for senior analysts at growth-stage companies.         │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  SMALL SHOPS (LALA)  ·  ~3% of senior market  (vs ~4% overall)      │
+  │                                                                      │
+  │  Backend ~20%  |  Systems & Embedded ~17%  |  Fullstack ~13%        │
+  │  Enterprise Platforms ~10%  |  Domain-Specific ~9%                  │
+  │                                                                      │
+  │  Systems & Embedded at ~17% is striking — small niche firms doing   │
+  │  embedded systems, IoT, and industrial automation. Domain-Specific  │
+  │  at ~9% reflects specialized shops that need engineers who          │
+  │  understand their vertical deeply.                                   │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MAANG  ·  ~2% of senior market  (vs ~5% overall)                   │
+  │                                                                      │
+  │  ▼ DRAMATICALLY UNDER-INDEXED. The window has narrowed.             │
+  │                                                                      │
+  │  Systems & Embedded ~21%  |  DevOps ~18%  |  AI/LLM ~13%           │
+  │  Backend ~12%  |  Enterprise Platforms ~7%  |  Data Engineering ~7% │
+  │                                                                      │
+  │  MAANG's share drops from ~7% at mid to ~2% at senior. This is not │
+  │  because they don't hire senior engineers — they do. But senior     │
+  │  MAANG hiring is overwhelmingly internal promotion and referral-    │
+  │  driven. The open-market postings are sparse and ultra-specialized: │
+  │  Systems & Embedded and DevOps/Platform dominate, not Backend.      │
+  │                                                                      │
+  │  If you didn't make the MAANG jump at mid, the external path gets  │
+  │  significantly harder. Referrals become essential.                   │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  INDIAN PRODUCT (LARGE)  ·  ~2% of senior market                    │
+  │  Flipkart, Razorpay, Swiggy, PhonePe, Zerodha etc.                 │
+  │                                                                      │
+  │  Backend ~29%  |  DevOps ~21%  |  Frontend ~11%                     │
+  │  QA ~9%  |  AI/LLM ~8%                                             │
+  │                                                                      │
+  │  DevOps at ~21% is a massive jump from mid-level's ~8%. Senior      │
+  │  hires at Indian product companies are increasingly about platform  │
+  │  reliability and scale, not just feature development. Frontend at   │
+  │  ~11% is the highest of any company class at senior — design        │
+  │  systems and performance engineering at scale.                       │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  EARLY STARTUPS  ·  ~1% of senior market                            │
+  │                                                                      │
+  │  Backend ~35%  |  AI/LLM ~16%  |  Systems & Embedded ~12%          │
+  │  Mobile ~6%  |  Data Science ~6%                                    │
+  │                                                                      │
+  │  The most Backend-concentrated class at senior. Early startups      │
+  │  hiring senior engineers want someone who can build the core system │
+  │  from scratch. AI/LLM at ~16% is strong — senior architects for    │
+  │  AI-first products. Data Science at ~6% is the highest of any      │
+  │  class — early startups are the rare place where senior DS roles    │
+  │  actually exist.                                                     │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  UNICORN  ·  ~2%  |  T1 GLOBAL  ·  ~1%                              │
+  │                                                                      │
+  │  Unicorns: broadest role spread (Backend ~20%, Fullstack ~15%,      │
+  │  DevOps ~13%, Data Eng ~12%, Security ~7%). Security at ~7% is the │
+  │  highest of any class at senior — unicorns invest in security       │
+  │  talent at scale.                                                    │
+  │                                                                      │
+  │  T1 Global (Uber, Stripe): Backend ~26%, DevOps ~26%, Data Eng     │
+  │  ~20%. Infrastructure-heavy. Nearly half their senior hiring is     │
+  │  DevOps + Data Engineering.                                          │
+  └──────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: INDUSTRY × ROLE MATCHMAKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  IF YOU'RE A BACKEND DEVELOPER:
+    → Travel/hospitality (~35%), fintech (~32%), developer tools (~32%),
+      cybersecurity (~30%), sales/marketing tech (~31%).
+    → Backend at senior is broadly dominant but these industries
+      concentrate it most. Fintech's backend appetite is insatiable
+      across all levels.
+
+  IF YOU'RE A FULLSTACK DEVELOPER:
+    → ERP/business process software (~42%), real estate/proptech (~43%),
+      IoT/embedded systems (~34%), pharma (~28%), travel/hospitality
+      (~26%), data analytics platforms (~25%).
+    → Senior Fullstack roles are increasingly "tech lead" positions —
+      you're expected to own the full product surface.
+
+  IF YOU'RE IN SYSTEMS & EMBEDDED:
+    → Hardware/semiconductors (~47%), network security infra (~35%),
+      automotive (~33%), industrial manufacturing (~28%), telecom (~27%).
+    → The concentration is even stronger than at mid. Senior embedded
+      engineers are highly specialized and in structurally short supply.
+
+  IF YOU'RE IN DEVOPS & PLATFORM ENGINEERING:
+    → Social media platforms (~41%), gaming (~26%), T1 Global (~26%),
+      GCCs (~15%), Indian Product (Large) (~21%), cloud infra (~14%),
+      cybersecurity (~12%), retail (~14%).
+    → Senior DevOps has evolved into platform engineering and SRE. The
+      industries hiring here run infrastructure at scale.
+
+  IF YOU'RE IN QA & TESTING:
+    → Legaltech (~37%), logistics (~26%), conglomerates (~22%),
+      healthtech (~15%), industrial manufacturing (~13%).
+    → QA at senior is test architecture and platform work. The
+      industries that still hire heavily are compliance-driven or have
+      complex integration requirements.
+
+  IF YOU'RE IN ENTERPRISE PLATFORMS:
+    → IT consulting (~14%), cloud infrastructure (~13%), telecom (~13%),
+      pharma (~11%), ERP software (~13%).
+    → Senior EP = architect. Fewer roles, higher compensation, and the
+      expectation that you're designing implementation strategy, not
+      executing it.
+
+  IF YOU'RE IN AI & LLM APPLICATIONS:
+    → AI/ML platforms (~15%), pharma (~11%), telecom (~11%),
+      soonicorns (~14%), early startups (~16%).
+    → Senior AI roles are production architecture — designing LLM
+      pipelines, inference infrastructure, and ML systems at scale.
+      The experimental phase is over. Companies want someone who's
+      shipped AI in production.
+
+  IF YOU'RE IN DATA ENGINEERING:
+    → Food delivery (~32%), T1 Global (~20%), data analytics platforms
+      (~12%), e-commerce (~10%), banking (~9%), retail (~9%).
+    → Senior data engineering is pipeline architecture and data
+      platform design. Demand is concentrated in data-intensive
+      industries and infrastructure-focused companies.
+
+  IF YOU'RE IN SECURITY ENGINEERING:
+    → Cybersecurity (~15%), network security infra (~11%),
+      developer tools (~6%), unicorns (~7%).
+    → The payoff for years of security expertise. Demand is narrow but
+      concentrated and well-compensated. Construction tech and
+      conglomerates are unexpected pockets.
+
+  IF YOU'RE IN MOBILE DEVELOPMENT:
+    → Edtech (~13%), mobile is ~2% of the senior market overall.
+      AI/ML platforms (~5%), e-commerce (~4%).
+    → Mobile at senior is thin. Most companies have consolidated
+      mobile into fewer senior engineers or shifted to cross-platform
+      frameworks.
+
+  IF YOU'RE IN FRONTEND DEVELOPMENT:
+    → Travel/hospitality (~11%), Indian Product (Large) (~11%),
+      edtech (~12%), frontend is ~4% of the senior market.
+    → Senior frontend is design systems, performance engineering,
+      and web platform architecture. Generic "React developer" roles
+      have largely merged into fullstack at this level.
+
+  IF YOU'RE IN DOMAIN-SPECIFIC DEVELOPMENT:
+    → Insurance (~20%), energy/oil & gas (~16%), pharma (~13%),
+      wealth management (~13%), fintech (~11%), banking (~12%).
+    → Industries with deep regulatory or business logic complexity.
+      Senior domain engineers are valued for judgment that takes
+      years to build.
+
+  IF YOU'RE IN DATA SCIENCE & ML:
+    → Hardware/semiconductors (~3%), e-commerce (~3%), early startups
+      (~6%). ~1.3% of senior market.
+    → Still thin, but more real than at mid-level. Early startups are
+      the most likely employer for senior DS/ML roles.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: THE SENIOR INFLECTION POINT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  IC vs MANAGEMENT
+
+    Senior is where the fork appears. The market doesn't force the
+    choice — both paths exist — but the signals diverge. IC-track
+    senior engineers are valued for depth: system design, architecture,
+    and deep domain expertise. Management-track seniors are valued for
+    cross-team coordination, hiring, and delivery execution.
+
+    The data can't tell you which path to take, but it shows where
+    each leads: staff-level IC roles are rare (<5% of the market),
+    while management roles aren't captured in SWE postings at all.
+    Choose based on what energizes you, not what seems scarcer.
+
+
+  THE NICHE PREMIUM
+
+    At senior, specialization pays disproportionately. The roles with
+    the steepest growth from mid to senior — Systems & Embedded, DevOps/
+    Platform, Data Engineering, Security — are all infrastructure and
+    platform roles. The market is telling you: senior engineers who
+    understand systems at depth are worth more than senior engineers who
+    build features.
+
+    Backend remains dominant by volume, but the sharpest compensation
+    premiums tend to be in these less-crowded infrastructure niches.
+
+
+  THE MAANG CEILING
+
+    MAANG drops from ~7% at mid to ~2% at senior. This isn't because
+    MAANG stops hiring — it's because the channel changes. Senior MAANG
+    hiring is predominantly internal promotion and referral networks.
+    Open-market MAANG senior postings are rare and ultra-specialized
+    (Systems & Embedded, DevOps, AI — not general backend).
+
+    If MAANG is your goal and you didn't make the move at mid, the path
+    now runs through referrals, internal transfers, or niche
+    specialization that MAANG can't easily find internally.
+
+
+  THE WITCH REBOUND
+
+    WITCH rising from ~9% at mid to ~13% at senior is one of the more
+    counterintuitive data points. The explanation: WITCH companies need
+    experienced leads to anchor client delivery teams. These aren't the
+    same QA-heavy roles from junior. Senior WITCH roles are more diverse,
+    often come with team lead responsibilities, and involve direct
+    client-facing work. The pay ceiling is lower than product companies,
+    but the roles themselves are substantially different from early-career
+    WITCH experience.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: TRANSITION GUIDE — SENIOR → STAFF (10+ years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  WHAT CHANGES
+
+    → Staff-level postings are <5% of the market. The open-market
+      path narrows dramatically.
+    → Scope shifts from system to organization-level impact.
+    → Technical strategy and cross-org influence are the primary
+      hiring signals.
+    → Most staff promotions happen internally. Job-hopping into a
+      staff title is rare and typically requires deep specialization
+      or a strong referral network.
+
+
+  SKILLS TO BUILD NOW
+
+    → Technical strategy: the ability to evaluate and choose between
+      architectural approaches for the business, not just the system.
+    → Organizational influence: building consensus across teams without
+      positional authority.
+    → Written communication: RFCs, architecture decision records,
+      technical strategy documents.
+    → Mentoring at scale: not just 1:1 mentoring, but shaping
+      engineering practices and culture.
+
+
+  COMMON PATHS
+
+    → Deep IC: become the recognized expert in a technical domain.
+      Systems & Embedded, Data Engineering, and Security are the
+      roles where deep IC paths are most structurally supported.
+    → Platform/Infra: DevOps → SRE → Platform Engineering is a
+      natural staff-level arc at companies with scale.
+    → Architecture: Backend → System Architect is the highest-volume
+      path, but increasingly requires cross-domain knowledge.
+    → Management: Engineering Manager → Senior EM → Director. Not
+      captured in this data but real. The fork is now.
+
+
+  COMPANY CLASS DYNAMICS AT STAFF (preview)
+
+    → Staff postings are dominated by MNC Tech and Established SMEs.
+    → MAANG staff roles almost never appear in open postings — they're
+      entirely internal.
+    → WITCH maintains a presence — senior delivery leads who cross into
+      staff territory through client-facing architecture roles.
+    → The realistic external path to staff is through companies that
+      have a defined IC ladder: typically MNC Tech, GCCs, and unicorns.
+
+
+================================================================================
+                              END OF CONTENT PLAN
+================================================================================

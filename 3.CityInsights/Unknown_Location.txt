@@ -1,0 +1,178 @@
+# City-level job market snapshot for Unknown_Location. Industry tags and company classes counted per unique company. Cross-tabulations show class vs industry, class vs profile, and industry vs profile overlap. Weekly trends show posting volume shifts by industry and company class. Includes salary distributions per seniority and top companies with classifications and recent openings.
+
+Total postings: 8
+Unique companies: 8
+
+============================================================
+INDUSTRY TAG DISTRIBUTION (per unique company, 8 companies)
+============================================================
+    it_consulting_services: 62.5%
+    ecommerce_marketplaces: 12.5%
+    logistics_supply_chain: 12.5%
+    industrial_manufacturing: 12.5%
+    gaming_entertainment: 12.5%
+    cybersecurity: 12.5%
+    hardware_semiconductors: 12.5%
+
+============================================================
+COMPANY CLASS DISTRIBUTION (per unique company, 8 companies)
+============================================================
+    LALA: 25.0%
+    MNC_TECH: 25.0%
+    ESTABLISHED_SME: 25.0%
+    STARTUP_FUNDED: 12.5%
+    SOONICORN: 12.5%
+
+============================================================
+COMPANY CLASS × INDUSTRY TAG OVERLAP
+============================================================
+
+  LALA (2 companies, 25.0% of city):
+    it_consulting_services 100.0%, gaming_entertainment 50.0%
+
+  MNC_TECH (2 companies, 25.0% of city):
+    it_consulting_services 50.0%, hardware_semiconductors 50.0%
+
+  ESTABLISHED_SME (2 companies, 25.0% of city):
+    cybersecurity 50.0%, it_consulting_services 50.0%
+
+  STARTUP_FUNDED (1 companies, 12.5% of city):
+    ecommerce_marketplaces 100.0%, logistics_supply_chain 100.0%
+
+  SOONICORN (1 companies, 12.5% of city):
+    it_consulting_services 100.0%, industrial_manufacturing 100.0%
+
+============================================================
+COMPANY CLASS × PRIMARY PROFILE DISTRIBUTION
+============================================================
+
+  LALA (2 postings, 25.0% of city):
+    Domain-Specific Development 50.0%, Fullstack Development 50.0%
+
+  MNC_TECH (2 postings, 25.0% of city):
+    Fullstack Development 50.0%, Systems & Embedded Engineering 50.0%
+
+  ESTABLISHED_SME (2 postings, 25.0% of city):
+    AI & LLM Applications 50.0%, Fullstack Development 50.0%
+
+  STARTUP_FUNDED (1 postings, 12.5% of city):
+    AI & LLM Applications 100.0%
+
+  SOONICORN (1 postings, 12.5% of city):
+    Domain-Specific Development 100.0%
+
+============================================================
+INDUSTRY TAG × PRIMARY PROFILE DISTRIBUTION
+============================================================
+
+  it_consulting_services (5 postings, 62.5% of city):
+    Fullstack Development 60.0%, Domain-Specific Development 40.0%
+
+  ecommerce_marketplaces (1 postings, 12.5% of city):
+    AI & LLM Applications 100.0%
+
+  logistics_supply_chain (1 postings, 12.5% of city):
+    AI & LLM Applications 100.0%
+
+  industrial_manufacturing (1 postings, 12.5% of city):
+    Domain-Specific Development 100.0%
+
+  gaming_entertainment (1 postings, 12.5% of city):
+    Domain-Specific Development 100.0%
+
+  cybersecurity (1 postings, 12.5% of city):
+    AI & LLM Applications 100.0%
+
+  hardware_semiconductors (1 postings, 12.5% of city):
+    Systems & Embedded Engineering 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: INDUSTRY TAGS
+============================================================
+
+  2025-W43 (1 postings):
+    it_consulting_services 100.0%
+
+  2025-W44 (1 postings):
+    hardware_semiconductors 100.0%
+
+  2025-W45 (1 postings):
+    it_consulting_services 100.0%
+
+  2025-W46 (2 postings):
+    it_consulting_services 50.0%, cybersecurity 50.0%
+
+  2025-W47 (2 postings):
+    it_consulting_services 100.0%, industrial_manufacturing 50.0%, gaming_entertainment 50.0%
+
+  2025-W49 (1 postings):
+    ecommerce_marketplaces 100.0%, logistics_supply_chain 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: COMPANY CLASS
+============================================================
+
+  2025-W43 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2025-W44 (1 postings):
+    MNC_TECH 100.0%
+
+  2025-W45 (1 postings):
+    LALA 100.0%
+
+  2025-W46 (2 postings):
+    MNC_TECH 50.0%, ESTABLISHED_SME 50.0%
+
+  2025-W47 (2 postings):
+    SOONICORN 50.0%, LALA 50.0%
+
+  2025-W49 (1 postings):
+    STARTUP_FUNDED 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2025-W43 (1 postings):
+    Fullstack Development 100.0%
+
+  2025-W44 (1 postings):
+    Systems & Embedded Engineering 100.0%
+
+  2025-W45 (1 postings):
+    Fullstack Development 100.0%
+
+  2025-W46 (2 postings):
+    Fullstack Development 50.0%, AI & LLM Applications 50.0%
+
+  2025-W47 (2 postings):
+    Domain-Specific Development 100.0%
+
+  2025-W49 (1 postings):
+    AI & LLM Applications 100.0%
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION
+============================================================
+  [ALL] (8 postings)
+    Fullstack Development: 37.5%
+    AI & LLM Applications: 25.0%
+    Domain-Specific Development: 25.0%
+    Systems & Embedded Engineering: 12.5%
+
+  [MID LEVEL] (6 postings)
+    Domain-Specific Development: 33.3%
+    Fullstack Development: 33.3%
+    AI & LLM Applications: 16.7%
+    Systems & Embedded Engineering: 16.7%
+
+  [SENIOR LEVEL] (1 postings)
+    AI & LLM Applications: 100.0%
+
+  [STAFF LEVEL] (1 postings)
+    Fullstack Development: 100.0%
+
+============================================================
+SALARY RANGES BY SENIORITY
+============================================================

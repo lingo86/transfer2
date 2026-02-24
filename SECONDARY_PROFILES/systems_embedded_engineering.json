@@ -1,0 +1,211 @@
+{
+  "primary_profile": "Systems & Embedded Engineering",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["CS Fundamentals", "programming_general", "System Design Practices", "SRE Practices", "Development Process - Agile Methodologies", "Testing Practices", "Development Process - Lifecycle", "Development Process - Practices", "CI/CD Practices", "Testing Levels", "architecture_general", "Concurrency Concepts", "ai_ml_general", "Programming Paradigms", "devops_general", "Memory & Systems Programming"],
+    "Programming Languages": ["Systems Languages", "Python", "Shell & Scripting Languages", "Low-Level Languages"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "se_embedded_firmware",
+        "name": "Embedded / Firmware Engineer",
+        "description": "Roles focused on embedded systems programming — C/C++, RTOS, device drivers, firmware, microcontrollers, processor architectures (ARM, RISC-V). The core embedded profile.",
+        "defining_categories": [
+          {
+            "category": "Embedded & IoT",
+            "subcategories": ["_general", "Embedded Linux", "RTOS", "Processor Architectures", "Serial Communication Protocols", "Embedded Frameworks"]
+          }
+        ],
+        "defining_knowledge": ["Device Driver Development", "Memory & Systems Programming", "Concurrency Concepts"],
+        "defining_skills_hint": ["C/C++", "Embedded Systems", "Firmware", "RTOS", "Device Drivers", "Linux device drivers", "Linux Kernel", "ARM", "Multi-Threading"],
+        "additional_categories": {
+          "Knowledge": ["Quality Engineering", "infrastructure_general"]
+        }
+      },
+      {
+        "id": "se_automotive",
+        "name": "Automotive Embedded",
+        "description": "Embedded engineering roles specific to automotive — AUTOSAR, CAN bus, ISO 26262, ASPICE. Requires domain-specific safety standards and protocols.",
+        "defining_categories": [
+          {
+            "category": "Embedded & IoT",
+            "subcategories": ["Automotive Standards", "Automotive Tools"]
+          }
+        ],
+        "defining_skills_hint": ["CAN Bus", "AUTOSAR", "ISO 26262", "ASPICE"],
+        "note": "~7% of postings. A hiring manager for automotive embedded would reject a generic embedded engineer without automotive domain knowledge.",
+        "additional_categories": {
+          "Knowledge": ["Device Driver Development"]
+        }
+      },
+      {
+        "id": "se_hdl_chip",
+        "name": "HDL / Chip Design / FPGA",
+        "description": "Hardware description language roles — Verilog, SystemVerilog, FPGA, ASIC design, EDA tools. Hardware-level design, not firmware.",
+        "defining_categories": [
+          {
+            "category": "Embedded & IoT",
+            "subcategories": ["HDL & Chip Design"]
+          }
+        ],
+        "defining_skills_hint": ["ASIC", "FPGA", "SystemVerilog", "Verilog", "EDA"],
+        "note": "~8% of postings. Fundamentally different discipline from firmware — hardware vs software."
+      },
+      {
+        "id": "se_systems_kernel",
+        "name": "Systems / Kernel / OS Engineer",
+        "description": "Low-level systems programming — Linux kernel, OS internals, storage systems, build systems, compilers. Not embedded hardware but system-level software. Distinctively strong in observability and resilience.",
+        "defining_categories": [
+          {
+            "category": "Systems & Infrastructure",
+            "subcategories": ["Linux Internals", "Unix Systems", "Windows Internals", "Build Systems", "Storage Systems", "C++ Libraries", "_general"]
+          }
+        ],
+        "exclusions_hint": "Low presence of Embedded & IoT categories",
+        "defining_skills_hint": ["Linux Kernel", "Linux", "Operating Systems", "Device Drivers", "Performance Optimization"],
+        "additional_categories": {
+          "Knowledge": ["Observability Practices", "Resilience Patterns", "Device Driver Development", "infrastructure_general"]
+        }
+      },
+      {
+        "id": "se_network_telecom",
+        "name": "Network / Telecom Systems Engineer",
+        "description": "Network stack programming, telecom protocols, network security — TCP/IP, routing, SDN, 5G/LTE. Low-level network systems, not IT networking.",
+        "defining_categories": [
+          {
+            "category": "Networking & Telecom",
+            "subcategories": ["Transport Protocols", "Network Security & Tunneling", "Network Overlay & Segmentation", "Routing Protocols", "Telecom Standards", "Network Hardware", "_general"]
+          }
+        ],
+        "defining_skills_hint": ["TCP/IP", "Networks", "Routing", "SDN", "5G", "LTE"],
+        "additional_categories": {
+          "Knowledge": ["Observability Practices", "Device Driver Development"]
+        }
+      },
+      {
+        "id": "se_mainframe",
+        "name": "Mainframe Engineer",
+        "description": "Mainframe systems development — COBOL, JCL, z/OS, CICS, DB2. Completely isolated from all other profiles in this category. Distinctively strong in process knowledge, data operations, and batch processing.",
+        "defining_categories": [
+          {
+            "category": "Mainframe Systems",
+            "subcategories": null
+          }
+        ],
+        "defining_skills_hint": ["COBOL", "JCL", "z/OS", "CICS", "DB2", "VSAM", "TSO/ISPF"],
+        "note": "~8% of postings. Only 1 overlap with Embedded, 9 with Sys/Infra. Mainframe developers are a completely separate labor market.",
+        "additional_categories": {
+          "Knowledge": ["Quality Engineering", "Code Principles", "DB Operations", "DB Design", "Messaging & Integration Patterns"]
+        }
+      },
+      {
+        "id": "se_android_platform",
+        "name": "Android Platform / BSP Engineer",
+        "description": "Android system-level engineering — BSP, HAL, Android framework, kernel customization. NOT app development — this is Embedded+Mobile+Systems intersection. Distinctively strong in observability, UI/UX, and computer vision.",
+        "defining_categories": [
+          {
+            "category": "Mobile Development",
+            "subcategories": ["Android Development Platforms", "Android Hardware & System Interfaces"]
+          },
+          {
+            "category": "Embedded & IoT",
+            "subcategories": null
+          },
+          {
+            "category": "Systems & Infrastructure",
+            "subcategories": null
+          }
+        ],
+        "defining_skills_hint": ["Android/AOSP", "Android Framework", "Linux Kernel", "BSP", "HAL"],
+        "note": "~4% of postings. Embedded+Mobile+Systems combo — clearly Android platform, not app dev.",
+        "additional_categories": {
+          "Knowledge": ["Observability Practices", "UI/UX Practices", "Computer Vision Techniques", "Device Driver Development"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_testing",
+        "name": "Testing & Validation",
+        "description": "Test automation, test equipment, hardware-in-the-loop — embedded testing",
+        "defining_categories": [
+          { "category": "Testing Frameworks & Tools", "subcategories": null },
+          {
+            "category": "Embedded & IoT",
+            "subcategories": ["Test Equipment"]
+          }
+        ]
+      },
+      {
+        "id": "aux_wireless_iot",
+        "name": "Wireless / IoT Protocols",
+        "description": "BLE, Zigbee, WiFi, LoRa, MQTT — wireless and IoT communication",
+        "defining_categories": [
+          {
+            "category": "Embedded & IoT",
+            "subcategories": ["Wireless Communication Protocols", "Industrial Communication Protocols"]
+          }
+        ]
+      },
+      {
+        "id": "aux_cad_engineering",
+        "name": "CAD / Engineering Software",
+        "description": "EDA tools, CAD, simulation — hardware design tooling",
+        "defining_categories": [
+          { "category": "CAD & Engineering Software", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_security",
+        "name": "Security / Cryptography",
+        "description": "Embedded security, encryption, secure boot, network security",
+        "defining_categories": [
+          { "category": "Security Tools & Practices", "subcategories": null }
+        ],
+        "defining_knowledge": ["Encryption & Cryptography", "Security Practices"]
+      },
+      {
+        "id": "aux_ml_edge",
+        "name": "ML / Edge AI",
+        "description": "Deep learning on embedded devices — model optimization, inference, edge AI",
+        "defining_categories": [
+          { "category": "Deep Learning & ML Frameworks", "subcategories": null },
+          { "category": "LLM & AI Application Development", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cloud_containers",
+        "name": "Cloud & Containers",
+        "description": "Cloud connectivity, containerized deployments — embedded/systems roles with cloud overlap",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cicd_devops",
+        "name": "CI/CD & DevOps",
+        "description": "Build systems, CI/CD, version control — engineering process maturity",
+        "defining_categories": [
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Version Control", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If Mainframe Systems in top categories -> se_mainframe (completely isolated, check first).",
+    "step_2": "If HDL & Chip Design subcategory dominates -> se_hdl_chip.",
+    "step_3": "If Automotive Standards/Tools subcategories present -> se_automotive.",
+    "step_4": "If Mobile Development + Embedded + Systems all present (Android system-level) -> se_android_platform.",
+    "step_5": "If Embedded & IoT dominates with firmware/RTOS/device driver skills -> se_embedded_firmware.",
+    "step_6": "If Networking & Telecom dominates (transport protocols, telecom standards) -> se_network_telecom.",
+    "step_7": "If Systems & Infrastructure dominates without Embedded (kernel, OS internals, build systems) -> se_systems_kernel.",
+    "step_8": "Tag auxiliary profiles independently.",
+    "note": "Mainframe has near-zero overlap with everything else (1 with Embedded, 9 with Sys). Automotive embedded requires domain-specific certifications (ISO 26262, ASPICE) that generic embedded engineers don't have. HDL/chip design is hardware, not software — completely different discipline."
+  },
+  "ignored": {
+    "Knowledge": ["Observability Practices", "infrastructure_general", "Device Driver Development", "Quality Engineering", "Resilience Patterns", "testing_general", "Deployment Strategies", "api_general", "security_general", "Performance & Load Testing", "Architecture Styles", "Data Visualization Practices", "REST API Practices", "Testing Types", "UI/UX Practices", "Resilience & Availability", "Data Analysis Practices", "Computer Vision Techniques", "Cloud Deployment Models", "Code Principles", "Authentication & Authorization Concepts", "Speech & Audio Processing", "DB Operations", "Scaling Strategies", "Non-REST API Protocols", "Messaging & Integration Patterns", "Microservices Patterns", "NLP Techniques", "DB Design", "Storage & Network Concepts"],
+    "note": "Systems & Embedded has the MOST structurally diverse set of profiles. Mainframe is completely isolated (COBOL/JCL vs C/C++) with 5 unique secondary enrichments including Code Principles (19%) and DB Operations (13%). Android Platform has 4 unique enrichments including Computer Vision (11%) and UI/UX (11%). Systems/Kernel is the most enriched with Observability (18%), Resilience Patterns (12%), and Device Driver Dev (12%). The primary baseline intentionally favors the engineering fundamentals shared across all 7 profiles: C/C++ (7-80%), Python (13-53%), Shell (3-31%), and Low-Level Languages (1-15% — Assembly/Embedded C)."
+  }
+}

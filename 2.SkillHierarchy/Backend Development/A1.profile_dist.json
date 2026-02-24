@@ -1,0 +1,116 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Backend Development",
+  "core_distribution": {
+    "aggregate": {
+      "be_java_spring": "59.6%",
+      "be_dotnet": "12.8%",
+      "be_language_agnostic": "10.1%",
+      "be_golang": "6.4%",
+      "be_nodejs": "5.8%",
+      "be_python": "5.3%"
+    },
+    "ENTRY LEVEL": {
+      "be_java_spring": "57.6%",
+      "be_language_agnostic": "20.0%",
+      "be_python": "8.2%",
+      "be_nodejs": "7.1%",
+      "be_dotnet": "3.5%",
+      "be_golang": "3.5%"
+    },
+    "JUNIOR LEVEL": {
+      "be_java_spring": "48.7%",
+      "be_language_agnostic": "12.1%",
+      "be_dotnet": "11.9%",
+      "be_golang": "11.1%",
+      "be_nodejs": "9.3%",
+      "be_python": "6.7%"
+    },
+    "MID LEVEL": {
+      "be_java_spring": "55.8%",
+      "be_language_agnostic": "12.6%",
+      "be_dotnet": "12.5%",
+      "be_golang": "7.2%",
+      "be_python": "6.0%",
+      "be_nodejs": "5.9%"
+    },
+    "SENIOR LEVEL": {
+      "be_java_spring": "65.7%",
+      "be_dotnet": "13.3%",
+      "be_language_agnostic": "6.5%",
+      "be_golang": "5.1%",
+      "be_nodejs": "5.1%",
+      "be_python": "4.3%"
+    },
+    "STAFF LEVEL": {
+      "be_java_spring": "68.6%",
+      "be_dotnet": "15.7%",
+      "be_nodejs": "5.1%",
+      "be_language_agnostic": "4.9%",
+      "be_python": "3.3%",
+      "be_golang": "2.4%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_cloud_containers": "67.5%",
+      "aux_api_design": "62.6%",
+      "aux_devops_cicd": "54.3%",
+      "aux_messaging": "35.9%",
+      "aux_auth_security": "25.3%",
+      "aux_frontend": "19.6%",
+      "aux_ai_llm": "13.0%",
+      "aux_big_data": "9.1%"
+    },
+    "ENTRY LEVEL": {
+      "aux_api_design": "45.9%",
+      "aux_cloud_containers": "30.6%",
+      "aux_frontend": "17.6%",
+      "aux_devops_cicd": "14.1%",
+      "aux_messaging": "11.8%",
+      "aux_auth_security": "7.1%",
+      "aux_ai_llm": "4.7%",
+      "aux_big_data": "3.5%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_api_design": "61.6%",
+      "aux_cloud_containers": "59.8%",
+      "aux_devops_cicd": "44.1%",
+      "aux_messaging": "25.3%",
+      "aux_auth_security": "22.7%",
+      "aux_ai_llm": "14.9%",
+      "aux_frontend": "13.9%",
+      "aux_big_data": "4.9%"
+    },
+    "MID LEVEL": {
+      "aux_cloud_containers": "63.1%",
+      "aux_api_design": "60.1%",
+      "aux_devops_cicd": "52.4%",
+      "aux_messaging": "30.9%",
+      "aux_auth_security": "21.7%",
+      "aux_frontend": "18.0%",
+      "aux_ai_llm": "11.8%",
+      "aux_big_data": "7.6%"
+    },
+    "SENIOR LEVEL": {
+      "aux_cloud_containers": "75.2%",
+      "aux_api_design": "66.7%",
+      "aux_devops_cicd": "58.9%",
+      "aux_messaging": "42.9%",
+      "aux_auth_security": "30.5%",
+      "aux_frontend": "21.9%",
+      "aux_ai_llm": "14.3%",
+      "aux_big_data": "10.4%"
+    },
+    "STAFF LEVEL": {
+      "aux_cloud_containers": "76.7%",
+      "aux_api_design": "65.6%",
+      "aux_devops_cicd": "63.1%",
+      "aux_messaging": "53.7%",
+      "aux_auth_security": "33.3%",
+      "aux_frontend": "27.4%",
+      "aux_big_data": "19.8%",
+      "aux_ai_llm": "15.7%"
+    }
+  }
+}

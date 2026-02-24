@@ -1,0 +1,121 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Fullstack Development",
+  "core_distribution": {
+    "aggregate": {
+      "fs_java": "41.8%",
+      "fs_dotnet": "25.1%",
+      "fs_backend_agnostic": "18.3%",
+      "fs_javascript": "9.3%",
+      "fs_python": "5.5%"
+    },
+    "ENTRY LEVEL": {
+      "fs_java": "53.1%",
+      "fs_backend_agnostic": "15.6%",
+      "fs_javascript": "14.1%",
+      "fs_dotnet": "9.4%",
+      "fs_python": "7.8%"
+    },
+    "JUNIOR LEVEL": {
+      "fs_java": "37.9%",
+      "fs_backend_agnostic": "25.3%",
+      "fs_dotnet": "17.9%",
+      "fs_python": "10.5%",
+      "fs_javascript": "8.4%"
+    },
+    "MID LEVEL": {
+      "fs_java": "36.7%",
+      "fs_dotnet": "24.5%",
+      "fs_backend_agnostic": "22.9%",
+      "fs_javascript": "9.7%",
+      "fs_python": "6.1%"
+    },
+    "SENIOR LEVEL": {
+      "fs_java": "49.8%",
+      "fs_dotnet": "26.3%",
+      "fs_backend_agnostic": "11.1%",
+      "fs_javascript": "8.9%",
+      "fs_python": "3.9%"
+    },
+    "STAFF LEVEL": {
+      "fs_java": "44.8%",
+      "fs_dotnet": "35.6%",
+      "fs_backend_agnostic": "9.6%",
+      "fs_javascript": "7.5%",
+      "fs_python": "2.5%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_devops_cicd": "71.7%",
+      "aux_cloud_containers": "64.0%",
+      "aux_frontend_general": "62.7%",
+      "aux_react": "58.4%",
+      "aux_testing": "45.5%",
+      "aux_angular": "39.0%",
+      "aux_messaging": "18.7%",
+      "aux_ai_llm": "16.0%",
+      "aux_mobile": "7.2%",
+      "aux_vue": "7.0%"
+    },
+    "ENTRY LEVEL": {
+      "aux_frontend_general": "84.4%",
+      "aux_react": "78.1%",
+      "aux_cloud_containers": "40.6%",
+      "aux_devops_cicd": "35.9%",
+      "aux_ai_llm": "17.2%",
+      "aux_angular": "14.1%",
+      "aux_testing": "9.4%",
+      "aux_mobile": "6.2%",
+      "aux_vue": "4.7%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_frontend_general": "67.7%",
+      "aux_devops_cicd": "67.0%",
+      "aux_cloud_containers": "60.7%",
+      "aux_react": "54.7%",
+      "aux_angular": "41.1%",
+      "aux_testing": "40.7%",
+      "aux_ai_llm": "22.5%",
+      "aux_mobile": "14.4%",
+      "aux_messaging": "9.5%",
+      "aux_vue": "8.4%"
+    },
+    "MID LEVEL": {
+      "aux_devops_cicd": "74.0%",
+      "aux_frontend_general": "64.0%",
+      "aux_cloud_containers": "58.7%",
+      "aux_react": "53.5%",
+      "aux_testing": "44.6%",
+      "aux_angular": "37.0%",
+      "aux_messaging": "16.1%",
+      "aux_ai_llm": "14.6%",
+      "aux_vue": "7.2%",
+      "aux_mobile": "7.1%"
+    },
+    "SENIOR LEVEL": {
+      "aux_cloud_containers": "71.6%",
+      "aux_devops_cicd": "69.3%",
+      "aux_react": "65.2%",
+      "aux_frontend_general": "60.6%",
+      "aux_testing": "47.7%",
+      "aux_angular": "42.1%",
+      "aux_messaging": "23.1%",
+      "aux_ai_llm": "15.8%",
+      "aux_vue": "6.7%",
+      "aux_mobile": "5.9%"
+    },
+    "STAFF LEVEL": {
+      "aux_cloud_containers": "80.8%",
+      "aux_devops_cicd": "79.1%",
+      "aux_react": "64.9%",
+      "aux_testing": "55.2%",
+      "aux_frontend_general": "51.5%",
+      "aux_angular": "43.5%",
+      "aux_messaging": "32.2%",
+      "aux_ai_llm": "24.3%",
+      "aux_mobile": "8.4%",
+      "aux_vue": "5.0%"
+    }
+  }
+}

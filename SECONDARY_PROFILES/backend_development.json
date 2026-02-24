@@ -1,0 +1,186 @@
+{
+  "primary_profile": "Backend Development",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["Microservices Patterns", "Architecture Styles", "CS Fundamentals", "System Design Practices", "programming_general", "Development Process - Agile Methodologies", "CI/CD Practices", "Development Process - Practices", "api_general", "REST API Practices", "devops_general", "Programming Paradigms", "Resilience Patterns", "architecture_general", "SRE Practices", "Testing Levels", "Observability Practices", "Development Process - Lifecycle", "Testing Practices", "ai_ml_general", "Concurrency Concepts", "Non-REST API Protocols", "DB Design", "Messaging & Integration Patterns", "Architecture Patterns", "DB Operations", "Security Practices", "Scaling Strategies", "Resilience & Availability", "security_general", "Deployment Strategies", "Performance & Load Testing", "Authentication & Authorization Concepts", "Encryption & Cryptography", "infrastructure_general", "DB Programming", "testing_general", "Code Principles", "frontend_general"],
+    "Programming Languages": ["JVM Languages", "Python", "Web Languages", "Systems Languages"],
+    "Databases": ["_general", "Relational Databases", "SQL Dialects", "NoSQL Document Databases", "NoSQL Key-Value Stores", "Search Engines", "NoSQL Wide-Column Stores"],
+    "Systems & Infrastructure": ["Unix Systems"],
+    "Version Control": ["Git Platforms & Tools"],
+    "Project Management & Collaboration": ["Issue Tracking"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "be_java_spring",
+        "name": "Java / Spring",
+        "description": "Backend roles built on the Java/JVM ecosystem — Spring Boot, Spring Cloud, Hibernate, Maven/Gradle, JEE. The dominant backend profile.",
+        "defining_categories": [
+          { "category": "Java Ecosystem", "subcategories": null }
+        ],
+        "defining_skills_hint": ["Java", "Spring Boot", "Spring", "Hibernate", "JPA", "Maven", "Gradle", "JUnit", "JEE/J2EE", "Kafka", "Kotlin", "Scala"],
+        "additional_categories": {
+          "Knowledge": ["Testing Types"],
+          "Testing Frameworks & Tools": ["Code Quality - SonarSource", "BDD Frameworks", "Performance Testing - Open Source", "API Testing Tools"],
+          "Enterprise Integration": ["Integration Platforms"],
+          "Monitoring & Observability": ["Metrics & Monitoring - Commercial", "Metrics & Monitoring - Open Source", "Log Analytics Platforms"]
+        }
+      },
+      {
+        "id": "be_dotnet",
+        "name": "C# / .NET",
+        "description": "Backend roles on the Microsoft .NET stack — ASP.NET Core, Entity Framework, C#, Azure-heavy",
+        "defining_categories": [
+          { "category": ".NET Ecosystem", "subcategories": null }
+        ],
+        "defining_skills_hint": ["C#", ".NET", "ASP.NET Core", "Entity Framework", "Azure", "SQL"],
+        "additional_categories": {
+          "Knowledge": ["Mobile Architecture Patterns", "Quality Engineering"],
+          "Systems & Infrastructure": ["Windows Platforms", "Web Servers", "Windows Internals"],
+          "Project Management & Collaboration": ["IDEs & Code Editors"],
+          "ETL & Data Integration": ["Low-Code ETL"],
+          "Business Intelligence & Visualization": ["Microsoft BI Stack"]
+        }
+      },
+      {
+        "id": "be_nodejs",
+        "name": "Node.js / JavaScript Backend",
+        "description": "Backend roles using Node.js and server-side JavaScript/TypeScript",
+        "defining_categories": [
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null }
+        ],
+        "defining_skills_hint": ["Node.js", "Express", "TypeScript", "JavaScript", "NestJS"],
+        "additional_categories": {
+          "Workflow Orchestration": ["Workflow & Process Engines"]
+        }
+      },
+      {
+        "id": "be_python",
+        "name": "Python Backend",
+        "description": "Backend roles using Python web frameworks — Django, Flask, FastAPI",
+        "defining_categories": [
+          { "category": "Python Ecosystem", "subcategories": ["Python Web Frameworks"] }
+        ],
+        "defining_skills_hint": ["Python", "Django", "Flask", "FastAPI"],
+        "additional_categories": {
+          "Knowledge": ["Data Pipeline Concepts"],
+          "Python Ecosystem": ["Python Testing", "Python ORM", "Python Task Queues", "Python Data Science Libraries"]
+        }
+      },
+      {
+        "id": "be_golang",
+        "name": "Go Backend",
+        "description": "Backend roles using Go — typically for high-performance, cloud-native microservices",
+        "defining_categories": [
+          { "category": "Programming Languages", "subcategories": ["Golang"] }
+        ],
+        "defining_skills_hint": ["Go"],
+        "note": "Go doesn't have a dedicated ecosystem category. Identified via Programming Languages > Golang presence with backend context.",
+        "additional_categories": {
+          "Other Language Ecosystems": ["_general"],
+          "Systems & Infrastructure": ["Application Protocols"],
+          "Programming Languages": ["Shell & Scripting Languages"]
+        }
+      },
+      {
+        "id": "be_language_agnostic",
+        "name": "Language-Agnostic / Multi-Language",
+        "description": "Backend roles where no single language ecosystem dominates the skill requirements — emphasis is on architecture, databases, cloud, and infrastructure rather than a specific language stack",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null },
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null }
+        ],
+        "exclusions": ["Java Ecosystem", ".NET Ecosystem", "JavaScript & Node.js Ecosystem", "Python Ecosystem"],
+        "note": "These postings may still mention a language (Java, Python, Go) but the ecosystem-specific categories don't dominate. Often senior/architect-level roles focused on system design.",
+        "additional_categories": {
+          "Knowledge": ["Storage & Network Concepts", "Statistical & Mathematical Foundations", "database_general"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_messaging",
+        "name": "Messaging & Event-Driven",
+        "description": "Kafka, RabbitMQ, SQS — event streaming and message-driven approaches",
+        "defining_categories": [
+          { "category": "Messaging & Event Streaming", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cloud_containers",
+        "name": "Cloud & Container Infrastructure",
+        "description": "AWS/Azure/GCP, Docker, Kubernetes, Terraform",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null },
+          { "category": "Infrastructure as Code", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_frontend",
+        "name": "Frontend Overlap",
+        "description": "React, Angular, Vue — backend roles with frontend expectations (leaning fullstack)",
+        "defining_categories": [
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "Angular Ecosystem", "subcategories": null },
+          { "category": "Vue Ecosystem", "subcategories": null },
+          { "category": "Frontend Frameworks & Libraries", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_devops_cicd",
+        "name": "DevOps / CI/CD / Observability",
+        "description": "Jenkins, GitHub Actions, Prometheus, Grafana, Splunk",
+        "defining_categories": [
+          { "category": "Version Control", "subcategories": null },
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Monitoring & Observability", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_api_design",
+        "name": "API Design & Integration",
+        "description": "REST, GraphQL, gRPC, API gateways, Swagger — API-first development",
+        "defining_categories": [
+          { "category": "API Development & Integration", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_auth_security",
+        "name": "Authentication & Security",
+        "description": "OAuth, JWT, SSO, security practices — auth-aware backend roles",
+        "defining_categories": [
+          { "category": "Authentication & Authorization", "subcategories": null },
+          { "category": "Security Tools & Practices", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_big_data",
+        "name": "Big Data / Data Processing",
+        "description": "Spark, Hadoop — backend roles with significant data processing components",
+        "defining_categories": [
+          { "category": "Big Data Processing", "subcategories": null },
+          { "category": "Data Warehouses & Lakehouse", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_ai_llm",
+        "name": "AI / LLM Integration",
+        "description": "Backend roles incorporating AI/LLM capabilities",
+        "defining_categories": [
+          { "category": "LLM & AI Application Development", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "Assign ONE core profile based on the dominant language ecosystem. Java Ecosystem in top categories → be_java_spring. .NET Ecosystem → be_dotnet. Node.js Ecosystem → be_nodejs. Python Ecosystem (with web frameworks) → be_python. Go as primary language with no other ecosystem → be_golang.",
+    "step_2": "If no single ecosystem dominates (none in top 3 categories, or multiple at equal weight) → be_language_agnostic.",
+    "step_3": "Tag all matching auxiliary profiles independently.",
+    "note": "Language ecosystem overlaps are near-zero (Java+.NET: 3/2569, Java+Node: 8/2569) confirming these are truly mutually exclusive hiring profiles."
+  },
+  "ignored": {
+    "Knowledge": ["LLM Practices", "UI/UX Practices", "Data Visualization Practices", "NLP Techniques", "Analytics Types", "Operational Frameworks", "MLOps Practices", "Accessibility", "Data Quality & Governance"],
+    "note": "Subcategories with total count <15 or <3% presence across all profiles"
+  }
+}

@@ -1,0 +1,309 @@
+# Industry-tag-level job market snapshot for industrial_manufacturing. All counts are per job posting. A posting with multiple industry tags counts in each tag file. Cross-tabulations show seniority vs profile and company class vs profile overlap. Includes city-wise salary distributions, weekly trends, and top companies in this industry.
+
+Total postings: 1335
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION (1335 postings)
+============================================================
+    Systems & Embedded Engineering: 380 (28.5%)
+    Fullstack Development: 176 (13.2%)
+    QA & Testing: 153 (11.5%)
+    Enterprise Platforms: 110 (8.2%)
+    Backend Development: 109 (8.2%)
+    DevOps & Platform Engineering: 81 (6.1%)
+    Domain-Specific Development: 68 (5.1%)
+    Generalist Software Engineer: 50 (3.7%)
+    AI & LLM Applications: 50 (3.7%)
+    Frontend Development: 45 (3.4%)
+    Data Engineering: 45 (3.4%)
+    Data Science & ML: 34 (2.5%)
+    Security Engineering: 18 (1.3%)
+    Mobile Development: 12 (0.9%)
+    Data Analytics & BI: 4 (0.3%)
+
+============================================================
+SENIORITY DISTRIBUTION (1335 postings)
+============================================================
+    MID LEVEL: 687 (51.5%)
+    SENIOR LEVEL: 420 (31.5%)
+    JUNIOR LEVEL: 121 (9.1%)
+    STAFF LEVEL: 55 (4.1%)
+    ENTRY LEVEL: 52 (3.9%)
+
+============================================================
+CITY × SALARY DISTRIBUTION (1335 postings)
+============================================================
+
+  Bangalore: 918 postings (68.8%)
+    Salary data available: 918 postings
+    Min salary range: 3.0 - 75.0 LPA
+    Max salary range: 5.0 - 120.0 LPA
+    Estimated salary — median: 32.0, avg: 32.5, min: 4.0, max: 98.0 LPA
+
+  Pune: 148 postings (11.1%)
+    Salary data available: 148 postings
+    Min salary range: 9.0 - 45.0 LPA
+    Max salary range: 18.0 - 90.0 LPA
+    Estimated salary — median: 29.0, avg: 36.5, min: 14.0, max: 68.0 LPA
+
+  Chennai: 140 postings (10.5%)
+    Salary data available: 140 postings
+    Min salary range: 4.0 - 38.0 LPA
+    Max salary range: 8.0 - 60.0 LPA
+    Estimated salary — median: 26.0, avg: 26.0, min: 6.0, max: 49.0 LPA
+
+  Delhi NCR: 48 postings (3.6%)
+    Salary data available: 48 postings
+    Min salary range: 3.0 - 43.0 LPA
+    Max salary range: 5.0 - 66.0 LPA
+    Estimated salary — median: 31.0, avg: 34.1, min: 4.0, max: 55.0 LPA
+
+  Hyderabad: 39 postings (2.9%)
+    Salary data available: 39 postings
+    Min salary range: 4.0 - 40.0 LPA
+    Max salary range: 9.0 - 63.0 LPA
+    Estimated salary — median: 29.0, avg: 28.5, min: 7.0, max: 52.0 LPA
+
+  Mumbai Region: 37 postings (2.8%)
+    Salary data available: 37 postings
+    Min salary range: 3.0 - 40.0 LPA
+    Max salary range: 4.0 - 63.0 LPA
+    Estimated salary — median: 29.0, avg: 36.0, min: 4.0, max: 52.0 LPA
+
+  Kolkata: 4 postings (0.3%)
+    Salary data available: 4 postings
+    Min salary range: 8.0 - 19.0 LPA
+    Max salary range: 11.0 - 30.0 LPA
+    Estimated salary — median: 16.5, avg: 16.5, min: 9.0, max: 24.0 LPA
+
+  Unknown_Location: 1 postings (0.1%)
+    No salary data
+
+============================================================
+COMPANY CLASS DISTRIBUTION (1335 postings)
+============================================================
+    MNC_TECH: 530 (39.7%)
+    ESTABLISHED_SME: 327 (24.5%)
+    MNC_NONTECH: 257 (19.3%)
+    SOONICORN: 121 (9.1%)
+    LALA: 68 (5.1%)
+    STARTUP_FUNDED: 28 (2.1%)
+    STARTUP_EARLY: 4 (0.3%)
+
+============================================================
+SENIORITY × PRIMARY PROFILE
+============================================================
+
+  MID LEVEL (687 postings, 51.5% of industry):
+    Systems & Embedded Engineering 28.2%, Fullstack Development 15.4%, QA & Testing 11.2%, Enterprise Platforms 9.5%, Backend Development 8.3%, DevOps & Platform Engineering 7.4%, Domain-Specific Development 5.7%, Data Engineering 3.2%, Generalist Software Engineer 2.6%, Frontend Development 2.6%, AI & LLM Applications 2.2%, Data Science & ML 1.7%, Security Engineering 0.9%, Mobile Development 0.7%, Data Analytics & BI 0.3%
+
+  SENIOR LEVEL (420 postings, 31.5% of industry):
+    Systems & Embedded Engineering 28.6%, Fullstack Development 14.0%, QA & Testing 13.8%, Backend Development 8.8%, Enterprise Platforms 6.4%, Frontend Development 5.7%, DevOps & Platform Engineering 4.3%, Domain-Specific Development 4.0%, AI & LLM Applications 4.0%, Data Engineering 4.0%, Generalist Software Engineer 2.4%, Data Science & ML 1.7%, Security Engineering 1.2%, Mobile Development 0.7%, Data Analytics & BI 0.2%
+
+  JUNIOR LEVEL (121 postings, 9.1% of industry):
+    Systems & Embedded Engineering 28.9%, QA & Testing 13.2%, Enterprise Platforms 9.9%, Backend Development 8.3%, Domain-Specific Development 7.4%, Fullstack Development 6.6%, DevOps & Platform Engineering 6.6%, Data Science & ML 5.0%, Security Engineering 4.1%, Generalist Software Engineer 3.3%, Mobile Development 3.3%, Frontend Development 1.7%, AI & LLM Applications 0.8%, Data Analytics & BI 0.8%
+
+  STAFF LEVEL (55 postings, 4.1% of industry):
+    Systems & Embedded Engineering 30.9%, AI & LLM Applications 29.1%, Data Engineering 9.1%, Enterprise Platforms 7.3%, DevOps & Platform Engineering 5.5%, Backend Development 5.5%, Data Science & ML 5.5%, Domain-Specific Development 3.6%, Frontend Development 1.8%, QA & Testing 1.8%
+
+  ENTRY LEVEL (52 postings, 3.9% of industry):
+    Generalist Software Engineer 34.6%, Systems & Embedded Engineering 26.9%, Data Science & ML 11.5%, Fullstack Development 5.8%, Backend Development 3.8%, Enterprise Platforms 3.8%, Security Engineering 3.8%, Domain-Specific Development 1.9%, QA & Testing 1.9%, Data Engineering 1.9%, DevOps & Platform Engineering 1.9%, AI & LLM Applications 1.9%
+
+============================================================
+COMPANY CLASS × PRIMARY PROFILE
+============================================================
+
+  MNC_TECH (530 postings, 39.7% of industry):
+    Systems & Embedded Engineering 24.5%, Fullstack Development 14.0%, QA & Testing 14.0%, Backend Development 8.9%, Enterprise Platforms 7.0%, DevOps & Platform Engineering 6.8%, Generalist Software Engineer 5.8%, AI & LLM Applications 5.5%, Domain-Specific Development 4.3%, Frontend Development 3.0%, Security Engineering 2.6%, Data Science & ML 2.3%, Data Engineering 0.8%, Mobile Development 0.6%
+
+  ESTABLISHED_SME (327 postings, 24.5% of industry):
+    Systems & Embedded Engineering 26.6%, QA & Testing 13.1%, Fullstack Development 12.2%, Backend Development 8.6%, Domain-Specific Development 7.3%, Enterprise Platforms 6.7%, Data Engineering 6.1%, Frontend Development 4.6%, DevOps & Platform Engineering 3.7%, AI & LLM Applications 3.4%, Data Science & ML 3.1%, Generalist Software Engineer 2.4%, Mobile Development 1.5%, Data Analytics & BI 0.3%, Security Engineering 0.3%
+
+  MNC_NONTECH (257 postings, 19.3% of industry):
+    Fullstack Development 20.6%, Systems & Embedded Engineering 17.9%, Enterprise Platforms 16.3%, DevOps & Platform Engineering 9.7%, Data Engineering 7.4%, Backend Development 6.6%, Domain-Specific Development 5.8%, QA & Testing 5.1%, Frontend Development 3.5%, Generalist Software Engineer 1.6%, Mobile Development 1.6%, AI & LLM Applications 1.6%, Data Science & ML 1.2%, Security Engineering 1.2%
+
+  SOONICORN (121 postings, 9.1% of industry):
+    Systems & Embedded Engineering 47.1%, QA & Testing 12.4%, Backend Development 8.3%, DevOps & Platform Engineering 5.8%, Enterprise Platforms 5.8%, Generalist Software Engineer 5.0%, Domain-Specific Development 3.3%, Data Science & ML 3.3%, AI & LLM Applications 2.5%, Frontend Development 2.5%, Data Analytics & BI 2.5%, Data Engineering 0.8%, Fullstack Development 0.8%
+
+  LALA (68 postings, 5.1% of industry):
+    Systems & Embedded Engineering 60.3%, QA & Testing 10.3%, Fullstack Development 10.3%, Data Science & ML 7.4%, Backend Development 5.9%, Domain-Specific Development 2.9%, Generalist Software Engineer 1.5%, AI & LLM Applications 1.5%
+
+  STARTUP_FUNDED (28 postings, 2.1% of industry):
+    Systems & Embedded Engineering 53.6%, Backend Development 10.7%, Enterprise Platforms 7.1%, AI & LLM Applications 7.1%, Frontend Development 7.1%, DevOps & Platform Engineering 3.6%, Fullstack Development 3.6%, QA & Testing 3.6%, Data Engineering 3.6%
+
+  STARTUP_EARLY (4 postings, 0.3% of industry):
+    Systems & Embedded Engineering 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: COMPANY CLASS
+============================================================
+
+  2025-W43 (29 postings):
+    MNC_NONTECH 41.4%, MNC_TECH 31.0%, ESTABLISHED_SME 20.7%, STARTUP_FUNDED 6.9%
+
+  2025-W44 (107 postings):
+    SOONICORN 43.9%, MNC_TECH 22.4%, ESTABLISHED_SME 14.0%, MNC_NONTECH 11.2%, LALA 4.7%, STARTUP_FUNDED 2.8%, STARTUP_EARLY 0.9%
+
+  2025-W45 (63 postings):
+    MNC_TECH 46.0%, ESTABLISHED_SME 19.0%, MNC_NONTECH 14.3%, SOONICORN 9.5%, STARTUP_FUNDED 7.9%, LALA 3.2%
+
+  2025-W46 (67 postings):
+    MNC_TECH 41.8%, MNC_NONTECH 26.9%, ESTABLISHED_SME 17.9%, SOONICORN 4.5%, LALA 4.5%, STARTUP_FUNDED 3.0%, STARTUP_EARLY 1.5%
+
+  2025-W47 (49 postings):
+    MNC_TECH 32.7%, MNC_NONTECH 28.6%, ESTABLISHED_SME 16.3%, SOONICORN 12.2%, STARTUP_FUNDED 4.1%, LALA 4.1%, STARTUP_EARLY 2.0%
+
+  2025-W48 (52 postings):
+    MNC_TECH 44.2%, ESTABLISHED_SME 23.1%, MNC_NONTECH 19.2%, SOONICORN 11.5%, STARTUP_FUNDED 1.9%
+
+  2025-W49 (51 postings):
+    MNC_TECH 45.1%, ESTABLISHED_SME 23.5%, MNC_NONTECH 15.7%, SOONICORN 9.8%, LALA 5.9%
+
+  2025-W50 (73 postings):
+    MNC_TECH 43.8%, LALA 17.8%, ESTABLISHED_SME 15.1%, MNC_NONTECH 12.3%, STARTUP_FUNDED 5.5%, SOONICORN 5.5%
+
+  2025-W51 (62 postings):
+    MNC_TECH 43.5%, MNC_NONTECH 17.7%, ESTABLISHED_SME 16.1%, SOONICORN 14.5%, LALA 4.8%, STARTUP_FUNDED 3.2%
+
+  2025-W52 (39 postings):
+    MNC_TECH 35.9%, MNC_NONTECH 17.9%, ESTABLISHED_SME 15.4%, SOONICORN 15.4%, LALA 12.8%, STARTUP_FUNDED 2.6%
+
+  2026-W01 (48 postings):
+    MNC_TECH 35.4%, MNC_NONTECH 31.2%, ESTABLISHED_SME 29.2%, LALA 4.2%
+
+  2026-W02 (185 postings):
+    MNC_TECH 48.6%, ESTABLISHED_SME 28.1%, MNC_NONTECH 20.0%, SOONICORN 2.2%, LALA 0.5%, STARTUP_FUNDED 0.5%
+
+  2026-W03 (177 postings):
+    MNC_TECH 36.7%, ESTABLISHED_SME 33.9%, LALA 11.9%, MNC_NONTECH 11.9%, SOONICORN 4.5%, STARTUP_FUNDED 1.1%
+
+  2026-W04 (92 postings):
+    MNC_TECH 42.4%, ESTABLISHED_SME 34.8%, MNC_NONTECH 12.0%, SOONICORN 6.5%, LALA 2.2%, STARTUP_EARLY 1.1%, STARTUP_FUNDED 1.1%
+
+  2026-W05 (63 postings):
+    MNC_TECH 39.7%, MNC_NONTECH 30.2%, ESTABLISHED_SME 27.0%, LALA 3.2%
+
+  2026-W06 (60 postings):
+    MNC_TECH 35.0%, MNC_NONTECH 26.7%, ESTABLISHED_SME 25.0%, SOONICORN 8.3%, STARTUP_FUNDED 3.3%, LALA 1.7%
+
+  2026-W07 (54 postings):
+    MNC_TECH 33.3%, ESTABLISHED_SME 33.3%, MNC_NONTECH 24.1%, SOONICORN 7.4%, LALA 1.9%
+
+  2026-W08 (64 postings):
+    MNC_TECH 46.9%, MNC_NONTECH 23.4%, ESTABLISHED_SME 23.4%, SOONICORN 3.1%, LALA 3.1%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2025-W43 (29 postings):
+    Systems & Embedded Engineering 17.2%, Fullstack Development 13.8%, DevOps & Platform Engineering 13.8%, Backend Development 10.3%, Data Engineering 10.3%, Domain-Specific Development 6.9%, Frontend Development 6.9%, Enterprise Platforms 6.9%, QA & Testing 3.4%, Generalist Software Engineer 3.4%, Security Engineering 3.4%, Data Science & ML 3.4%
+
+  2025-W44 (107 postings):
+    Systems & Embedded Engineering 31.8%, QA & Testing 9.3%, Enterprise Platforms 9.3%, Fullstack Development 7.5%, Backend Development 7.5%, DevOps & Platform Engineering 6.5%, Domain-Specific Development 5.6%, Data Science & ML 5.6%, AI & LLM Applications 4.7%, Generalist Software Engineer 3.7%, Frontend Development 3.7%, Data Analytics & BI 2.8%, Data Engineering 1.9%
+
+  2025-W45 (63 postings):
+    Systems & Embedded Engineering 28.6%, AI & LLM Applications 12.7%, QA & Testing 11.1%, Fullstack Development 9.5%, Enterprise Platforms 7.9%, DevOps & Platform Engineering 4.8%, Domain-Specific Development 4.8%, Security Engineering 4.8%, Data Science & ML 4.8%, Frontend Development 3.2%, Backend Development 3.2%, Mobile Development 1.6%, Generalist Software Engineer 1.6%, Data Engineering 1.6%
+
+  2025-W46 (67 postings):
+    Systems & Embedded Engineering 29.9%, Fullstack Development 13.4%, Enterprise Platforms 11.9%, Frontend Development 9.0%, Backend Development 9.0%, DevOps & Platform Engineering 9.0%, QA & Testing 6.0%, Data Engineering 4.5%, AI & LLM Applications 4.5%, Mobile Development 1.5%, Data Science & ML 1.5%
+
+  2025-W47 (49 postings):
+    Systems & Embedded Engineering 28.6%, DevOps & Platform Engineering 16.3%, AI & LLM Applications 10.2%, Data Engineering 8.2%, Data Science & ML 6.1%, Fullstack Development 6.1%, QA & Testing 6.1%, Enterprise Platforms 6.1%, Frontend Development 6.1%, Domain-Specific Development 2.0%, Backend Development 2.0%, Generalist Software Engineer 2.0%
+
+  2025-W48 (52 postings):
+    Systems & Embedded Engineering 28.8%, QA & Testing 21.2%, Fullstack Development 11.5%, DevOps & Platform Engineering 7.7%, Data Engineering 7.7%, Domain-Specific Development 7.7%, Backend Development 3.8%, Enterprise Platforms 3.8%, Generalist Software Engineer 3.8%, AI & LLM Applications 3.8%
+
+  2025-W49 (51 postings):
+    Systems & Embedded Engineering 25.5%, Fullstack Development 19.6%, Enterprise Platforms 13.7%, Backend Development 7.8%, QA & Testing 7.8%, DevOps & Platform Engineering 5.9%, Frontend Development 3.9%, Mobile Development 3.9%, Domain-Specific Development 3.9%, AI & LLM Applications 3.9%, Security Engineering 2.0%, Generalist Software Engineer 2.0%
+
+  2025-W50 (73 postings):
+    Systems & Embedded Engineering 38.4%, Fullstack Development 9.6%, Enterprise Platforms 9.6%, QA & Testing 9.6%, Generalist Software Engineer 8.2%, Data Science & ML 6.8%, AI & LLM Applications 4.1%, Backend Development 4.1%, DevOps & Platform Engineering 2.7%, Security Engineering 2.7%, Data Engineering 1.4%, Frontend Development 1.4%, Domain-Specific Development 1.4%
+
+  2025-W51 (62 postings):
+    Systems & Embedded Engineering 37.1%, DevOps & Platform Engineering 11.3%, QA & Testing 11.3%, Enterprise Platforms 6.5%, Fullstack Development 6.5%, Domain-Specific Development 4.8%, Data Engineering 4.8%, Backend Development 4.8%, Data Science & ML 4.8%, Generalist Software Engineer 3.2%, AI & LLM Applications 3.2%, Frontend Development 1.6%
+
+  2025-W52 (39 postings):
+    Systems & Embedded Engineering 43.6%, QA & Testing 10.3%, DevOps & Platform Engineering 7.7%, AI & LLM Applications 7.7%, Data Science & ML 7.7%, Backend Development 5.1%, Fullstack Development 5.1%, Generalist Software Engineer 5.1%, Security Engineering 2.6%, Frontend Development 2.6%, Mobile Development 2.6%
+
+  2026-W01 (48 postings):
+    Systems & Embedded Engineering 22.9%, Backend Development 16.7%, Fullstack Development 12.5%, Enterprise Platforms 8.3%, DevOps & Platform Engineering 8.3%, Generalist Software Engineer 6.2%, Domain-Specific Development 6.2%, Data Science & ML 6.2%, QA & Testing 4.2%, Data Engineering 4.2%, Frontend Development 2.1%, AI & LLM Applications 2.1%
+
+  2026-W02 (185 postings):
+    Systems & Embedded Engineering 28.6%, Fullstack Development 18.4%, Enterprise Platforms 9.7%, QA & Testing 9.2%, Backend Development 8.1%, Generalist Software Engineer 7.0%, Domain-Specific Development 3.8%, DevOps & Platform Engineering 3.2%, Data Engineering 2.7%, AI & LLM Applications 2.2%, Mobile Development 2.2%, Frontend Development 2.2%, Data Science & ML 1.6%, Security Engineering 1.1%
+
+  2026-W03 (177 postings):
+    Systems & Embedded Engineering 28.2%, QA & Testing 17.5%, Fullstack Development 13.6%, Enterprise Platforms 9.0%, Backend Development 7.9%, Domain-Specific Development 7.9%, DevOps & Platform Engineering 4.0%, Frontend Development 2.8%, AI & LLM Applications 2.3%, Generalist Software Engineer 2.3%, Security Engineering 1.7%, Data Science & ML 1.1%, Mobile Development 1.1%, Data Engineering 0.6%
+
+  2026-W04 (92 postings):
+    Systems & Embedded Engineering 30.4%, Fullstack Development 18.5%, Backend Development 12.0%, QA & Testing 8.7%, DevOps & Platform Engineering 6.5%, Enterprise Platforms 5.4%, Domain-Specific Development 5.4%, Frontend Development 3.3%, Data Engineering 3.3%, AI & LLM Applications 2.2%, Generalist Software Engineer 1.1%, Mobile Development 1.1%, Data Analytics & BI 1.1%, Security Engineering 1.1%
+
+  2026-W05 (63 postings):
+    Enterprise Platforms 17.5%, Fullstack Development 14.3%, Systems & Embedded Engineering 14.3%, QA & Testing 12.7%, Backend Development 9.5%, Generalist Software Engineer 7.9%, DevOps & Platform Engineering 4.8%, Domain-Specific Development 4.8%, Data Engineering 4.8%, Frontend Development 4.8%, Security Engineering 1.6%, AI & LLM Applications 1.6%, Data Science & ML 1.6%
+
+  2026-W06 (60 postings):
+    Fullstack Development 23.3%, QA & Testing 18.3%, Backend Development 16.7%, Systems & Embedded Engineering 15.0%, Domain-Specific Development 6.7%, AI & LLM Applications 3.3%, DevOps & Platform Engineering 3.3%, Frontend Development 3.3%, Data Engineering 3.3%, Generalist Software Engineer 3.3%, Enterprise Platforms 3.3%
+
+  2026-W07 (54 postings):
+    Systems & Embedded Engineering 27.8%, Fullstack Development 14.8%, QA & Testing 13.0%, Domain-Specific Development 11.1%, Frontend Development 7.4%, Data Engineering 7.4%, Security Engineering 5.6%, Backend Development 5.6%, Enterprise Platforms 3.7%, DevOps & Platform Engineering 1.9%, AI & LLM Applications 1.9%
+
+  2026-W08 (64 postings):
+    Systems & Embedded Engineering 28.1%, QA & Testing 17.2%, Backend Development 12.5%, DevOps & Platform Engineering 7.8%, Fullstack Development 7.8%, Enterprise Platforms 6.2%, Domain-Specific Development 6.2%, Data Engineering 6.2%, Generalist Software Engineer 3.1%, AI & LLM Applications 3.1%, Frontend Development 1.6%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: SENIORITY
+============================================================
+
+  2025-W43 (29 postings):
+    MID LEVEL 58.6%, SENIOR LEVEL 34.5%, JUNIOR LEVEL 6.9%
+
+  2025-W44 (107 postings):
+    MID LEVEL 66.4%, SENIOR LEVEL 23.4%, JUNIOR LEVEL 6.5%, ENTRY LEVEL 2.8%, STAFF LEVEL 0.9%
+
+  2025-W45 (63 postings):
+    MID LEVEL 57.1%, SENIOR LEVEL 20.6%, JUNIOR LEVEL 9.5%, STAFF LEVEL 7.9%, ENTRY LEVEL 4.8%
+
+  2025-W46 (67 postings):
+    MID LEVEL 47.8%, SENIOR LEVEL 38.8%, JUNIOR LEVEL 9.0%, ENTRY LEVEL 3.0%, STAFF LEVEL 1.5%
+
+  2025-W47 (49 postings):
+    MID LEVEL 55.1%, SENIOR LEVEL 22.4%, JUNIOR LEVEL 12.2%, STAFF LEVEL 8.2%, ENTRY LEVEL 2.0%
+
+  2025-W48 (52 postings):
+    MID LEVEL 67.3%, SENIOR LEVEL 17.3%, JUNIOR LEVEL 5.8%, ENTRY LEVEL 5.8%, STAFF LEVEL 3.8%
+
+  2025-W49 (51 postings):
+    MID LEVEL 51.0%, SENIOR LEVEL 33.3%, JUNIOR LEVEL 11.8%, STAFF LEVEL 3.9%
+
+  2025-W50 (73 postings):
+    MID LEVEL 39.7%, SENIOR LEVEL 27.4%, ENTRY LEVEL 24.7%, JUNIOR LEVEL 5.5%, STAFF LEVEL 2.7%
+
+  2025-W51 (62 postings):
+    MID LEVEL 64.5%, SENIOR LEVEL 22.6%, JUNIOR LEVEL 6.5%, STAFF LEVEL 3.2%, ENTRY LEVEL 3.2%
+
+  2025-W52 (39 postings):
+    MID LEVEL 56.4%, SENIOR LEVEL 25.6%, JUNIOR LEVEL 10.3%, ENTRY LEVEL 5.1%, STAFF LEVEL 2.6%
+
+  2026-W01 (48 postings):
+    MID LEVEL 41.7%, SENIOR LEVEL 31.2%, JUNIOR LEVEL 16.7%, ENTRY LEVEL 6.2%, STAFF LEVEL 4.2%
+
+  2026-W02 (185 postings):
+    MID LEVEL 53.5%, SENIOR LEVEL 30.3%, JUNIOR LEVEL 9.2%, ENTRY LEVEL 5.4%, STAFF LEVEL 1.6%
+
+  2026-W03 (177 postings):
+    MID LEVEL 41.8%, SENIOR LEVEL 35.0%, JUNIOR LEVEL 15.3%, STAFF LEVEL 5.1%, ENTRY LEVEL 2.8%
+
+  2026-W04 (92 postings):
+    MID LEVEL 48.9%, SENIOR LEVEL 33.7%, STAFF LEVEL 10.9%, JUNIOR LEVEL 6.5%
+
+  2026-W05 (63 postings):
+    MID LEVEL 47.6%, SENIOR LEVEL 42.9%, JUNIOR LEVEL 4.8%, STAFF LEVEL 4.8%
+
+  2026-W06 (60 postings):
+    MID LEVEL 46.7%, SENIOR LEVEL 45.0%, STAFF LEVEL 6.7%, JUNIOR LEVEL 1.7%
+
+  2026-W07 (54 postings):
+    MID LEVEL 53.7%, SENIOR LEVEL 44.4%, JUNIOR LEVEL 1.9%
+
+  2026-W08 (64 postings):
+    MID LEVEL 42.2%, SENIOR LEVEL 35.9%, JUNIOR LEVEL 15.6%, STAFF LEVEL 6.2%

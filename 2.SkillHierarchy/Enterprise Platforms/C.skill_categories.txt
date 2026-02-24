@@ -1,0 +1,317 @@
+# This file lists skill categories, subcategories, and their constituent skills per seniority level for a job profile. Each line shows a category>subcategory pair with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+Programming Languages > Python: [HIGH] Python
+Programming Languages > Web Languages: [HIGH] JavaScript
+Programming Languages > JVM Languages: [MID] Java
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Enterprise Systems > Salesforce CRM: [HIGH] Salesforce, Copado, Agentforce
+Enterprise Systems > CRM Platforms: [MID] Freshworks, Dynamics 365, LeadSquared
+Enterprise Systems > ERP - Other: [LOW] Odoo
+Databases > SQL Dialects: [LOW] SQL
+Enterprise Integration > iPaaS & Automation: [MID] n8n, Zapier, Integromat
+Frontend Frameworks & Libraries > Web Fundamentals: [MID] HTML/HTML5, CSS/CSS3
+LLM & AI Application Development > LLM Application Frameworks: [MID] LangChain
+LLM & AI Application Development > LLM Providers & APIs: [MID] OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API, Gemini
+Salesforce Ecosystem > Salesforce Development: [MID] Apex, Lightning Web Components, Force.com, SFDX, Permission Sets, Visualforce
+JavaScript & Node.js Ecosystem > JavaScript Runtimes: [MID] Node.js
+JavaScript & Node.js Ecosystem > JavaScript Testing Frameworks: [LOW] Jest
+
+## JUNIOR LEVEL
+
+Enterprise Systems > Salesforce CRM: [MID] Salesforce, Sales Cloud, Salesforce API, Salesforce Lightning, Salesforce Service Cloud, Agentforce, Salesforce Flow, Salesforce Field Service, Copado, Salesforce Data Cloud, Health Cloud
+Enterprise Systems > ERP - SAP: [MID] SAP, SAP S/4HANA, SAP Business Technology Platform, SAP Build Apps, SAP Ariba
+Enterprise Systems > CRM Platforms: [MID] Dynamics 365, Pricefx, Intercom, Oracle CPQ, Zendesk, Siebel
+Enterprise Systems > ERP - Oracle: [LOW] Oracle Fusion, Oracle NetSuite, Oracle Financials, Oracle ADF Desktop Integration
+Enterprise Systems > ERP - Other: [LOW] Workday, Workday Integrations, Odoo, Workday Studio, Manhattan Associates
+Enterprise Systems > Marketing Platforms: [VERY LOW] HubSpot, Salesforce Marketing Cloud
+Enterprise Systems > Adobe Marketing & Experience: [VERY LOW] Adobe Experience Platform (AEP), Adobe Journey Optimizer (AJO)
+Enterprise Systems > E-commerce Platforms: [VERY LOW] Xstore
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, ECMAScript, PHP
+Programming Languages > Python: [MID] Python
+Programming Languages > JVM Languages: [MID] Java, Scala, Groovy, Kotlin
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#, X++, Visual Basic, VBScript, VBA
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Statistical & Scientific Languages: [LOW] R
+Programming Languages > Shell & Scripting Languages: [VERY LOW] Perl, Unix Shell, Bash
+Databases > SQL Dialects: [MID] SQL, PL/SQL
+Databases > Relational Databases: [MID] Microsoft SQL Server, Oracle Database, PostgreSQL, MySQL, Microsoft Access, MariaDB, IBM Db2
+Databases > Enterprise Databases: [LOW] SAP HANA
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas, Azure Cosmos DB
+Databases > Cloud-Native Relational Databases: [VERY LOW] Azure SQL Database
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Databases > SQL Server Tools: [VERY LOW] SQL Server Management Studio (SSMS)
+Databases > Analytical Databases: [VERY LOW] Azure Data Explorer
+Enterprise Integration > iPaaS & Automation: [LOW] Zapier, Integromat, Workato, n8n, Azure Logic Apps, Azure Integration Services
+Enterprise Integration > Integration Platforms: [LOW] MuleSoft, Oracle Integration Cloud (OIC), SAP Integration Suite, Boomi, SAP PI/PO, Apache Camel
+Enterprise Integration > RPA: [LOW] UiPath, Automation Anywhere, Blue Prism
+Project Management & Collaboration > Office & Productivity: [LOW] Microsoft 365/Office 365, Microsoft Excel, Google Workspace, Outlook, Microsoft Word, Microsoft PowerPoint
+Project Management & Collaboration > Issue Tracking: [LOW] Jira, Broadcom Rally
+Project Management & Collaboration > IDEs & Code Editors: [LOW] Visual Studio Code, IntelliJ IDEA, Eclipse, Visual Studio
+Low-Code/No-Code Platforms > Microsoft Power Platform: [MID] Power Automate, Microsoft Power Platform, Power Apps, Microsoft Dataverse, SharePoint Online, Power Pages, SharePoint Framework, InfoPath, Power Virtual Agents
+Low-Code/No-Code Platforms > Enterprise LCNC: [LOW] Pega Platform, Oracle Visual Builder, OutSystems, Oracle APEX, Appian, Mendix
+Cloud Platforms > azure_platform_services: [LOW] Azure Functions (Serverless Compute), Azure App Service (PaaS), Azure Cognitive Services (AI Services), Azure Storage (General Storage)
+Cloud Platforms > aws_platform_services: [VERY LOW] AWS Lambda (Serverless Compute), Amazon S3 (Object Storage), Amazon Connect (Contact Center)
+SAP Ecosystem > sap_development_tools: [LOW] ABAP (Core Language), SAP Fiori (UX Platform), Data Management Framework (Data Migration), SAPUI5 (UI Framework), SAP Integration Flows (Integration Development), SAP BTP Integration Suite (Cloud iPaaS), SAP BW/4HANA (HANA Data Warehouse), Core Data Services (Data Modeling), ALV (List Viewer), Application Integration Framework (Integration), SAP Cloud Application Programming Model (Cloud Dev Framework), SAP Adobe Forms (Form Design), SAP S/4HANA Migration Cockpit (Migration Tool)
+SAP Ecosystem > SAP Functional Modules: [LOW] SAP EWM, SAP Finance/Controlling module, SAP FI S/4HANA Accounting, Materials Management module, Sales & Distribution module
+SAP Ecosystem > SAP Administration: [VERY LOW] SAP Basis Administration, SAP Test Management, SAP ECC
+ETL & Data Integration > ETL Platforms: [LOW] Azure Data Factory, Informatica, IBM DataStage, AWS Glue, HVR
+ETL & Data Integration > Low-Code ETL: [LOW] Alteryx, SQL Server Integration Services, Power Query
+ETL & Data Integration > Data Ingestion & CDC: [VERY LOW] Apache NiFi
+Version Control > Git Platforms & Tools: [LOW] Git, GitHub, GitLab
+Frontend Frameworks & Libraries > Web Fundamentals: [LOW] HTML/HTML5, CSS/CSS3, AJAX
+Frontend Frameworks & Libraries > Legacy Frontend: [LOW] jQuery
+Frontend Frameworks & Libraries > Other Frontend Frameworks: [VERY LOW] Oracle JET
+Frontend Frameworks & Libraries > Charting Libraries: [VERY LOW] D3.js
+Frontend Frameworks & Libraries > UI Component Libraries: [VERY LOW] Bootstrap
+
+## MID LEVEL
+
+Enterprise Systems > ERP - SAP: [MID] SAP, SAP Business Technology Platform, SAP S/4HANA, SAP Ariba, SAP Build Apps, Quintiq
+Enterprise Systems > Salesforce CRM: [MID] Salesforce, Salesforce API, Salesforce Service Cloud, Sales Cloud, Salesforce Lightning, Salesforce Flow, Copado, Salesforce Data Cloud, Agentforce, CRM Analytics, Financial Services Cloud, Gearset, Health Cloud, Revenue Cloud, MavensMate
+Enterprise Systems > CRM Platforms: [LOW] Dynamics 365, Siebel, Freshworks, Genesys PureCloud, Oracle CPQ, Zendesk, Pricefx, Oracle Sales Cloud, Intercom
+Enterprise Systems > ERP - Other: [LOW] Workday, Workday Integrations, IBM Sterling Order Management, Workday Studio, Microsoft AX POS Retail, Odoo
+Enterprise Systems > ERP - Oracle: [LOW] Oracle Fusion, Oracle PeopleSoft, Oracle NetSuite, Oracle EBS, Oracle Financials, NetSuite SuiteScript, SuiteFlow, Oracle ADF Desktop Integration, SuiteBuilder, NetSuite SuiteTalk, NetSuite RESTlets, OUAF
+Enterprise Systems > Marketing Platforms: [VERY LOW] Salesforce Marketing Cloud, Marketo, HubSpot, Thunderhead
+Enterprise Systems > E-commerce - SAP: [VERY LOW] SAP Commerce Cloud, ImpEx, SAP Commerce Accelerators, SAP Commerce Order Management, SAP Commerce Promotion Engine, SAP Commerce Backoffice, Spartacus
+Enterprise Systems > Adobe Marketing & Experience: [VERY LOW] Adobe Experience Platform (AEP), Adobe Target, Adobe Journey Optimizer (AJO), Adobe Launch (Tags), Adobe Campaign, AEP Web SDK, Adobe Marketing Cloud, AEP Segmentation UI
+Enterprise Systems > E-commerce Platforms: [VERY LOW] Magento, Shopify
+Enterprise Systems > Identity Resolution & Stitching: [VERY LOW] Offer Decisioning, Identity Resolution, Cross-Device Stitching, Identity Namespaces, Identity Graphs
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, PHP, ECMAScript
+Programming Languages > JVM Languages: [MID] Java, Groovy, Scala, Kotlin
+Programming Languages > Python: [LOW] Python
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#, X++, VBScript, Visual Basic, VBA
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Perl, Bash, Ruby
+Programming Languages > Systems Languages: [VERY LOW] C/C++, Rust
+Programming Languages > Golang: [VERY LOW] Go
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] COBOL, RPG
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] R
+Programming Languages > Domain-Specific Languages: [VERY LOW] APL
+Programming Languages > Low-Level Languages: [VERY LOW] Assembler
+Programming Languages > Apple Ecosystem Languages: [VERY LOW] Swift, Objective-C
+Databases > SQL Dialects: [MID] SQL, PL/SQL, T-SQL
+Databases > Relational Databases: [LOW] Oracle Database, Microsoft SQL Server, MySQL, PostgreSQL, IBM Db2, MariaDB
+Databases > Enterprise Databases: [LOW] SAP HANA, SAP Sybase ASE
+Databases > NoSQL Document Databases: [VERY LOW] MongoDB/MongoDB Atlas, Amazon DynamoDB, Couchbase, Azure Cosmos DB
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Databases > Search Engines: [VERY LOW] Elasticsearch, Apache Solr, Amazon OpenSearch Service
+Databases > Cloud-Native Relational Databases: [VERY LOW] Azure SQL Database, Amazon RDS, Amazon Aurora
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra, Apache HBase
+Databases > Oracle Tools & Features: [VERY LOW] Oracle RAC, Oracle Active Session History (ASH), Oracle Automatic Workload Repository (AWR), Oracle Exadata, Oracle Data Guard, Oracle Automatic Database Diagnostic Monitor (ADDM), Oracle RMAN, Oracle GoldenGate
+Databases > Analytical Databases: [VERY LOW] Amazon Athena, Azure Data Explorer
+Databases > SQL Server Tools: [VERY LOW] SQL Server Management Studio (SSMS), SQL Server Profiler
+Databases > Graph Databases: [VERY LOW] Neo4j
+Databases > Cloud-Native NoSQL Databases: [VERY LOW] Google Cloud Bigtable
+SAP Ecosystem > sap_development_tools: [MID] ABAP (Core Language), SAP Fiori (UX Platform), SAPUI5 (UI Framework), SAP BTP Integration Suite (Cloud iPaaS), SAP Adobe Forms (Form Design), SAP BTP Application Development (Cloud App Dev), SmartForms (Form Design), SAPscript (Legacy Forms), BAPI (Business API), SAP Integration Flows (Integration Development), ABAP BAdI (Enhancement Framework), Data Management Framework (Data Migration), Application Integration Framework (Integration), Core Data Services (Data Modeling), IDoc (Document Exchange)
+SAP Ecosystem > SAP Functional Modules: [LOW] Sales & Distribution module, Materials Management module, SAP Finance/Controlling module, SAP EWM, SAP FI S/4HANA Accounting
+SAP Ecosystem > SAP Administration: [VERY LOW] SAP Basis Administration, SAP ECC, SAP Test Management
+Cloud Platforms > azure_platform_services: [LOW] Azure Functions (Serverless Compute), Azure App Service (PaaS), Azure Blob Storage (Object Storage), Azure Storage (General Storage), Azure Portal (Management Console), Azure Virtual Network (Virtual Network)
+Cloud Platforms > aws_platform_services: [VERY LOW] AWS Lambda (Serverless Compute), Amazon S3 (Object Storage), Amazon EC2 (Compute), Amazon Connect (Contact Center), Amazon Route 53 (DNS), Amazon CloudFront (CDN), AWS Fargate (Serverless Containers)
+Cloud Platforms > Jamstack Hosting Platforms: [VERY LOW] Vercel
+Cloud Platforms > Backend-as-a-Service: [VERY LOW] Twilio
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Cloud Functions (Serverless Compute)
+Enterprise Integration > Integration Platforms: [LOW] MuleSoft, SAP Integration Suite, SAP PI/PO, Boomi, Oracle Integration Cloud (OIC), Apache Camel, TIBCO BusinessWorks, IBM Integration Bus, Software AG webMethods, IBM Enterprise Service Bus (ESB), MuleSoft CloudHub, Tuxedo
+Enterprise Integration > iPaaS & Automation: [LOW] Azure Logic Apps, Azure Integration Services, Workato, Zapier, n8n
+Enterprise Integration > RPA: [VERY LOW] UiPath, Automation Anywhere, Blue Prism
+Salesforce Ecosystem > Salesforce Development: [MID] Lightning Web Components, Apex, Visualforce, Apex Triggers, Aura, Validation Rules, Experience Cloud, OmniStudio, SOQL, Einstein, SOSL, Permission Sets, SFDX, Salesforce Shield, Force.com
+Low-Code/No-Code Platforms > Microsoft Power Platform: [LOW] Power Apps, Power Automate, Microsoft Power Platform, SharePoint Online, Microsoft Dataverse, Power Pages, SharePoint Framework, Power Virtual Agents, Sharegate, InfoPath, AI Builder, Plumsail
+Low-Code/No-Code Platforms > Enterprise LCNC: [LOW] Appian, Pega Platform, Mendix, Oracle Visual Builder, OutSystems, Oracle APEX, Nintex, Oracle Forms
+Low-Code/No-Code Platforms > Citizen Developer Tools: [VERY LOW] Retool, Bubble
+Version Control > Git Platforms & Tools: [LOW] Git, GitHub, GitLab, Bitbucket, Gerrit, SourceTree
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion
+ETL & Data Integration > ETL Platforms: [LOW] Azure Data Factory, SAP BusinessObjects Data Services, Oracle Data Integrator (ODI), Ab Initio, Informatica, IBM DataStage, AWS Glue, Talend, SnapLogic, HVR, SAP SLT
+ETL & Data Integration > Low-Code ETL: [VERY LOW] SQL Server Integration Services, Power Query, Alteryx
+ETL & Data Integration > Data Ingestion & CDC: [VERY LOW] Apache NiFi
+API Development & Integration > API Protocols: [LOW] OData
+API Development & Integration > Text & Document Data Formats: [LOW] XML, JSON, YAML, XML Schema (XSD), JSON Schema, CSV
+API Development & Integration > API Gateways: [LOW] Azure API Management, IBM DataPower, IBM API Connect, Google Cloud Apigee, Amazon API Gateway
+API Development & Integration > XML Processing: [VERY LOW] XSLT, XPath, XSL
+API Development & Integration > API Documentation & Design: [VERY LOW] Postman, WSDL, OpenAPI/Swagger, RAML
+API Development & Integration > Columnar & Binary Data Formats: [VERY LOW] Protocol Buffers (Protobuf)
+API Development & Integration > API Debugging Tools: [VERY LOW] Charles Proxy
+Frontend Frameworks & Libraries > Web Fundamentals: [LOW] HTML/HTML5, CSS/CSS3, AJAX, DOM, CSS Grid, Flexbox
+Frontend Frameworks & Libraries > Legacy Frontend: [VERY LOW] jQuery, Backbone.js, Dojo, Knockout.js
+Frontend Frameworks & Libraries > Other Frontend Frameworks: [VERY LOW] Oracle JET, Ember.js, Progress Kendo UI
+Frontend Frameworks & Libraries > UI Component Libraries: [VERY LOW] Bootstrap, MUI, shadcn/ui, Tailwind CSS, Radix UI
+Frontend Frameworks & Libraries > Micro Frontend Tools: [VERY LOW] Module Federation
+Frontend Frameworks & Libraries > Mapping Libraries: [VERY LOW] Google Maps
+Frontend Frameworks & Libraries > Template Engines: [VERY LOW] Liquid
+Frontend Frameworks & Libraries > CSS Preprocessors: [VERY LOW] Sass/SCSS
+
+## SENIOR LEVEL
+
+Enterprise Systems > Salesforce CRM: [MID] Salesforce, Salesforce Service Cloud, Sales Cloud, Salesforce Lightning, Salesforce API, Salesforce Flow, Copado, Financial Services Cloud, Salesforce Field Service, Agentforce, Salesforce Data Cloud, CRM Analytics, Revenue Cloud, Health Cloud, Gearset
+Enterprise Systems > ERP - SAP: [MID] SAP, SAP S/4HANA, SAP Business Technology Platform, SAP Ariba, SAP Build Apps, SAP BEx
+Enterprise Systems > ERP - Oracle: [LOW] Oracle NetSuite, Oracle Fusion, Oracle EBS, NetSuite SuiteScript, Oracle Financials, SuiteFlow, NetSuite RESTlets, OUAF, NetSuite SuiteTalk, SuiteBuilder, Oracle PeopleSoft, Oracle ADF Desktop Integration
+Enterprise Systems > CRM Platforms: [LOW] Dynamics 365, Siebel, Vendavo, Freshworks, Oracle CPQ, Oracle Sales Cloud, Genesys PureCloud
+Enterprise Systems > ERP - Other: [LOW] Workday, Workday Integrations, Workday Studio, Odoo, Manhattan Associates, IBM Sterling Order Management
+Enterprise Systems > Marketing Platforms: [LOW] Marketo, Salesforce Marketing Cloud, HubSpot
+Enterprise Systems > Adobe Marketing & Experience: [LOW] Adobe Experience Platform (AEP), Adobe Journey Optimizer (AJO), Adobe Launch (Tags), AEP Web SDK, AEP Segmentation UI, Adobe Campaign, Adobe Target, Adobe Marketing Cloud
+Enterprise Systems > Identity Resolution & Stitching: [VERY LOW] Identity Namespaces, Cross-Device Stitching, Offer Decisioning, Identity Resolution, Identity Graphs
+Enterprise Systems > E-commerce Platforms: [VERY LOW] Magento, Shopify, Commercetools
+Enterprise Systems > E-commerce - SAP: [VERY LOW] SAP Commerce Cloud, Spartacus, SAP Commerce Backoffice, SAP Commerce Promotion Engine, SAP Commerce Order Management
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, PHP
+Programming Languages > JVM Languages: [MID] Java, Groovy, Scala, Kotlin
+Programming Languages > Python: [LOW] Python
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#, X++, Visual Basic, VBScript
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Perl, Ruby, Bash, Korn Shell, AWK
+Programming Languages > Systems Languages: [VERY LOW] C/C++, Rust
+Programming Languages > Golang: [VERY LOW] Go
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] RPG
+Databases > SQL Dialects: [MID] SQL, PL/SQL, T-SQL
+Databases > Relational Databases: [MID] Oracle Database, Microsoft SQL Server, MySQL, PostgreSQL, IBM Db2
+Databases > Enterprise Databases: [LOW] SAP HANA, SAP Sybase ASE
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas, Amazon DynamoDB, Azure Cosmos DB
+Databases > Search Engines: [VERY LOW] Amazon OpenSearch Service, Elasticsearch, Apache Solr
+Databases > Cloud-Native Relational Databases: [VERY LOW] Amazon RDS, Azure SQL Database, Amazon Aurora
+Databases > Oracle Tools & Features: [VERY LOW] Oracle Data Guard, Oracle RAC, Oracle RMAN, Oracle Exadata
+Databases > Time Series Databases: [VERY LOW] TimescaleDB, kdb+
+Databases > Analytical Databases: [VERY LOW] Teradata, Azure Data Explorer
+Databases > Cloud-Native NoSQL Databases: [VERY LOW] Amazon ElastiCache, Google Cloud Bigtable
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis, Memcached
+Databases > SQL Server Tools: [VERY LOW] SQL Server Profiler
+Databases > Geospatial Databases: [VERY LOW] PostGIS
+Databases > Graph Databases: [VERY LOW] Neo4j
+Databases > In-Memory Data Grids: [VERY LOW] Oracle Coherence
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra
+Cloud Platforms > azure_platform_services: [LOW] Azure Functions (Serverless Compute), Azure Data Lake Storage (Analytical Storage), Azure App Service (PaaS), Azure Cognitive Services (AI Services), Azure Storage (General Storage), Azure Virtual Network (Virtual Network), Azure Database for PostgreSQL (Managed PostgreSQL), Azure Virtual Machines (Compute), Azure CLI (Command Line Interface)
+Cloud Platforms > aws_platform_services: [LOW] AWS Lambda (Serverless Compute), Amazon S3 (Object Storage), Amazon EC2 (Compute), Amazon Connect (Contact Center), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), Amazon VPC (Virtual Network)
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Cloud Functions (Serverless Compute)
+Cloud Platforms > Backend-as-a-Service: [VERY LOW] Heroku
+Enterprise Integration > Integration Platforms: [MID] MuleSoft, Boomi, Oracle Integration Cloud (OIC), SAP PI/PO, SAP Integration Suite, Apache Camel, MuleSoft CloudHub, TIBCO BusinessWorks, Software AG webMethods, Microsoft BizTalk, IBM Integration Bus, IBM Enterprise Service Bus (ESB)
+Enterprise Integration > iPaaS & Automation: [LOW] Azure Logic Apps, Workato, Azure Integration Services, Zapier
+Enterprise Integration > RPA: [VERY LOW] UiPath, Automation Anywhere, Blue Prism
+SAP Ecosystem > sap_development_tools: [MID] ABAP (Core Language), SAP Fiori (UX Platform), Core Data Services (Data Modeling), IDoc (Document Exchange), SAPUI5 (UI Framework), SAP BTP Integration Suite (Cloud iPaaS), ABAP BAdI (Enhancement Framework), SmartForms (Form Design), SAP Adobe Forms (Form Design), ALV (List Viewer), BAPI (Business API), ABAP Managed Database Procedures (AMDP), SAPscript (Legacy Forms), SAP Integration Flows (Integration Development), SAP Cloud Application Programming Model (Cloud Dev Framework)
+SAP Ecosystem > SAP Functional Modules: [LOW] Materials Management module, Sales & Distribution module, SAP Finance/Controlling module, SAP FI S/4HANA Accounting, SAP EWM
+SAP Ecosystem > SAP Administration: [LOW] SAP ECC, SAP Test Management, SAP Basis Administration
+API Development & Integration > Text & Document Data Formats: [LOW] JSON, XML, XML Schema (XSD), YAML, JSON Schema, CSV
+API Development & Integration > API Protocols: [LOW] OData
+API Development & Integration > API Documentation & Design: [LOW] Postman, WSDL, OpenAPI/Swagger, RAML
+API Development & Integration > XML Processing: [LOW] XSLT, XPath, XSL
+API Development & Integration > API Gateways: [VERY LOW] Azure API Management, Google Cloud Apigee, Amazon API Gateway, Kong API Gateway, IBM DataPower
+API Development & Integration > API Debugging Tools: [VERY LOW] Telerik Fiddler
+Systems & Infrastructure > Unix Systems: [LOW] Linux, Unix, AIX
+Systems & Infrastructure > Application Protocols: [LOW] SFTP, HTTP/HTTPS, FTP, SMTP, SSH, DNS, NFS
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows, Microsoft Windows Server
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Red Hat Enterprise Linux, SUSE Linux
+Systems & Infrastructure > Web Servers: [VERY LOW] Microsoft IIS, Apache HTTP Server, NGINX
+Systems & Infrastructure > Mobile Device Management: [VERY LOW] Intune, Jamf
+Systems & Infrastructure > Virtualization: [VERY LOW] VMware, Citrix, Microsoft Hyper-V, ZStack
+Systems & Infrastructure > Storage Systems: [VERY LOW] SAN, NAS, DAS
+Systems & Infrastructure > Linux Internals: [VERY LOW] Linux Kernel, File Systems
+Systems & Infrastructure > Windows Internals: [VERY LOW] Windows Services
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+ETL & Data Integration > ETL Platforms: [LOW] Azure Data Factory, Informatica, SAP BusinessObjects Data Services, Talend, Oracle Data Integrator (ODI), SAP SLT, SAP Data Intelligence, IBM DataStage, SnapLogic, Ab Initio, AWS Glue
+ETL & Data Integration > Low-Code ETL: [VERY LOW] SQL Server Integration Services, Power Query
+ETL & Data Integration > Data Ingestion & CDC: [VERY LOW] DataStream, Debezium
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, Bitbucket, GitLab
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion, Team Foundation Version Control
+CI/CD > CI/CD Platforms: [MID] Azure DevOps, Jenkins, GitLab CI/CD, Team Foundation Server, GitHub Actions, Harness, Azure Pipelines, JetBrains TeamCity, Bamboo, CircleCI, AWS CodeBuild
+CI/CD > GitOps Tools: [VERY LOW] Argo CD, Flux CD
+CI/CD > Deployment Tools: [VERY LOW] Octopus Deploy, IBM UrbanCode Deploy
+Project Management & Collaboration > Issue Tracking: [LOW] Jira, Broadcom Rally
+Project Management & Collaboration > IDEs & Code Editors: [LOW] Eclipse, Visual Studio Code, Visual Studio, IntelliJ IDEA
+Project Management & Collaboration > Office & Productivity: [LOW] Microsoft 365/Office 365, Microsoft Excel, Microsoft PowerPoint, Microsoft Word, Outlook
+Java Ecosystem > Java Microservice Frameworks: [LOW] Spring Boot, Quarkus
+Java Ecosystem > Java Enterprise Specs & APIs: [LOW] JEE/J2EE, JSP, EJB, JAX-RS, JAX-WS, Java Servlets
+Java Ecosystem > Java Application Servers: [LOW] Oracle WebLogic, Apache Tomcat, JBoss EAP, IBM WebSphere
+Java Ecosystem > Spring Modules: [LOW] Spring/Spring Core/Spring Framework, Spring Cloud, Spring Security, Spring Data/Spring Data JPA
+Java Ecosystem > Java Build Tools: [LOW] Maven, Apache Ant, Gradle
+Java Ecosystem > Java Testing Frameworks: [LOW] JUnit, TestNG
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] Hibernate, JDBC, JPA, HQL
+Java Ecosystem > Java Core Libraries: [VERY LOW] Java SDK
+Java Ecosystem > Java Template Engines: [VERY LOW] HTL (HTML Template Language), FreeMarker
+Java Ecosystem > Java Web Frameworks: [VERY LOW] Spring MVC
+Java Ecosystem > Java Mocking Libraries: [VERY LOW] Mockito
+Java Ecosystem > Java Logging Frameworks: [VERY LOW] Apache Log4j, SLF4J
+Business Intelligence & Visualization > Enterprise BI Platforms: [LOW] Power BI, Tableau
+Business Intelligence & Visualization > Oracle BI Stack: [LOW] Oracle BI Publisher, Oracle OBIEE, Hyperion, Oracle Transactional BI, Oracle Essbase, Oracle EPM, Oracle Reports, Oracle Analytics Cloud
+Business Intelligence & Visualization > Web & Product Analytics: [LOW] Adobe CJA, Adobe Analytics, Google Analytics
+Business Intelligence & Visualization > Microsoft BI Stack: [VERY LOW] SQL Server Reporting Services, Power BI Embedded
+Business Intelligence & Visualization > SAP BI Stack: [VERY LOW] SAP BusinessObjects, SAP Analytics Cloud, SAP Lumira
+Business Intelligence & Visualization > Open Source BI: [VERY LOW] Eclipse BIRT, Apache Superset
+Business Intelligence & Visualization > Digital Experience Analytics: [VERY LOW] Tealium
+Business Intelligence & Visualization > Planning & Analytics Platforms: [VERY LOW] Anaplan
+Business Intelligence & Visualization > BI Query Languages: [VERY LOW] DAX
+Low-Code/No-Code Platforms > Microsoft Power Platform: [LOW] Power Automate, Power Apps, Microsoft Power Platform, Microsoft Dataverse, SharePoint Online, AI Builder, Power Pages, SharePoint Framework, Power Virtual Agents, Sharegate, Plumsail
+Low-Code/No-Code Platforms > Enterprise LCNC: [LOW] Pega Platform, Appian, Mendix, Oracle Visual Builder, Oracle APEX, Oracle Forms, Nintex
+
+## STAFF LEVEL
+
+Enterprise Systems > ERP - SAP: [MID] SAP S/4HANA, SAP, SAP Business Technology Platform, SAP Ariba
+Enterprise Systems > Salesforce CRM: [MID] Salesforce, Salesforce API, Salesforce Service Cloud, Sales Cloud, Salesforce Lightning, Agentforce, Salesforce Data Cloud, Salesforce Flow
+Enterprise Systems > ERP - Oracle: [LOW] Oracle Fusion, Oracle NetSuite, Oracle ADF Desktop Integration, Oracle PeopleSoft
+Enterprise Systems > CRM Platforms: [LOW] Dynamics 365, Vendavo
+Enterprise Systems > ERP - Other: [LOW] Manhattan Associates, Workday
+Enterprise Systems > Marketing Platforms: [VERY LOW] Marketo, Salesforce Marketing Cloud
+Enterprise Systems > Adobe Marketing & Experience: [VERY LOW] Adobe Experience Platform (AEP)
+Enterprise Systems > E-commerce - SAP: [VERY LOW] SAP Commerce Cloud, SAP Commerce Order Management, SAP Commerce Promotion Engine, Spartacus
+Enterprise Systems > E-commerce Platforms: [VERY LOW] Magento
+Programming Languages > JVM Languages: [MID] Java, Groovy
+Programming Languages > Python: [MID] Python
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, PHP
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Bash, Lua
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#, Visual Basic
+Cloud Platforms > aws_platform_services: [LOW] Amazon S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon CloudFront (CDN), Amazon Connect (Contact Center), Amazon EC2 (Compute), Amazon VPC (Virtual Network), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management)
+Cloud Platforms > azure_platform_services: [VERY LOW] Azure Functions (Serverless Compute), Azure App Service (PaaS), Azure Storage (General Storage), Service Fabric (Microservices Platform)
+Databases > SQL Dialects: [MID] SQL, PL/SQL
+Databases > Relational Databases: [MID] Oracle Database, Microsoft SQL Server, MySQL, IBM Db2, PostgreSQL
+Databases > Enterprise Databases: [LOW] SAP HANA, SAP Sybase ASE
+Databases > NoSQL Document Databases: [LOW] Amazon DynamoDB, MongoDB/MongoDB Atlas, Azure Cosmos DB
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Databases > Search Engines: [VERY LOW] Elasticsearch, Apache Solr
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra
+Databases > Time Series Databases: [VERY LOW] InfluxDB
+SAP Ecosystem > sap_development_tools: [MID] ABAP (Core Language), SAP BW/4HANA (HANA Data Warehouse), SAP Fiori (UX Platform), SAP BW (Data Warehouse), Data Management Framework (Data Migration), IDoc (Document Exchange), SAP BTP Integration Suite (Cloud iPaaS), ABAP BAdI (Enhancement Framework), SAP Adobe Forms (Form Design), SAPUI5 (UI Framework), ABAP Managed Database Procedures (AMDP), Application Integration Framework (Integration), BAPI (Business API), Post Processing Framework (Output Management), Core Data Services (Data Modeling)
+SAP Ecosystem > SAP Administration: [MID] SAP ECC, SAP Test Management, SAP Basis Administration
+SAP Ecosystem > SAP Functional Modules: [VERY LOW] SAP Finance/Controlling module, SAP FI S/4HANA Accounting, Materials Management module, SAP EWM
+Enterprise Integration > Integration Platforms: [MID] SAP PI/PO, Oracle Integration Cloud (OIC), MuleSoft, SAP Integration Suite, TIBCO BusinessWorks, Apache Camel, Software AG webMethods, Boomi, IBM WebSphere Transformation Extender
+Enterprise Integration > iPaaS & Automation: [VERY LOW] Azure Logic Apps, Workato
+CI/CD > CI/CD Platforms: [MID] Azure DevOps, Jenkins, GitHub Actions, JetBrains TeamCity, GitLab CI/CD, Team Foundation Server, Azure Pipelines
+CI/CD > GitOps Tools: [VERY LOW] Argo CD
+CI/CD > Deployment Tools: [VERY LOW] Octopus Deploy
+ETL & Data Integration > ETL Platforms: [LOW] SAP SLT, SAP BusinessObjects Data Services, Informatica, Fivetran, Airbyte
+ETL & Data Integration > Low-Code ETL: [VERY LOW] SQL Server Integration Services
+API Development & Integration > Text & Document Data Formats: [LOW] JSON, YAML, JSON Schema, XML
+API Development & Integration > API Protocols: [LOW] OData
+API Development & Integration > XML Processing: [VERY LOW] XSLT
+API Development & Integration > API Gateways: [VERY LOW] Azure API Management
+API Development & Integration > API Documentation & Design: [VERY LOW] Postman, OpenAPI/Swagger
+API Development & Integration > Columnar & Binary Data Formats: [VERY LOW] Apache Avro, Apache Parquet, Protocol Buffers (Protobuf)
+Containerization & Orchestration > Container Runtimes: [MID] Docker
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Red Hat OpenShift, Amazon EKS
+Containerization & Orchestration > Kubernetes Tooling: [VERY LOW] Helm
+Project Management & Collaboration > Issue Tracking: [MID] Jira
+Project Management & Collaboration > Office & Productivity: [VERY LOW] Microsoft Excel, Outlook, Microsoft Word, Microsoft PowerPoint
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Eclipse
+ServiceNow Ecosystem > ServiceNow Platform: [MID] ServiceNow
+ServiceNow Ecosystem > ServiceNow Modules: [LOW] ServiceNow ITSM
+Java Ecosystem > Java Enterprise Specs & APIs: [LOW] JEE/J2EE, EJB, JSP, Java Servlets
+Java Ecosystem > Java Microservice Frameworks: [LOW] Spring Boot
+Java Ecosystem > Java Application Servers: [LOW] IBM WebSphere, Apache Tomcat
+Java Ecosystem > Java Web Frameworks: [LOW] Spring MVC, Spring WebFlux, JSF, GWT, Apache Struts
+Java Ecosystem > Spring Modules: [LOW] Spring/Spring Core/Spring Framework, Spring Data/Spring Data JPA
+Java Ecosystem > Java Build Tools: [LOW] Gradle, Maven
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] JPA, Hibernate
+Java Ecosystem > Java Logging Frameworks: [VERY LOW] SLF4J
+Java Ecosystem > Java Core Libraries: [VERY LOW] Java Collections Framework
+Infrastructure as Code > Multi-Cloud Provisioning: [LOW] Terraform
+Infrastructure as Code > Configuration Management: [LOW] Ansible
+Infrastructure as Code > Cloud Provisioning - AWS: [LOW] AWS CloudFormation
+Systems & Infrastructure > Unix Systems: [LOW] Linux, Unix
+Systems & Infrastructure > Application Protocols: [LOW] DNS, DHCP, SFTP
+Systems & Infrastructure > Virtualization: [LOW] VMware, Microsoft Hyper-V
+Systems & Infrastructure > Network Analysis: [LOW] Wireshark, tcpdump
+Systems & Infrastructure > Windows Platforms: [VERY LOW] Microsoft Windows
+Systems & Infrastructure > Web Servers: [VERY LOW] NGINX, Apache HTTP Server
+Systems & Infrastructure > Storage Systems: [VERY LOW] SAN, NAS
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Red Hat Enterprise Linux, SUSE Linux
+Systems & Infrastructure > Linux Internals: [VERY LOW] File Systems
+Authentication & Authorization > Protocols & Standards: [LOW] SAML, OAuth 2.0, JWT/JSON Web Token, SCIM, OpenID Connect
+Authentication & Authorization > Identity Providers: [LOW] Microsoft Active Directory, Okta
+Authentication & Authorization > Privileged Access: [VERY LOW] Azure Key Vault

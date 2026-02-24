@@ -1,0 +1,24 @@
+================================================================================
+SECONDARY PROFILES: Mobile Development
+================================================================================
+
+Differentiator: PLATFORM SPECIALIZATION
+
+Core variants:
+  Android Native       — Kotlin, Android SDK, Jetpack Compose, Room, Hilt, Espresso
+  iOS Native           — Swift, Objective-C, Xcode, SwiftUI, UIKit, Core Data, Combine
+  Cross-Platform       — React Native, Flutter, Kotlin Multiplatform, Xamarin/.NET MAUI
+
+Auxiliary tags (layered on any variant):
+  Backend & API Integration — REST APIs, databases, cloud services
+  Mobile CI/CD & DevOps     — Fastlane, Bitrise, app store deployment
+  Mobile Testing & QA       — Espresso, XCTest, Appium, UI automation
+  Web Frontend Overlap      — React, Angular, web technologies
+  Fintech / Banking Domain  — Payment systems, banking apps
+
+Shared baseline (across all variants and tags):
+  Languages: Java/Kotlin (across all three profiles)
+  Tools: Git
+  Knowledge: CS Fundamentals, Mobile Dev Practices, Mobile Architecture,
+    CI/CD, Agile, SDLC, Testing, SRE, REST APIs, UI/UX, Observability,
+    Concurrency, Memory Management, Code Principles

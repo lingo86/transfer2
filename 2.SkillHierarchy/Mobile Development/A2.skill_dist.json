@@ -1,0 +1,248 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Mobile Development",
+  "secondary_profile_distributions": {
+    "mob_cross_platform": "45.8%",
+    "mob_android": "37.0%",
+    "mob_ios": "17.1%"
+  },
+  "auxiliary_skillset_distributions": {
+    "aux_backend_api": "66.1%",
+    "aux_cicd_devops": "54.7%",
+    "aux_testing": "46.4%",
+    "aux_web_frontend": "17.8%",
+    "aux_fintech": "17.5%"
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "38.3%",
+        "JVM Languages": "38.3%"
+      },
+      "Version Control": {
+        "_count": "38.1%",
+        "Git Platforms & Tools": "36.2%",
+        "_general": "14.7%"
+      }
+    },
+    "knowledge": {
+      "programming_general": "51.6%",
+      "CS Fundamentals": "46.8%",
+      "Mobile Development Practices": "36.0%",
+      "CI/CD Practices": "35.0%",
+      "Development Process - Practices": "32.0%",
+      "api_general": "27.9%",
+      "Development Process - Agile Methodologies": "26.6%",
+      "UI/UX Practices": "24.7%",
+      "REST API Practices": "22.2%",
+      "SRE Practices": "20.8%",
+      "architecture_general": "20.7%",
+      "Development Process - Lifecycle": "20.3%",
+      "System Design Practices": "18.6%",
+      "Testing Levels": "18.4%",
+      "Testing Practices": "18.1%",
+      "Mobile Architecture Patterns": "17.1%",
+      "Observability Practices": "16.6%",
+      "devops_general": "14.7%",
+      "Programming Paradigms": "13.8%",
+      "Architecture Styles": "11.9%",
+      "Non-REST API Protocols": "11.9%",
+      "Resilience Patterns": "10.2%",
+      "testing_general": "9.2%",
+      "Concurrency Concepts": "8.4%",
+      "Specialized Testing": "8.3%",
+      "Testing Types": "6.9%",
+      "Memory & Systems Programming": "6.7%",
+      "Code Principles": "6.1%",
+      "Security Practices": "5.9%"
+    }
+  },
+  "core": [
+    {
+      "id": "mob_android",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "77.1%",
+          "android_platform_libraries": "40.9%",
+          "Android IDEs": "38.8%",
+          "Android Development Platforms": "31.5%",
+          "Android UI & Layout": "26.2%",
+          "Android Lifecycle & Async": "18.5%",
+          "Android Networking Libraries": "9.7%",
+          "Android Testing Frameworks": "9.7%",
+          "Android Dependency Injection": "8.2%",
+          "Android Build & Tooling": "6.5%",
+          "Android Profiling Tools": "4.1%"
+        },
+        "Java Ecosystem": {
+          "_count": "18.2%",
+          "Kotlin Ecosystem": "18.2%"
+        }
+      }
+    },
+    {
+      "id": "mob_ios",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "99.4%",
+          "iOS UI Frameworks": "67.5%",
+          "iOS Development Platforms": "63.1%",
+          "iOS IDEs & Tooling": "52.9%",
+          "ios_platform_frameworks": "36.3%",
+          "iOS Reactive Frameworks": "17.2%",
+          "iOS Dependency Managers": "14.6%",
+          "iOS Graphics & Animation": "13.4%",
+          "iOS Testing Frameworks": "12.1%",
+          "iOS Networking": "3.2%"
+        },
+        "Programming Languages": {
+          "_count": "54.8%",
+          "Apple Ecosystem Languages": "54.8%"
+        }
+      }
+    },
+    {
+      "id": "mob_cross_platform",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "59.6%",
+          "Cross-Platform Mobile Frameworks": "59.6%",
+          "Flutter State Management": "5.2%"
+        }
+      },
+      "defining_knowledge": {
+        "Frontend Rendering Concepts": "17.3%",
+        "Data Visualization Practices": "14.5%",
+        "infrastructure_general": "11.2%",
+        "Quality Engineering": "9.7%"
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_backend_api",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "31.5%",
+          "_general": "18.0%",
+          "Backend-as-a-Service": "15.0%",
+          "aws_platform_services": "2.0%",
+          "gcp_platform_services": "0.5%",
+          "azure_platform_services": "0.3%"
+        },
+        "Databases": {
+          "_count": "19.3%",
+          "SQL Dialects": "9.2%",
+          "Relational Databases": "8.1%",
+          "_general": "7.2%",
+          "NoSQL Document Databases": "1.6%",
+          "Search Engines": "0.7%",
+          "Cloud-Native Relational Databases": "0.7%",
+          "NoSQL Key-Value Stores": "0.5%",
+          "Enterprise Databases": "0.3%",
+          "Database Migration Tools": "0.2%"
+        },
+        "API Development & Integration": {
+          "_count": "12.2%",
+          "Text & Document Data Formats": "5.1%",
+          "Columnar & Binary Data Formats": "3.0%",
+          "API Documentation & Design": "2.1%",
+          "Streaming Protocols": "1.2%",
+          "API Protocols": "0.8%",
+          "API Gateways": "0.5%",
+          "_general": "0.3%",
+          "API Debugging Tools": "0.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_cicd_devops",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "40.8%",
+          "Git Platforms & Tools": "38.8%",
+          "_general": "10.3%",
+          "Legacy VCS": "1.4%"
+        },
+        "CI/CD": {
+          "_count": "22.5%",
+          "CI/CD Platforms": "22.5%",
+          "Deployment Tools": "0.6%",
+          "Feature Flags": "0.2%"
+        },
+        "Mobile Development": {
+          "_count": "4.6%",
+          "Mobile CI/CD": "4.6%"
+        }
+      }
+    },
+    {
+      "id": "aux_testing",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "16.0%",
+          "Mobile Testing & Debugging Tools": "8.2%",
+          "Android Testing Frameworks": "8.2%"
+        },
+        "Testing Frameworks & Tools": {
+          "_count": "11.3%",
+          "Mobile Automation": "8.0%",
+          "_general": "3.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_web_frontend",
+      "defining_categories": {
+        "React Ecosystem": {
+          "_count": "64.6%",
+          "_general": "50.6%",
+          "React State Management": "29.3%",
+          "React Testing": "6.7%",
+          "React Meta-Frameworks": "6.7%",
+          "React Data Fetching": "3.0%",
+          "React Redux Middleware": "1.8%"
+        },
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "40.9%",
+          "JavaScript Runtimes": "26.8%",
+          "JavaScript Testing Frameworks": "26.8%",
+          "Node.js Frameworks": "5.5%",
+          "_general": "3.7%",
+          "JavaScript Build Tools": "3.7%",
+          "JavaScript Monorepo Tools": "1.2%",
+          "JavaScript Package Managers": "0.6%",
+          "JavaScript ORMs": "0.6%"
+        },
+        "Frontend Frameworks & Libraries": {
+          "_count": "22.6%",
+          "Web Fundamentals": "17.7%",
+          "_general": "3.7%",
+          "UI Component Libraries": "3.0%",
+          "CSS Preprocessors": "2.4%",
+          "Legacy Frontend": "1.8%",
+          "Other Frontend Frameworks": "1.2%",
+          "Animation Libraries": "1.2%",
+          "CSS-in-JS Solutions": "0.6%",
+          "Mapping Libraries": "0.6%"
+        },
+        "Angular Ecosystem": {
+          "_count": "10.4%",
+          "_general": "10.4%",
+          "Angular State Management": "0.6%"
+        }
+      }
+    },
+    {
+      "id": "aux_fintech",
+      "defining_categories": {
+        "Fintech & Banking": {
+          "_count": "8.7%",
+          "Payment Systems": "4.3%",
+          "_general": "2.5%",
+          "Insurance Technology": "1.9%"
+        }
+      }
+    }
+  ]
+}

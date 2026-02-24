@@ -1,0 +1,390 @@
+================================================================================
+              /companies/mnc-nontech — MNC NON-TECH
+                    Goldman Sachs, JP Morgan, Deloitte, McKinsey,
+                    Barclays, BNY Mellon, HSBC, Accenture
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: COMPANY CLASS POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MNC_NONTECH is India's enterprise software factory — where Fortune 500
+financial institutions, consulting giants, and industrial conglomerates run
+their technology operations. Enterprise Platforms leads at ~22%, the highest
+concentration of any company class and more than double the market average.
+Fullstack (~18%) and backend (~16%) fill in the picture. This is not where
+you build cutting-edge infrastructure or consumer products. This is where
+you build and maintain the systems that move money, manage risk, process
+insurance claims, and run global supply chains.
+
+The hiring shape is the most mid-level-heavy in the market: ~60% of all
+postings target mid-level engineers — nine points above the market average.
+Senior is ~25%, staff is ~7%, and junior is ~7%. Entry-level is under 1%.
+The mid-level concentration has been rising over the data window, climbing
+from ~35-53% in late 2025 to ~67-75% in recent weeks — a visible shift
+toward mid-level hiring at the expense of senior and junior. Total volume
+is substantial and growing, making this one of the larger company classes.
+Geographically, this is the most distributed class in the market: Bangalore
+(~41%), Pune (~16%), Chennai (~13%), Hyderabad (~12%), Delhi NCR (~8%),
+and Mumbai (~8%). No other class spreads this evenly across six cities.
+
+The positioning: MNC_NONTECH is the enterprise backbone — where non-tech
+multinationals build and run the software that keeps global financial
+systems and industrial operations functioning.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHAT THEY HIRE FOR — ROLE PROFILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Enterprise Platforms (~22%) is the identity role — more than double the
+market average (~10.4%) and the highest of any class. At Goldman Sachs, this
+means internal trading platform development on proprietary frameworks. At
+Deloitte and Accenture, it's SAP, Salesforce, and ServiceNow implementations.
+At JP Morgan, it's configuring and extending risk management platforms. The
+IT consulting segment concentrates enterprise at ~34%, and energy/oil & gas
+hits ~40%. At mid-level, enterprise platforms is ~27% — more than a quarter
+of all mid-level roles. It drops to ~13% at senior and ~8% at staff,
+confirming the structural plateau: enterprise platforms is where the
+mid-career volume is, but it doesn't scale to the top. At junior level,
+enterprise is ~19% — the largest junior-level role. If you have SAP, Oracle,
+or Salesforce skills, this is your market.
+
+Fullstack Development (~18%) runs above the market average (~13.8%). At
+MNC_NONTECH, fullstack means building internal dashboards, client portals,
+and operational tools — the web applications that banking and consulting
+teams use daily. Data analytics platforms (~29%) and pharma (~29%) drive the
+highest fullstack concentrations. The seniority trajectory is revealing:
+fullstack is ~17% at mid, ~19% at senior, and spikes to ~27% at staff. At
+entry level, fullstack is ~47% — nearly half of all entry roles. This is
+the opposite of most classes where fullstack thins at the top. At MNC_NONTECH,
+fullstack architects become the most valued staff engineers. Fullstack is
+both the entry door and the career destination.
+
+Backend Development (~16%) runs below the market average (~18.5%). Backend
+at MNC_NONTECH is trade processing, payment settlement, and risk calculation
+engines — deeply financial domain work. Banking (~20%), fintech (~25%), and
+wealth management (~21%) drive backend. The seniority shape shows backend
+growing from ~15% at mid to ~21% at senior and ~16% at staff. Backend is a
+senior-weighted role here — these companies want experienced engineers who
+understand financial systems.
+
+Data Engineering (~7%) runs above the market average (~5.5%). Banking (~10%),
+wealth management (~12%), and data analytics platforms (~12%) concentrate
+data engineering. The work is building data pipelines for risk analytics,
+regulatory reporting, and portfolio management. At mid-level, data engineering
+holds ~7%, stable through senior (~8%) and staff (~7%). Consistent but
+unspectacular — a viable long-term track.
+
+QA & Testing (~7%) is below the market average (~9.3%). Logistics/supply
+chain is the dramatic outlier — ~53% QA, meaning more than half of all
+logistics-tagged roles at MNC_NONTECH are testing. Cleantech (~13%) and
+healthtech (~11%) also carry above-average QA. At junior level, QA is ~9%.
+At entry, it spikes to ~26% — the second-largest entry role after fullstack.
+QA thins to ~2% at staff. The usual pattern: entry door, not career track.
+
+DevOps & Platform Engineering (~6%) runs below the market average (~8.5%).
+The seniority trajectory is the most interesting: ~4% at mid, ~8% at senior,
+~10% at staff, and ~17% at junior. That junior spike is dramatic — DevOps
+is the second-largest junior role at MNC_NONTECH, well above market-wide
+junior DevOps (~9.5%). These companies appear to hire junior engineers
+specifically for DevOps roles — cloud migration, CI/CD pipeline setup,
+and infrastructure automation. At banking (~9%) and fintech (~10%), DevOps
+is concentrated, reflecting the ongoing cloud transformation at financial
+institutions.
+
+Domain-Specific Development (~5%) is at market (~4.9%). Banking (~9%),
+pharma (~13%), and insurance (~9%) concentrate domain work — payment
+processing logic, pharmaceutical data models, and insurance underwriting
+engines. At junior level, domain-specific is ~8% and at staff ~6%.
+Consistently present across levels.
+
+AI & LLM Applications (~5%) is below the market average (~6.4%). Banking
+concentrates AI at ~7%, and pharma at ~10%. At junior level, AI is ~11% —
+one of the highest junior AI concentrations of any class. And at staff level,
+AI surges to ~14%. MNC_NONTECH is building AI capabilities from both ends:
+hiring juniors to build and seniors to lead. The pharma segment's ~10% AI
+is particularly notable — drug discovery and clinical trial optimization
+are early AI adoption domains.
+
+Frontend Development (~5%) is above market (~4.3%). Insurance (~14%) and
+media/publishing (~12%) drive frontend. At mid-level, frontend holds ~6%.
+Stable but unremarkable.
+
+NOTABLE ABSENCES
+
+Systems & Embedded Engineering (~2.4%) is thin — a quarter of market average
+(~9.4%). No hardware, no firmware. If systems is your profile, go to
+MNC_TECH or MAANG.
+
+Mobile Development (~3%) is modest. Below market (~2.7%) by a hair. Not
+a mobile-first class.
+
+Security Engineering (<1%) is surprisingly low for a class dominated by
+financial institutions. Dedicated security roles are rare — security work
+is embedded within DevOps and platform teams.
+
+Data Science & ML (<1%) is nearly absent as a standalone role. The AI/LLM
+Applications label has absorbed what used to be called data science.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: SENIORITY STRUCTURE — THE HIRING SHAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The shape is a mid-level monolith — even more pronounced than MAANG's.
+Six in ten roles target the 3-6 year band.
+
+  Mid-Level:     ~60%  — Nine points above market average (~51%). Enterprise
+                         platforms (~27%), fullstack (~17%), and backend
+                         (~15%) dominate. This is the overwhelming center of
+                         gravity.
+
+  Senior-Level:  ~25%  — Below market (~34%). Backend (~21%), fullstack
+                         (~19%), and enterprise (~13%) lead. MNC_NONTECH
+                         under-indexes on senior hiring — these companies
+                         promote internally or hire mid-level at scale.
+
+  Junior-Level:   ~7%  — Near market (~7.8%). Enterprise platforms (~19%)
+                         and DevOps (~17%) are the two largest junior roles
+                         — a very different junior landscape from MAANG
+                         (where DevOps and backend lead) or IN_PRODUCT_L
+                         (where backend and mobile lead).
+
+  Staff-Level:    ~7%  — Above market (~5.7%). Fullstack (~27%), backend
+                         (~16%), and AI (~14%) dominate staff. The fullstack
+                         staff share is remarkable — this class values
+                         senior fullstack architects more than any other.
+
+  Entry-Level:   <1%   — Thin. Fullstack (~47%) and QA (~26%) are the only
+                         meaningful entry roles. If you're a fresher
+                         targeting MNC_NONTECH, you need fullstack skills.
+
+The seniority mix has shifted substantially: mid-level has climbed from
+~35-53% in late 2025 to ~67-75% in recent weeks, while senior has dropped
+from ~25-37% to ~17-25%. MNC_NONTECH is concentrating its hiring on the
+mid-level band — the experienced-but-not-expensive sweet spot.
+
+
+SENIORITY × ROLE SHIFTS
+
+Fullstack Development goes from ~47% at entry to ~9% at junior, ~17% at
+mid, ~19% at senior, and ~27% at staff. The U-shape is dramatic: fullstack
+is the dominant entry role, thins at junior, and then grows steadily to
+dominate staff. This is the compounding career track at MNC_NONTECH. Unlike
+most classes where fullstack is a stepping stone, here it's the path to
+the most senior architecture roles.
+
+Enterprise Platforms peaks at junior (~19%) and mid (~27%), then drops to
+~13% at senior and ~8% at staff. This is the structural plateau — the role
+that generates the most mid-career volume but doesn't translate to senior
+leadership. Market-wide, enterprise follows a similar arc, but MNC_NONTECH's
+mid-level spike (~27%) is more extreme.
+
+AI & LLM Applications goes from ~11% at junior to ~3% at mid, ~4% at
+senior, and ~14% at staff. The pattern is unusual: high at junior, low in
+the middle, and high at staff. MNC_NONTECH is hiring AI talent at both
+ends of the experience spectrum while the mid-career band remains dominated
+by enterprise and fullstack work. The staff-level ~14% signals that AI
+leadership is a growing priority.
+
+DevOps & Platform Engineering spikes at junior (~17%), drops to ~4% at
+mid, and rises to ~10% at staff. Another U-shape — junior DevOps engineers
+are hired specifically for cloud migration and infrastructure automation
+projects, the mid-career band is dominated by other roles, and then DevOps
+resurges at the architecture level.
+
+QA & Testing is ~26% at entry, ~9% at junior, ~6% at mid, ~9% at senior,
+and ~2% at staff. The entry-level concentration is the highest of any
+role at any class — more than a quarter of all MNC_NONTECH entry roles are
+QA. But staff-level QA at ~2% confirms the familiar pattern.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: INDUSTRY FOOTPRINT — WHERE THEY OPERATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IT Consulting Services:  ~52%
+Half of all MNC_NONTECH postings carry this tag. This is Deloitte, Accenture,
+McKinsey, and the consulting arms of financial institutions. Enterprise
+platforms dominates at ~34% — one in three IT consulting roles at MNC_NONTECH
+is enterprise platform work. Fullstack (~16%), backend (~15%), and frontend
+(~6%) fill in the picture. If you join MNC_NONTECH through the consulting
+door, expect ERP implementations, platform migrations, and enterprise
+integration work.
+
+Banking & Traditional Finance:  ~26%
+JP Morgan, Goldman Sachs, Barclays, BNY Mellon, HSBC. Backend (~20%),
+fullstack (~17%), data engineering (~10%), and domain-specific (~9%)
+dominate. DevOps at ~9% reflects the ongoing cloud transformation across
+banking. AI at ~7% is meaningful — banks are investing in AI for fraud
+detection, risk modeling, and customer analytics. This is where the most
+technically interesting MNC_NONTECH work lives.
+
+Wealth Management:  ~9%
+Goldman Sachs and JP Morgan's wealth divisions. Backend (~21%), fullstack
+(~18%), and data engineering (~12%) lead. Very similar to banking but with
+more emphasis on portfolio analytics and client-facing tools.
+
+Fintech:  ~8%
+The technology-forward arms of financial institutions. Backend (~25%) and
+fullstack (~23%) dominate, with DevOps (~10%) and enterprise platforms
+(~10%) present. This is digital banking, payment processing, and trading
+platform modernization.
+
+SaaS:  ~6%
+The subscription-software products built by these companies. Backend (~24%),
+fullstack (~21%), and DevOps (~12%) lead. The most "product engineering"
+segment within the class.
+
+Data Analytics Platforms:  ~5%
+Fullstack (~29%) and backend (~21%) dominate. These are reporting dashboards,
+risk analytics tools, and regulatory compliance platforms. Data engineering
+at ~12% is expectedly high.
+
+Industrial Manufacturing:  ~4%
+Systems & embedded (~18%), fullstack (~20%), and enterprise platforms (~16%)
+lead. These are the technology arms of manufacturing conglomerates.
+
+What's below 4%: Healthtech (~3%), logistics (~3%), pharma (~2%), insurance
+(~1.4%), and energy (~1.3%) are all small but present.
+
+WHAT'S ABSENT: Cloud infrastructure (<1%), hardware (<1%), developer tools
+(0%), edtech (0%), social media (0%), food delivery (0%). MNC_NONTECH has
+zero presence in technology-first verticals. If you want to build consumer
+products, cloud platforms, or developer tools, this class is not for you.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: SALARY LANDSCAPE — CITY × COMPENSATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Salaries are blended across seniority levels. With ~60% mid-level pulling
+the median, the numbers reflect solid mid-career compensation. MNC_NONTECH
+pays at or slightly above market medians — not MAANG-level, but comfortably
+above ESTABLISHED_SME and competitive with MNC_TECH.
+
+  Bangalore:    ~41% of MNC_NONTECH postings
+                Median salary ~₹32L. Range ₹20L–₹112L.
+                At the market-wide Bangalore median (~₹32L). The ₹20L floor
+                means some junior hiring exists. The ₹112L ceiling reflects
+                staff-level compensation at Goldman or JP Morgan — this class
+                can pay very well at the top. Bangalore's ~41% share is lower
+                than at most classes — MNC_NONTECH spreads hiring across
+                more cities.
+
+  Pune:         ~16% of MNC_NONTECH postings
+                Median salary ~₹29L. Range ₹18L–₹88L.
+                At market (~₹29L). Pune is MNC_NONTECH's second city —
+                Barclays, BNY Mellon, and consulting firms have large Pune
+                offices. The ₹18L floor means junior roles exist.
+
+  Chennai:      ~13% of MNC_NONTECH postings
+                Median salary ~₹28L. Range ₹17L–₹83L.
+                At market (~₹28L). Cognizant, Accenture, and banking GCCs
+                drive Chennai presence. The ₹17L floor confirms junior hiring.
+
+  Hyderabad:    ~12% of MNC_NONTECH postings
+                Median salary ~₹29L. Range ₹18L–₹88L.
+                At market (~₹29L). Deloitte and banking firms have Hyderabad
+                operations. Identical range to Pune.
+
+  Delhi NCR:    ~8% of MNC_NONTECH postings
+                Median salary ~₹31L. Range ₹19L–₹93L.
+                At market (~₹31L). Consulting firms and insurance companies
+                drive NCR presence.
+
+  Mumbai Region: ~8% of MNC_NONTECH postings
+                Median salary ~₹36L. Range ₹18L–₹101L.
+                The highest median of any non-Bangalore MNC_NONTECH city.
+                Banking headquarters effect — JP Morgan, Goldman, Barclays
+                all have Mumbai offices. The ₹36L median reflects a senior-
+                skewed mix. Mumbai is above market (~₹29L) by ~25%.
+
+  Kolkata:      ~2% — small but present. ₹24L median, at market (~₹24L).
+
+COMPARISON NOTE: MNC_NONTECH pays at market-average levels across most
+cities, with Mumbai as the notable premium outlier. The salary profile is
+comparable to MNC_TECH but with less geographic concentration — you can earn
+₹28-36L across six cities rather than being locked into Bangalore. The
+₹112L ceiling in Bangalore shows that staff-level financial engineers at
+Goldman or JP Morgan can match or approach GCC compensation. The premium
+over ESTABLISHED_SME is roughly 2x (₹29-32L vs ₹14-15L at comparable
+cities), making MNC_NONTECH a meaningful salary upgrade for early-career
+engineers coming from SMEs.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER & EARLY-CAREER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THE HONEST ASSESSMENT: MNC_NONTECH is accessible at the junior level
+   (~7%) but entry-level is nearly closed (<1%). The realistic path is 1-3
+   years of experience targeting the mid-level band (~60%). With six cities
+   each holding 8-16% of postings, the geographic accessibility is better
+   than almost any other class — you don't need to be in Bangalore. Campus
+   recruitment by Deloitte, Accenture, and the banks is the main fresher
+   pathway. If you miss campus, 1-2 years at ESTABLISHED_SME or WITCH
+   positions you for MNC_NONTECH mid-level.
+
+2. THE BEST ENTRY ROLES: At entry level, fullstack (~47%) and QA (~26%)
+   account for three-quarters of all openings. At junior level, the
+   landscape shifts: enterprise platforms (~19%) and DevOps (~17%) lead,
+   followed by AI (~11%) and backend (~11%). The freshest insight: DevOps
+   at ~17% of junior roles is well above market-wide junior DevOps (~9.5%).
+   MNC_NONTECH is hiring junior engineers specifically for cloud migration
+   and infrastructure automation projects. If you have AWS/Azure
+   certifications and basic CI/CD skills, the DevOps junior door is wide.
+
+3. THE DEEP CAREER TRACK: Fullstack development — the rare class where
+   fullstack is the compounding path. From ~47% at entry to ~27% at staff,
+   fullstack becomes more valuable as you climb. The fullstack architect
+   who understands banking systems, regulatory requirements, and enterprise
+   integration is the most prized staff engineer at MNC_NONTECH. The second
+   bet is AI/LLM Applications (~11% junior, ~14% staff), which shows a
+   U-shape that signals growing AI investment.
+
+4. THE "DON'T COME HERE FOR" WARNING: Systems & Embedded (~2.4% vs ~9.4%
+   market-wide) doesn't exist. Mobile Development (~3%) is thin. If you're
+   a systems or mobile engineer, go to MNC_TECH or IN_PRODUCT_L. Enterprise
+   Platforms (~22%) is massive but plateaus at senior — if you want to grow
+   past mid-level, you need to transition from enterprise platforms to
+   fullstack or backend architecture by year 4-5. Don't get trapped in the
+   enterprise platform plateau.
+
+5. THE CITY STRATEGY: Unlike every other class, you have genuine six-city
+   optionality. Bangalore (~41%) is still the largest but not dominant.
+   Pune (~16%) and Chennai (~13%) both have substantial junior hiring with
+   ₹17-18L salary floors. Hyderabad (~12%) is equivalent. Mumbai (~8%)
+   skews senior with the highest median (~₹36L). Delhi NCR (~8%) is viable.
+   If you're not in Bangalore and don't want to relocate, MNC_NONTECH is
+   one of the few classes where that's not a career-limiting decision.
+   Kolkata (~2%) even has a small presence.
+
+6. THE STEPPING-STONE PLAY: Start at ESTABLISHED_SME or WITCH in a fullstack
+   or enterprise platforms role. Spend 1-2 years building skills in Java/
+   .NET, SQL, and basic cloud services. Get an AWS/Azure certification. Then
+   target MNC_NONTECH's mid-level band (~60%) — the widest mid-level funnel
+   in the market. The salary jump from ₹8-15L at an SME to ₹25-32L at
+   MNC_NONTECH is achievable at 2-3 years. After 3-5 years at MNC_NONTECH,
+   you're positioned for GCC roles (Walmart Labs, Goldman GCC) or financial
+   services startups. The financial domain knowledge you build here is
+   highly transferable and hard to replicate.
+
+7. THE EMERGING TREND: AI adoption in financial services is the structural
+   shift. AI/LLM Applications is ~11% of junior roles and ~14% of staff
+   roles — the U-shape signals that MNC_NONTECH is building AI teams from
+   both ends simultaneously. Banking-tagged AI is at ~7% and growing. The
+   engineer who combines fullstack or backend depth with practical AI
+   deployment skills (RAG, LLM integration, AI-powered analytics) will be
+   in the highest demand at MNC_NONTECH over the next 2-3 years. This isn't
+   about becoming a researcher — it's about shipping AI features inside
+   banking, insurance, and consulting platforms. The mid-level shift in
+   seniority mix also suggests these companies are investing in scaling
+   their engineering operations, not just maintaining them.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

@@ -1,0 +1,19 @@
+# Distribution of company classifications (e.g. startup, enterprise, FAANG) per seniority level. Percentages show what fraction of postings at each seniority come from each company class. ALL_SENIORITY aggregates across levels.
+
+## ALL_SENIORITY
+Company Class: MNC_TECH (35.7%), ESTABLISHED_SME (17.3%), MNC_NONTECH (10.6%), SOONICORN (9.8%), UNICORN (7.7%), MAANG (5.3%), WITCH (4.6%), STARTUP_FUNDED (3.1%), GCC (2.2%), LALA (1.9%), IN_PRODUCT_L (1.0%), T1_GLOBAL (0.7%), STARTUP_EARLY (0.7%)
+
+## ENTRY LEVEL
+Company Class: STARTUP_FUNDED (60.0%), MNC_TECH (20.0%), LALA (10.0%), ESTABLISHED_SME (10.0%)
+
+## JUNIOR LEVEL
+Company Class: MNC_TECH (32.5%), UNICORN (17.5%), MNC_NONTECH (17.5%), ESTABLISHED_SME (15.0%), SOONICORN (7.5%), LALA (5.0%), IN_PRODUCT_L (2.5%), MAANG (2.5%)
+
+## MID LEVEL
+Company Class: MNC_TECH (38.2%), ESTABLISHED_SME (17.6%), SOONICORN (13.5%), MNC_NONTECH (7.6%), WITCH (6.5%), MAANG (6.5%), UNICORN (3.5%), LALA (2.4%), GCC (1.8%), IN_PRODUCT_L (1.2%), STARTUP_FUNDED (0.6%), T1_GLOBAL (0.6%), STARTUP_EARLY (0.6%)
+
+## SENIOR LEVEL
+Company Class: MNC_TECH (36.4%), ESTABLISHED_SME (19.5%), MNC_NONTECH (9.7%), SOONICORN (9.1%), UNICORN (7.1%), WITCH (5.2%), MAANG (4.5%), GCC (2.6%), STARTUP_FUNDED (2.6%), T1_GLOBAL (1.3%), STARTUP_EARLY (1.3%), IN_PRODUCT_L (0.6%), LALA (0.6%)
+
+## STAFF LEVEL
+Company Class: MNC_TECH (30.2%), MNC_NONTECH (20.9%), UNICORN (18.6%), ESTABLISHED_SME (11.6%), MAANG (7.0%), STARTUP_FUNDED (4.7%), GCC (4.7%), SOONICORN (2.3%)

@@ -1,0 +1,424 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "AI & LLM Applications",
+  "secondary_profile_distributions": {
+    "ai_llm_app_builder": "46.3%",
+    "ai_swe_integration": "43.8%",
+    "ai_ml_engineer": "7.1%",
+    "ai_conversational": "2.6%"
+  },
+  "auxiliary_skillset_distributions": {
+    "aux_backend_data": "81.3%",
+    "aux_devops_cicd": "63.2%",
+    "aux_cloud_containers": "61.5%",
+    "aux_frontend": "35.6%",
+    "aux_enterprise_ai": "27.6%",
+    "aux_ai_governance": "11.5%"
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "81.5%",
+        "Python": "64.6%",
+        "Web Languages": "31.2%",
+        "JVM Languages": "25.2%",
+        "Microsoft Ecosystem Languages": "14.9%",
+        "Systems Languages": "11.1%",
+        "Golang": "9.5%"
+      },
+      "Java Ecosystem": {
+        "_count": "12.2%",
+        "Java Microservice Frameworks": "12.2%"
+      },
+      "Python Ecosystem": {
+        "_count": "10.9%",
+        "Python Web Frameworks": "10.9%"
+      },
+      "LLM & AI Application Development": {
+        "_count": "7.1%",
+        "AI Coding Assistants": "7.1%"
+      },
+      "API Development & Integration": {
+        "_count": "4.7%",
+        "API Gateways": "1.8%",
+        "API Documentation & Design": "1.5%",
+        "Text & Document Data Formats": "1.5%"
+      },
+      "Authentication & Authorization": {
+        "_count": "2.5%",
+        "Protocols & Standards": "2.5%"
+      }
+    },
+    "knowledge": {
+      "ai_ml_general": "76.3%",
+      "LLM Practices": "43.3%",
+      "CS Fundamentals": "34.4%",
+      "Architecture Styles": "32.2%",
+      "MLOps Practices": "28.5%",
+      "devops_general": "27.9%",
+      "programming_general": "26.3%",
+      "Development Process - Practices": "26.3%",
+      "System Design Practices": "25.9%",
+      "CI/CD Practices": "23.2%",
+      "REST API Practices": "21.6%",
+      "NLP Techniques": "18.7%",
+      "architecture_general": "18.5%",
+      "api_general": "17.3%",
+      "Observability Practices": "15.6%",
+      "Data Pipeline Concepts": "15.5%",
+      "Non-REST API Protocols": "15.1%",
+      "Development Process - Lifecycle": "14.4%",
+      "Development Process - Agile Methodologies": "12.7%",
+      "Testing Practices": "11.5%",
+      "Resilience Patterns": "10.9%",
+      "SRE Practices": "10.5%",
+      "Security Practices": "9.1%",
+      "Programming Paradigms": "7.9%",
+      "UI/UX Practices": "6.4%",
+      "Scaling Strategies": "5.9%",
+      "Messaging & Integration Patterns": "4.9%",
+      "Architecture Patterns": "4.2%"
+    }
+  },
+  "core": [
+    {
+      "id": "ai_llm_app_builder",
+      "defining_categories": {
+        "LLM & AI Application Development": {
+          "_count": "80.7%",
+          "_general": "55.2%",
+          "LLM Application Frameworks": "50.3%",
+          "LLM Providers & APIs": "34.6%",
+          "Vector Databases": "19.8%",
+          "LLM Protocols": "11.3%",
+          "Autonomous Agents": "4.5%",
+          "Open Source LLMs": "3.4%",
+          "LLM Observability": "3.3%"
+        },
+        "Deep Learning & ML Frameworks": {
+          "_count": "23.9%",
+          "Deep Learning Frameworks": "16.7%",
+          "NLP Libraries": "15.5%"
+        },
+        "MLOps & ML Infrastructure": {
+          "_count": "15.5%",
+          "Cloud ML Platforms": "11.2%",
+          "Experiment Tracking": "5.4%",
+          "ML Workflow Orchestration": "1.6%"
+        },
+        "Workflow Orchestration": {
+          "_count": "5.8%",
+          "Data Pipeline Orchestration": "3.7%",
+          "Workflow & Process Engines": "2.4%"
+        },
+        "Python Ecosystem": {
+          "_count": "2.7%",
+          "Python Async & Concurrency": "2.7%"
+        },
+        "Enterprise Integration": {
+          "_count": "2.4%",
+          "iPaaS & Automation": "2.4%"
+        },
+        "Authentication & Authorization": {
+          "_count": "1.6%",
+          "Privileged Access": "1.6%"
+        }
+      },
+      "defining_knowledge": {
+        "LLM Practices": "71.5%"
+      }
+    },
+    {
+      "id": "ai_ml_engineer",
+      "defining_categories": {
+        "Deep Learning & ML Frameworks": {
+          "_count": "61.8%",
+          "Deep Learning Frameworks": "58.2%",
+          "NLP Libraries": "14.1%",
+          "_general": "13.5%",
+          "ML Model Optimization & Inference": "2.9%",
+          "GPU & Accelerator Computing": "2.4%",
+          "Distributed Training": "2.4%"
+        },
+        "Python Ecosystem": {
+          "_count": "28.8%",
+          "Python ML Libraries": "28.2%",
+          "Python Data Science Libraries": "12.4%",
+          "Python Visualization": "8.8%"
+        },
+        "MLOps & ML Infrastructure": {
+          "_count": "18.8%",
+          "Cloud ML Platforms": "15.3%",
+          "Experiment Tracking": "5.3%",
+          "ML Workflow Orchestration": "2.4%",
+          "_general": "0.6%"
+        },
+        "LLM & AI Application Development": {
+          "_count": "18.8%",
+          "LLM Providers & APIs": "13.5%",
+          "LLM Serving & Inference": "5.3%"
+        },
+        "Business Intelligence & Visualization": {
+          "_count": "2.4%",
+          "Enterprise BI Platforms": "2.4%"
+        }
+      },
+      "defining_knowledge": {
+        "ML Paradigms": "21.2%",
+        "ML Techniques": "13.5%",
+        "Data Analysis Practices": "13.5%",
+        "DL Architectures": "11.2%",
+        "Statistical & Mathematical Foundations": "10.0%",
+        "Computer Vision Techniques": "8.8%"
+      }
+    },
+    {
+      "id": "ai_conversational",
+      "defining_categories": {
+        "LLM & AI Application Development": {
+          "_count": "61.9%",
+          "Conversational AI Platforms": "61.9%"
+        },
+        "Networking & Telecom": {
+          "_count": "11.1%",
+          "Voice & Contact Center": "11.1%"
+        },
+        "Enterprise Systems": {
+          "_count": "11.1%",
+          "_general": "11.1%"
+        }
+      },
+      "defining_knowledge": {
+        "Speech & Audio Processing": "44.4%",
+        "NLP Techniques": "30.2%"
+      }
+    },
+    {
+      "id": "ai_swe_integration",
+      "defining_categories": {
+        "Databases": {
+          "_count": "37.2%",
+          "_general": "26.2%",
+          "SQL Dialects": "22.2%",
+          "Relational Databases": "10.3%",
+          "NoSQL Document Databases": "7.9%",
+          "Cloud-Native Relational Databases": "2.7%",
+          "Search Engines": "2.5%",
+          "NoSQL Key-Value Stores": "2.4%",
+          "NoSQL Wide-Column Stores": "1.4%",
+          "Analytical Databases": "1.1%",
+          "Graph Databases": "0.3%",
+          "Oracle Tools & Features": "0.2%"
+        },
+        "Cloud Platforms": {
+          "_count": "36.6%",
+          "_general": "35.3%",
+          "aws_platform_services": "3.8%",
+          "azure_platform_services": "0.8%",
+          "gcp_platform_services": "0.6%",
+          "Jamstack Hosting Platforms": "0.4%",
+          "Backend-as-a-Service": "0.4%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "24.6%",
+          "Container Runtimes": "19.6%",
+          "Kubernetes Distribution & Managed Services": "13.5%",
+          "_general": "12.2%",
+          "Container Orchestration - Non-K8s": "0.9%",
+          "Kubernetes Tooling": "0.8%",
+          "Service Mesh": "0.3%",
+          "PaaS Platforms": "0.2%"
+        },
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "19.8%",
+          "JavaScript Runtimes": "19.8%"
+        },
+        ".NET Ecosystem": {
+          "_count": "17.2%",
+          "_general": "17.2%"
+        },
+        "Programming Languages": {
+          "_count": "4.9%",
+          "Shell & Scripting Languages": "4.9%"
+        },
+        "Java Ecosystem": {
+          "_count": "2.6%",
+          "Spring Modules": "2.6%"
+        },
+        "LLM & AI Application Development": {
+          "_count": "2.4%",
+          "LLM Application Frameworks": "1.8%",
+          "Vector Databases": "0.6%"
+        },
+        "Enterprise Integration": {
+          "_count": "0.9%",
+          "Integration Platforms": "0.9%"
+        }
+      },
+      "defining_knowledge": {
+        "Testing Levels": "8.5%",
+        "Concurrency Concepts": "4.3%",
+        "Deployment Strategies": "3.5%"
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_cloud_containers",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "74.9%",
+          "_general": "71.6%",
+          "aws_platform_services": "7.6%",
+          "azure_platform_services": "4.7%",
+          "gcp_platform_services": "1.8%",
+          "Jamstack Hosting Platforms": "1.0%",
+          "Backend-as-a-Service": "1.0%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "51.8%",
+          "Container Runtimes": "36.0%",
+          "Kubernetes Distribution & Managed Services": "34.8%",
+          "_general": "20.4%",
+          "Container Orchestration - Non-K8s": "3.3%",
+          "Kubernetes Tooling": "2.3%",
+          "PaaS Platforms": "0.5%",
+          "Service Mesh": "0.5%",
+          "Kubernetes Policy Engines": "0.1%"
+        },
+        "Infrastructure as Code": {
+          "_count": "9.2%",
+          "Multi-Cloud Provisioning": "7.9%",
+          "Cloud Provisioning - AWS": "3.2%",
+          "Configuration Management": "1.5%",
+          "Cloud Provisioning - Azure": "0.6%"
+        }
+      }
+    },
+    {
+      "id": "aux_frontend",
+      "defining_categories": {
+        "React Ecosystem": {
+          "_count": "84.0%",
+          "_general": "82.8%",
+          "React Meta-Frameworks": "11.0%",
+          "React State Management": "0.7%",
+          "React Data Fetching": "0.4%",
+          "React Testing": "0.4%"
+        },
+        "Angular Ecosystem": {
+          "_count": "51.5%",
+          "_general": "51.5%"
+        },
+        "Vue Ecosystem": {
+          "_count": "41.5%",
+          "_general": "41.5%"
+        },
+        "Frontend Frameworks & Libraries": {
+          "_count": "13.4%",
+          "Web Fundamentals": "8.5%",
+          "UI Component Libraries": "5.5%",
+          "Legacy Frontend": "2.6%",
+          "Other Frontend Frameworks": "2.2%",
+          "_general": "0.6%",
+          "CSS-in-JS Solutions": "0.2%",
+          "Charting Libraries": "0.2%",
+          "CSS Preprocessors": "0.1%",
+          "3D & Graphics": "0.1%"
+        }
+      }
+    },
+    {
+      "id": "aux_backend_data",
+      "defining_categories": {
+        "Databases": {
+          "_count": "47.5%",
+          "SQL Dialects": "25.5%",
+          "_general": "24.9%",
+          "Relational Databases": "13.9%",
+          "NoSQL Document Databases": "11.9%",
+          "NoSQL Key-Value Stores": "5.3%",
+          "Search Engines": "5.0%",
+          "Cloud-Native Relational Databases": "2.7%",
+          "NoSQL Wide-Column Stores": "1.7%",
+          "Analytical Databases": "1.1%",
+          "Graph Databases": "0.7%",
+          "Cloud-Native NoSQL Databases": "0.5%",
+          "Time Series Databases": "0.2%",
+          "In-Memory Data Grids": "0.1%",
+          "Enterprise Databases": "0.1%",
+          "Oracle Tools & Features": "0.1%"
+        },
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "17.3%",
+          "JavaScript Runtimes": "17.3%"
+        },
+        "Messaging & Event Streaming": {
+          "_count": "9.1%",
+          "Event Streaming Platforms": "7.4%",
+          "Cloud Messaging Services": "2.9%",
+          "Message Brokers": "2.5%"
+        },
+        "Big Data Processing": {
+          "_count": "8.3%",
+          "_general": "4.9%",
+          "Batch Processing Frameworks": "4.0%",
+          "Stream Processing Frameworks": "0.7%",
+          "Managed Batch Processing Services": "0.2%",
+          "Managed Stream Processing Services": "0.2%"
+        },
+        "Data Warehouses & Lakehouse": {
+          "_count": "5.3%",
+          "Cloud Data Warehouses": "4.7%",
+          "_general": "0.9%",
+          "Data Lake Table Formats": "0.8%"
+        }
+      }
+    },
+    {
+      "id": "aux_devops_cicd",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "29.6%",
+          "Git Platforms & Tools": "27.7%",
+          "_general": "6.4%",
+          "Legacy VCS": "0.3%"
+        },
+        "CI/CD": {
+          "_count": "15.2%",
+          "CI/CD Platforms": "14.8%",
+          "GitOps Tools": "0.5%",
+          "Deployment Tools": "0.3%",
+          "Feature Flags": "0.3%"
+        },
+        "Monitoring & Observability": {
+          "_count": "11.3%",
+          "Metrics & Monitoring - Open Source": "6.1%",
+          "Distributed Tracing": "3.2%",
+          "Metrics & Monitoring - Cloud Native": "2.9%",
+          "Log Analytics Platforms": "2.2%",
+          "APM": "1.9%",
+          "Metrics & Monitoring - Commercial": "1.5%",
+          "_general": "1.3%",
+          "Log Collection & Shipping": "0.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_ai_governance",
+      "defining_categories": {},
+      "defining_knowledge": {
+        "AI Governance": "63.4%"
+      }
+    },
+    {
+      "id": "aux_enterprise_ai",
+      "defining_categories": {
+        "LLM & AI Application Development": {
+          "_count": "31.7%",
+          "Enterprise AI Platforms": "31.7%"
+        }
+      }
+    }
+  ]
+}

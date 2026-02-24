@@ -1,0 +1,243 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL) — DOMAIN-SPECIFIC DEVELOPMENT
+================================================================================
+
+Domain-specific developers work at the intersection of software engineering and
+specialized industry knowledge. Unlike generalist engineers, you build systems
+that embed deep understanding of a particular field—whether that's financial
+instruments, clinical workflows, CAD geometry, or content management.
+
+These roles demand dual expertise: strong general software skills combined with
+domain literacy that lets you translate specialized requirements into code.
+
+
+CORE TECHNOLOGIES — DOMAIN SPECIALIZATIONS (100% of postings)
+--------------------------------------------------------------------------------
+
+The domain-specific market is dominated by General SWE roles (57%)—software
+engineers at domain companies who use standard tech stacks but work in specific
+industries. Fintech follows at 20%, CMS/Content at 9%, CAD/Engineering at 9%,
+Healthcare at 4%, and Game Development at 1%.
+
+General SWE (Domain Company) Ecosystem (57.0% of postings):
+  Relational Databases
+    • PostgreSQL, Oracle Database, MySQL, Microsoft SQL Server, IBM Db2,
+      SQLite, MariaDB, SQL, PL/SQL, T-SQL
+
+  NoSQL & Specialized Databases
+    • MongoDB, Amazon DynamoDB, Redis, Elasticsearch, Apache Cassandra,
+      Apache Solr, Hazelcast, Amazon Aurora
+
+  Java Ecosystem
+    • Spring Boot, Spring Framework, Hibernate, JPA, Maven, Gradle, JUnit,
+      Apache Tomcat, Spring Security, Spring Data
+
+
+Fintech / Payments Ecosystem (19.8% of postings):
+  Payment Systems
+    • SWIFT, FIX Protocol, UPI, PayPal, Razorpay, Chargebee
+
+  Core Banking
+    • Finacle, Murex, Oracle FLEXCUBE, Calypso, Bloomberg, Charles River IMS,
+      Oracle Revenue Management and Billing, NICE Actimize, Adenza
+
+  Insurance Technology
+    • Guidewire, Guidewire Digital Portal, Duck Creek Policy
+
+  Blockchain
+    • Ethereum, Hyperledger, Solana, Bitcoin, Corda, Solidity, Web3.js,
+      Hardhat, Truffle
+
+
+CMS / Content Platform Ecosystem (9.4% of postings):
+  Enterprise CMS
+    • AEM (Adobe Experience Manager), Sitecore, Episerver
+
+  Open Source CMS
+    • WordPress, Drupal
+
+  Headless CMS
+    • Contentful, Strapi
+
+
+CAD / Engineering Software Ecosystem (8.6% of postings):
+  CAD Tools
+    • Autodesk AutoCAD, NX, CATIA, SolidWorks, Dassault 3DEXPERIENCE, Maya,
+      Blender, Inventor, Autodesk FBX, USD
+
+  Engineering Analysis & Simulation
+    • Stress Analysis, ETAP, Finite Element Analysis
+
+  PLM (Product Lifecycle Management)
+    • Teamcenter, ENOVIA, Aras, Windchill
+
+  BIM & Specialized
+    • Autodesk Revit, Navisworks, STK, FreeFlyer, QGIS
+
+
+Healthcare / Life Sciences Ecosystem (3.6% of postings):
+  Healthcare Standards
+    • HL7/FHIR, DICOM, ICD-10, CPT, SNOMED CT
+
+  Clinical Systems
+    • Epic, Cerner, Allscripts, Meditech
+
+
+Game Developer Ecosystem (1.0% of postings):
+  Game Engines
+    • Unity, Unreal Engine, Godot
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (63% mention)
+--------------------------------------------------------------------------------
+
+Domain developers share a common technical foundation regardless of
+specialization. Java leads programming languages at 38%, followed by JavaScript
+and TypeScript at 23%, Python at 19%, C++ at 12%, and C# at 11%. These aren't
+equally distributed—Java dominates fintech and enterprise domains, while C++
+is essential in CAD and game development.
+
+Databases are near-universal (41% mention), split between relational systems
+like PostgreSQL and MySQL (23%) and SQL proficiency (20%). Unix/Linux systems
+knowledge appears in 9% of postings, reflecting production deployment realities.
+Git and issue tracking (8%) are baseline expectations.
+
+The knowledge foundation centers on CS fundamentals (44%)—algorithms, data
+structures, complexity analysis—which underpin domain-specific problem solving.
+Agile methodologies (36%) and general programming practices like design patterns
+and debugging (35%) span all domains. Development practices including code
+reviews and TDD (28%), system design for distributed architectures (28%), and
+CI/CD automation (25%) form the engineering discipline layer.
+
+Architecture knowledge appears in 23% of postings: microservices, event-driven
+systems, and API-first design patterns that shape modern domain applications.
+Development lifecycle management (23%), DevOps practices (22%), and REST API
+design (17%) round out the universal skillset. Testing fundamentals (15%),
+observability (10%), and deployment strategies (9%) complete the operational
+baseline that domain experts need regardless of specialization.
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (58% mention)
+--------------------------------------------------------------------------------
+
+CI/CD & DevOps (58.2% of postings):
+Version control through Git, GitHub, GitLab, and Bitbucket is nearly universal
+(42%). Jenkins, GitHub Actions, Azure DevOps, and GitLab CI/CD orchestrate
+automated pipelines (27%). Monitoring with Grafana, Prometheus, Datadog, and
+Splunk (10%) provides production visibility. These tools keep domain systems
+reliable and deployable.
+
+Enterprise Systems Integration (57.1% of postings):
+Many domain roles interface with enterprise platforms. SAP Commerce and ERP
+systems, Salesforce CRM, Adobe Experience platforms, and other e-commerce or
+marketing systems require integration skills. MuleSoft and other integration
+platforms connect domain applications to enterprise ecosystems.
+
+Cloud & Infrastructure (44.5% of postings):
+AWS, Azure, and GCP provide hosting infrastructure (79% of these roles), with
+Kubernetes and Docker containerization (46%) enabling scalable deployment.
+Infrastructure as Code tools like Terraform (8%) codify cloud environments.
+Domain applications increasingly live in cloud-native architectures.
+
+Frontend Development (26.7% of postings):
+React (67%), Angular (51%), and Vue (6%) power modern UIs, particularly in
+fintech dashboards, healthcare portals, and content platforms. HTML, CSS, and
+JavaScript fundamentals (49-55%) remain essential. Legacy jQuery (19%) persists
+in older domain systems. UI libraries like Bootstrap and Tailwind (8%) speed
+interface development.
+
+Messaging & Event Streaming (16.9% of postings):
+Apache Kafka dominates event streaming (57%), especially in fintech real-time
+systems. RabbitMQ and cloud messaging services like Amazon SQS/SNS (30-10%)
+handle asynchronous workflows. These patterns support high-throughput domain
+applications requiring eventual consistency and event-driven architectures.
+
+Mobile Development (6.3% of postings):
+iOS and Android native platforms (32% and 22%), plus cross-platform frameworks
+like React Native and Flutter (25%), serve mobile-first domains like banking
+apps and field service tools. Mobile represents a specialized auxiliary skill
+rather than a universal requirement.
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+CS Fundamentals (43.7%)
+Algorithms, data structures, and computational complexity remain foundational.
+Domain problems often require sophisticated algorithmic solutions.
+
+Development Process - Agile Methodologies (35.8%)
+Scrum, Lean, and agile practices shape how domain teams iterate on specialized
+requirements with stakeholders who understand the business domain deeply.
+
+Programming General Concepts (34.5%)
+Design patterns, debugging techniques, and performance optimization apply
+across domains, though specific patterns vary by specialization.
+
+Development Process - Practices (27.9%)
+Code reviews, test-driven development, and proof-of-concept work validate
+domain logic before full implementation in critical systems.
+
+System Design Practices (27.8%)
+Distributed systems, OOAD, cloud architecture, and high/low-level design
+balance domain requirements with scalable technical architectures.
+
+CI/CD Practices (25.0%)
+Continuous integration, deployment pipelines, and release management enable
+frequent updates to domain systems without disrupting operations.
+
+Architecture Styles (23.2%)
+Microservices, SOA, serverless, and API-first design decompose complex domain
+applications into manageable, testable components.
+
+Development Process - Lifecycle (22.6%)
+SDLC phases, requirements analysis, and change management bridge domain
+stakeholders and engineering teams through structured processes.
+
+DevOps General Concepts (22.1%)
+CI/CD workflows, observability, metrics, and operational practices keep domain
+systems running reliably in production environments.
+
+Architecture General Concepts (20.1%)
+Software architecture principles, reliability patterns, and architectural
+design guide structural decisions in domain-specific contexts.
+
+API Design & Integration (19.4%)
+RESTful APIs, web services, and SDK development expose domain functionality
+to internal systems and external partners.
+
+SRE Practices (18.4%)
+Troubleshooting, root cause analysis, incident management, and SLOs ensure
+domain systems meet uptime and reliability requirements.
+
+REST API Practices (17.2%)
+REST conventions, API design, integration patterns, and documentation create
+interoperable interfaces for domain services.
+
+Testing Practices (14.9%)
+Test automation, defect tracking, and benchmarking validate domain logic
+against complex business rules and regulatory requirements.
+
+Testing Levels (14.6%)
+Unit, integration, system, and UAT testing verify correctness at multiple
+layers of domain applications.
+
+Resilience Patterns (13.5%)
+Scalability, circuit breakers, and application resiliency handle failures
+gracefully in mission-critical domain systems.
+
+Programming Paradigms (13.0%)
+Object-oriented, functional, and asynchronous programming paradigms each
+fit different domain problem spaces and technical constraints.
+
+AI & ML General Concepts (12.1%)
+Emerging AI capabilities appear in fraud detection, recommendation systems,
+and intelligent automation within domain applications.
+
+Observability Practices (9.5%)
+Monitoring, logging, distributed tracing, and performance analysis provide
+visibility into domain system behavior and bottlenecks.
+
+Deployment Strategies (9.2%)
+Blue-green deployments, canary releases, and configuration management
+minimize risk when updating production domain systems.

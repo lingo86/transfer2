@@ -1,0 +1,749 @@
+{
+  "taxonomy_version": "3.0",
+  "description": "Comprehensive hierarchical skills taxonomy with strictly mutually exclusive leaf categories. Categorization logic: basic infrastructure tools use 'what it is' classification; specialized tools use 'what it is used for' classification. Major version shifts are preserved when they represent fundamentally different skill sets.",
+  "categories": {
+    "Programming Languages": {
+      "_description": "General-purpose and specialized programming languages organized by primary ecosystem, paradigm, or domain of use.",
+      "subcategories": [
+        "_general",
+        "Python",
+        "Golang",
+        "JVM Languages",
+        "Web Languages",
+        "Systems Languages",
+        "Microsoft Ecosystem Languages",
+        "Apple Ecosystem Languages",
+        "Functional Languages",
+        "Shell & Scripting Languages",
+        "Statistical & Scientific Languages",
+        "Low-Level Languages",
+        "Mainframe & Enterprise Legacy Languages",
+        "Domain-Specific Languages"
+      ]
+    },
+    "Java Ecosystem": {
+      "_description": "Frameworks, libraries, build tools, and runtime components for Java, Kotlin, and Scala development on the JVM.",
+      "subcategories": [
+        "_general",
+        "Java Web Frameworks",
+        "Java Microservice Frameworks",
+        "Java Enterprise Specs & APIs",
+        "Java Template Engines",
+        "Spring Modules",
+        "Java ORM & Persistence",
+        "Java Build Tools",
+        "Java Testing Frameworks",
+        "Java Mocking Libraries",
+        "Java Integration Testing Tools",
+        "Java Application Servers",
+        "Java Resilience Libraries",
+        "Java UI Frameworks",
+        "Java Serialization & Data Binding",
+        "Java Logging Frameworks",
+        "Java Document & Reporting Libraries",
+        "Java Concurrency & Reactive",
+        "Java DI & Component Frameworks",
+        "Java Native & Interop",
+        "Java Core Libraries",
+        "Kotlin Ecosystem",
+        "Scala Ecosystem"
+      ]
+    },
+    ".NET Ecosystem": {
+      "_description": "Microsoft .NET frameworks, libraries, ORMs, and tooling for building Windows, web, and cross-platform applications.",
+      "subcategories": [
+        "_general",
+        ".NET Web Frameworks",
+        ".NET Desktop Frameworks",
+        ".NET ORM",
+        ".NET Testing Frameworks",
+        ".NET Job Scheduling",
+        ".NET Profiling",
+        ".NET Build Tools"
+      ]
+    },
+    "Python Ecosystem": {
+      "_description": "Python frameworks, libraries, and tools spanning web development, data science, ML, automation, and scientific computing.",
+      "subcategories": [
+        "_general",
+        "Python Web Frameworks",
+        "Python Data Science Libraries",
+        "Python Visualization",
+        "Python ML Libraries",
+        "Python Interactive/Demo Frameworks",
+        "Python Task Queues",
+        "Python Testing",
+        "Python Async & Concurrency",
+        "Python WSGI & ASGI Servers",
+        "Python ORM",
+        "Python Code Quality",
+        "Python GUI",
+        "Python Geospatial",
+        "Python Optimization"
+      ]
+    },
+    "Other Language Ecosystems": {
+      "_description": "Frameworks and tooling for PHP, Go, Elixir, Rust, and other languages without dedicated top-level categories.",
+      "subcategories": [
+        "_general",
+        "PHP Frameworks",
+        "Elixir Frameworks"
+      ]
+    },
+    "Ruby Ecosystem": {
+      "_description": "Ruby frameworks, background job processors, and testing tools centered around Rails and web development.",
+      "subcategories": [
+        "_general",
+        "Ruby Testing"
+      ]
+    },
+    "JavaScript & Node.js Ecosystem": {
+      "_description": "Server-side JavaScript runtimes, frameworks, build tools, package managers, and utility libraries for Node.js development.",
+      "subcategories": [
+        "_general",
+        "JavaScript Runtimes",
+        "Node.js Frameworks",
+        "JavaScript Testing Frameworks",
+        "JavaScript Test Utilities",
+        "JavaScript Build Tools",
+        "JavaScript Task Runners",
+        "JavaScript Package Managers",
+        "JavaScript Monorepo Tools",
+        "JavaScript ORMs"
+      ]
+    },
+    "React Ecosystem": {
+      "_description": "React core, state management, data fetching, testing, and meta-frameworks for building React applications.",
+      "subcategories": [
+        "_general",
+        "React State Management",
+        "React Redux Middleware",
+        "React Data Fetching",
+        "React Testing",
+        "React Meta-Frameworks"
+      ]
+    },
+    "Angular Ecosystem": {
+      "_description": "Angular core framework, UI component libraries, and state management for Angular applications.",
+      "subcategories": [
+        "_general",
+        "Angular State Management"
+      ]
+    },
+    "Vue Ecosystem": {
+      "_description": "Vue core framework, meta-frameworks, UI component libraries, and state management for Vue applications.",
+      "subcategories": [
+        "_general",
+        "Vue State Management"
+      ]
+    },
+    "Frontend Frameworks & Libraries": {
+      "_description": "Client-side frameworks, UI component libraries, CSS tools, charting, animation, and browser-based development technologies.",
+      "subcategories": [
+        "_general",
+        "Micro Frontend Tools",
+        "CSS Preprocessors",
+        "CSS-in-JS Solutions",
+        "UI Component Libraries",
+        "Web Fundamentals",
+        "Other Frontend Frameworks",
+        "Animation Libraries",
+        "Charting Libraries",
+        "3D & Graphics",
+        "Mapping Libraries",
+        "Template Engines",
+        "Legacy Frontend"
+      ]
+    },
+    "Mobile Development": {
+      "_description": "Native Android and iOS development tools, cross-platform frameworks, mobile testing, and app deployment infrastructure.",
+      "subcategories": [
+        "_general",
+        "android_platform_libraries",
+        "ios_platform_frameworks",
+        "Android Development Platforms",
+        "Android IDEs",
+        "Android Build & Tooling",
+        "Android Profiling Tools",
+        "Android Emulators",
+        "Android UI & Layout",
+        "Android Lifecycle & Async",
+        "Android Graphics & Media",
+        "Android Hardware & System Interfaces",
+        "Android Dependency Injection",
+        "Android Image Loading Libraries",
+        "Android Networking Libraries",
+        "Android Testing Frameworks",
+        "Android Compliance & Verification",
+        "Android Packaging & Runtime",
+        "iOS IDEs & Tooling",
+        "iOS Development Platforms",
+        "iOS Dependency Managers",
+        "iOS UI Frameworks",
+        "iOS Layout Tools",
+        "iOS Graphics & Animation",
+        "iOS Reactive Frameworks",
+        "iOS Media Playback",
+        "iOS Networking",
+        "iOS Testing Frameworks",
+        "Mobile Push Notification Services",
+        "Cross-Platform Mobile Frameworks",
+        "Flutter State Management",
+        "Mobile Testing & Debugging Tools",
+        "Mobile CI/CD"
+      ]
+    },
+    "Testing Frameworks & Tools": {
+      "_description": "Cross-language testing frameworks, automation tools, performance testing, test management, and code quality platforms.",
+      "subcategories": [
+        "_general",
+        "Embedded/Safety-Critical Testing",
+        "Web UI Automation - Open Source",
+        "Web UI Automation - Commercial",
+        "Windows Desktop UI Automation",
+        "Mobile Automation",
+        "API Testing Tools",
+        "BDD Frameworks",
+        "Go Testing Frameworks",
+        "Performance Testing - Open Source",
+        "Performance Testing - Commercial",
+        "Network & Protocol Performance Testing",
+        "Web Performance Auditing",
+        "Test Reporting Frameworks",
+        "Test Management Platforms",
+        "Cloud Testing Platforms",
+        "Code Quality - SonarSource",
+        "Code Quality - Static Analysis",
+        "Accessibility Testing",
+        "C++ Testing"
+      ]
+    },
+    "Databases": {
+      "_description": "Relational, NoSQL, analytical, and specialized databases plus tools for migration, replication, and administration.",
+      "subcategories": [
+        "_general",
+        "Relational Databases",
+        "NoSQL Document Databases",
+        "NoSQL Key-Value Stores",
+        "NoSQL Wide-Column Stores",
+        "Graph Databases",
+        "Time Series Databases",
+        "Search Engines",
+        "NewSQL Databases",
+        "Analytical Databases",
+        "In-Memory Data Grids",
+        "Enterprise Databases",
+        "Cloud-Native Relational Databases",
+        "Cloud-Native NoSQL Databases",
+        "Database Migration Tools",
+        "Geospatial Databases",
+        "SQL Server Tools",
+        "Oracle Tools & Features",
+        "Database HA & Replication",
+        "SQL Dialects"
+      ]
+    },
+    "Messaging & Event Streaming": {
+      "_description": "Message brokers, event streaming platforms, messaging protocols, and distributed coordination systems.",
+      "subcategories": [
+        "_general",
+        "Message Brokers",
+        "Event Streaming Platforms",
+        "Kafka ecosystem tools",
+        "Messaging Protocols",
+        "Cloud Messaging Services"
+      ]
+    },
+    "Cloud Platforms": {
+      "_description": "Major cloud providers (AWS, Azure, GCP), their core services, and platform-as-a-service offerings.",
+      "subcategories": [
+        "_general",
+        "Jamstack Hosting Platforms",
+        "aws_platform_services",
+        "azure_platform_services",
+        "gcp_platform_services",
+        "Backend-as-a-Service"
+      ]
+    },
+    "Data Warehouses & Lakehouse": {
+      "_description": "Cloud data warehouses, lakehouse architectures, and open table formats for analytical workloads.",
+      "subcategories": [
+        "_general",
+        "Cloud Data Warehouses",
+        "Data Lake Table Formats"
+      ]
+    },
+    "Big Data Processing": {
+      "_description": "Distributed batch and stream processing frameworks for large-scale data transformation and analytics.",
+      "subcategories": [
+        "_general",
+        "Batch Processing Frameworks",
+        "Managed Batch Processing Services",
+        "Stream Processing Frameworks",
+        "Managed Stream Processing Services"
+      ]
+    },
+    "ETL & Data Integration": {
+      "_description": "Data extraction, transformation, loading platforms, CDC tools, and low-code data integration solutions.",
+      "subcategories": [
+        "_general",
+        "ETL Platforms",
+        "Data Ingestion & CDC",
+        "Low-Code ETL"
+      ]
+    },
+    "Workflow Orchestration": {
+      "_description": "Job schedulers, data pipeline orchestrators, and workflow engines for coordinating complex processes.",
+      "subcategories": [
+        "_general",
+        "Enterprise Job Schedulers",
+        "Data Pipeline Orchestration",
+        "Workflow & Process Engines"
+      ]
+    },
+    "Business Intelligence & Visualization": {
+      "_description": "BI platforms, dashboarding tools, web analytics, and query languages for business reporting and insights.",
+      "subcategories": [
+        "_general",
+        "Enterprise BI Platforms",
+        "Microsoft BI Stack",
+        "Oracle BI Stack",
+        "SAP BI Stack",
+        "Qlik Ecosystem",
+        "Google BI",
+        "Open Source BI",
+        "Planning & Analytics Platforms",
+        "Web & Product Analytics",
+        "Digital Experience Analytics",
+        "BI Query Languages"
+      ]
+    },
+    "Data Governance & Catalog": {
+      "_description": "Data catalogs, lineage tracking, metadata management, and data quality tools for governance compliance.",
+      "subcategories": [
+        "_general",
+        "Data Catalogs",
+        "Data Quality"
+      ]
+    },
+    "Deep Learning & ML Frameworks": {
+      "_description": "Neural network frameworks, model optimization tools, NLP/CV libraries, and GPU computing platforms.",
+      "subcategories": [
+        "_general",
+        "Deep Learning Frameworks",
+        "ML Model Optimization & Inference",
+        "NLP Libraries",
+        "Computer Vision Libraries",
+        "GPU & Accelerator Computing",
+        "TPU Platforms",
+        "Reinforcement Learning",
+        "Model Interpretability",
+        "Distributed Training"
+      ]
+    },
+    "LLM & AI Application Development": {
+      "_description": "LLM providers, application frameworks, vector databases, AI agents, and enterprise AI platforms for GenAI development.",
+      "subcategories": [
+        "_general",
+        "LLM Providers & APIs",
+        "LLM Application Frameworks",
+        "Vector Databases",
+        "Conversational AI Platforms",
+        "LLM Serving & Inference",
+        "LLM Observability",
+        "AI Coding Assistants",
+        "Autonomous Agents",
+        "RAG Systems",
+        "Open Source LLMs",
+        "Open Source Vision Models",
+        "Open Source Speech Models",
+        "Open Source Foundation Models",
+        "LLM Benchmarks",
+        "LLM Protocols",
+        "Enterprise AI Platforms",
+        "AI Media Generation"
+      ]
+    },
+    "MLOps & ML Infrastructure": {
+      "_description": "ML experiment tracking, workflow orchestration, feature stores, model serving, and cloud ML platforms.",
+      "subcategories": [
+        "_general",
+        "Experiment Tracking",
+        "ML Workflow Orchestration",
+        "Cloud ML Platforms"
+      ]
+    },
+    "Containerization & Orchestration": {
+      "_description": "Container runtimes, Kubernetes and orchestration platforms, service mesh, and cloud-native networking tools.",
+      "subcategories": [
+        "_general",
+        "Container Runtimes",
+        "Kubernetes Distribution & Managed Services",
+        "Kubernetes Tooling",
+        "Kubernetes Policy Engines",
+        "Kubernetes Certifications",
+        "Container Orchestration - Non-K8s",
+        "PaaS Platforms",
+        "Service Mesh"
+      ]
+    },
+    "Infrastructure as Code": {
+      "_description": "Infrastructure provisioning tools, configuration management systems, and declarative infrastructure automation.",
+      "subcategories": [
+        "_general",
+        "Cloud Provisioning - AWS",
+        "Cloud Provisioning - Azure",
+        "Multi-Cloud Provisioning",
+        "Configuration Management"
+      ]
+    },
+    "CI/CD": {
+      "_description": "Continuous integration and deployment platforms, GitOps tools, release automation, and feature flag systems.",
+      "subcategories": [
+        "_general",
+        "CI/CD Platforms",
+        "GitOps Tools",
+        "Deployment Tools",
+        "Feature Flags"
+      ]
+    },
+    "Version Control": {
+      "_description": "Git-based platforms, version control systems, code review tools, and legacy source control solutions.",
+      "subcategories": [
+        "_general",
+        "Git Platforms & Tools",
+        "Legacy VCS"
+      ]
+    },
+    "Artifact & Package Management": {
+      "_description": "Binary artifact repositories, container registries, and package management systems for build artifacts.",
+      "subcategories": [
+        "_general",
+        "Artifact Repositories",
+        "Container Registries"
+      ]
+    },
+    "Monitoring & Observability": {
+      "_description": "Metrics collection, APM, logging, distributed tracing, and incident management for system observability.",
+      "subcategories": [
+        "_general",
+        "Metrics & Monitoring - Open Source",
+        "Metrics & Monitoring - Commercial",
+        "Metrics & Monitoring - Cloud Native",
+        "APM",
+        "Log Collection & Shipping",
+        "Log Analytics Platforms",
+        "Distributed Tracing",
+        "Incident Management"
+      ]
+    },
+    "API Development & Integration": {
+      "_description": "API protocols, documentation tools, gateways, data serialization formats, and real-time communication technologies.",
+      "subcategories": [
+        "_general",
+        "API Protocols",
+        "API Documentation & Design",
+        "API Gateways",
+        "Columnar & Binary Data Formats",
+        "Text & Document Data Formats",
+        "XML Processing",
+        "Geospatial Data Formats",
+        "API Debugging Tools",
+        "Streaming Protocols"
+      ]
+    },
+    "Authentication & Authorization": {
+      "_description": "Identity protocols, authentication standards, identity providers, and privileged access management solutions.",
+      "subcategories": [
+        "Protocols & Standards",
+        "Identity Providers",
+        "Privileged Access"
+      ]
+    },
+    "Security Tools & Practices": {
+      "_description": "Application security testing, vulnerability scanning, network security, SIEM, encryption, and penetration testing tools.",
+      "subcategories": [
+        "_general",
+        "SAST/DAST",
+        "Network Security",
+        "Penetration Testing",
+        "SIEM & Cloud Security",
+        "Encryption & PKI"
+      ]
+    },
+    "Enterprise Integration": {
+      "_description": "Enterprise service buses, integration platforms, iPaaS solutions, and robotic process automation tools.",
+      "subcategories": [
+        "_general",
+        "Integration Platforms",
+        "iPaaS & Automation",
+        "RPA"
+      ]
+    },
+    "Enterprise Systems": {
+      "_description": "CRM, ERP, e-commerce platforms, marketing automation, and core business application systems.",
+      "subcategories": [
+        "_general",
+        "Salesforce CRM",
+        "CRM Platforms",
+        "ERP - SAP",
+        "ERP - Oracle",
+        "ERP - Other",
+        "E-commerce - SAP",
+        "E-commerce Platforms",
+        "Marketing Platforms",
+        "Adobe Marketing & Experience",
+        "Identity Resolution & Stitching",
+        "Ad Platforms"
+      ]
+    },
+    "ServiceNow Ecosystem": {
+      "_description": "ServiceNow platform development, ITSM modules, and related enterprise service management tools.",
+      "subcategories": [
+        "_general",
+        "ServiceNow Platform",
+        "ServiceNow Development",
+        "ServiceNow Modules"
+      ]
+    },
+    "Salesforce Ecosystem": {
+      "_description": "Salesforce platform development tools, Apex, Lightning components, and CRM customization technologies.",
+      "subcategories": [
+        "_general",
+        "Salesforce Development"
+      ]
+    },
+    "SAP Ecosystem": {
+      "_description": "SAP development languages, frameworks, integration tools, and S/4HANA technologies.",
+      "subcategories": [
+        "sap_development_tools",
+        "SAP Functional Modules",
+        "SAP Administration"
+      ]
+    },
+    "Low-Code/No-Code Platforms": {
+      "_description": "Enterprise low-code platforms, Microsoft Power Platform, and citizen developer tools for rapid application building.",
+      "subcategories": [
+        "Enterprise LCNC",
+        "Microsoft Power Platform",
+        "Citizen Developer Tools"
+      ]
+    },
+    "Web CMS & Content Platforms": {
+      "_description": "Open source CMS, headless content platforms, and enterprise content management systems.",
+      "subcategories": [
+        "_general",
+        "Open Source CMS",
+        "Headless CMS",
+        "Enterprise CMS"
+      ]
+    },
+    "Fintech & Banking": {
+      "_description": "Core banking systems, payment processing, insurance technology, and blockchain development platforms.",
+      "subcategories": [
+        "_general",
+        "Core Banking",
+        "Payment Systems",
+        "Insurance Technology",
+        "Blockchain Platforms",
+        "Blockchain Languages",
+        "Blockchain Development Tools",
+        "Blockchain Web3 Libraries"
+      ]
+    },
+    "Healthcare & Life Sciences IT": {
+      "_description": "Healthcare interoperability standards, clinical systems, and life sciences data management platforms.",
+      "subcategories": [
+        "_general",
+        "Healthcare Standards",
+        "Clinical Systems"
+      ]
+    },
+    "Game Development": {
+      "_description": "Game engines, graphics APIs, and development tools for video game and interactive media creation.",
+      "subcategories": [
+        "_general",
+        "Game Engines"
+      ]
+    },
+    "Systems & Infrastructure": {
+      "_description": "Operating systems, virtualization, web servers, compilers, build systems, and low-level system utilities.",
+      "subcategories": [
+        "_general",
+        "Linux Distributions",
+        "Unix Systems",
+        "Linux Internals",
+        "Windows Platforms",
+        "Windows Internals",
+        "Other Operating Systems",
+        "Virtualization",
+        "Build Systems",
+        "Application Protocols",
+        "Network Analysis",
+        "Web Servers",
+        "Load Balancers",
+        "Compilers",
+        "C++ Libraries",
+        "Graphics APIs",
+        "Storage Systems",
+        "Mobile Device Management"
+      ]
+    },
+    "Embedded & IoT": {
+      "_description": "RTOS, embedded frameworks, IoT protocols, automotive software, industrial automation, and robotics platforms.",
+      "subcategories": [
+        "_general",
+        "RTOS",
+        "Embedded Frameworks",
+        "Serial Communication Protocols",
+        "Industrial Communication Protocols",
+        "Wireless Communication Protocols",
+        "Processor Architectures",
+        "Hardware Platforms",
+        "HDL & Chip Design",
+        "HDL Verification Tools",
+        "Control Systems Simulation",
+        "Embedded Linux",
+        "Automotive Standards",
+        "Automotive Tools",
+        "Industrial Automation",
+        "Test Equipment",
+        "Robotics"
+      ]
+    },
+    "Mainframe Systems": {
+      "_description": "Mainframe programming languages, databases, transaction processors, and administration tools for IBM z/OS and AS/400.",
+      "subcategories": [
+        "_general",
+        "Mainframe Languages",
+        "Mainframe Databases",
+        "Mainframe Tools"
+      ]
+    },
+    "Networking & Telecom": {
+      "_description": "Network hardware vendors, routing protocols, telecom standards, and network testing tools.",
+      "subcategories": [
+        "_general",
+        "Network Hardware",
+        "Transport Protocols",
+        "Routing Protocols",
+        "Network Management Protocols",
+        "Network Overlay & Segmentation",
+        "Network Security & Tunneling",
+        "Telecom Standards",
+        "Telecom Platforms",
+        "Voice & Contact Center",
+        "Network Testing"
+      ]
+    },
+    "CAD & Engineering Software": {
+      "_description": "Computer-aided design, BIM, engineering simulation, GIS, and product lifecycle management tools.",
+      "subcategories": [
+        "_general",
+        "CAD Tools",
+        "EDA Tools",
+        "BIM",
+        "Engineering Analysis & Simulation",
+        "Aerospace Simulation",
+        "GIS",
+        "PLM"
+      ]
+    },
+    "Project Management & Collaboration": {
+      "_description": "Issue tracking, project management tools, design collaboration, requirements management, and productivity software.",
+      "subcategories": [
+        "_general",
+        "Issue Tracking",
+        "IDEs & Code Editors",
+        "Design Tools",
+        "Requirements Management",
+        "Office & Productivity"
+      ]
+    },
+    "Knowledge": {
+      "_description": "Conceptual skills, methodologies, patterns, and domain knowledge distinct from specific tools or technologies.",
+      "subcategories": [
+        "ai_ml_general",
+        "ML Paradigms",
+        "ML Techniques",
+        "DL Architectures",
+        "NLP Techniques",
+        "Computer Vision Techniques",
+        "Speech & Audio Processing",
+        "LLM Practices",
+        "LLM Training Techniques",
+        "MLOps Practices",
+        "AI Governance",
+        "Statistical & Mathematical Foundations",
+        "api_general",
+        "REST API Practices",
+        "Non-REST API Protocols",
+        "architecture_general",
+        "Architecture Styles",
+        "Architecture Patterns",
+        "Resilience Patterns",
+        "Microservices Patterns",
+        "System Design Practices",
+        "Frontend Architecture Patterns",
+        "Mobile Architecture Patterns",
+        "Stack Archetypes",
+        "analytics_general",
+        "Analytics Types",
+        "Data Analysis Practices",
+        "Data Visualization Practices",
+        "database_general",
+        "DB Design",
+        "DB Programming",
+        "DB Operations",
+        "Development Process - Agile Methodologies",
+        "Development Process - Lifecycle",
+        "Development Process - Practices",
+        "devops_general",
+        "CI/CD Practices",
+        "Deployment Strategies",
+        "Observability Practices",
+        "SRE Practices",
+        "Operational Frameworks",
+        "etl_general",
+        "Data Pipeline Concepts",
+        "Data Quality & Governance",
+        "frontend_general",
+        "UI/UX Practices",
+        "Frontend Performance & Rendering",
+        "Mobile Development Practices",
+        "Accessibility",
+        "Internationalization & Localization",
+        "Frontend Rendering Concepts",
+        "infrastructure_general",
+        "Cloud Deployment Models",
+        "Resilience & Availability",
+        "Scaling Strategies",
+        "Messaging & Integration Patterns",
+        "Storage & Network Concepts",
+        "programming_general",
+        "Creational Design Patterns",
+        "Structural Design Patterns",
+        "Behavioral Design Patterns",
+        "Programming Paradigms",
+        "Code Principles",
+        "CS Fundamentals",
+        "Concurrency Concepts",
+        "Memory & Systems Programming",
+        "Device Driver Development",
+        "Quality Engineering",
+        "security_general",
+        "Authentication & Authorization Concepts",
+        "Compliance Standards",
+        "Web Security Vulnerabilities",
+        "Encryption & Cryptography",
+        "Security Practices",
+        "testing_general",
+        "Testing Levels",
+        "Testing Types",
+        "Testing Practices",
+        "Performance & Load Testing",
+        "Specialized Testing"
+      ]
+    }
+  }
+}

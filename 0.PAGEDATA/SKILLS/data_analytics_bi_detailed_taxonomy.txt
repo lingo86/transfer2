@@ -1,0 +1,342 @@
+================================================================================
+DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN) — DATA ANALYTICS & BI
+================================================================================
+
+Data Source: Analysis across multiple seniority levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         ENTRY LEVEL (0 years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ Web Languages [VERY HIGH]: JavaScript, TypeScript
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [VERY HIGH]
+   • Analytics Types [VERY HIGH]
+   • SRE Practices [VERY HIGH]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       JUNIOR LEVEL (0-2 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ Web Languages [VERY HIGH]: JavaScript, TypeScript
+
+KNOWLEDGE CATEGORIES:
+   • Analytics Types [VERY HIGH]
+   • SRE Practices [VERY HIGH]
+   • Data Analysis Practices [VERY HIGH]
+   • CS Fundamentals [HIGH]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        MID LEVEL (2-5 years)                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Business Intelligence & Visualization
+   └─ Enterprise BI Platforms [VERY HIGH]: Power BI, Tableau, Qlik Sense,
+      MicroStrategy, IBM Cognos
+   └─ BI Query Languages [MID]: DAX, MDX
+   └─ Microsoft BI Stack [MID]: SQL Server Reporting Services, Power BI Service,
+      SQL Server Analysis Services, Azure Analysis Services
+   └─ Oracle BI Stack [LOW]: Oracle BI Publisher, Oracle Planning Cloud, Oracle
+      EPM, Oracle OBIEE, Oracle Analytics Cloud, Oracle Transactional BI
+   └─ Planning & Analytics Platforms [LOW]: Palantir Foundry, Anaplan
+   └─ Web & Product Analytics [LOW]: Google Analytics, Adobe Analytics, Adobe
+      CJA, Google Tag Manager
+   └─ Open Source BI [LOW]: Eclipse BIRT
+   └─ SAP BI Stack [LOW]: SAP Analytics Cloud
+   └─ Qlik Ecosystem [VERY LOW]: Qlik Automations
+   └─ Google BI [VERY LOW]: Google Cloud Looker
+   └─ Digital Experience Analytics [VERY LOW]: Medallia Decibel, Qualtrics
+
+II. Databases
+   └─ SQL Dialects [HIGH]: SQL, PL/SQL, T-SQL
+   └─ Relational Databases [MID]: Microsoft SQL Server, IBM Db2, Oracle Database,
+      MySQL, Microsoft Access, PostgreSQL
+   └─ Cloud-Native Relational Databases [LOW]: Azure SQL Database, Google Cloud
+      Spanner, Amazon RDS
+   └─ Enterprise Databases [LOW]: SAP Sybase ASE
+   └─ Analytical Databases [LOW]: Teradata, Amazon Athena
+   └─ SQL Server Tools [LOW]: SQL Server Management Studio (SSMS)
+
+III. ETL & Data Integration
+   └─ Low-Code ETL [MID]: Power Query, SQL Server Integration Services, Tableau
+      Prep
+   └─ ETL Platforms [LOW]: Azure Data Factory
+
+IV. Programming Languages
+   └─ Python [MID]: Python
+   └─ Statistical & Scientific Languages [LOW]: R, SAS
+   └─ JVM Languages [LOW]: Java
+   └─ Web Languages [LOW]: JavaScript
+   └─ Microsoft Ecosystem Languages [LOW]: C#, VBA, Visual Basic
+   └─ Shell & Scripting Languages [LOW]: Unix Shell
+
+V. Cloud Platforms
+   └─ azure_platform_services [VERY LOW]: Azure Data Lake Storage (Analytical
+      Storage)
+
+VI. Project Management & Collaboration
+   └─ Office & Productivity [LOW]: Microsoft Excel, Microsoft 365/Office 365,
+      Microsoft PowerPoint, Outlook
+   └─ Issue Tracking [LOW]: Jira
+   └─ IDEs & Code Editors [VERY LOW]: Eclipse
+
+VII. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [MID]: Snowflake, Databricks, Amazon Redshift, Azure
+      Synapse Analytics, Microsoft Fabric
+
+KNOWLEDGE CATEGORIES:
+   • Data Visualization Practices [VERY HIGH]
+   • DB Design [VERY HIGH]
+   • CS Fundamentals [HIGH]
+   • Data Analysis Practices [HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • Data Pipeline Concepts [HIGH]
+   • SRE Practices [MID]
+   • Data Quality & Governance [MID]
+   • programming_general [MID]
+   • Development Process - Lifecycle [MID]
+   • Development Process - Practices [MID]
+   • DB Operations [MID]
+   • Analytics Types [LOW]
+   • System Design Practices [LOW]
+   • Observability Practices [LOW]
+   • DB Programming [LOW]
+   • CI/CD Practices [LOW]
+   • api_general [LOW]
+   • devops_general [LOW]
+   • Testing Practices [LOW]
+   • architecture_general [LOW]
+   • Deployment Strategies [LOW]
+   • ML Paradigms [LOW]
+   • Performance & Load Testing [LOW]
+   • ai_ml_general [LOW]
+   • etl_general [LOW]
+   • infrastructure_general [LOW]
+   • Statistical & Mathematical Foundations [LOW]
+   • UI/UX Practices [LOW]
+   • testing_general [LOW]
+   • Testing Levels [VERY LOW]
+   • analytics_general [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • Quality Engineering [VERY LOW]
+   • Architecture Patterns [VERY LOW]
+   • REST API Practices [VERY LOW]
+   • Architecture Styles [VERY LOW]
+   • Authentication & Authorization Concepts [VERY LOW]
+   • Testing Types [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       SENIOR LEVEL (5-8 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Business Intelligence & Visualization
+   └─ Enterprise BI Platforms [VERY HIGH]: Power BI, Tableau, IBM Cognos, Qlik
+      Sense, MicroStrategy, TIBCO Spotfire, Amazon QuickSight
+   └─ BI Query Languages [HIGH]: DAX, MDX
+   └─ Microsoft BI Stack [HIGH]: Power BI Service, SQL Server Reporting Services,
+      SQL Server Analysis Services, Azure Analysis Services
+   └─ Oracle BI Stack [LOW]: Oracle Analytics Cloud
+   └─ Open Source BI [LOW]: Apache Superset, Eclipse BIRT
+   └─ Google BI [LOW]: Google Cloud Looker
+   └─ Web & Product Analytics [LOW]: Google Analytics, Google Tag Manager, Google
+      Analytics for Firebase
+   └─ Qlik Ecosystem [LOW]: Qlik NPrinting, Qlik Management Console, Qlik Cloud
+   └─ Planning & Analytics Platforms [LOW]: Palantir Foundry
+
+II. Databases
+   └─ SQL Dialects [VERY HIGH]: SQL, PL/SQL, T-SQL
+   └─ Relational Databases [HIGH]: Microsoft SQL Server, IBM Db2, Oracle Database,
+      PostgreSQL, MySQL
+   └─ Analytical Databases [LOW]: Amazon Athena
+   └─ Enterprise Databases [LOW]: SAP Sybase ASE
+   └─ Cloud-Native Relational Databases [LOW]: Azure SQL Database
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+
+III. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [HIGH]: Snowflake, Azure Synapse Analytics, Amazon
+      Redshift, Databricks, Google BigQuery, Microsoft Fabric
+   └─ Data Lake Table Formats [LOW]: Delta Lake
+
+IV. ETL & Data Integration
+   └─ ETL Platforms [MID]: Azure Data Factory, Talend, SAP BusinessObjects Data
+      Services, Apache Sqoop, AWS Glue
+   └─ Low-Code ETL [MID]: Power Query, SQL Server Integration Services, Tableau
+      Prep
+
+V. Cloud Platforms
+   └─ aws_platform_services [LOW]: Amazon S3 (Object Storage)
+   └─ azure_platform_services [LOW]: Azure Data Lake Storage (Analytical Storage)
+
+VI. Programming Languages
+   └─ Python [MID]: Python
+   └─ Web Languages [LOW]: JavaScript
+   └─ JVM Languages [LOW]: Java, Groovy, Scala
+   └─ Statistical & Scientific Languages [LOW]: R
+   └─ Microsoft Ecosystem Languages [LOW]: VBA
+   └─ Systems Languages [LOW]: C/C++
+
+VII. Project Management & Collaboration
+   └─ Office & Productivity [MID]: Microsoft Excel, Microsoft 365/Office 365,
+      Microsoft PowerPoint
+   └─ Issue Tracking [LOW]: Jira
+
+VIII. Version Control
+   └─ Git Platforms & Tools [MID]: Git
+
+IX. Big Data Processing
+   └─ Batch Processing Frameworks [LOW]: Apache Hive, Apache Hadoop, Apache Spark
+
+KNOWLEDGE CATEGORIES:
+   • DB Design [HIGH]
+   • Data Quality & Governance [HIGH]
+   • Data Visualization Practices [HIGH]
+   • Data Pipeline Concepts [HIGH]
+   • CS Fundamentals [HIGH]
+   • DB Operations [HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • Analytics Types [HIGH]
+   • DB Programming [MID]
+   • Data Analysis Practices [MID]
+   • programming_general [MID]
+   • System Design Practices [MID]
+   • api_general [MID]
+   • Development Process - Lifecycle [MID]
+   • devops_general [MID]
+   • CI/CD Practices [LOW]
+   • architecture_general [LOW]
+   • etl_general [LOW]
+   • Testing Levels [LOW]
+   • UI/UX Practices [LOW]
+   • ai_ml_general [LOW]
+   • Testing Practices [LOW]
+   • testing_general [LOW]
+   • infrastructure_general [LOW]
+   • Mobile Development Practices [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Security Practices [LOW]
+   • Scaling Strategies [LOW]
+   • SRE Practices [LOW]
+   • MLOps Practices [LOW]
+   • Quality Engineering [LOW]
+   • Development Process - Practices [LOW]
+   • Code Principles [LOW]
+   • Behavioral Design Patterns [LOW]
+   • Resilience & Availability [LOW]
+   • NLP Techniques [LOW]
+   • Deployment Strategies [LOW]
+   • Frontend Rendering Concepts [LOW]
+   • REST API Practices [LOW]
+   • Observability Practices [LOW]
+   • Compliance Standards [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        STAFF LEVEL (8+ years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ JVM Languages [VERY HIGH]: Java
+   └─ Web Languages [VERY HIGH]: JavaScript
+
+II. Java Ecosystem
+   └─ Java Microservice Frameworks [VERY HIGH]: Spring Boot
+
+III. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [VERY HIGH]: HTML/HTML5, CSS/CSS3
+
+IV. Databases
+   └─ Relational Databases [VERY HIGH]: Oracle Database, PostgreSQL
+   └─ NoSQL Key-Value Stores [VERY HIGH]: Redis
+
+V. Messaging & Event Streaming
+   └─ Kafka ecosystem tools [VERY HIGH]: Kafka Streams
+   └─ Event Streaming Platforms [VERY HIGH]: Apache Kafka
+
+VI. Containerization & Orchestration
+   └─ PaaS Platforms [VERY HIGH]: VMware Tanzu Application Service/Cloud Foundry
+
+KNOWLEDGE CATEGORIES:
+   • api_general [VERY HIGH]
+   • Architecture Styles [VERY HIGH]
+   • DB Design [VERY HIGH]
+   • Data Pipeline Concepts [VERY HIGH]
+   • Data Visualization Practices [VERY HIGH]
+   • DB Programming [VERY HIGH]
+   • Scaling Strategies [VERY HIGH]
+   • Storage & Network Concepts [VERY HIGH]
+   • Testing Practices [VERY HIGH]
+   • CI/CD Practices [VERY HIGH]
+   • etl_general [VERY HIGH]
+   • infrastructure_general [VERY HIGH]
+
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core BI Platform Focus:
+                              Entry  Junior    Mid  Senior   Staff
+Power BI / Microsoft BI          --      --  58.3%   61.0%     --
+Other BI Platform             100.0%  66.7%  23.8%   19.5%     --
+SQL / Database-Heavy              --  33.3%   7.1%   12.2%  100.0%
+Oracle BI / EPM                   --      --   6.0%    4.9%     --
+Cloud DWH & Analytics             --      --   4.8%    2.4%     --
+
+Auxiliary Skill Clusters:
+                              Entry  Junior    Mid  Senior   Staff
+ETL & Integration                --      --  44.0%   48.8%  100.0%
+Programming & Scripting       100.0%  66.7%  26.2%   31.7%  100.0%
+DevOps / Engineering              --      --  23.8%   26.8%  100.0%
+Data Governance & Modeling        --      --  13.1%   26.8%     --
+
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                                    ENTRY  JUNIOR     MID  SENIOR  STAFF
+------------------------------------------------------------------------------------
+Programming Languages                    VERY HIGH VERY  MID     MID    VERY
+                                                   HIGH                   HIGH
+Business Intelligence & Visualization    ABSENT ABSENT VERY   VERY  ABSENT
+                                                         HIGH   HIGH
+Databases                                ABSENT ABSENT HIGH   VERY    VERY
+                                                               HIGH    HIGH
+ETL & Data Integration                   ABSENT ABSENT MID     MID  ABSENT
+Cloud Platforms                          ABSENT ABSENT VERY    LOW  ABSENT
+                                                         LOW
+Project Management & Collaboration       ABSENT ABSENT LOW     MID  ABSENT
+Data Warehouses & Lakehouse              ABSENT ABSENT MID    HIGH  ABSENT
+Java Ecosystem                           ABSENT ABSENT ABSENT ABSENT  VERY
+                                                                      HIGH
+Frontend Frameworks & Libraries          ABSENT ABSENT ABSENT ABSENT  VERY
+                                                                      HIGH
+Messaging & Event Streaming              ABSENT ABSENT ABSENT ABSENT  VERY
+                                                                      HIGH
+Containerization & Orchestration         ABSENT ABSENT ABSENT ABSENT  VERY
+                                                                      HIGH
+Version Control                          ABSENT ABSENT ABSENT  MID  ABSENT
+Big Data Processing                      ABSENT ABSENT ABSENT  LOW  ABSENT
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.

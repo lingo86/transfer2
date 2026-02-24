@@ -1,0 +1,92 @@
+# Company-class-level job market snapshot for GOV_PSU. All counts are per job posting. A posting with multiple company classes counts in each class file. Cross-tabulations show seniority vs profile and industry vs profile overlap. Includes city-wise salary distributions, weekly trends, and top companies in this class.
+
+Total postings: 4
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION (4 postings)
+============================================================
+    Backend Development: 1 (25.0%)
+    DevOps & Platform Engineering: 1 (25.0%)
+    Data Science & ML: 1 (25.0%)
+    Data Engineering: 1 (25.0%)
+
+============================================================
+SENIORITY DISTRIBUTION (4 postings)
+============================================================
+    MID LEVEL: 2 (50.0%)
+    SENIOR LEVEL: 1 (25.0%)
+    JUNIOR LEVEL: 1 (25.0%)
+
+============================================================
+CITY × SALARY DISTRIBUTION (4 postings)
+============================================================
+
+  Bangalore: 4 postings (100.0%)
+    Salary data available: 4 postings
+    Min salary range: 10.0 - 15.0 LPA
+    Max salary range: 15.0 - 25.0 LPA
+    Estimated salary — median: 18.0, avg: 17.0, min: 12.0, max: 20.0 LPA
+
+============================================================
+INDUSTRY TAG DISTRIBUTION (4 postings)
+============================================================
+    nonprofit_government_tech: 4 (100.0%)
+
+============================================================
+SENIORITY × PRIMARY PROFILE
+============================================================
+
+  MID LEVEL (2 postings, 50.0% of class):
+    DevOps & Platform Engineering 50.0%, Data Engineering 50.0%
+
+  SENIOR LEVEL (1 postings, 25.0% of class):
+    Backend Development 100.0%
+
+  JUNIOR LEVEL (1 postings, 25.0% of class):
+    Data Science & ML 100.0%
+
+============================================================
+INDUSTRY TAG × PRIMARY PROFILE
+============================================================
+
+  nonprofit_government_tech (4 postings, 100.0% of class):
+    Backend Development 25.0%, DevOps & Platform Engineering 25.0%, Data Science & ML 25.0%, Data Engineering 25.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: INDUSTRY TAGS
+============================================================
+
+  2025-W44 (2 postings):
+    nonprofit_government_tech 100.0%
+
+  2025-W46 (1 postings):
+    nonprofit_government_tech 100.0%
+
+  2025-W48 (1 postings):
+    nonprofit_government_tech 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2025-W44 (2 postings):
+    Data Science & ML 50.0%, Data Engineering 50.0%
+
+  2025-W46 (1 postings):
+    DevOps & Platform Engineering 100.0%
+
+  2025-W48 (1 postings):
+    Backend Development 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: SENIORITY
+============================================================
+
+  2025-W44 (2 postings):
+    JUNIOR LEVEL 50.0%, MID LEVEL 50.0%
+
+  2025-W46 (1 postings):
+    MID LEVEL 100.0%
+
+  2025-W48 (1 postings):
+    SENIOR LEVEL 100.0%

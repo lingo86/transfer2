@@ -1,0 +1,384 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Domain-Specific Development",
+  "secondary_profile_distributions": {
+    "ds_general_swe": "56.3%",
+    "ds_fintech": "20.0%",
+    "ds_cms_content": "9.7%",
+    "ds_cad_engineering": "8.6%",
+    "ds_healthcare": "3.6%",
+    "ds_game": "1.4%"
+  },
+  "auxiliary_skillset_distributions": {
+    "aux_devops_cicd": "57.1%",
+    "aux_enterprise": "56.4%",
+    "aux_cloud_infra": "42.0%",
+    "aux_frontend": "27.1%",
+    "aux_messaging": "15.7%",
+    "aux_mobile": "7.2%"
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "64.5%",
+        "JVM Languages": "37.9%",
+        "Web Languages": "24.8%",
+        "Python": "19.7%",
+        "Systems Languages": "12.3%",
+        "Microsoft Ecosystem Languages": "10.4%"
+      },
+      "Databases": {
+        "_count": "41.2%",
+        "Relational Databases": "23.2%",
+        "_general": "19.4%",
+        "SQL Dialects": "18.8%"
+      },
+      "Systems & Infrastructure": {
+        "_count": "8.1%",
+        "Unix Systems": "8.1%"
+      },
+      "Project Management & Collaboration": {
+        "_count": "7.1%",
+        "Issue Tracking": "7.1%"
+      }
+    },
+    "knowledge": {
+      "CS Fundamentals": "43.3%",
+      "Development Process - Agile Methodologies": "34.5%",
+      "programming_general": "34.1%",
+      "System Design Practices": "26.7%",
+      "Development Process - Practices": "25.7%",
+      "CI/CD Practices": "24.0%",
+      "Architecture Styles": "22.7%",
+      "Development Process - Lifecycle": "21.5%",
+      "devops_general": "20.6%",
+      "api_general": "19.1%",
+      "architecture_general": "18.3%",
+      "SRE Practices": "17.8%",
+      "REST API Practices": "16.5%",
+      "Testing Practices": "15.1%",
+      "Testing Levels": "14.2%",
+      "Resilience Patterns": "12.5%",
+      "Programming Paradigms": "12.4%",
+      "ai_ml_general": "11.6%",
+      "Observability Practices": "9.3%",
+      "Deployment Strategies": "8.9%"
+    }
+  },
+  "core": [
+    {
+      "id": "ds_fintech",
+      "defining_categories": {
+        "Fintech & Banking": {
+          "_count": "95.1%",
+          "_general": "56.8%",
+          "Core Banking": "19.8%",
+          "Payment Systems": "16.7%",
+          "Insurance Technology": "12.0%",
+          "Blockchain Platforms": "6.2%",
+          "Blockchain Languages": "2.8%",
+          "Blockchain Development Tools": "1.2%",
+          "Blockchain Web3 Libraries": "1.2%"
+        },
+        "Programming Languages": {
+          "_count": "9.9%",
+          "Shell & Scripting Languages": "9.9%"
+        }
+      },
+      "defining_knowledge": {
+        "Concurrency Concepts": "13.6%",
+        "Testing Types": "7.7%"
+      }
+    },
+    {
+      "id": "ds_cms_content",
+      "defining_categories": {
+        "Web CMS & Content Platforms": {
+          "_count": "98.1%",
+          "Enterprise CMS": "60.5%",
+          "_general": "58.6%",
+          "Open Source CMS": "17.2%",
+          "Headless CMS": "2.5%"
+        }
+      },
+      "defining_knowledge": {
+        "Non-REST API Protocols": "42.7%",
+        "UI/UX Practices": "12.1%",
+        "frontend_general": "5.1%"
+      }
+    },
+    {
+      "id": "ds_cad_engineering",
+      "defining_categories": {
+        "CAD & Engineering Software": {
+          "_count": "97.9%",
+          "_general": "61.4%",
+          "CAD Tools": "42.1%",
+          "Engineering Analysis & Simulation": "29.3%",
+          "PLM": "24.3%",
+          "BIM": "9.3%",
+          "GIS": "4.3%",
+          "Aerospace Simulation": "2.9%"
+        }
+      },
+      "defining_knowledge": {
+        "Quality Engineering": "23.6%",
+        "infrastructure_general": "20.7%",
+        "Data Visualization Practices": "16.4%"
+      }
+    },
+    {
+      "id": "ds_healthcare",
+      "defining_categories": {
+        "Healthcare & Life Sciences IT": {
+          "_count": "100.0%",
+          "Healthcare Standards": "81.0%",
+          "Clinical Systems": "25.9%",
+          "_general": "3.4%"
+        }
+      },
+      "defining_knowledge": {
+        "Non-REST API Protocols": "13.8%",
+        "UI/UX Practices": "10.3%",
+        "Authentication & Authorization Concepts": "8.6%",
+        "security_general": "6.9%",
+        "frontend_general": "5.2%",
+        "Encryption & Cryptography": "5.2%"
+      }
+    },
+    {
+      "id": "ds_game",
+      "defining_categories": {
+        "Game Development": {
+          "_count": "100.0%",
+          "Game Engines": "95.5%",
+          "_general": "9.1%"
+        }
+      }
+    },
+    {
+      "id": "ds_general_swe",
+      "defining_categories": {
+        "Databases": {
+          "_count": "51.6%",
+          "Relational Databases": "27.9%",
+          "_general": "26.2%",
+          "SQL Dialects": "21.6%",
+          "NoSQL Document Databases": "9.6%",
+          "NoSQL Key-Value Stores": "6.1%",
+          "Search Engines": "3.7%",
+          "NoSQL Wide-Column Stores": "3.1%",
+          "In-Memory Data Grids": "3.1%",
+          "Cloud-Native Relational Databases": "2.3%",
+          "Analytical Databases": "1.4%",
+          "Enterprise Databases": "0.5%",
+          "Time Series Databases": "0.4%",
+          "Cloud-Native NoSQL Databases": "0.4%",
+          "Graph Databases": "0.3%",
+          "Geospatial Databases": "0.3%",
+          "NewSQL Databases": "0.2%",
+          "Database Migration Tools": "0.2%",
+          "SQL Server Tools": "0.2%"
+        },
+        "Cloud Platforms": {
+          "_count": "40.6%",
+          "_general": "39.4%",
+          "aws_platform_services": "4.1%",
+          "Backend-as-a-Service": "0.8%",
+          "gcp_platform_services": "0.4%",
+          "azure_platform_services": "0.3%"
+        },
+        "Java Ecosystem": {
+          "_count": "30.8%",
+          "Java Microservice Frameworks": "17.3%",
+          "Spring Modules": "12.1%",
+          "Java Enterprise Specs & APIs": "8.4%",
+          "Java ORM & Persistence": "7.3%",
+          "Java Build Tools": "6.6%",
+          "Java Testing Frameworks": "4.3%",
+          "Java Application Servers": "3.8%",
+          "_general": "2.5%",
+          "Java Web Frameworks": "2.4%",
+          "Java Mocking Libraries": "1.2%",
+          "Java Core Libraries": "0.8%",
+          "Java Document & Reporting Libraries": "0.5%",
+          "Java Concurrency & Reactive": "0.5%",
+          "Java UI Frameworks": "0.2%",
+          "Java Template Engines": "0.1%",
+          "Java Resilience Libraries": "0.1%",
+          "Java Serialization & Data Binding": "0.1%",
+          "Java DI & Component Frameworks": "0.1%",
+          "Kotlin Ecosystem": "0.1%"
+        }
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_frontend",
+      "defining_categories": {
+        "React Ecosystem": {
+          "_count": "66.6%",
+          "_general": "65.9%",
+          "React Meta-Frameworks": "4.8%",
+          "React Data Fetching": "1.1%",
+          "React Testing": "1.1%",
+          "React State Management": "0.7%"
+        },
+        "Frontend Frameworks & Libraries": {
+          "_count": "56.8%",
+          "Web Fundamentals": "50.2%",
+          "Legacy Frontend": "20.7%",
+          "UI Component Libraries": "8.4%",
+          "Other Frontend Frameworks": "5.2%",
+          "_general": "3.9%",
+          "CSS Preprocessors": "2.5%",
+          "3D & Graphics": "2.0%",
+          "Template Engines": "1.4%",
+          "Charting Libraries": "0.9%",
+          "Animation Libraries": "0.5%",
+          "Mapping Libraries": "0.2%"
+        },
+        "Angular Ecosystem": {
+          "_count": "50.2%",
+          "_general": "50.2%"
+        },
+        "Vue Ecosystem": {
+          "_count": "5.5%",
+          "_general": "5.5%",
+          "Vue State Management": "0.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_messaging",
+      "defining_categories": {
+        "Messaging & Event Streaming": {
+          "_count": "76.8%",
+          "Event Streaming Platforms": "59.1%",
+          "Message Brokers": "27.6%",
+          "Cloud Messaging Services": "11.0%",
+          "Messaging Protocols": "2.0%",
+          "_general": "1.2%",
+          "Kafka ecosystem tools": "0.8%"
+        }
+      }
+    },
+    {
+      "id": "aux_cloud_infra",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "79.9%",
+          "_general": "77.4%",
+          "aws_platform_services": "8.5%",
+          "Backend-as-a-Service": "1.5%",
+          "azure_platform_services": "1.3%",
+          "gcp_platform_services": "0.7%",
+          "Jamstack Hosting Platforms": "0.1%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "47.3%",
+          "Kubernetes Distribution & Managed Services": "35.4%",
+          "Container Runtimes": "31.4%",
+          "_general": "16.4%",
+          "Container Orchestration - Non-K8s": "2.3%",
+          "Kubernetes Tooling": "1.3%",
+          "PaaS Platforms": "0.6%",
+          "Service Mesh": "0.6%",
+          "Kubernetes Certifications": "0.1%"
+        },
+        "Infrastructure as Code": {
+          "_count": "8.4%",
+          "Multi-Cloud Provisioning": "6.0%",
+          "Configuration Management": "2.3%",
+          "Cloud Provisioning - AWS": "1.5%",
+          "Cloud Provisioning - Azure": "0.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_devops_cicd",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "43.3%",
+          "Git Platforms & Tools": "39.1%",
+          "_general": "9.4%",
+          "Legacy VCS": "4.2%"
+        },
+        "CI/CD": {
+          "_count": "26.8%",
+          "CI/CD Platforms": "26.6%",
+          "Deployment Tools": "0.5%",
+          "Feature Flags": "0.5%",
+          "GitOps Tools": "0.3%"
+        },
+        "Monitoring & Observability": {
+          "_count": "10.0%",
+          "Metrics & Monitoring - Open Source": "4.0%",
+          "Metrics & Monitoring - Commercial": "2.8%",
+          "_general": "2.5%",
+          "Log Analytics Platforms": "2.4%",
+          "Distributed Tracing": "1.4%",
+          "Metrics & Monitoring - Cloud Native": "1.3%",
+          "APM": "1.2%",
+          "Log Collection & Shipping": "0.2%",
+          "Incident Management": "0.1%"
+        }
+      }
+    },
+    {
+      "id": "aux_mobile",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "84.5%",
+          "_general": "31.9%",
+          "iOS Development Platforms": "29.3%",
+          "Cross-Platform Mobile Frameworks": "24.1%",
+          "Android Development Platforms": "21.6%",
+          "ios_platform_frameworks": "10.3%",
+          "iOS Graphics & Animation": "9.5%",
+          "iOS IDEs & Tooling": "6.9%",
+          "iOS UI Frameworks": "6.0%",
+          "android_platform_libraries": "5.2%",
+          "Android IDEs": "2.6%",
+          "iOS Dependency Managers": "2.6%",
+          "iOS Testing Frameworks": "2.6%",
+          "Mobile Testing & Debugging Tools": "2.6%",
+          "iOS Reactive Frameworks": "1.7%",
+          "Mobile CI/CD": "1.7%",
+          "Android Build & Tooling": "0.9%",
+          "Android UI & Layout": "0.9%",
+          "Android Hardware & System Interfaces": "0.9%",
+          "iOS Networking": "0.9%",
+          "Flutter State Management": "0.9%"
+        }
+      }
+    },
+    {
+      "id": "aux_enterprise",
+      "defining_categories": {
+        "Enterprise Systems": {
+          "_count": "13.3%",
+          "E-commerce Platforms": "4.3%",
+          "_general": "4.0%",
+          "E-commerce - SAP": "2.0%",
+          "ERP - SAP": "1.6%",
+          "Marketing Platforms": "1.5%",
+          "Adobe Marketing & Experience": "1.5%",
+          "Salesforce CRM": "0.9%",
+          "ERP - Oracle": "0.4%",
+          "ERP - Other": "0.4%",
+          "CRM Platforms": "0.2%",
+          "Ad Platforms": "0.1%"
+        },
+        "Enterprise Integration": {
+          "_count": "3.0%",
+          "_general": "1.7%",
+          "Integration Platforms": "1.0%",
+          "iPaaS & Automation": "0.3%",
+          "RPA": "0.3%"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "primary_profile": "Generalist Software Engineer",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["CS Fundamentals", "programming_general", "System Design Practices", "Development Process - Agile Methodologies", "infrastructure_general", "Development Process - Lifecycle", "architecture_general", "Data Visualization Practices", "CI/CD Practices", "Development Process - Practices", "Testing Practices", "SRE Practices", "Resilience Patterns", "devops_general", "Deployment Strategies", "Observability Practices", "security_general"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "gen_process_knowledge",
+        "name": "Process & Knowledge-Centric SWE",
+        "description": "Postings dominated by SDLC practices, system design, debugging, testing, and general engineering knowledge — with no specific technology ecosystem surfacing in top categories. These roles emphasize software engineering process maturity over specific tool expertise.",
+        "defining_categories": [],
+        "defining_knowledge": ["programming_general", "System Design Practices", "Development Process - Lifecycle", "Testing Practices", "SRE Practices", "Quality Engineering", "CI/CD Practices"],
+        "defining_skills_hint": ["System Design", "SDLC", "Debugging", "Test Automation", "Troubleshooting", "Requirements Analysis", "Root Cause Analysis", "Software Validation", "Report Generation", "Change Management", "MIS"],
+        "note": "37% of postings. Zero technology categories in top 5. Knowledge terms constitute the entire skill profile. Likely roles where the JD emphasizes process/methodology over specific tech stack."
+      },
+      {
+        "id": "gen_infra_leaning",
+        "name": "Infrastructure-Leaning Generalist",
+        "description": "Generalist SWE roles with some Cloud/Systems/Database/Networking signal but insufficient depth to be classified into Backend, DevOps, or other specialized profiles.",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Systems & Infrastructure", "subcategories": null },
+          { "category": "Databases", "subcategories": null },
+          { "category": "Networking & Telecom", "subcategories": null }
+        ],
+        "exclusions": ["Mobile Development", ".NET Ecosystem", "Java Ecosystem", "React Ecosystem", "Angular Ecosystem", "Frontend Frameworks & Libraries"],
+        "note": "28% of postings. Has infrastructure categories but not enough ecosystem depth to belong to Backend or DevOps.",
+        "additional_categories": {
+          "Knowledge": ["Quality Engineering"]
+        }
+      },
+      {
+        "id": "gen_appdev_leaning",
+        "name": "Application-Development-Leaning Generalist",
+        "description": "Generalist SWE roles with some app development signal (.NET, Java, frontend frameworks) but insufficient depth for Backend/Fullstack classification.",
+        "defining_categories": [
+          { "category": ".NET Ecosystem", "subcategories": null },
+          { "category": "Java Ecosystem", "subcategories": null },
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "Angular Ecosystem", "subcategories": null },
+          { "category": "Frontend Frameworks & Libraries", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null }
+        ],
+        "note": "19% of postings. Has some language/framework signal but too shallow for specialized profiles.",
+        "additional_categories": {
+          "Knowledge": ["Architecture Styles", "Programming Paradigms", "api_general", "Testing Levels"]
+        }
+      },
+      {
+        "id": "gen_mobile_leaning",
+        "name": "Mobile-Leaning Generalist",
+        "description": "Generalist roles with mobile development signal but insufficient platform depth (no strong Android/iOS/cross-platform specialization) for the Mobile Development profile.",
+        "defining_categories": [
+          { "category": "Mobile Development", "subcategories": ["_general"] }
+        ],
+        "note": "13% of postings. Has generic 'Mobile' mentions but no Android SDK / Swift / React Native depth. Distinctive NLP and accessibility testing signals suggest mobile roles emphasizing NLP features and inclusive design.",
+        "additional_categories": {
+          "Knowledge": ["UI/UX Practices", "NLP Techniques", "Specialized Testing", "Data Analysis Practices"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_version_control",
+        "name": "Version Control",
+        "description": "Git — basic engineering practice signal",
+        "defining_categories": [
+          { "category": "Version Control", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_project_mgmt",
+        "name": "Project Management & Collaboration",
+        "description": "Jira, Confluence — process management tooling",
+        "defining_categories": [
+          { "category": "Project Management & Collaboration", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_testing",
+        "name": "Testing",
+        "description": "Testing frameworks — generalist roles with QA overlap",
+        "defining_categories": [
+          { "category": "Testing Frameworks & Tools", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_ai_ml",
+        "name": "AI / ML Awareness",
+        "description": "Generic AI/ML knowledge — not deep enough for specialized AI profiles",
+        "defining_knowledge": ["ai_ml_general"]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If posting has Mobile Development in top categories -> gen_mobile_leaning.",
+    "step_2": "If posting has .NET/Java/React/Angular/Frontend/Node.js ecosystems -> gen_appdev_leaning.",
+    "step_3": "If posting has Cloud/Systems/Databases/Networking (but no app dev ecosystems) -> gen_infra_leaning.",
+    "step_4": "If posting has zero or near-zero technology categories (Knowledge only) -> gen_process_knowledge.",
+    "step_5": "Tag auxiliary profiles independently.",
+    "note": "This is the catch-all profile. Key characteristics: avg 1.5 categories per posting (vs 3-4 for specialized profiles), 37% have zero technology categories, skills are dominated by generic Knowledge terms (SDLC, System Design, Debugging, Troubleshooting). These postings either: (a) have vague JDs that emphasize process over tech, (b) are truly generalist roles, or (c) had insufficient technical detail for the classifier to assign a specialized profile."
+  },
+  "ignored": {
+    "Knowledge": ["Resilience & Availability", "Performance & Load Testing", "frontend_general", "Code Principles", "testing_general", "DB Design", "Non-REST API Protocols", "DB Operations", "Mobile Architecture Patterns", "Security Practices", "REST API Practices", "Mobile Development Practices"],
+    "note": "Generalist profiles are defined by knowledge patterns rather than technology ecosystems. Technology categories are inherently sparse — that is what makes these generalist. The primary baseline captures shared process/methodology knowledge, while secondary enrichments capture the distinctive 'lean' of each subtype. gen_mobile_leaning is surprisingly distinctive: NLP at 51% and Specialized Testing (Accessibility) at 32% suggest mobile roles emphasizing NLP features and inclusive design."
+  }
+}

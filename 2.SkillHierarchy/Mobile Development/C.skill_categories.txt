@@ -1,0 +1,289 @@
+# This file lists skill categories, subcategories, and their constituent skills per seniority level for a job profile. Each line shows a category>subcategory pair with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+Mobile Development > Cross-Platform Mobile Frameworks: [VERY HIGH] React Native, Flutter, Kotlin Multiplatform, Expo
+Mobile Development > Android IDEs: [HIGH] Android Studio, Android SDK
+Mobile Development > iOS Development Platforms: [MID] iOS
+Mobile Development > Android Development Platforms: [MID] Android/AOSP
+Mobile Development > iOS IDEs & Tooling: [MID] Xcode, iOS SDK
+Mobile Development > android_platform_libraries: [MID] Android Framework (Android Core Framework), Jetpack (Android Component Library), Room (Android Local Database)
+Mobile Development > iOS UI Frameworks: [LOW] SwiftUI, UIKit
+Mobile Development > ios_platform_frameworks: [LOW] Core Data (iOS Persistence), GCD (iOS Concurrency)
+Mobile Development > Android UI & Layout: [LOW] Jetpack Compose
+Mobile Development > Android Lifecycle & Async: [LOW] LiveData, WorkManager
+Mobile Development > Mobile Testing & Debugging Tools: [LOW] Firebase Crashlytics
+Mobile Development > Android Packaging & Runtime: [LOW] APKs
+Mobile Development > Flutter State Management: [LOW] Riverpod
+Programming Languages > JVM Languages: [HIGH] Kotlin, Java
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Python: [LOW] Python
+Programming Languages > Apple Ecosystem Languages: [LOW] Swift, Objective-C
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub
+Cloud Platforms > Backend-as-a-Service: [MID] Google Firebase
+Cloud Platforms > aws_platform_services: [LOW] AWS Lambda (Serverless Compute)
+Databases > SQL Dialects: [LOW] SQL
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas
+Databases > Relational Databases: [LOW] PostgreSQL, MySQL
+Databases > Cloud-Native Relational Databases: [LOW] Supabase
+LLM & AI Application Development > LLM Providers & APIs: [LOW] Anthropic Claude/Claude, OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API, Gemini
+LLM & AI Application Development > AI Coding Assistants: [LOW] GitHub Copilot
+LLM & AI Application Development > LLM Application Frameworks: [LOW] LangChain
+
+## JUNIOR LEVEL
+
+Mobile Development > Cross-Platform Mobile Frameworks: [HIGH] Flutter, React Native, Kotlin Multiplatform, Expo, Ionic
+Mobile Development > iOS Development Platforms: [HIGH] iOS
+Mobile Development > Android IDEs: [HIGH] Android SDK, Android Studio
+Mobile Development > android_platform_libraries: [MID] Room (Android Local Database), Android Framework (Android Core Framework), Jetpack (Android Component Library), Android Core Services (Android Core Framework), SharedPreferences (Android Local Storage), App Actions (Android App Integration), NDK (Android Native Development)
+Mobile Development > Android Development Platforms: [MID] Android/AOSP
+Mobile Development > iOS UI Frameworks: [MID] SwiftUI, UIKit
+Mobile Development > iOS IDEs & Tooling: [MID] Xcode, iOS SDK, Instruments
+Mobile Development > Android Lifecycle & Async: [MID] LiveData, WorkManager
+Mobile Development > Android UI & Layout: [MID] Jetpack Compose, MotionLayout
+Mobile Development > Android Networking Libraries: [LOW] Retrofit, OkHttp
+Mobile Development > Flutter State Management: [LOW] Riverpod, GetX
+Mobile Development > ios_platform_frameworks: [LOW] UserDefaults (iOS Local Storage), Keychain (iOS Secure Storage), Cocoa (iOS Application Framework), PDFKit (iOS PDF Rendering), Core Data (iOS Persistence)
+Mobile Development > iOS Dependency Managers: [LOW] Swift Package Manager, CocoaPods
+Mobile Development > Android Dependency Injection: [LOW] Koin, Dagger, Hilt
+Mobile Development > iOS Networking: [LOW] URLSession
+Mobile Development > Android Testing Frameworks: [LOW] Espresso
+Mobile Development > Android Graphics & Media: [LOW] ExoPlayer/Media3
+Mobile Development > Android Image Loading Libraries: [LOW] Picasso
+Mobile Development > Android Build & Tooling: [LOW] ADB, AOSP Build System
+Mobile Development > Mobile Testing & Debugging Tools: [VERY LOW] Firebase Crashlytics
+Mobile Development > Android Profiling Tools: [VERY LOW] Android Profiler, Perfetto
+Mobile Development > iOS Reactive Frameworks: [VERY LOW] Combine
+Mobile Development > Android Compliance & Verification: [VERY LOW] CTS, VTS
+Programming Languages > JVM Languages: [HIGH] Kotlin, Java
+Programming Languages > Web Languages: [MID] TypeScript, JavaScript, ECMAScript, PHP
+Programming Languages > Python: [LOW] Python
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Apple Ecosystem Languages: [LOW] Swift, Objective-C
+Programming Languages > Shell & Scripting Languages: [LOW] Ruby, Unix Shell, Lua, Bash
+Programming Languages > Golang: [VERY LOW] Go
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub
+Cloud Platforms > Backend-as-a-Service: [LOW] Google Firebase
+Cloud Platforms > aws_platform_services: [LOW] Amazon EC2 (Compute)
+CI/CD > CI/CD Platforms: [MID] Jenkins, GitHub Actions, Bitrise, GitLab CI/CD
+API Development & Integration > Columnar & Binary Data Formats: [LOW] Protocol Buffers (Protobuf)
+API Development & Integration > Text & Document Data Formats: [LOW] JSON
+API Development & Integration > Streaming Protocols: [VERY LOW] WebRTC
+API Development & Integration > API Protocols: [VERY LOW] Socket.IO
+API Development & Integration > API Documentation & Design: [VERY LOW] OpenAPI/Swagger
+Java Ecosystem > Kotlin Ecosystem: [LOW] Kotlin Coroutines, Ktor
+Java Ecosystem > Java Concurrency & Reactive: [LOW] RxJava
+Java Ecosystem > Java Build Tools: [LOW] Gradle
+Java Ecosystem > Java Serialization & Data Binding: [LOW] Gson
+Java Ecosystem > Java Microservice Frameworks: [LOW] Spring Boot
+React Ecosystem > React State Management: [LOW] Redux/Redux Toolkit, Zustand, MobX, Recoil
+React Ecosystem > React Data Fetching: [LOW] TanStack Query
+React Ecosystem > React Meta-Frameworks: [LOW] Next.js
+React Ecosystem > React Redux Middleware: [VERY LOW] Redux Saga
+React Ecosystem > React Testing: [VERY LOW] React Testing Library
+
+## MID LEVEL
+
+Mobile Development > Cross-Platform Mobile Frameworks: [HIGH] React Native, Flutter, Kotlin Multiplatform, Expo, Xamarin, Ionic, Apache Cordova/Capacitor
+Mobile Development > iOS Development Platforms: [MID] iOS, CarPlay, watchOS
+Mobile Development > android_platform_libraries: [MID] Android Framework (Android Core Framework), Jetpack (Android Component Library), Room (Android Local Database), SharedPreferences (Android Local Storage), Android Core Services (Android Core Framework), NDK (Android Native Development)
+Mobile Development > Android IDEs: [MID] Android SDK, Android Studio
+Mobile Development > Android Development Platforms: [MID] Android/AOSP, Android TV, Wear OS, Android Auto/Android Automotive OS
+Mobile Development > iOS IDEs & Tooling: [MID] Xcode, iOS SDK, Instruments, XcodeGen
+Mobile Development > iOS UI Frameworks: [MID] SwiftUI, UIKit
+Mobile Development > Android UI & Layout: [LOW] Jetpack Compose
+Mobile Development > ios_platform_frameworks: [LOW] Core Data (iOS Persistence), Cocoa (iOS Application Framework), UserDefaults (iOS Local Storage), GCD (iOS Concurrency), StoreKit (iOS In-App Purchases), Foundation (iOS Core Framework), MapKit (iOS Maps), Keychain (iOS Secure Storage), Contacts Framework/AddressBook (iOS Contacts)
+Mobile Development > Android Lifecycle & Async: [LOW] LiveData, WorkManager
+Mobile Development > Android Testing Frameworks: [LOW] Espresso, Robolectric
+Mobile Development > Mobile Testing & Debugging Tools: [LOW] Firebase Crashlytics, Flipper
+Mobile Development > iOS Testing Frameworks: [LOW] XCTest, XCUITest, TestFlight
+Mobile Development > Android Networking Libraries: [LOW] Retrofit, OkHttp
+Mobile Development > iOS Reactive Frameworks: [LOW] Combine, ReactiveSwift, RxSwift
+Mobile Development > Android Dependency Injection: [LOW] Hilt, Dagger, Koin
+Mobile Development > Flutter State Management: [LOW] Riverpod, GetX
+Mobile Development > Mobile CI/CD: [LOW] Fastlane, Visual Studio App Center
+Mobile Development > Android Profiling Tools: [LOW] Android Profiler, Systrace, Perfetto
+Mobile Development > Android Build & Tooling: [VERY LOW] ADB, AOSP Build System, Android Toolchain, Logcat
+Mobile Development > Android Graphics & Media: [VERY LOW] Android Multimedia Framework, Android Graphics, ExoPlayer/Media3
+Mobile Development > Mobile Push Notification Services: [VERY LOW] FCM, APNs
+Mobile Development > Android Hardware & System Interfaces: [VERY LOW] NFC, HAL, AIDL, Audio HAL, Android Telephony Stack
+Mobile Development > iOS Dependency Managers: [VERY LOW] CocoaPods, Swift Package Manager, Carthage
+Mobile Development > Android Packaging & Runtime: [VERY LOW] APKs, Dalvik Virtual Machine
+Mobile Development > iOS Graphics & Animation: [VERY LOW] Core Animation, Core Graphics
+Mobile Development > iOS Layout Tools: [VERY LOW] Auto Layout
+Mobile Development > Android Compliance & Verification: [VERY LOW] CTS, VTS
+Mobile Development > iOS Networking: [VERY LOW] URLSession
+Mobile Development > iOS Media Playback: [VERY LOW] AVFoundation, AVPlayer
+Mobile Development > Android Image Loading Libraries: [VERY LOW] Picasso
+Programming Languages > JVM Languages: [HIGH] Kotlin, Java, Groovy
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, ECMAScript, PHP
+Programming Languages > Apple Ecosystem Languages: [MID] Swift, Objective-C
+Programming Languages > Python: [LOW] Python
+Programming Languages > Systems Languages: [LOW] C/C++, Rust
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Shell & Scripting Languages: [VERY LOW] Unix Shell
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] SAS
+Programming Languages > Low-Level Languages: [VERY LOW] Assembler
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] COBOL
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub, SourceTree, Bitbucket, GitLab, Gerrit
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion, Mercurial
+Cloud Platforms > Backend-as-a-Service: [MID] Google Firebase, Twilio
+Cloud Platforms > aws_platform_services: [VERY LOW] AWS Lambda (Serverless Compute), Amazon S3 (Object Storage), AWS Fargate (Serverless Containers), Amazon EC2 (Compute), Amazon CloudFront (CDN), Amazon EBS (Block Storage)
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google App Engine (PaaS)
+Cloud Platforms > azure_platform_services: [VERY LOW] Azure App Service (PaaS), Azure Functions (Serverless Compute)
+Java Ecosystem > Kotlin Ecosystem: [LOW] Kotlin Coroutines, MockK, Ktor
+Java Ecosystem > Java Testing Frameworks: [LOW] JUnit
+Java Ecosystem > Java Build Tools: [LOW] Gradle, Maven
+Java Ecosystem > Java Mocking Libraries: [LOW] Mockito
+Java Ecosystem > Java Concurrency & Reactive: [LOW] RxJava
+Java Ecosystem > Java Native & Interop: [VERY LOW] JNI
+Java Ecosystem > Java Microservice Frameworks: [VERY LOW] Spring Boot
+Java Ecosystem > Java Enterprise Specs & APIs: [VERY LOW] JSP, Java Servlets, JEE/J2EE
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] Hibernate, JPA
+Java Ecosystem > Spring Modules: [VERY LOW] Spring/Spring Core/Spring Framework
+Java Ecosystem > Java Application Servers: [VERY LOW] Apache Tomcat
+Fintech & Banking > Payment Systems: [MID] Razorpay, UPI
+Fintech & Banking > Insurance Technology: [VERY LOW] Duck Creek Policy
+Databases > SQL Dialects: [LOW] SQL, PL/SQL
+Databases > Relational Databases: [LOW] SQLite, Oracle Database, Microsoft SQL Server, MySQL, PostgreSQL
+Databases > Enterprise Databases: [VERY LOW] SAP HANA
+Databases > Cloud-Native Relational Databases: [VERY LOW] Supabase
+Databases > NoSQL Document Databases: [VERY LOW] MongoDB/MongoDB Atlas
+Databases > Search Engines: [VERY LOW] Elasticsearch
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+CI/CD > CI/CD Platforms: [MID] Jenkins, GitHub Actions, Azure DevOps, Bitrise, Codemagic, GitLab CI/CD, Bamboo, CircleCI, Harness
+CI/CD > Feature Flags: [VERY LOW] LaunchDarkly
+CI/CD > Deployment Tools: [VERY LOW] Octopus Deploy
+Systems & Infrastructure > Unix Systems: [VERY LOW] Linux, Unix
+Systems & Infrastructure > Build Systems: [VERY LOW] CMake, Bazel
+Systems & Infrastructure > Windows Platforms: [VERY LOW] Microsoft Windows
+Systems & Infrastructure > Application Protocols: [VERY LOW] HTTP/HTTPS, Apple Bonjour
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > Linux Internals: [VERY LOW] Linux Kernel, ALSA
+Systems & Infrastructure > Web Servers: [VERY LOW] Microsoft IIS, NGINX
+Systems & Infrastructure > Windows Internals: [VERY LOW] Win32/Win32 API, COM, Windows Internals
+Systems & Infrastructure > Network Analysis: [VERY LOW] tcpdump, Wireshark
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Ubuntu
+React Ecosystem > React State Management: [LOW] Redux/Redux Toolkit, MobX, Zustand, Recoil
+React Ecosystem > React Meta-Frameworks: [VERY LOW] Next.js
+React Ecosystem > React Testing: [VERY LOW] React Testing Library, Enzyme
+React Ecosystem > React Data Fetching: [VERY LOW] TanStack Query, RTK Query
+React Ecosystem > React Redux Middleware: [VERY LOW] Redux Saga
+
+## SENIOR LEVEL
+
+Mobile Development > Cross-Platform Mobile Frameworks: [HIGH] React Native, Flutter, Kotlin Multiplatform, Expo, Ionic, Apache Cordova/Capacitor, Xamarin
+Mobile Development > android_platform_libraries: [MID] Android Framework (Android Core Framework), Room (Android Local Database), Jetpack (Android Component Library), Android Core Services (Android Core Framework), NDK (Android Native Development)
+Mobile Development > Android Development Platforms: [MID] Android/AOSP, Android TV, Android Auto/Android Automotive OS, Wear OS
+Mobile Development > iOS Development Platforms: [MID] iOS, CarPlay
+Mobile Development > iOS UI Frameworks: [MID] SwiftUI, UIKit
+Mobile Development > iOS IDEs & Tooling: [MID] Xcode, iOS SDK, Instruments
+Mobile Development > Android UI & Layout: [MID] Jetpack Compose
+Mobile Development > Android IDEs: [MID] Android SDK, Android Studio
+Mobile Development > ios_platform_frameworks: [MID] Core Data (iOS Persistence), GCD (iOS Concurrency), Cocoa (iOS Application Framework), ARKit (iOS Augmented Reality), StoreKit (iOS In-App Purchases), Foundation (iOS Core Framework), MapKit (iOS Maps), EventKit (iOS Calendar Integration), CallKit (iOS Telephony Integration), SiriKit (iOS Voice Assistant Integration), Contacts Framework/AddressBook (iOS Contacts), Keychain (iOS Secure Storage), UserDefaults (iOS Local Storage)
+Mobile Development > Android Lifecycle & Async: [LOW] WorkManager, LiveData
+Mobile Development > iOS Graphics & Animation: [LOW] Core Animation, Metal, Core Graphics
+Mobile Development > iOS Testing Frameworks: [LOW] XCTest, XCUITest, TestFlight
+Mobile Development > iOS Dependency Managers: [LOW] CocoaPods, Swift Package Manager
+Mobile Development > Android Networking Libraries: [LOW] Retrofit, OkHttp
+Mobile Development > Android Build & Tooling: [LOW] ADB, AOSP Build System, Android Toolchain, Logcat
+Mobile Development > iOS Media Playback: [LOW] AVFoundation, AVPlayer
+Mobile Development > Android Profiling Tools: [LOW] Android Profiler
+Mobile Development > Android Dependency Injection: [LOW] Dagger, Hilt, Koin
+Mobile Development > Mobile Testing & Debugging Tools: [LOW] Flipper, Firebase Crashlytics
+Mobile Development > Mobile CI/CD: [LOW] Fastlane, Visual Studio App Center
+Mobile Development > iOS Reactive Frameworks: [LOW] Combine
+Mobile Development > Android Hardware & System Interfaces: [LOW] NFC, AIDL, HAL
+Mobile Development > Android Testing Frameworks: [LOW] Espresso, UIAutomator2
+Mobile Development > Android Graphics & Media: [LOW] Android Multimedia Framework, ExoPlayer/Media3, Android Graphics
+Mobile Development > Android Image Loading Libraries: [VERY LOW] Coil
+Mobile Development > Android Compliance & Verification: [VERY LOW] CTS, VTS
+Mobile Development > iOS Networking: [VERY LOW] CFNetwork
+Mobile Development > iOS Layout Tools: [VERY LOW] Auto Layout, SnapKit
+Mobile Development > Android Emulators: [VERY LOW] Cuttlefish
+Programming Languages > JVM Languages: [HIGH] Kotlin, Java, Groovy, Scala
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, ECMAScript
+Programming Languages > Apple Ecosystem Languages: [MID] Swift, Objective-C
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Python: [LOW] Python
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Programming Languages > Golang: [VERY LOW] Go
+Programming Languages > Shell & Scripting Languages: [VERY LOW] Perl, Bash, Unix Shell
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub, Bitbucket, Gerrit, GitLab
+Version Control > Legacy VCS: [LOW] Apache Subversion, Mercurial
+Java Ecosystem > Java Testing Frameworks: [MID] JUnit
+Java Ecosystem > Kotlin Ecosystem: [LOW] Kotlin Coroutines, Ktor, MockK
+Java Ecosystem > Java Build Tools: [LOW] Gradle
+Java Ecosystem > Java Concurrency & Reactive: [VERY LOW] RxJava
+Java Ecosystem > Java Serialization & Data Binding: [VERY LOW] Gson
+Java Ecosystem > Java Microservice Frameworks: [VERY LOW] Spring Boot
+Java Ecosystem > Java Mocking Libraries: [VERY LOW] Mockito
+Java Ecosystem > Java Native & Interop: [VERY LOW] JNI
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] Hibernate
+Java Ecosystem > Java Enterprise Specs & APIs: [VERY LOW] JEE/J2EE, JSP
+Java Ecosystem > Spring Modules: [VERY LOW] Spring/Spring Core/Spring Framework
+Fintech & Banking > Payment Systems: [MID] UPI
+Cloud Platforms > Backend-as-a-Service: [LOW] Google Firebase
+Cloud Platforms > aws_platform_services: [VERY LOW] Amazon EC2 (Compute)
+Project Management & Collaboration > Issue Tracking: [MID] Jira, Bugzilla
+Project Management & Collaboration > Design Tools: [LOW] Figma, Sketch, Adobe XD
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Visual Studio
+React Ecosystem > React State Management: [LOW] Redux/Redux Toolkit, MobX, Zustand
+React Ecosystem > React Testing: [LOW] React Testing Library
+React Ecosystem > React Redux Middleware: [VERY LOW] Redux Saga
+React Ecosystem > React Meta-Frameworks: [VERY LOW] Next.js
+Testing Frameworks & Tools > Web Performance Auditing: [LOW] Lighthouse/Google Lighthouse, WebPageTest
+Testing Frameworks & Tools > Mobile Automation: [LOW] Detox, Appium
+Testing Frameworks & Tools > Code Quality - SonarSource: [VERY LOW] SonarQube
+Testing Frameworks & Tools > C++ Testing: [VERY LOW] Google Test
+JavaScript & Node.js Ecosystem > JavaScript Testing Frameworks: [MID] Jest, Karma, Jasmine, Mocha
+JavaScript & Node.js Ecosystem > JavaScript Runtimes: [MID] Node.js
+JavaScript & Node.js Ecosystem > Node.js Frameworks: [VERY LOW] NestJS, Express.js
+JavaScript & Node.js Ecosystem > JavaScript Build Tools: [VERY LOW] Webpack
+Systems & Infrastructure > Other Operating Systems: [LOW] macOS
+Systems & Infrastructure > Application Protocols: [VERY LOW] HTTP/HTTPS, Apple Bonjour
+Systems & Infrastructure > Unix Systems: [VERY LOW] Linux, Unix
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Ubuntu
+Systems & Infrastructure > Mobile Device Management: [VERY LOW] AirWatch, Intune
+Systems & Infrastructure > Windows Platforms: [VERY LOW] Microsoft Windows
+CI/CD > CI/CD Platforms: [MID] Jenkins, GitHub Actions, Bitrise, GitLab CI/CD, CircleCI, Azure DevOps
+
+## STAFF LEVEL
+
+Mobile Development > iOS Development Platforms: [VERY HIGH] iOS
+Mobile Development > Android Development Platforms: [HIGH] Android/AOSP, Android Auto/Android Automotive OS
+Mobile Development > Cross-Platform Mobile Frameworks: [MID] React Native, Flutter, Expo, Ionic
+Mobile Development > ios_platform_frameworks: [MID] XPC (iOS Inter-Process Communication), Keychain (iOS Secure Storage), GCD (iOS Concurrency), Cocoa (iOS Application Framework)
+Mobile Development > iOS IDEs & Tooling: [MID] Xcode, iOS SDK
+Mobile Development > iOS UI Frameworks: [MID] SwiftUI
+Mobile Development > iOS Dependency Managers: [LOW] Swift Package Manager, CocoaPods
+Mobile Development > android_platform_libraries: [LOW] Android Framework (Android Core Framework)
+Mobile Development > Mobile Testing & Debugging Tools: [LOW] Firebase Crashlytics
+Mobile Development > Mobile CI/CD: [LOW] Fastlane
+Mobile Development > Android IDEs: [LOW] Android SDK
+Programming Languages > JVM Languages: [HIGH] Java, Kotlin, Scala
+Programming Languages > Apple Ecosystem Languages: [HIGH] Swift, Objective-C
+Programming Languages > Microsoft Ecosystem Languages: [HIGH] C#, F#
+Programming Languages > Python: [MID] Python
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Shell & Scripting Languages: [LOW] Ruby, Perl, Unix Shell
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub
+Version Control > Legacy VCS: [LOW] Apache Subversion
+Cloud Platforms > Backend-as-a-Service: [LOW] Google Firebase
+Cloud Platforms > aws_platform_services: [LOW] Amazon S3 (Object Storage), Amazon CloudFront (CDN), AWS Lambda (Serverless Compute)
+Systems & Infrastructure > Unix Systems: [LOW] Linux
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS
+Systems & Infrastructure > Network Analysis: [LOW] Wireshark
+React Ecosystem > React State Management: [LOW] Redux/Redux Toolkit
+React Ecosystem > React Testing: [LOW] React Testing Library
+React Ecosystem > React Meta-Frameworks: [LOW] Next.js
+Monitoring & Observability > Log Analytics Platforms: [MID] Splunk/SPL
+Monitoring & Observability > APM: [MID] Cisco AppDynamics, Dynatrace
+Monitoring & Observability > Metrics & Monitoring - Open Source: [LOW] Grafana
+Databases > Relational Databases: [MID] Oracle Database, MySQL, SQLite
+Databases > SQL Dialects: [LOW] SQL
+Big Data Processing > Stream Processing Frameworks: [LOW] Apache Flink
+Big Data Processing > Batch Processing Frameworks: [LOW] Apache Spark

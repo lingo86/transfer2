@@ -1,0 +1,416 @@
+================================================================================
+        /industries/data-analytics-platforms — Data & Analytics Platforms
+         Business intelligence, data warehousing, and analytics tools
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Here's what most people get wrong about the data & analytics platforms industry:
+they assume it's primarily about data engineers and data scientists. It isn't.
+Fullstack and backend development together account for nearly ~44% of all
+openings — roughly the same as in the broader market. The difference is what
+you're building: dashboards, reporting interfaces, data pipeline UIs, query
+builders, visualization tools, and the APIs that connect all of them. Data
+engineering at ~11% is double the market average (~5.5%), yes — but it's the
+third-largest profile, not the first. This is a product engineering industry
+that happens to serve data users, not a data industry staffed by engineers.
+
+The employer landscape is the most SME-heavy of any industry you'll find.
+Established SMEs command over a third of all hiring (~35%), nearly double their
+market-wide share (~21%). Add soonicorns (~18%) and you've got over half the
+industry run by mid-size product companies and late-stage startups — companies
+like Zoho, Freshworks, Thoughtspot, Domo, and Druva building analytics and BI
+products. MNC Non-Tech firms like Deloitte, McKinsey, and Goldman Sachs account
+for about a fifth (~20%), likely building internal analytics platforms within
+their GCC-like setups. MAANG is essentially absent. WITCH is nowhere. GCCs are
+a rounding error at under 1%.
+
+Hiring volume is moderate and steady, with no dramatic spikes or contractions.
+This is not a boom-and-bust industry — it's a slow, persistent grower fueled
+by the endless corporate appetite for better reporting and dashboards.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  ESTABLISHED SMEs  ·  ~35% of data & analytics hiring              │
+│  Companies like Zoho, Freshworks, Druva, and similar mid-size      │
+│  product firms                                                      │
+│                                                                      │
+│  Backend ~22%  ·  Fullstack ~22%  ·  Data Engineering ~11%         │
+│  QA & Testing ~10%  ·  Domain-Specific ~6%                         │
+│                                                                      │
+│  The backbone of this industry. At ~35%, SMEs hire at nearly       │
+│  double their market-wide share (~21%). The role mix is balanced   │
+│  between backend and fullstack — these companies need engineers    │
+│  who build both the data processing layer and the user-facing      │
+│  interfaces. Domain-specific development at ~6% (above market's   │
+│  ~5%) suggests specialization in BI-specific tooling. QA at ~10%  │
+│  matches the market, indicating these companies invest in product  │
+│  quality. This is consistently the top employer class and the most │
+│  realistic target for most candidates.                              │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC Non-Tech  ·  ~20% of data & analytics hiring                  │
+│  Companies like Deloitte, Goldman Sachs, McKinsey, Barclays        │
+│                                                                      │
+│  Fullstack ~27%  ·  Backend ~21%  ·  Data Engineering ~12%         │
+│  AI & LLM ~8%  ·  QA ~8%                                          │
+│                                                                      │
+│  Fullstack at ~27% is the highest of any employer class in this    │
+│  industry, and well above the MNC Non-Tech market-wide fullstack   │
+│  share (~17%). These aren't traditional IT roles — banks and       │
+│  consultancies are building internal analytics dashboards,          │
+│  reporting tools, and data portals. AI & LLM at ~8% is also       │
+│  above their market norm (~6.5%), reflecting the push to add       │
+│  natural-language query interfaces and intelligent reporting.      │
+│  Their share has been growing in recent months, making this an     │
+│  increasingly significant employer class here.                      │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  SOONICORN (Late-Stage Startups)  ·  ~18% of data & analytics      │
+│  hiring                                                             │
+│  Companies like ThoughtSpot, Domo, Icertis, and similar Series C+  │
+│  companies building analytics products                              │
+│                                                                      │
+│  Backend ~23%  ·  Fullstack ~21%  ·  Data Engineering ~16%         │
+│  DevOps ~7%  ·  QA ~7%                                             │
+│                                                                      │
+│  Data engineering at ~16% is the highest concentration of any      │
+│  employer class here — nearly 3x the market average. These are     │
+│  the companies building the core data infrastructure: warehousing, │
+│  ETL pipelines, real-time analytics engines. Soonicorns at ~18%   │
+│  is more than double their market share (~7.6%), making this one   │
+│  of the most soonicorn-dense industries in the job market. If you │
+│  want to work on technically deep data platform problems at a      │
+│  company with startup energy but real revenue, this is the class   │
+│  to target.                                                         │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC Tech  ·  ~13% of data & analytics hiring                      │
+│  Companies like IBM, Oracle, SAP, Cisco, and similar               │
+│                                                                      │
+│  Backend ~21%  ·  QA & Testing ~17%  ·  Fullstack ~16%             │
+│  AI & LLM ~13%  ·  Data Engineering ~6%                            │
+│                                                                      │
+│  Two things jump out. QA at ~17% is by far the highest of any     │
+│  employer class in this industry (vs ~9.4% industry average) and  │
+│  more than double the MNC Tech market norm (~7%). These companies │
+│  sell analytics platforms to enterprises and invest heavily in     │
+│  product testing. AI & LLM at ~13% is also dramatically elevated  │
+│  — companies like IBM and Oracle are retrofitting their BI         │
+│  products with conversational AI features. MNC Tech's share here  │
+│  (~13%) is about half their market-wide presence (~24.5%),        │
+│  meaning this industry is not their stronghold — but the roles    │
+│  that do exist are technically interesting.                         │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Funded Startups  ·  ~5% of data & analytics hiring                │
+│  Series A/B VC-backed companies                                     │
+│                                                                      │
+│  Backend ~31%  ·  Fullstack ~24%  ·  Data Engineering ~15%         │
+│  DevOps ~9%  ·  QA ~9%                                             │
+│                                                                      │
+│  Backend-and-fullstack-heavy, as you'd expect from lean teams      │
+│  building v1 products. Data engineering at ~15% is also elevated — │
+│  these startups are often building data infrastructure from        │
+│  scratch. The backend share (~31%) is the highest of any class     │
+│  after Indian product companies. A viable entry path if you're     │
+│  willing to trade stability for learning velocity.                 │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Others  ·  ~9% combined                                           │
+│  Unicorns (~3%), LALA (~2%), T1 Global (~1%), Indian Product       │
+│  (~1%), Early Startups (~1%), GCCs (~1%)                           │
+│                                                                      │
+│  Collectively small. The LALA signal is interesting: AI & LLM at   │
+│  ~24% and enterprise platforms at ~21% suggest small agencies      │
+│  building AI-powered BI tools or implementing Salesforce/Tableau   │
+│  for clients. T1 Global (companies like Uber, Stripe) shows a     │
+│  DevOps + data engineering concentration (~57% combined), but the  │
+│  absolute numbers are tiny. MAANG is absent. WITCH is absent.     │
+│  GCCs are negligible. This industry lives outside the big-company │
+│  ecosystem.                                                         │
+└──────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: ROLE DEMAND — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FULLSTACK DEVELOPMENT (~22%)
+The single largest role, and at ~22% it's well above the market average (~14%).
+This is the defining profile of data & analytics engineering. The work:
+building the interfaces people interact with — charting libraries, drag-and-
+drop dashboard builders, report designers, SQL query editors, data catalog UIs.
+MNC Non-Tech leads at ~27%, soonicorns at ~21%, and SMEs at ~22%. At senior
+level, fullstack climbs to ~24%. At staff level it's still ~15%. This is a
+career-track profile in this industry — you can ride fullstack from junior to
+staff. Demand has been consistently strong and stable.
+
+BACKEND DEVELOPMENT (~22%)
+Tied with fullstack for the top spot, and above the market average (~19%). In
+this industry, backend means building the engines that power analytics: query
+execution layers, data aggregation services, API gateways for dashboards,
+caching layers for fast report rendering. Funded startups lead at ~31%, and
+Indian product companies at ~62% (though tiny in volume). Backend is a viable
+career track here just as fullstack is. Demand holds steady week to week.
+
+DATA ENGINEERING (~11%)
+This is where the industry's identity shows. At ~11%, data engineering runs
+at double the market average (~5.5%). Soonicorns lead at ~16%, followed by
+funded startups (~15%) and MNC Non-Tech (~12%). The work: building ETL
+pipelines, data warehousing infrastructure, real-time streaming architectures,
+and the plumbing that moves data from source to dashboard. At staff level,
+data engineering jumps to ~19% — one of the two largest staff-level profiles
+alongside backend. This is the specialist track with the clearest path to
+technical leadership in this industry.
+
+QA & TESTING (~9%)
+Right at the market average (~9.1%). MNC Tech drives this at ~17% — companies
+like Oracle and SAP need extensive testing for their analytics products.
+At junior level, QA rises to ~16%, making it the third-largest junior profile.
+A viable entry point, especially at MNC Tech firms and SMEs. The career ceiling
+in QA specifically within analytics is decent — data quality, pipeline testing,
+and automated regression for dashboard rendering are valued specializations.
+
+AI & LLM APPLICATIONS (~8%)
+Above the market average (~6.7%) and growing in importance. MNC Tech leads at
+~13%, LALA shops at ~24% (though small volume). The work: building natural-
+language-to-SQL interfaces, AI-powered data exploration, automated insight
+generation, and conversational BI assistants. At entry level, a remarkable
+~25% of the (very few) openings are AI-related. This is clearly where the
+industry is headed — every analytics product is racing to add an "ask your
+data" feature.
+
+DEVOPS & PLATFORM ENGINEERING (~6%)
+Below the market average (~8.3%). At staff level, DevOps jumps to ~18% — the
+highest staff-level share of any profile in this industry. The message:
+analytics platforms need infrastructure specialists for managing data warehouse
+clusters, scaling query engines, and handling multi-tenant deployments, but
+they hire for this primarily at senior and staff levels. At junior level,
+DevOps is ~8%, offering a narrow but real entry path.
+
+FRONTEND DEVELOPMENT (~5%)
+Slightly above the market average (~4.4%). In an industry that's all about
+visualization, this makes sense — someone has to build the charting components,
+interactive filters, and responsive dashboards. SMEs lead at ~6%. But frontend
+here is often subsumed into fullstack roles rather than standing alone. At
+staff level, frontend drops to barely ~1%.
+
+ENTERPRISE PLATFORMS (~4%)
+Below the market's ~10.5%. At junior level, enterprise platforms spike to ~7%
+— likely Salesforce, Tableau, or Power BI implementation roles at consulting
+firms and SMEs. LALA shops show ~21% enterprise platforms, confirming this as
+an agency/consulting play rather than core product engineering.
+
+NOTABLE GAPS
+
+Data Science & ML at ~1.2% is below even the market's modest ~1.6%. This is
+counterintuitive — you'd expect an analytics industry to hire data scientists.
+It doesn't. These companies build tools FOR data scientists; the engineering
+staff is product engineers, not practitioners.
+
+Mobile Development at ~1.7% is well below the market's ~2.7%. Analytics
+platforms are fundamentally desktop/web products. If mobile is your thing,
+look elsewhere.
+
+Systems & Embedded Engineering at ~3.2% is a third of the market's ~9.2%.
+Not surprising — there's no hardware or low-level systems work here.
+
+Security Engineering at under 1% is thin, despite analytics platforms handling
+sensitive business data. This likely gets folded into backend and DevOps roles.
+
+Generalist Software Engineer at ~1.3% is below the market's ~2.8%. This
+industry hires specialists, not generalists.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: SENIORITY STRUCTURE — WHO HAS A CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-Level:     ~52%  — Exactly at the market average. The bulk of hiring,
+                         spanning backend, fullstack, and data engineering.
+                         With 2-5 years of experience building web products,
+                         you're in the primary hiring band.
+
+  Senior-Level:  ~33%  — Also on par with the market (~33%). Fullstack at
+                         ~24% leads the senior mix, followed by backend
+                         (~22%) and data engineering (~12%). This industry
+                         values senior fullstack talent more than most.
+
+  Junior-Level:  ~9%   — Above the market's ~7.6%. This is encouraging for
+                         freshers. Fullstack (~19%), backend (~17%), QA
+                         (~16%), and AI/DevOps (~8% each) are the top
+                         junior profiles. More accessible than MAANG-
+                         dominated industries.
+
+  Staff-Level:   ~6%   — On par with the market's ~5.6%. Data engineering
+                         and backend lead at ~19% each, followed by DevOps
+                         at ~18%. The staff track here is heavily
+                         infrastructure-oriented — pipelines, platform
+                         reliability, and data architecture.
+
+  Entry-Level:   ~1%   — Below the market's ~1.6% and vanishingly small.
+                         The few entry-level openings cluster in DevOps
+                         (~38%) and AI (~25%). Practically speaking, junior-
+                         level is the real floor for freshers here.
+
+
+WHAT THIS MEANS FOR FRESHERS
+
+The news is better here than in many industries. Junior-level roles at ~9% are
+above the market average, and the employer base — SMEs and soonicorns — tends
+to have lower interview bars than MAANG or MNC Tech firms.
+
+The junior-level mix tells you what to aim for: fullstack (~19%) is the
+largest opening, followed closely by backend (~17%) and QA (~16%). AI and
+DevOps each take ~8%. The fullstack + backend combination at ~36% of junior
+roles is the clearest signal: learn React or Angular on the frontend, pair it
+with Node.js or Django on the backend, and you match the single largest hiring
+need.
+
+QA at ~16% of junior roles is a genuine entry door, especially at MNC Tech
+firms and SMEs where testing analytics outputs and dashboards is a real,
+valued skill. Don't dismiss it.
+
+Your realistic entry paths:
+
+1. Fullstack or backend at an Established SME. These companies are the largest
+   employer class (~35%) with the most balanced role mix. The interview
+   process is typically a coding round plus a system design discussion — less
+   DSA-heavy than big tech.
+
+2. QA at an MNC Tech firm. Companies like IBM, Oracle, and SAP hire junior QA
+   engineers specifically for analytics product testing. At ~17% of MNC Tech
+   roles, QA is a genuine career here, not just a stepping stone.
+
+3. Fullstack or data engineering at a soonicorn. Late-stage analytics startups
+   hire aggressively for these roles. The interview bar is real but the
+   problems are interesting and the learning is fast.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: WHERE THE JOBS ARE — CITY CONCENTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Bangalore:   ~38% of data & analytics postings
+               Median salary ~₹32L. Range ₹4L–₹200L.
+               Bangalore's share here (~38%) is dramatically below its market
+               dominance (~65%). This is one of the most geographically
+               distributed industries you'll find. The median salary (~₹32L)
+               matches the market-wide Bangalore median exactly — no premium
+               and no discount. The wide range (₹4L–₹200L) reflects everything
+               from entry-level SME roles to staff-level soonicorn positions.
+               Still the single largest city, but not the overwhelming
+               concentration you see elsewhere.
+
+  Delhi NCR:   ~20% of data & analytics postings
+               Median salary ~₹31L. Range ₹7L–₹93L.
+               Delhi NCR punches well above its market weight (~20% vs ~6.5%
+               market-wide). This is a 3x overindex — the highest of any city
+               in this industry. The median (~₹31L) is on par with the market's
+               Delhi median (~₹31L). The driver is likely MNC Non-Tech firms —
+               consultancies and financial services companies building analytics
+               tools in their Gurgaon/Noida offices.
+
+  Hyderabad:   ~20% of data & analytics postings
+               Median salary ~₹29L. Range ₹7L–₹68L.
+               Also massively overindexed (~20% vs ~9% market-wide). The
+               salary ceiling (~₹68L) is notably lower than Bangalore's or
+               Delhi's, suggesting the employer mix here skews toward mid-level
+               SME and MNC Non-Tech roles rather than staff-level soonicorn
+               positions. The median (~₹29L) matches the city's market average.
+
+  Pune:        ~11% of data & analytics postings
+               Median salary ~₹29L. Range ₹7L–₹88L.
+               Pune slightly overindexes (~11% vs ~8.5% market-wide). The
+               salary profile is nearly identical to Hyderabad's — mid-range,
+               with a slightly higher ceiling (~₹88L) suggesting some senior
+               roles exist. A solid secondary market.
+
+  Mumbai:      ~6% of data & analytics postings
+               Median salary ~₹27L. Range ₹7L–₹61L.
+               Mumbai overindexes here (~6% vs ~3.7% market-wide), likely
+               driven by financial services firms building internal analytics
+               platforms. The median (~₹27L) and ceiling (~₹61L) are modest.
+               Not a primary market, but more present than in most tech
+               industries.
+
+  Chennai:     ~5% of data & analytics postings
+               Median salary ~₹30L. Range ₹13L–₹57L.
+               Slightly below its market share (~5% vs ~6%). The salary floor
+               of ₹13L is the highest of any city — there are essentially no
+               entry-level roles here. Chennai's data & analytics presence
+               is a small pocket of mid-to-senior roles.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. SHOULD YOU TARGET DATA & ANALYTICS AS YOUR FIRST JOB?
+   Yes — this is one of the more accessible industries. Junior roles at ~9%
+   are above the market average, the employer base is SME-and-soonicorn-
+   heavy (which means lower interview bars than MAANG), and the geographic
+   distribution means you're not locked into Bangalore. If you can build a
+   web application with a data layer, you have a real shot.
+
+2. FULLSTACK IS YOUR BEST BET.
+   At ~22% of all roles and ~19% of junior roles, fullstack is the single
+   most in-demand profile. Learn React or Vue for the frontend, Node.js or
+   Django for the backend, and understand how to render data visualizations
+   (D3.js, Recharts, or even basic charting libraries). The ability to build
+   a dashboard from database to UI is the core skill this industry values.
+
+3. DON'T CONFUSE "DATA & ANALYTICS" WITH "DATA SCIENCE."
+   Data science is ~1.2% of this industry. They don't want you to build ML
+   models — they want you to build the platforms OTHER people use to analyze
+   data. Focus on product engineering skills: APIs, database design, UI
+   components, performance optimization for large datasets. SQL fluency is
+   table stakes.
+
+4. ESTABLISHED SMEs ARE YOUR MOST ACCESSIBLE EMPLOYER.
+   At ~35% of hiring, companies like Zoho, Freshworks, and similar mid-size
+   product firms are the largest and most realistic target. Their interviews
+   are structured but less DSA-intensive than big tech. They hire across
+   fullstack, backend, QA, and data engineering. Apply broadly to this class.
+
+5. DON'T DEFAULT TO BANGALORE.
+   This is one of the rare industries where geography works in your favor.
+   Delhi NCR and Hyderabad each hold ~20% of roles. Pune has ~11%. If you're
+   already in one of these cities, you have real options without relocating.
+   Delhi NCR in particular is strong for MNC Non-Tech analytics roles at
+   companies like Deloitte and Goldman Sachs.
+
+6. THE MID-CAREER PLAY: DATA ENGINEERING OR AI.
+   After 2-3 years of fullstack or backend, pivot toward data engineering
+   (~11%, and ~19% at staff level) to move into the technical leadership
+   track. Alternatively, AI & LLM applications (~8%) is the growth edge —
+   every analytics platform is adding natural-language query features. An
+   engineer who can build both the dashboard UI and the AI-powered "ask your
+   data" feature is exceptionally valuable in this industry.
+
+7. QA IS A REAL CAREER HERE, NOT JUST A STEPPING STONE.
+   Unlike in many industries where QA is a dead end, analytics platforms need
+   specialized testing: data accuracy validation, visualization regression
+   testing, and performance testing on large datasets. QA at ~9% with ~16%
+   of junior roles means genuine entry-level demand. MNC Tech firms like
+   Oracle and SAP hire specifically for this. If QA is your starting profile,
+   you can build a legitimate career here before branching into data
+   engineering or backend.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

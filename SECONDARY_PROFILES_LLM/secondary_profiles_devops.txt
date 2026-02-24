@@ -1,0 +1,28 @@
+================================================================================
+SECONDARY PROFILES: DevOps & Platform Engineering
+================================================================================
+
+Differentiator: INFRASTRUCTURE LAYER FOCUS
+
+Core variants:
+  Cloud Platform / K8s Engineer  — Kubernetes, Docker, AWS/Azure/GCP, Terraform, Helm
+  SRE / Observability            — Prometheus, Grafana, Datadog, SLOs, incident management
+  CI/CD / Build Engineer         — Jenkins, GitHub Actions, GitOps, artifact management
+  Infrastructure / Systems       — Linux/Unix admin, Ansible/Chef/Puppet, VMs, web servers
+  Network Engineer               — TCP/IP, routing, DNS, load balancing, firewalls
+
+Auxiliary tags (layered on any variant):
+  Cloud Platform Services   — Specific AWS/Azure/GCP services (S3, Lambda, EC2)
+  Database Administration   — DB management, performance tuning
+  Security / DevSecOps      — IAM, encryption, security tooling
+  Messaging & Streaming     — Kafka, RabbitMQ
+  App Development Overlap   — Java/Spring, React, Node.js, .NET
+  Big Data Infrastructure   — Spark, Hadoop, data warehouses
+  AI / ML Infrastructure    — MLOps, LLM deployment
+
+Shared baseline (across all variants and tags):
+  Languages: Python, Java, Go, Bash/Shell, C/C++, JavaScript, C#
+  Infrastructure: Unix systems, networking basics, config management
+  Tools: Git, issue tracking, Prometheus/Grafana
+  Knowledge: CI/CD, System Design, SRE, Observability, Architecture Styles,
+    Resilience, Deployment Strategies, Security, Scaling, Cloud Models

@@ -1,0 +1,443 @@
+================================================================================
+              /companies/established-sme — ESTABLISHED SME
+                    Profitable mid-size companies, 50+ employees,
+                    no VC funding, not household names
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: COMPANY CLASS POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ESTABLISHED_SME is the quiet workhorse of the Indian engineering job market.
+These are profitable, unglamorous companies — IT services firms, SaaS product
+shops, staffing arms, and niche industry specialists — that collectively
+generate more engineering hiring than most celebrated company classes. Roughly
+one in five roles is backend, another one in six is fullstack, and QA &
+Testing at ~13% runs significantly above the market average. This class
+doesn't build planet-scale infrastructure or consumer apps that make
+headlines. It builds the software that keeps businesses running: internal
+tools, client-facing platforms, testing pipelines, and enterprise systems
+across dozens of industry verticals.
+
+The hiring shape is the closest thing in the market to the overall average:
+mid-level at ~50%, senior at ~34%, junior at ~9%, and entry-level at ~2%.
+This is the most accessible company class for freshers and early-career
+engineers — not because the entry-level share is high, but because the
+combined junior + entry pool (~10%) sits on a base of nearly 5,000 postings,
+giving you more absolute doors to knock on than MAANG, GCC, or T1_GLOBAL
+combined. Hiring volume has been robust, with weekly postings running at
+300-770 across the 12-week window. There was a clear surge in W02-W03
+(~760 postings/week) before settling to 345-500 in recent weeks — still
+healthy, and well above the late-2025 baseline of 200-385. Geographically,
+Bangalore dominates at ~66%, but Delhi NCR, Hyderabad, Pune, and Chennai
+each hold 5-10% — the most geographically distributed hiring of any
+major class.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHAT THEY HIRE FOR — ROLE PROFILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Backend Development (~22%) is the largest role, running above the market
+average (~18.5%). At ESTABLISHED_SME, backend means building APIs,
+microservices, and server-side logic for SaaS products, fintech platforms,
+data analytics tools, and client projects. The fintech segment drives the
+heaviest backend concentration (~35%), followed by e-commerce (~42%) and
+travel/hospitality (~42%). Backend is stable across seniority — ~22% at
+mid, ~24% at senior, and ~33% at staff — making it both an entry point
+and a career track. It climbs even higher at staff level than at any other
+seniority band, confirming backend as the deep specialization path here.
+At entry level, backend is ~16%, making it the top entry role. Weekly
+share has been trending upward: from ~19% in W47 to ~32% in W06. Backend
+demand at ESTABLISHED_SME is growing, not just steady.
+
+Fullstack Development (~16%) is roughly in line with the market average
+(~13.8%) and is the second-largest role. SaaS-tagged postings concentrate
+fullstack at ~24%, and pharma/life sciences is even higher at ~35%. Wealth
+management (~33%) and data analytics (~22%) also lean heavily fullstack.
+The seniority pattern is classic stepping-stone: ~17% at mid, ~17% at
+senior, ~15% at junior, and ~13% at staff. Unlike GCC, where fullstack
+drops sharply at senior, ESTABLISHED_SME keeps fullstack relatively flat
+across levels — it's a viable long-term profile here, not just an entry
+ticket. At entry level, fullstack is ~10%. Weekly data shows fullstack
+holding steady at 12-21%, with a slight uptrend in W06 (~21%).
+
+QA & Testing (~13%) is the signature profile of ESTABLISHED_SME — running
+well above the market average (~9.3%) and worlds apart from MAANG (~1.8%)
+or GCC (~2.4%). This is where QA engineers actually get hired. Healthtech
+concentrates QA at ~26%, legaltech at ~36%, and HR tech at ~18%. The
+seniority dynamics are stark: QA is the single largest junior-level role
+at ~21%, well above market-wide junior QA (~13%). It holds ~14% at mid,
+drops to ~10% at senior, and thins to ~5% at staff. This is a clear
+career pattern: QA is the widest entry door at ESTABLISHED_SME, but it
+narrows as you climb. If you enter through QA, you'll need to pivot toward
+automation engineering, DevOps, or backend by the 3-4 year mark to keep
+your career trajectory growing. Weekly QA share has been volatile — peaking
+at ~17% in W49 and W02, dropping to ~7% in W04, and settling around
+8-11% in recent weeks.
+
+Systems & Embedded Engineering (~9%) is roughly in line with the market
+average (~9.4%). Industrial manufacturing concentrates systems at ~26%,
+automotive/mobility at ~27%, and hardware/semiconductors at ~55%. These
+are niche but meaningful segments within ESTABLISHED_SME — small companies
+building firmware, embedded controllers, and IoT devices. Systems holds
+~8% at mid, ~10% at senior, and ~9% at staff — flat and consistent.
+At junior, it's ~8%, making it a modestly accessible entry path for
+engineers with embedded skills.
+
+Enterprise Platforms (~7%) is below the market average (~10.4%) but still
+substantial. Banking/finance (~16%), pharma (~10%), and IT consulting (~9%)
+drive enterprise platform demand. ERP, Salesforce, and ServiceNow
+customization lives here. At entry level, enterprise platforms hold ~7% —
+notable because this is one of the few company classes where enterprise
+platform work is accessible to freshers. The profile plateaus at mid (~7%)
+and senior (~6%), with limited staff-level presence (~4%).
+
+DevOps & Platform Engineering (~6%) runs below the market average (~8.5%).
+At ESTABLISHED_SME, DevOps is less about Kubernetes orchestration at scale
+and more about CI/CD pipelines, cloud provisioning, and deployment
+automation for mid-size products. Cybersecurity-tagged postings spike DevOps
+to ~11%, and sales/marketing tech to ~12%. The seniority trajectory is an
+escalator: ~6% at mid, ~6% at senior, ~7% at junior, ~11% at staff, and
+~10% at entry. DevOps is one of the most entry-accessible roles at
+ESTABLISHED_SME — at ~10% of entry-level postings, it's the fourth-largest
+entry role.
+
+Frontend Development (~6%) runs above the market average (~4.3%). This is
+where dedicated frontend engineers still get hired as a standalone role —
+unlike MAANG or GCC, where frontend is absorbed into fullstack. Travel/
+hospitality (~11%) and edtech (~8%) concentrate frontend roles. At entry
+level, frontend is ~10% — tied with DevOps as one of the top entry
+vectors. Weekly share has been declining, though: from ~10% in W47 to ~3%
+in W06. The trend is toward fullstack absorbing frontend work even at SMEs.
+
+Domain-Specific Development (~6%) is above the market average (~4.9%).
+Banking/finance at ~30% and insurance at ~29% drive the heaviest domain
+concentrations — these are companies building specialized financial
+calculation engines, regulatory compliance modules, and insurance claims
+processing. Domain-specific work holds ~5% across mid and senior levels,
+~5% at junior, and ~6% at staff. It spiked to ~10% in W05, suggesting
+a burst of domain-specialized hiring.
+
+Data Engineering (~5%) is in line with the market (~5.5%). Data analytics
+platforms (~11%) and sales/marketing tech (~16%) concentrate data
+engineering. The profile is thin at junior (~3%) but grows to ~9% at staff,
+making it a senior-track specialization. Not a strong entry vector at
+ESTABLISHED_SME.
+
+AI & LLM Applications (~4%) is below the market average (~6.4%). HR tech
+(~11%) and AI/ML platforms (~10%) drive what AI hiring exists. At junior
+level, AI holds ~5% — modestly accessible. The weekly trend shows AI
+holding steady at 2-5%, with no strong upward push. ESTABLISHED_SME is
+not where AI adoption is happening fastest.
+
+NOTABLE ABSENCES
+
+Mobile Development (~2.2%) is thin — below the market average (~2.7%) and
+well below IN_PRODUCT_L and STARTUP_FUNDED where mobile hiring is
+concentrated. If mobile is your profile, look elsewhere.
+
+Generalist Software Engineer (~1.3%) is below market (~2.9%). ESTABLISHED_SME
+prefers specific role labels. But at entry level, generalist is ~15% — the
+second-largest entry role — suggesting SMEs use this title for fresher hires
+who will be slotted into specific roles later.
+
+Security Engineering (~1%) is thin but present — the cybersecurity segment
+concentrates it at ~14%. Niche.
+
+Data Science & ML (~1.8%) is modest. At junior level it's ~5%, suggesting
+some entry points for data science graduates, but this is not a data
+science employer at scale.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: SENIORITY STRUCTURE — THE HIRING SHAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The shape is a broad diamond — the most balanced seniority distribution of
+any major company class. No single band dominates as overwhelmingly as
+MAANG's mid-level monolith or GCC's senior plateau.
+
+  Mid-Level:     ~50%  — The largest band, roughly matching the market
+                         average (~51%). Backend (~22%), fullstack (~17%),
+                         and QA (~14%) are the big three at mid. This is
+                         where the volume is, and it's reachable at 2-4
+                         years of experience.
+
+  Senior-Level:  ~34%  — Exactly in line with the market average (~34%).
+                         Backend (~24%) leads, with fullstack (~17%), systems
+                         (~10%), and QA (~10%) following. Senior share has
+                         been trending up in recent weeks — from ~30% in
+                         W47-W51 to ~38-42% in W04-W06, suggesting SMEs are
+                         investing in experienced talent.
+
+  Junior-Level:   ~9%  — Above the market average (~7.8%). This is where
+                         ESTABLISHED_SME shines for early-career engineers.
+                         QA dominates at ~21%, followed by fullstack (~15%)
+                         and backend (~13%). The absolute number of junior
+                         roles here likely exceeds most other company classes
+                         because the total posting base is large.
+
+  Staff-Level:    ~6%  — In line with the market (~5.7%). Backend dominates
+                         at ~33%, followed by fullstack (~13%) and DevOps
+                         (~11%). Staff roles at SMEs typically mean you're
+                         the most senior engineer or a small-team architect.
+
+  Entry-Level:    ~2%  — Matching the market average (~1.7%). Backend (~16%),
+                         generalist (~15%), QA (~11%), DevOps (~10%), fullstack
+                         (~10%), and frontend (~10%) are all meaningfully
+                         present. This is the most diversified entry-level
+                         role distribution of any company class — freshers
+                         have genuine options here, not a single narrow funnel.
+
+The seniority mix has shifted visibly in recent weeks. Senior-level share
+has climbed from ~30% in late 2025 to ~39-42% in W04-W06, while mid-level
+has drifted down from ~52-56% to ~45-48%. Junior share has been stable at
+5-10%. The trend is toward more experienced hiring — ESTABLISHED_SME
+companies may be maturing their teams.
+
+
+SENIORITY × ROLE SHIFTS
+
+QA & Testing starts at ~11% at entry, spikes to ~21% at junior, holds ~14%
+at mid, and declines to ~10% at senior and ~5% at staff. This is the
+textbook stepping-stone profile. QA is the widest junior door, but it
+narrows steadily. Market-wide, QA follows a similar pattern but with less
+dramatic decline (from ~13% junior to ~4% staff). At ESTABLISHED_SME, the
+drop is steeper — 21% to 5% — so plan your exit from pure QA by year 3-4.
+
+Backend Development moves in the opposite direction: ~16% at entry, ~13%
+at junior, ~22% at mid, ~24% at senior, ~33% at staff. Backend is the
+compounding career track — it starts modest and becomes dominant. The growth
+from junior to staff at ESTABLISHED_SME (~13% → ~33%) is steeper than the
+market-wide trajectory (~15% → ~21%).
+
+Generalist Software Engineer is ~15% at entry but drops to ~2% at junior
+and ~1% everywhere else. This is purely a fresher label that disappears
+as engineers specialize.
+
+Frontend Development holds ~10% at entry, ~5% at junior, ~6% at mid, ~5%
+at senior, and ~4% at staff. Relatively flat — frontend is a stable but
+non-growing profile at ESTABLISHED_SME. It doesn't decline as sharply as
+QA, but it doesn't compound like backend either.
+
+DevOps & Platform Engineering is ~10% at entry, ~7% at junior, ~6% at mid,
+~6% at senior, and ~11% at staff. The U-shape is notable: accessible at
+entry, relatively flat through mid-career, then resurging at staff. This
+suggests DevOps becomes architecturally critical at the staff level even
+at mid-size companies.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: INDUSTRY FOOTPRINT — WHERE THEY OPERATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IT Consulting Services:  ~36%
+Over a third of ESTABLISHED_SME postings carry an IT consulting tag. These
+are mid-size services firms building custom software for clients — the same
+work TCS and Infosys do, but at a smaller scale. Backend (~21%), QA (~14%),
+and fullstack (~13%) dominate. Systems & embedded runs surprisingly high
+here (~11%), reflecting services firms that serve industrial and
+manufacturing clients. Enterprise platforms at ~9% also stands out — this
+is where SAP/Salesforce implementation work lives at the SME tier.
+
+SaaS:  ~22%
+The second-largest segment. These are product companies building subscription
+software — HR tools, analytics dashboards, CRM products, vertical SaaS for
+healthcare or finance. Backend (~28%) and fullstack (~24%) together account
+for half of all SaaS roles. This is the most "product engineering" slice
+of ESTABLISHED_SME. SaaS share has been trending up: from ~10% in W47 to
+~32% in W06 — the fastest-growing industry tag in this class. The product
+SME segment is expanding.
+
+Staffing & Outsourcing:  ~18%
+Nearly one in five postings is staffing-tagged, meaning the engineer will
+likely be placed at a client site. QA (~15%) and AI/LLM (~7%) are
+disproportionately high in this segment. If you're hired through a staffing-
+tagged SME, you may end up working at a larger company but employed by the
+SME. The compensation and career growth implications are real — ask about
+this in interviews.
+
+HR Tech:  ~11%
+A notably large presence. These are companies building recruitment platforms,
+payroll systems, employee management tools. QA is very high here (~18%),
+and AI/LLM (~11%) reflects the wave of AI-powered recruiting tools. Backend
+(~20%) and fullstack (~18%) round it out.
+
+Fintech:  ~9%
+Small-to-mid-size financial technology companies. Backend dominates at ~35%,
+with domain-specific development (~10%) covering payment processing, lending
+logic, and regulatory engines. Fintech share spiked to ~19% in W01 but has
+since settled to ~3-7% in recent weeks.
+
+Data Analytics Platforms:  ~8%
+Companies building BI tools, reporting dashboards, and data visualization
+products. Fullstack (~22%) and backend (~22%) split the top, with data
+engineering (~11%) expectedly high. This segment has been trending up: from
+~3-6% in late 2025 to ~11-13% in W03-W06.
+
+Industrial Manufacturing:  ~5%
+Systems & embedded (~26%) dominates here — these are companies building
+control systems, factory automation, and industrial IoT. QA at ~14% also
+runs high. If you have embedded/firmware skills, this is one of the most
+accessible segments.
+
+What's below 5%: AI/ML platforms (~5%), healthtech (~4%), automotive (~4%),
+travel/hospitality (~4%), pharma (~4%), wealth management (~3%), logistics
+(~3%), cybersecurity (~3%), and banking (~3%) are all present but small.
+The long tail is the point — ESTABLISHED_SME spans more industry verticals
+than any other company class. You can work in nearly any domain here.
+
+WHAT'S ABSENT: E-commerce (~1.6%), retail (~1.5%), and social media (<1%)
+are thin. If you want to work on consumer-scale commerce platforms, look at
+GCC (Walmart, Target) or IN_PRODUCT_L (Flipkart, Swiggy). Cloud
+infrastructure (~3%) is also thin — ESTABLISHED_SME consumes cloud, it
+doesn't build it.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: SALARY LANDSCAPE — CITY × COMPENSATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Salaries are blended across seniority levels. With mid-level at ~50% and
+senior at ~34%, the median is dominated by mid-level compensation. The
+numbers here are significantly below MAANG and GCC — this is the trade-off
+for accessibility.
+
+  Bangalore:    ~66% of ESTABLISHED_SME postings
+                Median salary ~₹15L. Range ₹8L–₹50L.
+                The median is less than half the market-wide Bangalore
+                median (~₹32L). The ₹8L floor confirms genuine junior and
+                entry-level hiring — you can start here with no experience.
+                The ₹50L ceiling shows that staff-level SME engineers can
+                earn respectably, but it's a far cry from MAANG's ₹195L
+                ceiling. Bangalore is where the most roles exist and where
+                the broadest seniority range is available.
+
+  Delhi NCR:    ~10% of ESTABLISHED_SME postings
+                Median salary ~₹14L. Range ₹7L–₹48L.
+                Similar to Bangalore. Delhi NCR's ~10% share is notably
+                higher than its ~7% share at MAANG and ~1% at GCC. This
+                is one of the few company classes where Delhi NCR is a
+                meaningful engineering market. The floor at ₹7L confirms
+                entry-level roles exist.
+
+  Hyderabad:    ~7% of ESTABLISHED_SME postings
+                Median salary ~₹14L. Range ₹7L–₹45L.
+                In line with Delhi NCR. The ₹7L floor means junior hiring
+                is real. Hyderabad's share at ESTABLISHED_SME (~7%) is much
+                lower than its ~32% share at MAANG — if you're in Hyderabad,
+                you have more MAANG and MNC options than SME options.
+
+  Pune:         ~7% of ESTABLISHED_SME postings
+                Median salary ~₹14L. Range ₹7L–₹45L.
+                Virtually identical to Hyderabad. Pune's SME market is
+                modestly sized but accessible at all levels. Market-wide
+                Pune median is ~₹29L, so ESTABLISHED_SME pays roughly half
+                — reflecting the mid-level and junior skew.
+
+  Chennai:      ~5% of ESTABLISHED_SME postings
+                Median salary ~₹26L. Range ₹6L–₹42L.
+                The outlier. Chennai's median (~₹26L) is nearly double every
+                other ESTABLISHED_SME city. This likely reflects a senior-
+                skewed sample in Chennai — the companies posting there may
+                be more mature or more specialized. The ₹6L floor still
+                allows for junior entry. The market-wide Chennai median is
+                ~₹28L, so ESTABLISHED_SME Chennai pays near-market rates.
+
+  Mumbai Region: ~4% of ESTABLISHED_SME postings
+                Median salary ~₹14L. Range ₹7L–₹45L.
+                Small volume, standard compensation. No surprises.
+
+  Kolkata:      ~1% of ESTABLISHED_SME postings
+                Median salary ~₹11L. Range ₹6L–₹38L.
+                The only company class with a notable Kolkata presence. If
+                you're based in Kolkata and looking for engineering work,
+                ESTABLISHED_SME is one of your few options. The median is
+                below market-wide Kolkata (~₹24L), reflecting a very junior-
+                heavy mix.
+
+COMPARISON NOTE: ESTABLISHED_SME pays roughly 40-50% of the market-wide
+median in most cities. The market-wide mid-level median is ~₹29L;
+ESTABLISHED_SME's blended median of ₹14-15L reflects a combination of
+genuinely lower compensation and a heavier junior/early-mid skew. At
+senior and staff levels, the gap narrows: the ₹45-50L ceilings are in
+the same range as mid-level MAANG compensation. The salary here is the
+price of accessibility — you get in easier, you earn less, and you use
+it as a launchpad.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER & EARLY-CAREER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THE HONEST ASSESSMENT: ESTABLISHED_SME is one of the most realistic first
+   jobs for a tier 2/3 graduate. Entry-level is ~2% and junior is ~9% —
+   together, that's ~11% of nearly 5,000 postings. In absolute terms, this
+   likely yields more entry/junior openings than MAANG, GCC, and T1_GLOBAL
+   combined. The bar is lower, the compensation is lower, and the brand name
+   won't impress anyone — but the engineering work is real, the experience
+   counts, and it gives you a platform to move up within 2-3 years.
+
+2. THE BEST ENTRY ROLES: You have genuine options here, unlike most other
+   classes. At entry level, the spread is: backend (~16%), generalist (~15%),
+   QA (~11%), DevOps (~10%), fullstack (~10%), frontend (~10%). That's six
+   roles, each with meaningful share. At junior level, QA dominates (~21%),
+   followed by fullstack (~15%) and backend (~13%). Your strongest play: if
+   you have any backend skills (Java, Python, Node.js APIs), target backend.
+   If you're more generalist, target QA or fullstack — they're the widest
+   junior doors. Do NOT treat QA as a dead end; treat it as a 2-year entry
+   ticket that you'll pivot from.
+
+3. THE DEEP CAREER TRACK: Backend development. It's ~16% at entry, ~13% at
+   junior, and grows to ~33% at staff — the steepest growth trajectory at
+   ESTABLISHED_SME and steeper than the market-wide backend trajectory
+   (15% → 21%). If you can get into backend early, it compounds. The second
+   bet is DevOps, which shows a U-shape (~10% entry, ~6% mid, ~11% staff)
+   — it takes a mid-career dip but resurges at the architecture level.
+
+4. THE "DON'T COME HERE FOR" WARNING: Mobile development (~2.2%) is thin.
+   AI/LLM Applications (~4.4%) is below market average — ESTABLISHED_SME
+   is not where cutting-edge AI work happens. Data Science & ML (~1.8%) is
+   marginal. If these are your profiles, target MAANG for AI, IN_PRODUCT_L
+   for mobile, or STARTUP_FUNDED for data science. Also: if you're a strong
+   engineer aiming for ₹30L+ starting compensation, this class won't deliver
+   that. Be honest about what you're optimizing for.
+
+5. THE CITY STRATEGY: Bangalore (~66%) is the obvious first choice with the
+   largest volume and the broadest seniority range. But unlike MAANG or GCC,
+   ESTABLISHED_SME gives you genuine options elsewhere: Delhi NCR (~10%),
+   Hyderabad (~7%), and Pune (~7%) all have meaningful junior hiring with
+   ₹7-8L salary floors. If you're in a tier 2 city and can't or won't
+   relocate to Bangalore immediately, Delhi NCR and Pune are viable starting
+   points. Kolkata (~1%) exists as an option if you're Kolkata-based — it's
+   sparse but present, which is more than most company classes offer.
+
+6. THE STEPPING-STONE PLAY: ESTABLISHED_SME *is* the stepping stone. This is
+   where you spend 1.5-3 years, build real engineering experience, stack two
+   or three solid projects on your resume, and then move to IN_PRODUCT_L,
+   GCC, STARTUP_FUNDED, or even MNC_TECH. The target timeline: join at entry
+   or junior level, work for 2 years, build backend or DevOps depth, then
+   apply to mid-level roles at GCC or IN_PRODUCT_L where mid-level is the
+   dominant hiring band. The salary jump from ₹8-15L at an SME to ₹25-40L
+   at a GCC or product startup is realistic at the 2-3 year mark. The key
+   is: don't stay past 3-4 years at the same SME unless you're growing into
+   a staff role. The ceiling is real.
+
+7. THE EMERGING TREND: The SaaS segment within ESTABLISHED_SME is the fastest-
+   growing tag — up from ~10% of weekly postings in W47 to ~32% in W06.
+   This means more SMEs are shifting from services (building for clients) to
+   product (building their own SaaS). That's a structural improvement for
+   engineers: product companies offer better career growth, more ownership,
+   and more transferable skills than services work. If you're choosing between
+   ESTABLISHED_SME offers, prioritize the SaaS-tagged product company over
+   the IT consulting-tagged services firm. Also: data analytics platforms are
+   trending up (~3% → ~11%), suggesting growing demand for engineers who can
+   build dashboards and BI tools. Fullstack + SQL + basic data pipeline
+   skills is an underrated combination for this class.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

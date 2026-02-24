@@ -1,0 +1,203 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL) — DATA ENGINEERING
+================================================================================
+
+Data engineers build and maintain the infrastructure that makes data accessible,
+reliable, and useful. You design pipelines that move petabytes daily, architect
+data warehouses that power analytics, and ensure data quality across complex
+distributed systems.
+
+This role bridges software engineering and data systems, requiring both deep
+technical skills and an understanding of how organizations use data.
+
+
+CORE TECHNOLOGIES — PIPELINE vs DATABASE FOCUS (100% of postings)
+--------------------------------------------------------------------------------
+
+The data engineering market divides into two main approaches: Data Platform/
+Pipeline engineers (84%) who build comprehensive ETL/ELT systems, and Database-
+Centric engineers (16%) who focus on database optimization without large-scale
+pipeline infrastructure.
+
+Data Platform / Pipeline Ecosystem (84.3% of postings):
+  Batch Processing
+    • Apache Spark, PySpark, Apache Hadoop, Hive, Presto, Databricks
+
+  Streaming & Real-Time
+    • Apache Kafka, Apache Flink, Kafka Streams, Amazon Kinesis, Apache Beam
+
+  Cloud Data Warehouses
+    • Snowflake, Databricks, Google BigQuery, Amazon Redshift, Azure Synapse
+
+  ETL & Orchestration
+    • Apache Airflow, dbt, Azure Data Factory, AWS Glue, Informatica, Talend,
+      Prefect, Dagster
+
+  Data Lake & Lakehouse
+    • Delta Lake, Apache Iceberg, Apache Hudi, AWS S3, Azure Data Lake
+
+
+Database-Centric DE Ecosystem (15.7% of postings):
+  Relational Databases
+    • PostgreSQL, MySQL, Oracle, Microsoft SQL Server, SQL optimization
+
+  Cloud-Native Databases
+    • Amazon RDS, Aurora, Azure SQL, Google Cloud SQL
+
+  NoSQL Systems
+    • MongoDB, Cassandra, DynamoDB, Redis
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (82% mention)
+--------------------------------------------------------------------------------
+
+Python leads at 68%, powering ETL scripts, Spark jobs, and data transformations.
+SQL mastery (67%) is non-negotiable for querying, modeling, and optimization.
+Java (29%) supports Spark and Kafka development. JavaScript/TypeScript (13%),
+Shell scripting (13%), C# (9%), Go (6%), and C/C++ (5%) serve specialized needs.
+
+Databases appear in 77% of roles: relational systems (48%), SQL dialects (45%),
+cloud-native databases (15%), NoSQL (12%), and analytical databases (9%). Git
+(17%) and Unix/Linux (13%) are baseline infrastructure skills.
+
+Python's ecosystem includes pandas, NumPy, and data manipulation libraries (15%),
+plus web frameworks for building data APIs (6%). Cloud platforms (41%) provide
+the infrastructure layer, with container knowledge (9%) for modern deployments.
+
+Knowledge starts with data pipeline concepts (70%)—ETL/ELT design, orchestration,
+data quality, and schema evolution. CS fundamentals (44%) provide algorithmic
+foundations for optimization. System design (42%) guides distributed architecture
+decisions. Database design and operations (42%) optimize storage and queries.
+
+Data quality and governance (29%) ensure reliability. CI/CD practices (24%)
+automate deployments. Architecture styles (24%) and Agile methodologies (23%)
+shape team workflows. Observability (18%), DevOps practices (16%), and messaging
+patterns (16%) complete the operational baseline.
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (85% mention)
+--------------------------------------------------------------------------------
+
+Batch Processing (61.8% of postings):
+Apache Spark and PySpark (76%) dominate large-scale transformations. Hadoop
+ecosystem tools (45%), managed services like Databricks and EMR (9%), and stream
+processing frameworks like Flink (7%) handle diverse workloads.
+
+Streaming / Real-Time (48.0% of postings):
+Kafka (64%) enables event streaming architectures. Cloud messaging services
+like Kinesis, Pub/Sub, and Service Bus (22%) simplify managed streaming. Message
+brokers including RabbitMQ (22%) and Kafka tooling (2%) complete the stack.
+
+Cloud Data Warehouses (43.3% of postings):
+Snowflake, BigQuery, Redshift, and Databricks (25%) centralize analytics data.
+Data lake formats like Delta Lake and Iceberg (1%) enable lakehouse architectures.
+
+ETL & Orchestration (42.2% of postings):
+Airflow (21%) orchestrates complex workflows. ETL platforms including dbt, Glue,
+Data Factory, and Informatica (20%) automate transformations. Low-code tools
+like SSIS and Alteryx (2%) serve specific use cases.
+
+Cloud & Infrastructure (39.6% of postings):
+AWS, Azure, and GCP services (32%) host data platforms. Docker and Kubernetes
+(22%) containerize pipelines. Infrastructure as Code tools like Terraform (9%)
+codify environments.
+
+NoSQL / Polyglot (36.2% of postings):
+MongoDB and DynamoDB (12%) store semi-structured data. Redis and Memcached (12%)
+provide caching. Cassandra and HBase (7%) handle wide-column workloads.
+Elasticsearch (7%) powers search.
+
+BI / Reporting (19.8% of postings):
+Tableau, Power BI, and Looker (31%) visualize data. Oracle BI, SAP BI, and
+Microsoft BI stacks (11%) serve enterprise needs. Open source tools (2%) offer
+flexibility.
+
+DevOps / CI/CD (18.7% of postings):
+Git platforms (42%), CI/CD tools (31%), and monitoring systems (10%) support
+production pipelines.
+
+ML / AI Adjacent (15.7% of postings):
+LLM frameworks and APIs (26%) integrate AI capabilities. Deep learning tools
+(23%) support ML workflows. MLOps platforms (13%) manage model pipelines.
+
+Data Governance & Quality (12.5% of postings):
+Data catalogs, lineage tools, and quality frameworks ensure trustworthy data.
+
+App Development Overlap (8.4% of postings):
+Java/Spring (14%), .NET (5%), React (7%), and Node.js (9%) build data applications.
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+Data Pipeline Concepts (69.8%)
+ETL/ELT design, orchestration, data quality, schema evolution, and pipeline
+optimization define core expertise.
+
+CS Fundamentals (44.4%)
+Algorithms, data structures, and complexity analysis optimize transformations
+and queries.
+
+System Design Practices (42.2%)
+Distributed systems, scalability, cloud architecture, and high/low-level design
+guide platform decisions.
+
+Database Design & Operations (42.1%)
+Schema design, indexing, query optimization, partitioning, and database tuning
+maximize performance.
+
+Data Quality & Governance (29.3%)
+Data validation, lineage tracking, catalogs, and quality frameworks ensure
+reliability.
+
+CI/CD Practices (24.4%)
+Automated testing, deployment pipelines, and version control manage production
+systems.
+
+Architecture Styles (23.5%)
+Event-driven, microservices, data mesh, and lambda architectures shape platform
+design.
+
+Development Process - Agile Methodologies (23.2%)
+Scrum, Kanban, and iterative development structure team workflows.
+
+Observability Practices (18.0%)
+Monitoring, logging, alerting, and performance analysis track pipeline health.
+
+Programming General Concepts (17.6%)
+Design patterns, debugging, and performance optimization maintain code quality.
+
+DevOps General Concepts (16.2%)
+Automation, infrastructure as code, and operational practices support reliability.
+
+Messaging & Integration Patterns (15.7%)
+Pub/sub, event streaming, message queuing, and integration patterns enable
+real-time architectures.
+
+Data Analysis Practices (14.0%)
+Exploratory analysis, statistical methods, and data profiling inform pipeline
+design.
+
+Development Process - Lifecycle (12.9%)
+SDLC phases, requirements analysis, and change management integrate data work
+with software delivery.
+
+Security General Concepts (11.4%)
+Data security, encryption, access control, and compliance protect sensitive
+information.
+
+AI & ML General Concepts (10.6%)
+ML fundamentals, model deployment, and feature engineering support AI workflows.
+
+REST API Practices (10.2%)
+API design, integration patterns, and service architecture expose data services.
+
+Testing Practices (9.5%)
+Data validation testing, integration testing, and quality assurance ensure
+correctness.
+
+Development Process - Practices (9.4%)
+Code reviews, documentation, and collaboration practices maintain standards.
+
+Resilience Patterns (8.3%)
+Fault tolerance, retry logic, and circuit breakers handle pipeline failures.

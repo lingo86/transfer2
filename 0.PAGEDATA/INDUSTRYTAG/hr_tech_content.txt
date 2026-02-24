@@ -1,0 +1,418 @@
+================================================================================
+                /industries/hr-tech — HR Tech
+    Recruitment, talent management, payroll, and workforce software
+================================================================================
+
+WHAT IS HR TECH?
+
+HR Tech covers companies building software for hiring, talent management,
+payroll processing, employee engagement, workforce analytics, and learning
+management. Think companies like Darwinbox, Keka, greytHR, BambooHR, or
+globally, Workday, ADP, and LinkedIn Talent Solutions. In India, this is a
+growing SaaS-adjacent vertical — most HR Tech companies sell B2B
+subscription products to enterprises that want to digitize their people
+operations.
+
+If a company's product helps other companies hire, pay, manage, or develop
+their employees, it falls here. India has become a significant HR Tech hub,
+with several homegrown companies reaching unicorn or soonicorn status.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+HR Tech is a backend-and-QA industry with a surprisingly strong AI signal.
+Backend leads at ~22%, above the market-wide ~19%. Fullstack at ~15% is
+also above average. But the distinctive feature is QA at ~13% — well above
+the market's ~9%, making it the third most-common profile. HR Tech products
+handle payroll, compliance, and employee data — getting it wrong means
+legal liability, not just a bad UX. That drives heavy testing investment.
+
+AI & LLM Applications at ~10% is notably above the market-wide ~7%. HR
+Tech is one of the industries embracing AI most aggressively: resume
+parsing, candidate matching, automated screening, performance analytics,
+and AI-powered workforce planning are all active use cases. This isn't
+speculative — it's already in the role mix.
+
+The employer landscape is radically different from most industries.
+Established SMEs dominate at ~48% — nearly half of all hiring. Lala (small
+shops) add another ~17%. Early Startups and Funded Startups together are
+~17%. This means over 80% of HR Tech hiring comes from Indian product
+companies and startups. MAANG is completely absent. WITCH is absent.
+MNC Non-Tech is essentially zero. MNC Tech is under 2%. There is no
+T1 Global presence like companies such as LinkedIn or Workday at ~7%,
+making this one of the few industries where a global tier-1 company is a
+meaningful but not dominant employer.
+
+The salary profile is modest. Bangalore's median of ~₹20L is well below
+the market-wide ₹32L. This is an industry of smaller, leaner companies
+that can't match MAANG or MNC Tech compensation. But the trade-off is
+accessibility — HR Tech is one of the most fresher-friendly industries
+in the market, with entry + junior roles at ~15%, nearly double the
+market average of ~9%.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  ESTABLISHED SME  ·  ~48% of HR Tech hiring                        │
+│  Companies like Darwinbox, Keka, greytHR, PeopleStrong, HROne,    │
+│  and dozens of profitable Indian HR product companies              │
+│                                                                      │
+│  Backend ~22%  ·  Fullstack ~17%  ·  QA ~17%  ·  AI/LLM ~10%     │
+│  DevOps ~7%  ·  Frontend ~7%                                      │
+│                                                                      │
+│  Nearly half the industry. The role mix is textbook B2B SaaS:     │
+│  backend and fullstack for product development, QA at ~17% for    │
+│  payroll and compliance accuracy, and AI/LLM at ~10% for the      │
+│  resume parsing and talent matching features driving growth.       │
+│  Systems & Embedded at ~6% is a quirk — likely driven by specific │
+│  companies with on-premise deployment or hardware-adjacent         │
+│  biometric/attendance products. This class has been consistently   │
+│  the dominant employer, and its share has been strengthening.      │
+│  For freshers, this is the primary target.                         │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  LALA  ·  ~17% of HR Tech hiring                                   │
+│  Small HR software shops, agencies, and niche product builders     │
+│                                                                      │
+│  Backend ~20%  ·  QA ~14%  ·  Systems ~13%  ·  Ent Platforms ~11% │
+│  Fullstack ~8%  ·  AI/LLM ~8%                                     │
+│                                                                      │
+│  Lala at ~17% is nearly 5x its market-wide share of ~4%. HR Tech  │
+│  is one of the most Lala-heavy industries in the market. Why?      │
+│  Because building payroll, attendance, or leave management          │
+│  software doesn't require massive teams or deep infra. Small      │
+│  companies can ship viable HR products. Systems at ~13% and        │
+│  Enterprise Platforms at ~11% are high — these firms likely do     │
+│  biometric integrations and HR platform configurations. Pay will   │
+│  be lower, but these companies provide real product ownership and  │
+│  hands-on experience.                                              │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  STARTUP EARLY + STARTUP FUNDED  ·  ~17% combined                  │
+│                                                                      │
+│  Early Startups (~9%): AI-forward at ~20% — the highest AI share  │
+│  of any class. These are the AI-first HR startups building         │
+│  automated hiring and talent intelligence tools. Backend ~24%,     │
+│  Fullstack ~15%, QA ~13%.                                          │
+│                                                                      │
+│  Funded Startups (~8%): The most backend-and-fullstack balanced   │
+│  class: backend ~26%, fullstack ~23%. Generalist SWE at ~7%       │
+│  suggests these companies hire engineers and then assign domains.  │
+│  Domain-Specific at ~6% includes payroll rule engines and          │
+│  compliance-specific development.                                  │
+│                                                                      │
+│  Together, startups are ~17% of HR Tech. That's dramatically       │
+│  above the market-wide startup share (~4%). HR Tech is one of the │
+│  most startup-dense industries.                                    │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  T1 GLOBAL  ·  ~7% of HR Tech hiring                               │
+│  Companies like LinkedIn, Workday, Greenhouse, or similar global  │
+│  HR/talent platforms with India engineering offices                │
+│                                                                      │
+│  Backend ~32%  ·  DevOps ~28%  ·  Data Engineering ~15%            │
+│  AI/LLM ~5%                                                       │
+│                                                                      │
+│  A standout class. T1 Global's market-wide share is just ~1%, but │
+│  in HR Tech it's ~7% — a 10x overweight. The role mix is very     │
+│  different from the rest of the industry: backend and DevOps       │
+│  together are ~60% of roles, and Data Engineering at ~15% is 3x   │
+│  the industry average. These are companies operating talent        │
+│  platforms at global scale, needing serious infrastructure work.   │
+│  QA is just ~3% and fullstack only ~3%. This is infrastructure-   │
+│  grade work at a premium employer, but very few roles overall.    │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  SOONICORN + UNICORN  ·  ~10% combined                             │
+│                                                                      │
+│  Soonicorns (~6%): AI/LLM leads at ~21% — the highest among       │
+│  non-startup classes. QA ~16%, backend ~16%, fullstack ~13%. These │
+│  are the growth-stage HR Tech companies investing heavily in AI    │
+│  features while maintaining product quality.                       │
+│                                                                      │
+│  Unicorns (~4%): Backend ~27%, with Enterprise Platforms and       │
+│  Fullstack both at ~19%. Frontend at ~13% is the highest of any   │
+│  class — these are mature products investing in UX. No AI/LLM     │
+│  roles at all, which is notable — the larger HR Tech companies    │
+│  may be building AI teams outside India or using third-party AI.  │
+│                                                                      │
+│  MAANG, WITCH, MNC Non-Tech, and GCC are all absent or negligible.│
+│  HR Tech is built entirely by product companies and startups.     │
+└──────────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: ROLE DEMAND — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BACKEND DEVELOPMENT  ·  ~22%
+
+Above market-wide ~19%, and the #1 profile at every seniority level. At
+staff level, backend is ~27%. The work is building payroll engines, leave
+management systems, API integrations for HRIS platforms, and compliance
+rule processors. T1 Global employers lead at ~32%, followed by Unicorns
+(~27%) and Funded Startups (~26%). Backend in HR Tech is bread-and-butter
+product engineering — Java, Python, Node.js — without the extreme
+distributed systems demands of cloud or fintech. This makes it more
+accessible for freshers while still being genuine product work.
+
+FULLSTACK DEVELOPMENT  ·  ~15%
+
+Right at market average (~14%). Concentrated in Funded Startups (~23%),
+Unicorns (~19%), and Established SMEs (~17%). Fullstack in HR Tech means
+building dashboards for HR managers, employee self-service portals, and
+admin interfaces for payroll configuration. At junior level, fullstack is
+~13%. Stable demand, and the third-best entry path after QA and backend.
+
+QA & TESTING  ·  ~13%
+
+Well above market-wide ~9%. This is HR Tech's signature supporting role.
+Payroll errors mean employees don't get paid correctly. Compliance errors
+mean companies face regulatory penalties. That zero-tolerance environment
+drives heavy QA investment. Established SMEs at ~17% lead, followed by
+Soonicorns (~16%) and Lala (~14%). At junior level, QA is the #1 profile
+at ~22% — the dominant entry path. At staff level, it drops to zero,
+confirming the familiar pattern: QA gets you in, but it's not a career
+destination. Invest in automation skills and plan a pivot within 2 years.
+
+AI & LLM APPLICATIONS  ·  ~10%
+
+Above market-wide ~7%. This is where HR Tech gets exciting. Early Startups
+at ~20% and Soonicorns at ~21% are leading the charge — resume screening,
+candidate matching, interview analytics, and workforce planning powered
+by LLMs. At junior level, AI/LLM is ~12%, the #4 profile. At entry level,
+it's ~11%. Companies are willing to hire relatively junior AI talent. At
+staff level, AI is ~10%, confirming a forming career track. This is one
+of the most accessible AI entry points in the market, because HR Tech
+companies need AI engineers who can ship features, not publish papers.
+
+DEVOPS & PLATFORM ENGINEERING  ·  ~8%
+
+Right at market average. T1 Global leads at ~28% (global-scale platform
+operations), Soonicorns at ~10%, and MNC Tech at ~32% (tiny sample). At
+staff level, DevOps is ~15%. A solid supporting role, primarily relevant
+at T1 Global and larger SMEs that need cloud infrastructure management.
+
+FRONTEND DEVELOPMENT  ·  ~6%
+
+Above market-wide ~4%. HR Tech products are heavily UI-driven — dashboards,
+forms, approval workflows — which drives above-average frontend demand.
+Unicorns lead at ~13%, Lala at ~7%, and SMEs at ~7%. At entry level,
+frontend is ~13%, making it a realistic entry path. If you're a React/
+Angular specialist, HR Tech has more room for you than most industries.
+
+SYSTEMS & EMBEDDED ENGINEERING  ·  ~6%
+
+Below market-wide ~9%, but notable for HR Tech. Concentrated in Lala
+(~13%) and SMEs (~6%). This is likely biometric hardware integration,
+attendance tracking devices, and on-premise deployment work. At senior
+level, Systems is ~11%. A niche track specific to HR Tech companies with
+physical hardware products.
+
+ENTERPRISE PLATFORMS  ·  ~5%
+
+Below market-wide ~10%. Concentrated in Unicorns (~19%) and Lala (~11%).
+This is Workday configuration, SAP SuccessFactors integration, and HR
+platform customization. A viable path if you want to work in HR platform
+implementation rather than product development.
+
+DATA ENGINEERING  ·  ~5%
+
+Right at market average. T1 Global at ~15% is the standout — building
+talent data pipelines and workforce analytics infrastructure at scale.
+At staff level, Data Engineering is ~12%. A growing track as HR Tech
+companies increasingly monetize their data assets.
+
+DATA SCIENCE & ML  ·  ~2%
+
+Above market-wide ~2%, and concentrated in Early Startups (~3%),
+Soonicorns (~3%), and Funded Startups (~3%). At entry level, Data Science
+is ~5%. Thin but present — these are talent analytics and workforce
+prediction models.
+
+NOTABLE GAPS
+
+Mobile Development at ~2% is below market-wide ~3%. HR products are
+web-first, with mobile as an afterthought. Employee self-service apps
+exist but aren't driving meaningful mobile hiring.
+
+Security Engineering at ~1% is below market-wide ~1%. HR data is
+sensitive (PII, payroll), yet security is underinvested. This may change
+as compliance requirements tighten.
+
+Data Analytics at ~0.2% is negligible. The analysis work in HR Tech is
+either baked into the product or done by the customer.
+
+Generalist SWE at ~1% — HR Tech hires for specific roles, not generalists.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: SENIORITY STRUCTURE — WHO HAS A CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-Level:     ~48%  — Below market-wide ~52%. HR Tech has a flatter
+                         seniority distribution, with more room at junior
+                         and entry levels than most industries.
+
+  Senior-Level:  ~31%  — Below market-wide ~33%. Slightly less senior-
+                         heavy, consistent with the startup-dominated
+                         employer mix.
+
+  Junior-Level:  ~12%  — Well above market-wide ~8%. This is the
+                         standout number. Nearly one in eight HR Tech
+                         roles is junior-level. One of the most junior-
+                         friendly industries in the market.
+
+  Staff-Level:    ~6%  — Right at market-wide ~6%. Staff roles skew
+                         backend (~27%), DevOps (~15%), and Data
+                         Engineering (~12%). A real IC ladder exists.
+
+  Entry-Level:    ~3%  — Nearly double the market-wide ~2%. Genuine
+                         entry-level hiring, concentrated in backend,
+                         frontend, and fullstack.
+
+WHAT THIS MEANS FOR FRESHERS
+
+HR Tech is one of the most accessible industries for freshers. Entry +
+junior combined at ~15% is nearly double the market average of ~9%. The
+employer mix of SMEs, Lala shops, and startups means lower hiring bars
+than MAANG-heavy or MNC-heavy industries.
+
+Junior role mix: QA at ~22% is the dominant entry path, followed by
+backend (~16%), fullstack (~13%), and AI/LLM (~12%). At entry level,
+backend (~24%), frontend (~13%), fullstack (~11%), Generalist SWE (~11%),
+and AI/LLM (~11%) all show meaningful shares.
+
+Your most realistic entry path: apply to Established SMEs (companies like
+Darwinbox, Keka, greytHR) for QA, backend, or fullstack roles. These
+companies are ~48% of the industry and have the broadest junior-friendly
+role mix. Early Startups at ~9% are also worth targeting if you have AI
+skills — they hire AI/LLM at ~20%.
+
+The trade-off is salary. Bangalore's median of ~₹20L is ~38% below the
+market-wide ₹32L. You won't earn cloud infrastructure money here. But
+you'll get real product engineering experience, genuine ownership, and a
+foundation you can leverage to move into higher-paying industries later.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: WHERE THE JOBS ARE — CITY CONCENTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Bangalore:   ~60% of HR Tech postings
+               Median salary ~₹20L. Range ₹4L–₹200L.
+               Below the market-wide Bangalore concentration of ~65%.
+               The median of ~₹20L is strikingly low — ~38% below the
+               market-wide ₹32L. This reflects the SME and startup-
+               dominated employer mix. The ceiling of ₹200L exists but
+               is likely one or two senior roles at T1 Global companies.
+               For realistic fresher expectations, think ₹4-8L entry,
+               ₹10-15L with 1-2 years experience.
+
+  Delhi NCR:   ~18% of HR Tech postings
+               Median salary ~₹14L. Range ₹4L–₹50L.
+               The big surprise. Delhi NCR at ~18% is nearly 3x its
+               market-wide share of ~7%. HR Tech has a genuine Delhi
+               hub — many Indian HR software companies are headquartered
+               in Gurgaon and Noida. The median of ~₹14L is low even by
+               HR Tech standards, suggesting heavy junior and Lala shop
+               hiring. But the volume is real.
+
+  Mumbai:      ~5% of HR Tech postings
+               Median salary ~₹18L. Range ₹4L–₹27L.
+               Above its market-wide share of ~4%. Mumbai's HR Tech
+               presence is driven by payroll and compliance companies
+               serving the financial sector. The low ceiling of ₹27L
+               tells you there are almost no senior roles here.
+
+  Pune:        ~5% of HR Tech postings
+               Median salary ~₹14L. Range ₹7L–₹50L.
+               Below market share. A few SMEs and startups. The ₹14L
+               median reflects mostly mid-level SME roles.
+
+  Hyderabad:   ~5% of HR Tech postings
+               Median salary ~₹14L. Range ₹7L–₹61L.
+               Below market share. Similar to Pune — a handful of
+               companies, no major concentration.
+
+  Chennai:     ~5% of HR Tech postings
+               Median salary ~₹23L. Range ₹6L–₹47L.
+               The highest non-Bangalore median. This might be driven
+               by a specific T1 Global or soonicorn presence. Small
+               but the salary data suggests slightly more senior roles.
+
+  Kolkata:     ~2% of HR Tech postings
+               Median salary ~₹11L. Range ₹6L–₹22L.
+               Above market-wide share of ~1%. Some HR Tech companies
+               have Kolkata offices for cost-efficient development.
+               Lowest salaries in the industry.
+
+NOTE ON SALARIES: HR Tech pays significantly less than the market average
+across every city. Bangalore at ₹20L (vs ₹32L), Delhi at ₹14L (vs ₹31L),
+Hyderabad at ₹14L (vs ₹29L) — the discount is consistent and substantial.
+This is the price of working in a startup-and-SME-dominated industry
+without MAANG or MNC Tech employers pulling salaries upward. It's a
+legitimate trade-off: lower pay for higher accessibility and faster
+ownership.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. YES — HR TECH IS ONE OF THE BEST INDUSTRIES FOR FRESHERS.
+   Entry + junior at ~15% is nearly double the market average. The
+   employer mix (SMEs, startups, small shops) means lower hiring bars,
+   smaller candidate pools, and more willingness to train. If you're from
+   a tier 2/3 college and struggling to crack MAANG or big MNC interviews,
+   HR Tech is a genuinely good first landing spot.
+
+2. QA IS YOUR EASIEST PATH IN — BUT HAVE AN EXIT PLAN.
+   QA is the #1 junior profile at ~22%. Companies like Darwinbox, Keka,
+   and greytHR need testers who can validate payroll calculations,
+   compliance workflows, and data migrations. Learn Selenium, API testing,
+   and basic SQL. But plan to pivot within 1-2 years — QA drops to zero
+   at staff level. Target SDET or backend as your next move.
+
+3. AI/LLM IS THE HIGHEST-UPSIDE ENTRY PATH.
+   AI at ~12% of junior roles and ~11% of entry roles is remarkable for
+   an industry this size. Early Startups hire AI at ~20%. Learn LLM APIs
+   (OpenAI, Claude), basic NLP (resume parsing, entity extraction), and
+   how to build simple recommendation systems. HR Tech companies need AI
+   engineers who can ship features, not researchers — this matches the
+   skill profile of a motivated fresher with practical ML knowledge.
+
+4. TARGET ESTABLISHED SMEs — THEY ARE THE INDUSTRY.
+   ~48% of all HR Tech hiring. Companies like Darwinbox, Keka, greytHR,
+   PeopleStrong, and HROne are your primary targets. Backend, fullstack,
+   and QA roles at these companies are the highest-volume, most accessible
+   positions. Apply through their careers pages directly — HR Tech SMEs
+   rarely recruit through campus drives.
+
+5. DELHI NCR IS A LEGITIMATE ALTERNATIVE TO BANGALORE.
+   At ~18%, Delhi NCR has nearly 3x its market share. If you're based in
+   North India, you don't need to relocate to Bangalore. Gurgaon and
+   Noida host multiple HR Tech companies. Pay will be lower (~₹14L
+   median), but so is cost of living.
+
+6. THE MID-CAREER PLAY: MOVE TO A HIGHER-PAYING INDUSTRY AFTER 2-3 YEARS.
+   HR Tech's salary discount is real and persistent. After 2-3 years of
+   backend or fullstack experience at an HR Tech SME, your skills are
+   fully transferable to SaaS, fintech, or e-commerce — where the same
+   role pays 50-80% more. Use HR Tech as your launchpad, not your
+   destination — unless you genuinely love the domain and find a T1
+   Global or unicorn that pays competitively.
+
+7. DATA ENGINEERING IS A HIDDEN GEM AT T1 GLOBAL.
+   T1 Global employers hire Data Engineering at ~15%, with DevOps at ~28%
+   and backend at ~32%. If you develop Spark, Kafka, and data pipeline
+   skills alongside your backend fundamentals, you become competitive for
+   the small but premium T1 Global hiring pool — companies like LinkedIn
+   or Workday that pay well above the industry median.
+
+================================================================================
+                              END OF CONTENT
+================================================================================

@@ -1,0 +1,297 @@
+{
+  "Data Analytics & BI": {
+    "core": [
+      {"id": "dabi_powerbi", "name": "Power BI / Microsoft BI Stack"},
+      {"id": "dabi_oracle_bi", "name": "Oracle BI / EPM Stack"},
+      {"id": "dabi_cloud_analytics", "name": "Cloud Data Warehouse & Analytics"},
+      {"id": "dabi_db_analyst", "name": "SQL / Database-Heavy Analyst"},
+      {"id": "dabi_other_bi_platform", "name": "Other BI Platforms (Tableau, Qlik, SAP BI, Looker)"}
+    ],
+    "auxiliary": [
+      {"id": "aux_etl_integration", "name": "ETL & Integration"},
+      {"id": "aux_programming", "name": "Programming"},
+      {"id": "aux_data_governance", "name": "Data Governance"},
+      {"id": "aux_devops", "name": "DevOps Engineering"}
+    ]
+  },
+  "Data Engineering": {
+    "core": [
+      {"id": "de_data_platform", "name": "Data Platform / Pipeline Engineering"},
+      {"id": "de_database_centric", "name": "Database-Centric DE"}
+    ],
+    "auxiliary": [
+      {"id": "aux_batch_processing", "name": "Batch Processing"},
+      {"id": "aux_streaming", "name": "Streaming"},
+      {"id": "aux_cloud_dwh", "name": "Cloud DWH"},
+      {"id": "aux_etl_orchestration", "name": "ETL Orchestration"},
+      {"id": "aux_cloud_infra", "name": "Cloud Infrastructure"},
+      {"id": "aux_nosql", "name": "NoSQL"},
+      {"id": "aux_bi_reporting", "name": "BI Reporting"},
+      {"id": "aux_devops_cicd", "name": "DevOps CI/CD"},
+      {"id": "aux_ml_ai", "name": "ML/AI"},
+      {"id": "aux_data_governance", "name": "Data Governance"},
+      {"id": "aux_app_development", "name": "App Development"}
+    ]
+  },
+  "Data Science & ML": {
+    "core": [
+      {"id": "dsml_nlp", "name": "NLP / NLU"},
+      {"id": "dsml_cv", "name": "Computer Vision"},
+      {"id": "dsml_genai_llm", "name": "GenAI / LLM Applications"},
+      {"id": "dsml_classical_ml", "name": "Classical ML / Statistical Modeling"},
+      {"id": "dsml_speech_audio", "name": "Speech & Audio Processing"},
+      {"id": "dsml_edge_embedded_ml", "name": "Edge / Embedded ML"}
+    ],
+    "auxiliary": [
+      {"id": "aux_dl_frameworks", "name": "DL Frameworks"},
+      {"id": "aux_mlops", "name": "MLOps"},
+      {"id": "aux_big_data", "name": "Big Data"},
+      {"id": "aux_cloud_infra", "name": "Cloud Infrastructure"},
+      {"id": "aux_data_engineering", "name": "Data Engineering"},
+      {"id": "aux_app_development", "name": "App Development"}
+    ]
+  },
+  "AI & LLM Applications": {
+    "core": [
+      {"id": "ai_llm_app_builder", "name": "LLM Application Developer"},
+      {"id": "ai_ml_engineer", "name": "ML / DL Engineer (Model-Centric)"},
+      {"id": "ai_conversational", "name": "Conversational / Voice AI"},
+      {"id": "ai_swe_integration", "name": "AI-Integrated Software Engineer"}
+    ],
+    "auxiliary": [
+      {"id": "aux_cloud_containers", "name": "Cloud & Container Infrastructure"},
+      {"id": "aux_frontend", "name": "Frontend"},
+      {"id": "aux_backend_data", "name": "Backend & Data Layer"},
+      {"id": "aux_devops_cicd", "name": "DevOps CI/CD"},
+      {"id": "aux_ai_governance", "name": "AI Governance"},
+      {"id": "aux_enterprise_ai", "name": "Enterprise AI Platforms"}
+    ]
+  },
+  "Backend Development": {
+    "core": [
+      {"id": "be_java_spring", "name": "Java / Spring"},
+      {"id": "be_dotnet", "name": "C# / .NET"},
+      {"id": "be_nodejs", "name": "Node.js / JavaScript Backend"},
+      {"id": "be_python", "name": "Python Backend"},
+      {"id": "be_golang", "name": "Go Backend"},
+      {"id": "be_language_agnostic", "name": "Language-Agnostic / Multi-Language"}
+    ],
+    "auxiliary": [
+      {"id": "aux_messaging", "name": "Messaging & Event-Driven"},
+      {"id": "aux_cloud_containers", "name": "Cloud & Container Infrastructure"},
+      {"id": "aux_frontend", "name": "Frontend Overlap"},
+      {"id": "aux_devops_cicd", "name": "DevOps CI/CD"},
+      {"id": "aux_api_design", "name": "API Design & Integration"},
+      {"id": "aux_auth_security", "name": "Auth & Security"},
+      {"id": "aux_big_data", "name": "Big Data"},
+      {"id": "aux_ai_llm", "name": "AI/LLM Integration"}
+    ]
+  },
+  "Fullstack Development": {
+    "core": [
+      {"id": "fs_java", "name": "Java / Spring Fullstack"},
+      {"id": "fs_dotnet", "name": "C# / .NET Fullstack"},
+      {"id": "fs_javascript", "name": "JavaScript / Node.js Fullstack"},
+      {"id": "fs_python", "name": "Python Fullstack"},
+      {"id": "fs_backend_agnostic", "name": "Backend-Agnostic Fullstack"}
+    ],
+    "auxiliary": [
+      {"id": "aux_react", "name": "React Frontend"},
+      {"id": "aux_angular", "name": "Angular Frontend"},
+      {"id": "aux_vue", "name": "Vue Frontend"},
+      {"id": "aux_frontend_general", "name": "Frontend General"},
+      {"id": "aux_messaging", "name": "Messaging"},
+      {"id": "aux_cloud_containers", "name": "Cloud & Container Infrastructure"},
+      {"id": "aux_devops_cicd", "name": "DevOps CI/CD"},
+      {"id": "aux_mobile", "name": "Mobile"},
+      {"id": "aux_testing", "name": "Testing"},
+      {"id": "aux_ai_llm", "name": "AI/LLM Integration"}
+    ]
+  },
+  "Frontend Development": {
+    "core": [
+      {
+        "id": "fe_react",
+        "name": "React Developer"
+      },
+      {
+        "id": "fe_angular",
+        "name": "Angular Developer"
+      },
+      {
+        "id": "fe_vue",
+        "name": "Vue Developer"
+      },
+      {
+        "id": "fe_multi_framework",
+        "name": "Multi-Framework Frontend Developer"
+      },
+      {
+        "id": "fe_framework_agnostic",
+        "name": "Framework-Agnostic Frontend"
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_nodejs_backend",
+        "name": "Node.js Backend"
+      },
+      {
+        "id": "aux_testing",
+        "name": "Frontend Testing"
+      },
+      {
+        "id": "aux_cicd_devops",
+        "name": "CI/CD & DevOps"
+      },
+      {
+        "id": "aux_cloud",
+        "name": "Cloud Infrastructure"
+      },
+      {
+        "id": "aux_mobile",
+        "name": "Mobile / Cross-Platform"
+      },
+      {
+        "id": "aux_database",
+        "name": "Database / Backend Data"
+      }
+    ]
+  },
+  "DevOps & Platform Engineering": {
+    "core": [
+      {"id": "devops_cloud_native", "name": "Cloud Platform / Kubernetes Engineer"},
+      {"id": "devops_sre", "name": "SRE / Observability Engineer"},
+      {"id": "devops_cicd", "name": "CI/CD / Build Engineer"},
+      {"id": "devops_infra_sysadmin", "name": "Infrastructure / Systems Engineer"},
+      {"id": "devops_network", "name": "Network Engineer"}
+    ],
+    "auxiliary": [
+      {"id": "aux_cloud_services", "name": "Cloud Platform Services"},
+      {"id": "aux_database_admin", "name": "Database Administration"},
+      {"id": "aux_security", "name": "Security / DevSecOps"},
+      {"id": "aux_messaging", "name": "Messaging"},
+      {"id": "aux_app_development", "name": "App Development Overlap"},
+      {"id": "aux_big_data_infra", "name": "Big Data Infrastructure"},
+      {"id": "aux_ai_ml_infra", "name": "AI/LLM/ML Infrastructure"}
+    ]
+  },
+  "Mobile Development": {
+    "core": [
+      {"id": "mob_android", "name": "Android Native"},
+      {"id": "mob_ios", "name": "iOS Native"},
+      {"id": "mob_cross_platform", "name": "Cross-Platform Mobile"}
+    ],
+    "auxiliary": [
+      {"id": "aux_backend_api", "name": "Backend & API Integration"},
+      {"id": "aux_cicd_devops", "name": "Mobile CI/CD & DevOps"},
+      {"id": "aux_testing", "name": "Mobile Testing & QA"},
+      {"id": "aux_web_frontend", "name": "Web Frontend Overlap"},
+      {"id": "aux_fintech", "name": "Fintech / Banking Domain"}
+    ]
+  },
+  "QA & Testing": {
+    "core": [
+      {"id": "qa_automation", "name": "Test Automation Engineer"},
+      {"id": "qa_performance", "name": "Performance Test Engineer"},
+      {"id": "qa_mobile", "name": "Mobile QA Engineer"},
+      {"id": "qa_manual", "name": "Manual / Functional QA"},
+      {"id": "qa_embedded", "name": "Embedded / Systems QA"}
+    ],
+    "auxiliary": [
+      {"id": "aux_cicd", "name": "CI/CD Integration"},
+      {"id": "aux_cloud_containers", "name": "Cloud & Container Infrastructure"},
+      {"id": "aux_database", "name": "Database Testing"},
+      {"id": "aux_security_testing", "name": "Security Testing"},
+      {"id": "aux_monitoring", "name": "Monitoring & Observability"},
+      {"id": "aux_domain_healthcare", "name": "Healthcare / Regulated Domain"}
+    ]
+  },
+  "Systems & Embedded Engineering": {
+    "core": [
+      {"id": "se_embedded_firmware", "name": "Embedded / Firmware Engineer"},
+      {"id": "se_automotive", "name": "Automotive Embedded"},
+      {"id": "se_hdl_chip", "name": "HDL / Chip Design / FPGA"},
+      {"id": "se_systems_kernel", "name": "Systems / Kernel / OS Engineer"},
+      {"id": "se_network_telecom", "name": "Network / Telecom Systems Engineer"},
+      {"id": "se_mainframe", "name": "Mainframe Engineer"},
+      {"id": "se_android_platform", "name": "Android Platform / BSP Engineer"}
+    ],
+    "auxiliary": [
+      {"id": "aux_testing", "name": "Testing & Validation"},
+      {"id": "aux_wireless_iot", "name": "Wireless / IoT Protocols"},
+      {"id": "aux_cad_engineering", "name": "CAD / Engineering Software"},
+      {"id": "aux_security", "name": "Security / Cryptography"},
+      {"id": "aux_ml_edge", "name": "ML / Edge AI"},
+      {"id": "aux_cloud_containers", "name": "Cloud & Containers"},
+      {"id": "aux_cicd_devops", "name": "CI/CD & DevOps"}
+    ]
+  },
+  "Security Engineering": {
+    "core": [
+      {"id": "sec_iam_identity", "name": "IAM / Identity Engineer"},
+      {"id": "sec_infra_network", "name": "Infrastructure / Network Security Engineer"},
+      {"id": "sec_appsec", "name": "Application Security Engineer"},
+      {"id": "sec_cloud_devsecops", "name": "Cloud Security / DevSecOps Engineer"}
+    ],
+    "auxiliary": [
+      {"id": "aux_cryptography", "name": "Cryptography & Encryption"},
+      {"id": "aux_compliance", "name": "Compliance & Standards"},
+      {"id": "aux_monitoring", "name": "Security Monitoring & Observability"},
+      {"id": "aux_app_development", "name": "Application Development Overlap"},
+      {"id": "aux_databases", "name": "Database Security"}
+    ]
+  },
+  "Enterprise Platforms": {
+    "core": [
+      {"id": "ep_sap", "name": "SAP Developer / Consultant"},
+      {"id": "ep_salesforce", "name": "Salesforce Developer"},
+      {"id": "ep_servicenow", "name": "ServiceNow Developer"},
+      {"id": "ep_power_platform", "name": "Microsoft Power Platform / Low-Code"},
+      {"id": "ep_integration", "name": "Enterprise Integration Developer"},
+      {"id": "ep_other_erp_crm", "name": "Other ERP / CRM Platforms"}
+    ],
+    "auxiliary": [
+      {"id": "aux_databases", "name": "Database & Data Management"},
+      {"id": "aux_etl", "name": "ETL & Data Integration"},
+      {"id": "aux_bi", "name": "BI & Reporting"},
+      {"id": "aux_cloud", "name": "Cloud Infrastructure"},
+      {"id": "aux_frontend", "name": "Frontend / UI Development"},
+      {"id": "aux_java_dotnet", "name": "Java / .NET Development"},
+      {"id": "aux_cicd_devops", "name": "CI/CD & DevOps"},
+      {"id": "aux_cad", "name": "CAD / Engineering Software"}
+    ]
+  },
+  "Domain-Specific Development": {
+    "core": [
+      {"id": "ds_fintech", "name": "Fintech / Payments Developer"},
+      {"id": "ds_cms_content", "name": "CMS / Content Platform Developer"},
+      {"id": "ds_cad_engineering", "name": "CAD / Engineering Software Developer"},
+      {"id": "ds_healthcare", "name": "Healthcare / Life Sciences Developer"},
+      {"id": "ds_game", "name": "Game Developer"},
+      {"id": "ds_general_swe", "name": "General Software Engineer (Domain Company)"}
+    ],
+    "auxiliary": [
+      {"id": "aux_frontend", "name": "Frontend / UI Development"},
+      {"id": "aux_messaging", "name": "Messaging & Event-Driven"},
+      {"id": "aux_cloud_infra", "name": "Cloud & Container Infrastructure"},
+      {"id": "aux_devops_cicd", "name": "CI/CD & DevOps"},
+      {"id": "aux_mobile", "name": "Mobile Development"},
+      {"id": "aux_enterprise", "name": "Enterprise Systems Overlap"}
+    ]
+  },
+  "Generalist Software Engineer": {
+    "core": [
+      {"id": "gen_process_knowledge", "name": "Process & Knowledge-Centric SWE"},
+      {"id": "gen_infra_leaning", "name": "Infrastructure-Leaning Generalist"},
+      {"id": "gen_appdev_leaning", "name": "Application-Development-Leaning Generalist"},
+      {"id": "gen_mobile_leaning", "name": "Mobile-Leaning Generalist"}
+    ],
+    "auxiliary": [
+      {"id": "aux_version_control", "name": "Version Control"},
+      {"id": "aux_project_mgmt", "name": "Project Management & Collaboration"},
+      {"id": "aux_testing", "name": "Testing"},
+      {"id": "aux_ai_ml", "name": "AI / ML Awareness"}
+    ]
+  }
+}

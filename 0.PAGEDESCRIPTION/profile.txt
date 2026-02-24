@@ -1,0 +1,283 @@
+DESKTOP VIEW
+════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                                         │
+│  ── PRIMARY PROFILE NAME ──                                                                             │
+│                                                                                                         │
+│  [intro paragraph describing this primary profile - what it is, what practitioners do,                  │
+│   and what the market looks like based on Ingrid's analysis of job postings]                             │
+│                                                                                                         │
+│  [second paragraph with key market signals, dominant languages, cloud adoption rates,                   │
+│   and general advice for positioning yourself in this profile]                                           │
+│                                                                                                         │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+STATE 1: DEFAULT (no selection — right panel shows Foundation Technologies)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+┌─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                                         │
+│  ┌──────────────────────────────────────────────┐   ┌─────────────────────────────────────────────────┐ │
+│  │                                              │   │                                                 │ │
+│  │  ── SECONDARY PROFILES ─────────────────     │   │  ── FOUNDATION TECHNOLOGIES ──                  │ │
+│  │                                              │   │                                                 │ │
+│  │  [brief description of what secondary        │   │  [brief description - universal skills          │ │
+│  │   profiles represent and that they sum        │   │   across all specializations]                   │ │
+│  │   to 100%]                                   │   │                                                 │ │
+│  │                                              │   │  Foundation Category 1                           │ │
+│  │  ┌────────────────┐ ┌────────────────┐       │   │  ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐           │ │
+│  │  │ sec prof 1  X% │ │ sec prof 2  X% │       │   │  │tech 1│ │tech 2│ │tech 3│ │tech 4│           │ │
+│  │  └────────────────┘ └────────────────┘       │   │  └──────┘ └──────┘ └──────┘ └──────┘           │ │
+│  │  ┌────────────────┐ ┌────────────────┐       │   │                                                 │ │
+│  │  │ sec prof 3  X% │ │ sec prof 4  X% │       │   │  Foundation Category 2                           │ │
+│  │  └────────────────┘ └────────────────┘       │   │  ┌──────┐ ┌──────┐ ┌──────┐                     │ │
+│  │                                              │   │  │tech 1│ │tech 2│ │tech 3│                     │ │
+│  │                                              │   │  └──────┘ └──────┘ └──────┘                     │ │
+│  ├──────────────────────────────────────────────┤   │                                                 │ │
+│  │                                              │   │  Foundation Category 3                           │ │
+│  │  ── AUXILIARY ROLES ────────────────────     │   │  ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐  │ │
+│  │                                              │   │  │tech 1│ │tech 2│ │tech 3│ │tech 4│ │tech 5│  │ │
+│  │  [brief description - related roles that     │   │  └──────┘ └──────┘ └──────┘ └──────┘ └──────┘  │ │
+│  │   overlap, percentages don't sum to 100%]    │   │                                                 │ │
+│  │                                              │   │  Foundation Category 4                           │ │
+│  │  aux role 1  ████████████████░░░░░  XX.X%    │   │  ┌──────┐ ┌──────┐                              │ │
+│  │  aux role 2  █████████████░░░░░░░░  XX.X%    │   │  │tech 1│ │tech 2│                              │ │
+│  │  aux role 3  ████████░░░░░░░░░░░░░  XX.X%    │   │  └──────┘ └──────┘                              │ │
+│  │  aux role 4  ███████░░░░░░░░░░░░░░  XX.X%    │   │                                                 │ │
+│  │  aux role 5  ██░░░░░░░░░░░░░░░░░░░   X.X%    │   │  ...more foundation categories                  │ │
+│  │  aux role 6  ██░░░░░░░░░░░░░░░░░░░   X.X%    │   │                                                 │ │
+│  │                                              │   │                                                 │ │
+│  └──────────────────────────────────────────────┘   └─────────────────────────────────────────────────┘ │
+│                                                                                                         │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+STATE 2: CLICKED A SECONDARY PROFILE (right panel swaps to detail view)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+┌─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                                         │
+│  ┌──────────────────────────────────────────────┐   ┌─────────────────────────────────────────────────┐ │
+│  │                                              │   │                                                 │ │
+│  │  ── SECONDARY PROFILES ─────────────────     │   │  SECONDARY PROFILE NAME                   XX.X% │ │
+│  │                                              │   │  ──────────────────────────────────────────────  │ │
+│  │  [brief description]                         │   │                                                 │ │
+│  │                                              │   │  [description of this specialization]            │ │
+│  │  ┌────────────────┐ ┌────────────────┐       │   │                                                 │ │
+│  │  │▶sec prof 1  X%▐│ │ sec prof 2  X% │       │   │  Subcategory 1                                  │ │
+│  │  └═══[ACTIVE]═════┘ └────────────────┘       │   │  ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐  │ │
+│  │  ┌────────────────┐ ┌────────────────┐       │   │  │tech 1│ │tech 2│ │tech 3│ │tech 4│ │tech 5│  │ │
+│  │  │ sec prof 3  X% │ │ sec prof 4  X% │       │   │  └──────┘ └──────┘ └──────┘ └──────┘ └──────┘  │ │
+│  │  └────────────────┘ └────────────────┘       │   │                                                 │ │
+│  │                                              │   │  Subcategory 2                                  │ │
+│  ├──────────────────────────────────────────────┤   │  ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐           │ │
+│  │                                              │   │  │tech 1│ │tech 2│ │tech 3│ │tech 4│           │ │
+│  │  ── AUXILIARY ROLES ────────────────────     │   │  └──────┘ └──────┘ └──────┘ └──────┘           │ │
+│  │                                              │   │                                                 │ │
+│  │  aux role 1  ████████████████░░░░░  XX.X%    │   │  Subcategory 3                                  │ │
+│  │  aux role 2  █████████████░░░░░░░░  XX.X%    │   │  ┌──────┐ ┌──────┐ ┌──────┐                     │ │
+│  │  aux role 3  ████████░░░░░░░░░░░░░  XX.X%    │   │  │tech 1│ │tech 2│ │tech 3│                     │ │
+│  │  aux role 4  ███████░░░░░░░░░░░░░░  XX.X%    │   │  └──────┘ └──────┘ └──────┘                     │ │
+│  │  aux role 5  ██░░░░░░░░░░░░░░░░░░░   X.X%    │   │                                                 │ │
+│  │  aux role 6  ██░░░░░░░░░░░░░░░░░░░   X.X%    │   │  Subcategory 4                                  │ │
+│  │                                              │   │  ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐           │ │
+│  └──────────────────────────────────────────────┘   │  │tech 1│ │tech 2│ │tech 3│ │tech 4│           │ │
+│                                                     │  └──────┘ └──────┘ └──────┘ └──────┘           │ │
+│                                                     │                                                 │ │
+│                                                     │  ...more subcategories as needed                 │ │
+│                                                     │                                                 │ │
+│                                                     └─────────────────────────────────────────────────┘ │
+│                                                                                                         │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+STATE 3: CLICKED AN AUXILIARY ROLE (right panel shows aux role detail)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+┌─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                                         │
+│  ┌──────────────────────────────────────────────┐   ┌─────────────────────────────────────────────────┐ │
+│  │                                              │   │                                                 │ │
+│  │  ── SECONDARY PROFILES ─────────────────     │   │  AUXILIARY ROLE NAME                      XX.X% │ │
+│  │                                              │   │  ──────────────────────────────────────────────  │ │
+│  │  [brief description]                         │   │                                                 │ │
+│  │                                              │   │  [description of this auxiliary role and         │ │
+│  │  ┌────────────────┐ ┌────────────────┐       │   │   how it overlaps with the primary profile]     │ │
+│  │  │ sec prof 1  X% │ │ sec prof 2  X% │       │   │                                                 │ │
+│  │  └────────────────┘ └────────────────┘       │   │  Subcategory 1                                  │ │
+│  │  ┌────────────────┐ ┌────────────────┐       │   │  ┌──────┐ ┌──────┐ ┌──────┐                     │ │
+│  │  │ sec prof 3  X% │ │ sec prof 4  X% │       │   │  │tech 1│ │tech 2│ │tech 3│                     │ │
+│  │  └────────────────┘ └────────────────┘       │   │  └──────┘ └──────┘ └──────┘                     │ │
+│  │                                              │   │                                                 │ │
+│  ├──────────────────────────────────────────────┤   │  Subcategory 2                                  │ │
+│  │                                              │   │  ┌──────┐ ┌──────┐                              │ │
+│  │  ── AUXILIARY ROLES ────────────────────     │   │  │tech 1│ │tech 2│                              │ │
+│  │                                              │   │  └──────┘ └──────┘                              │ │
+│  │  aux role 1  ████████████████░░░░░  XX.X%    │   │                                                 │ │
+│  │  aux role 2  █████████████░░░░░░░░  XX.X% ◄──│   │  ...more subcategories                          │ │
+│  │  aux role 3  ████████░░░░░░░░░░░░░  XX.X%    │   │                                                 │ │
+│  │  aux role 4  ███████░░░░░░░░░░░░░░  XX.X%    │   │                                                 │ │
+│  │  aux role 5  ██░░░░░░░░░░░░░░░░░░░   X.X%    │   │                                                 │ │
+│  │  aux role 6  ██░░░░░░░░░░░░░░░░░░░   X.X%    │   │                                                 │ │
+│  │            [ACTIVE] ▲                        │   │                                                 │ │
+│  └──────────────────────────────────────────────┘   └─────────────────────────────────────────────────┘ │
+│                                                                                                         │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+SECTION 2: PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+┌─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                                         │
+│  ── PRACTICES & PRINCIPLES ──                                                                           │
+│                                                                                                         │
+│  [brief description of what this section represents - conceptual foundations                             │
+│   that distinguish senior practitioners from tool operators]                                             │
+│                                                                                                         │
+│  knowledge area 1   ████████████████████████░░░  XX.X%                                                  │
+│  knowledge area 2   ████████████████████░░░░░░░  XX.X%                                                  │
+│  knowledge area 3   █████████████░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 4   ████████████░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 5   █████████░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│                        ▼ (clicked — expands with ~200ms ease-out)                                       │
+│                     ┌──────────────────────────────────────────────┐                                     │
+│                     │ ┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐ │                                     │
+│                     │ │detail 1│ │detail 2│ │detail 3│ │detail 4│ │                                     │
+│                     │ └────────┘ └────────┘ └────────┘ └────────┘ │                                     │
+│                     └──────────────────────────────────────────────┘                                     │
+│  knowledge area 6   ████████░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 7   ████████░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 8   ███████░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 9   ██████░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 10  ██████░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 11  █████░░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 12  █████░░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 13  ████░░░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 14  ████░░░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 15  ███░░░░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 16  ███░░░░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 17  ███░░░░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 18  ██░░░░░░░░░░░░░░░░░░░░░░░░░  XX.X%                                                  │
+│  knowledge area 19  ██░░░░░░░░░░░░░░░░░░░░░░░░░   X.X%                                                  │
+│                                                                                                         │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+MOBILE / TABLET VIEW — STACKED
+═══════════════════════════════════════════
+
+┌───────────────────────────────────────┐
+│                                       │
+│  ── PRIMARY PROFILE NAME ──           │
+│                                       │
+│  [intro paragraph]                    │
+│                                       │
+└───────────────────────────────────────┘
+
+┌───────────────────────────────────────┐
+│                                       │
+│  ── SECONDARY PROFILES ───────────    │
+│                                       │
+│  [brief description]                  │
+│                                       │
+│  ┌──────────────┐ ┌──────────────┐    │
+│  │ sec prof 1 X%│ │ sec prof 2 X%│    │
+│  └──────────────┘ └──────────────┘    │
+│  ┌──────────────┐ ┌──────────────┐    │
+│  │ sec prof 3 X%│ │ sec prof 4 X%│    │
+│  └──────────────┘ └──────────────┘    │
+│                                       │
+├───────────────────────────────────────┤
+│                                       │
+│  ── AUXILIARY ROLES ──────────────    │
+│                                       │
+│  aux role 1 ████████████░░░  XX.X%    │
+│  aux role 2 █████████░░░░░░  XX.X%    │
+│  aux role 3 ██████░░░░░░░░░  XX.X%    │
+│  aux role 4 █████░░░░░░░░░░  XX.X%    │
+│  aux role 5 ██░░░░░░░░░░░░░   X.X%    │
+│  aux role 6 ██░░░░░░░░░░░░░   X.X%    │
+│                                       │
+└───────────────────────────────────────┘
+
+        │ click sec prof / aux role
+        │ smooth scroll ↓
+        ▼
+
+┌───────────────────────────────────────┐
+│                                       │
+│  ┌─ Showing: sec prof 1 ─── ✕ ──┐    │
+│  │                          XX.X%│    │
+│  │                               │    │
+│  │  [description]                │    │
+│  │                               │    │
+│  │  Subcategory 1                │    │
+│  │  ┌──────┐ ┌──────┐ ┌──────┐  │    │
+│  │  │tech 1│ │tech 2│ │tech 3│  │    │
+│  │  └──────┘ └──────┘ └──────┘  │    │
+│  │                               │    │
+│  │  Subcategory 2                │    │
+│  │  ┌──────┐ ┌──────┐           │    │
+│  │  │tech 1│ │tech 2│           │    │
+│  │  └──────┘ └──────┘           │    │
+│  │                               │    │
+│  │  ...more subcategories        │    │
+│  │                               │    │
+│  └───────────────────────────────┘    │
+│                                       │
+└───────────────────────────────────────┘
+
+        │ scroll continues ↓
+        ▼
+
+┌───────────────────────────────────────┐
+│                                       │
+│  ── PRACTICES & PRINCIPLES ──         │
+│                                       │
+│  [description]                        │
+│                                       │
+│  know area 1 ██████████████░░  XX.X%  │
+│  know area 2 ███████████░░░░░  XX.X%  │
+│  know area 3 ████████░░░░░░░░  XX.X%  │
+│       ▼ (tapped — accordion expand)   │
+│     ┌──────────────────────────────┐  │
+│     │ ┌────────┐ ┌────────┐       │  │
+│     │ │detail 1│ │detail 2│       │  │
+│     │ └────────┘ └────────┘       │  │
+│     │ ┌────────┐ ┌────────┐       │  │
+│     │ │detail 3│ │detail 4│       │  │
+│     │ └────────┘ └────────┘       │  │
+│     └──────────────────────────────┘  │
+│  know area 4 ██████░░░░░░░░░░  XX.X%  │
+│  know area 5 █████░░░░░░░░░░░  XX.X%  │
+│  ...                                  │
+│  know area 19 ██░░░░░░░░░░░░░   X.X%  │
+│                                       │
+└───────────────────────────────────────┘
+
+
+INTERACTION SUMMARY:
+────────────────────
+Desktop:
+  • Left panel = navigation (sec profiles pills + aux roles bars)
+  • Right panel = detail view (default: Foundation Technologies)
+  • Click sec profile pill → right panel shows specialization detail
+  • Click aux role bar → right panel shows aux role detail
+  • Click active item again or ✕ → return to Foundation Technologies default
+
+Mobile/Tablet:
+  • Top section = navigation (pills + bars)
+  • Bottom section = detail view
+  • Tap pill/bar → smooth scroll to detail section below
+  • Sticky label "Showing: [name] ✕" for context
+  • ✕ closes detail, returns to Foundation Technologies default
+
+Practices & Principles (both viewports):
+  • Horizontal bar chart, full width
+  • Click/tap any bar → accordion expand with ~200ms ease-out
+  • Detail pills appear inline below the bar
+  • Only one row expanded at a time
+  • Collapse previous when opening new

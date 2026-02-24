@@ -1,0 +1,114 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Systems & Embedded Engineering",
+  "core_distribution": {
+    "aggregate": {
+      "se_embedded_firmware": "31.9%",
+      "se_systems_kernel": "30.2%",
+      "se_network_telecom": "12.4%",
+      "se_mainframe": "8.1%",
+      "se_hdl_chip": "7.1%",
+      "se_automotive": "6.8%",
+      "se_android_platform": "3.4%"
+    },
+    "ENTRY LEVEL": {
+      "se_embedded_firmware": "46.5%",
+      "se_systems_kernel": "39.5%",
+      "se_hdl_chip": "4.7%",
+      "se_network_telecom": "4.7%",
+      "se_mainframe": "2.3%",
+      "se_android_platform": "2.3%"
+    },
+    "JUNIOR LEVEL": {
+      "se_embedded_firmware": "36.0%",
+      "se_systems_kernel": "26.7%",
+      "se_automotive": "14.8%",
+      "se_network_telecom": "9.3%",
+      "se_hdl_chip": "5.5%",
+      "se_mainframe": "5.1%",
+      "se_android_platform": "1.7%"
+    },
+    "MID LEVEL": {
+      "se_embedded_firmware": "33.4%",
+      "se_systems_kernel": "30.7%",
+      "se_network_telecom": "10.9%",
+      "se_mainframe": "8.3%",
+      "se_automotive": "6.5%",
+      "se_hdl_chip": "5.5%",
+      "se_android_platform": "4.5%"
+    },
+    "SENIOR LEVEL": {
+      "se_systems_kernel": "30.6%",
+      "se_embedded_firmware": "28.8%",
+      "se_network_telecom": "15.4%",
+      "se_mainframe": "9.1%",
+      "se_hdl_chip": "7.5%",
+      "se_automotive": "6.4%",
+      "se_android_platform": "2.3%"
+    },
+    "STAFF LEVEL": {
+      "se_embedded_firmware": "31.1%",
+      "se_systems_kernel": "27.8%",
+      "se_hdl_chip": "16.2%",
+      "se_network_telecom": "11.2%",
+      "se_mainframe": "5.8%",
+      "se_automotive": "3.7%",
+      "se_android_platform": "3.7%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_testing": "48.7%",
+      "aux_cicd_devops": "41.5%",
+      "aux_cloud_containers": "21.6%",
+      "aux_cad_engineering": "13.2%",
+      "aux_security": "12.7%",
+      "aux_ml_edge": "5.2%",
+      "aux_wireless_iot": "4.8%"
+    },
+    "ENTRY LEVEL": {
+      "aux_testing": "51.2%",
+      "aux_cicd_devops": "27.9%",
+      "aux_ml_edge": "16.3%",
+      "aux_cloud_containers": "11.6%",
+      "aux_wireless_iot": "4.7%",
+      "aux_cad_engineering": "4.7%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_testing": "49.2%",
+      "aux_cicd_devops": "35.2%",
+      "aux_cloud_containers": "22.0%",
+      "aux_security": "14.4%",
+      "aux_cad_engineering": "12.7%",
+      "aux_wireless_iot": "6.8%",
+      "aux_ml_edge": "6.4%"
+    },
+    "MID LEVEL": {
+      "aux_testing": "51.7%",
+      "aux_cicd_devops": "43.1%",
+      "aux_cloud_containers": "18.8%",
+      "aux_cad_engineering": "13.3%",
+      "aux_security": "11.4%",
+      "aux_ml_edge": "4.4%",
+      "aux_wireless_iot": "4.1%"
+    },
+    "SENIOR LEVEL": {
+      "aux_testing": "46.0%",
+      "aux_cicd_devops": "41.9%",
+      "aux_cloud_containers": "23.8%",
+      "aux_security": "14.5%",
+      "aux_cad_engineering": "12.4%",
+      "aux_wireless_iot": "5.3%",
+      "aux_ml_edge": "5.1%"
+    },
+    "STAFF LEVEL": {
+      "aux_testing": "44.0%",
+      "aux_cicd_devops": "39.4%",
+      "aux_cloud_containers": "27.8%",
+      "aux_cad_engineering": "18.3%",
+      "aux_security": "12.0%",
+      "aux_ml_edge": "7.1%",
+      "aux_wireless_iot": "5.0%"
+    }
+  }
+}

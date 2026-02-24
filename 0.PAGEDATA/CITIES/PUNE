@@ -1,0 +1,245 @@
+================================================================
+PUNE — CITY INSIGHTS
+================================================================
+
+
+I. CITY POSITIONING
+━━━━━━━━━━━━━━━━━━
+
+Pune is an enterprise engineering and embedded systems stronghold. The city's
+job market is shaped by two dominant forces: large non-tech multinationals
+(banking, manufacturing, insurance) running India tech centers, and legacy
+tech MNCs building cloud infrastructure and semiconductor products. Together,
+these two employer types account for roughly two-thirds of all hiring activity
+— a concentration unmatched by any other Indian tech hub. If you're drawn to
+systems programming, enterprise platforms like SAP or Salesforce, or backend
+development inside large, process-driven organizations, Pune offers deep and
+consistent demand. This is not a startup city — early-stage and funded
+startups together make up under 10% of employers here.
+
+
+II. WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Pune's employer mix is unlike most Indian tech cities. Where Bangalore is
+driven by a blend of startups, product companies, and MAANG offices, Pune's
+hiring is overwhelmingly institutional.
+
+MNC Non-Tech companies — think global banks, industrial conglomerates, and
+insurance firms with large India engineering teams — generate roughly 35% of
+all postings. This is nearly double the national share (~19%), making Pune
+the most MNC-non-tech-heavy market in the country. These employers concentrate
+in banking and traditional finance, industrial manufacturing, and insurance.
+Their roles skew heavily toward enterprise platforms (~28% of their postings),
+fullstack development, and backend work.
+
+Legacy MNC Tech companies — the IBMs, Ciscos, Qualcomms — contribute another
+~31% of postings. Their hiring profile is distinct: nearly a quarter of their
+roles are in systems and embedded engineering, followed by backend development
+and fullstack. This reflects Pune's deep roots in hardware, semiconductor
+design, and cloud infrastructure work.
+
+Established SMEs form the third pillar at roughly 18% of postings. These are
+mostly IT consulting shops and mid-sized SaaS companies hiring across backend,
+fullstack, and domain-specific roles.
+
+The startup and product company ecosystem is notably thin. Soonicorns (late-
+stage startups) contribute around 6% of postings, funded startups about 2%,
+and marquee Indian product companies under 1%. MAANG presence is minimal —
+just a handful of companies with about 2% of postings. GCCs (Global Capability
+Centers) are also underrepresented at under 2%, a stark contrast to Bangalore
+and Hyderabad where GCCs can account for a much larger share.
+
+COMPARISON NOTE: Nationally, MNC Tech and MNC Non-Tech together account for
+roughly 43% of postings. In Pune, that figure is closer to 66%. Conversely,
+the startup ecosystem (soonicorns + funded + early-stage) represents around
+12% nationally but under 9% in Pune.
+
+
+III. ROLE BREAKDOWN — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Backend Development (~20%) is the most in-demand profile, consistent with
+national patterns. It's spread across nearly every employer type, with
+particularly high concentration among soonicorns (about a third of their
+roles), GCCs (~37%), and funded startups (~32%).
+
+Fullstack Development (~17%) is the second-largest segment, especially
+dominant in ERP/business process software (over half of those postings) and
+data analytics platforms (~35%). MNC Non-Tech companies and soonicorns both
+lean heavily on fullstack engineers.
+
+Enterprise Platforms (~14%) is where Pune truly diverges from the national
+average of ~11%. This is SAP, Salesforce, ServiceNow, and Oracle ecosystem
+work — heavily concentrated in IT consulting (about a third of those postings)
+and MNC Non-Tech companies (~28%). The demand is overwhelmingly at mid-level
+seniority, where enterprise platforms accounts for roughly one in five
+openings. At senior and staff levels, this share drops significantly, which
+suggests these roles plateau in seniority faster than pure engineering tracks.
+
+Systems & Embedded Engineering (~11%) is Pune's other differentiator, sitting
+above the national average of ~10%. Hardware and semiconductor companies drive
+the bulk of this — over 60% of their roles are systems and embedded. Cloud
+infrastructure firms also lean heavily on this profile (~45% of their roles).
+MNC Tech is the primary employer. Unlike enterprise platforms, systems and
+embedded demand stays strong at staff level (~20% of staff roles), indicating
+a genuine senior technical career track.
+
+QA & Testing (~7%) has steady demand, notably concentrated in healthtech
+(~41% of healthtech roles), conglomerates (~39%), and legaltech (~33%).
+
+DevOps & Platform Engineering (~6%) is present but moderate, with
+concentration in SaaS (~10% of SaaS postings) and fintech (~12%).
+
+NOTABLE GAPS:
+Data Science & ML is nearly absent at ~0.3% of postings — one of the lowest
+shares among major cities. If ML engineering is your goal, Pune is not the
+market for it.
+
+Frontend Development is surprisingly low at ~3.4%, below the national ~4%.
+The enterprise and embedded orientation of the city means fewer consumer-
+facing product roles that drive frontend demand elsewhere.
+
+Mobile Development sits at just ~3%, again reflecting the B2B and enterprise
+tilt — there simply aren't many consumer app companies here.
+
+Data Analytics & BI is minimal at under 1%.
+
+AI & LLM Applications (~4%) exists but trails the national average (~6%),
+concentrated primarily in MAANG offices (a third of their few postings) and
+established SMEs building AI consulting practices.
+
+
+IV. INDUSTRY IDENTITY
+━━━━━━━━━━━━━━━━━━━━━
+
+Pune's industry DNA is enterprise software, deep tech, and financial services.
+
+IT Consulting & Services dominates, accounting for over a third of all
+postings. Enterprise platforms roles make up roughly a third of this segment,
+followed by backend and fullstack. This is the WITCH + SME consulting world
+— the largest single employment pipeline in the city.
+
+SaaS is the second-largest industry at roughly a quarter of postings. But
+unlike Bangalore's consumer-facing SaaS scene, Pune's SaaS is B2B and
+infrastructure-oriented. Backend and fullstack dominate, with meaningful
+QA and DevOps demand.
+
+Fintech accounts for roughly 12% of postings, with a healthy mix of fullstack,
+backend, and notably strong DevOps demand (~12% of fintech roles). The
+presence of banking MNCs feeds this cluster.
+
+Cloud Infrastructure carries an outsized share (~11%) compared to most cities.
+Nearly half of these roles are systems and embedded engineering, reflecting
+Pune's hardware and infrastructure heritage.
+
+Hardware & Semiconductors (~8%) is significant — Pune is one of the few Indian
+cities where chip design, embedded firmware, and hardware tooling constitute
+real hiring volume. Over 60% of these roles are systems and embedded
+engineering.
+
+Banking & Traditional Finance (~7%) is driven by MNC Non-Tech presence, with
+an unusual concentration of domain-specific development roles (~22%) — core
+banking systems, payment processing, and financial product engineering.
+
+Industrial Manufacturing (~6%) feeds systems and embedded demand, along with
+QA, fullstack, and domain-specific work. This is where Pune's proximity to
+its automotive and manufacturing corridor shows.
+
+Cybersecurity (~6%) has a healthy presence, with backend development as the
+top profile (~49% of cybersecurity postings), followed by security engineering
+and systems work.
+
+WHAT'S NOTABLY SMALL:
+Edtech, gaming, food delivery, social media, and consumer apps are each under
+1% of postings. Pune is not a consumer internet city.
+
+
+V. SALARY LANDSCAPE
+━━━━━━━━━━━━━━━━━━━
+
+Salaries are expressed in lakhs per annum (₹LPA), estimated.
+
+Entry Level: Typically ₹4L–18L, with a median around ₹12–13L. Very few
+postings at this level — most employers bucket freshers into junior roles.
+
+Junior Level: Typically ₹7L–38L, median around ₹18L. The wide range reflects
+the gap between SME consulting shops at the low end and MNC Tech roles at the
+top.
+
+Mid Level: Typically ₹11L–58L, median around ₹29L. This is the bulk of the
+market — over half of all postings fall here. The median is in line with the
+national mid-level median.
+
+Senior Level: Typically ₹18L–94L, median around ₹50L. The mid-to-senior jump
+is steep — the median nearly doubles. The wide range reflects employer class
+differences: an established SME's "senior" and a MAANG "senior" are very
+different compensation conversations.
+
+Staff Level: Typically ₹27L–88L, median around ₹68L. A well-defined premium
+band, but these roles are scarce — roughly 6% of all postings. Staff-level
+demand concentrates in backend, systems and embedded, and DevOps.
+
+COMPARISON NOTE: Pune's senior median (~₹50L) is broadly in line with the
+national median (~₹50L), but the staff-level median (~₹68L) trails the
+national figure (~₹75L). The gap at staff level likely reflects Pune's
+thinner startup and MAANG presence — the employer types that drive top-end
+compensation. If maximizing staff-level pay is a priority, Bangalore's deeper
+pool of product companies and MAANG offices offers a higher ceiling.
+
+
+VI. BREAKING IN — FRESHERS & EARLY-CAREER ENGINEERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+YOUR MOST LIKELY ENTRY POINTS:
+Established SMEs are the widest gateway — they make up nearly 40% of
+companies hiring in Pune, mostly IT consulting and mid-sized SaaS firms.
+WITCH companies have a presence but post relatively few roles (~1.5% of
+postings). The realistic first employer for most freshers here is a mid-sized
+consulting firm or an SME product shop.
+
+YOUR MOST LIKELY FIRST ROLES:
+At junior level, fullstack development is the most common opening (~21%),
+followed by enterprise platforms (~16%) and backend development (~14%). QA
+and testing also has meaningful junior demand (~11%). If you have any exposure
+to SAP, Salesforce, or ServiceNow, Pune's disproportionate enterprise
+platforms demand makes this a viable — and relatively less competitive —
+entry track.
+
+YOUR REALISTIC STARTING SALARY:
+Junior median is around ₹18L, but a fresher from a tier-2/3 college entering
+through an SME or consulting firm should realistically expect ₹7–15L to
+start. The higher end of the junior band (₹25L+) is typically reserved for
+MNC Tech or well-funded startups, which are harder to break into.
+
+STRATEGIC ADVICE FOR PUNE:
+
+1. Enterprise Platforms is Pune's unique career arbitrage. Nationally, this
+   profile accounts for about 11% of demand. In Pune, it's 14%, and within
+   IT consulting it's a third of all roles. If you're willing to specialize
+   in SAP/Salesforce/ServiceNow, competition is lower and demand is
+   structural. The trade-off: this track has limited senior/staff ceiling
+   compared to pure backend or systems engineering.
+
+2. Systems & Embedded is a real career path here, not a niche. If you have
+   an ECE, EEE, or instrumentation background, Pune's MNC Tech companies
+   and hardware firms actively hire for this. It's one of the few profiles
+   where staff-level demand remains strong (~20% of staff roles).
+
+3. Backend + Fullstack is the safe generalist bet. In-demand across every
+   employer class and industry. If you're unsure of a specialization, these
+   give you the broadest optionality.
+
+4. Don't come to Pune for data science, ML, mobile, or frontend. The
+   market is structurally thin for these profiles. If these are your targets,
+   Bangalore offers 5-10x the opportunity density.
+
+5. Use IT consulting as a launchpad. It's the most accessible entry point.
+   Build 1-2 years of solid experience, develop depth in a technology stack
+   (ideally backend, enterprise platforms, or embedded), then target MNC Tech
+   or soonicorn roles for the step up in compensation and scope.
+
+6. Pune's cost-of-living advantage is real. While salaries roughly match the
+   national median at mid-level, living costs — especially rent — are
+   meaningfully lower than Bangalore or Mumbai. A ₹29L mid-level salary
+   in Pune stretches further than the same number in Bangalore.

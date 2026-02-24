@@ -1,0 +1,270 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Frontend Development",
+  "secondary_profile_distributions": {
+    "fe_react": "51.7%",
+    "fe_multi_framework": "23.7%",
+    "fe_angular": "13.1%",
+    "fe_framework_agnostic": "10.0%",
+    "fe_vue": "1.5%"
+  },
+  "auxiliary_skillset_distributions": {
+    "aux_testing": "50.6%",
+    "aux_cicd_devops": "40.3%",
+    "aux_cloud": "23.5%",
+    "aux_nodejs_backend": "21.1%",
+    "aux_database": "15.8%",
+    "aux_mobile": "8.3%"
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "78.9%",
+        "Web Languages": "77.3%",
+        "JVM Languages": "9.5%"
+      },
+      "Frontend Frameworks & Libraries": {
+        "_count": "65.1%",
+        "Web Fundamentals": "59.3%",
+        "UI Component Libraries": "15.9%",
+        "_general": "12.4%",
+        "CSS Preprocessors": "11.1%"
+      },
+      "Version Control": {
+        "_count": "41.6%",
+        "Git Platforms & Tools": "41.6%"
+      },
+      "JavaScript & Node.js Ecosystem": {
+        "_count": "20.6%",
+        "JavaScript Build Tools": "20.6%"
+      }
+    },
+    "knowledge": {
+      "CS Fundamentals": "47.4%",
+      "Frontend Performance & Rendering": "47.4%",
+      "Frontend Rendering Concepts": "41.1%",
+      "UI/UX Practices": "36.7%",
+      "programming_general": "34.4%",
+      "Development Process - Practices": "33.8%",
+      "Development Process - Agile Methodologies": "33.5%",
+      "CI/CD Practices": "27.3%",
+      "REST API Practices": "26.9%",
+      "api_general": "25.1%",
+      "Specialized Testing": "19.6%",
+      "Non-REST API Protocols": "17.8%",
+      "Testing Levels": "17.7%",
+      "frontend_general": "16.1%",
+      "Accessibility": "15.4%",
+      "devops_general": "12.6%",
+      "Programming Paradigms": "12.2%",
+      "SRE Practices": "12.1%",
+      "Frontend Architecture Patterns": "11.1%",
+      "Architecture Styles": "10.9%",
+      "System Design Practices": "10.6%",
+      "Testing Practices": "10.5%",
+      "architecture_general": "10.4%",
+      "Observability Practices": "7.7%",
+      "ai_ml_general": "7.5%"
+    }
+  },
+  "core": [
+    {
+      "id": "fe_react",
+      "defining_categories": {
+        "React Ecosystem": {
+          "_count": "100.0%",
+          "_general": "99.4%",
+          "React State Management": "23.0%",
+          "React Meta-Frameworks": "23.0%",
+          "React Testing": "19.6%",
+          "React Data Fetching": "3.9%",
+          "React Redux Middleware": "2.4%"
+        }
+      }
+    },
+    {
+      "id": "fe_angular",
+      "defining_categories": {
+        "Angular Ecosystem": {
+          "_count": "100.0%",
+          "_general": "100.0%",
+          "Angular State Management": "17.4%"
+        }
+      }
+    },
+    {
+      "id": "fe_vue",
+      "defining_categories": {
+        "Vue Ecosystem": {
+          "_count": "100.0%",
+          "_general": "100.0%",
+          "Vue State Management": "34.8%"
+        }
+      }
+    },
+    {
+      "id": "fe_multi_framework",
+      "defining_categories": {
+        "React Ecosystem": {
+          "_count": "99.5%",
+          "_general": "98.9%",
+          "React State Management": "10.7%",
+          "React Testing": "9.9%",
+          "React Meta-Frameworks": "9.3%",
+          "React Redux Middleware": "2.2%",
+          "React Data Fetching": "1.6%"
+        },
+        "Angular Ecosystem": {
+          "_count": "90.1%",
+          "_general": "90.1%",
+          "Angular State Management": "6.6%"
+        },
+        "Vue Ecosystem": {
+          "_count": "53.8%",
+          "_general": "53.0%",
+          "Vue State Management": "4.7%"
+        }
+      },
+      "defining_knowledge": {
+        "Testing Types": "6.0%"
+      }
+    },
+    {
+      "id": "fe_framework_agnostic",
+      "defining_categories": {
+        "Frontend Frameworks & Libraries": {
+          "_count": "52.3%",
+          "Web Fundamentals": "49.7%",
+          "_general": "13.1%",
+          "CSS Preprocessors": "5.9%",
+          "Legacy Frontend": "5.9%",
+          "UI Component Libraries": "5.2%",
+          "Micro Frontend Tools": "2.6%",
+          "CSS-in-JS Solutions": "1.3%",
+          "Other Frontend Frameworks": "1.3%",
+          "Animation Libraries": "0.7%",
+          "3D & Graphics": "0.7%",
+          "Template Engines": "0.7%"
+        },
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "30.1%",
+          "JavaScript Testing Frameworks": "19.6%",
+          "JavaScript Runtimes": "11.1%",
+          "JavaScript Build Tools": "7.2%",
+          "JavaScript Task Runners": "1.3%",
+          "_general": "0.7%",
+          "Node.js Frameworks": "0.7%",
+          "JavaScript Package Managers": "0.7%",
+          "JavaScript Monorepo Tools": "0.7%"
+        }
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_nodejs_backend",
+      "defining_categories": {
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "99.4%",
+          "JavaScript Runtimes": "95.7%",
+          "Node.js Frameworks": "17.0%"
+        }
+      }
+    },
+    {
+      "id": "aux_testing",
+      "defining_categories": {
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "55.3%",
+          "JavaScript Testing Frameworks": "55.3%"
+        },
+        "Testing Frameworks & Tools": {
+          "_count": "42.5%",
+          "Web UI Automation - Open Source": "30.2%",
+          "_general": "12.2%",
+          "Web Performance Auditing": "8.6%",
+          "Code Quality - SonarSource": "1.3%",
+          "BDD Frameworks": "0.4%",
+          "Cloud Testing Platforms": "0.4%",
+          "Web UI Automation - Commercial": "0.3%",
+          "API Testing Tools": "0.3%",
+          "Performance Testing - Open Source": "0.1%",
+          "Performance Testing - Commercial": "0.1%",
+          "Test Management Platforms": "0.1%",
+          "Code Quality - Static Analysis": "0.1%",
+          "Accessibility Testing": "0.1%"
+        }
+      }
+    },
+    {
+      "id": "aux_cicd_devops",
+      "defining_categories": {
+        "CI/CD": {
+          "_count": "30.8%",
+          "CI/CD Platforms": "30.6%",
+          "Deployment Tools": "1.5%",
+          "Feature Flags": "0.6%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "27.9%",
+          "Container Runtimes": "21.8%",
+          "Kubernetes Distribution & Managed Services": "16.3%",
+          "_general": "8.4%",
+          "Container Orchestration - Non-K8s": "1.3%",
+          "Kubernetes Tooling": "0.5%"
+        }
+      }
+    },
+    {
+      "id": "aux_cloud",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "91.1%",
+          "_general": "87.5%",
+          "aws_platform_services": "10.2%",
+          "azure_platform_services": "2.8%",
+          "Jamstack Hosting Platforms": "1.4%",
+          "Backend-as-a-Service": "1.4%",
+          "gcp_platform_services": "0.8%"
+        }
+      }
+    },
+    {
+      "id": "aux_mobile",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "89.8%",
+          "Cross-Platform Mobile Frameworks": "60.6%",
+          "_general": "31.5%",
+          "iOS Development Platforms": "14.2%",
+          "Android Development Platforms": "10.2%",
+          "Android IDEs": "2.4%",
+          "iOS IDEs & Tooling": "1.6%",
+          "Android UI & Layout": "0.8%",
+          "Android Graphics & Media": "0.8%",
+          "iOS Dependency Managers": "0.8%",
+          "iOS Layout Tools": "0.8%"
+        }
+      }
+    },
+    {
+      "id": "aux_database",
+      "defining_categories": {
+        "Databases": {
+          "_count": "93.0%",
+          "_general": "46.9%",
+          "SQL Dialects": "35.8%",
+          "Relational Databases": "35.4%",
+          "NoSQL Document Databases": "26.3%",
+          "Search Engines": "7.8%",
+          "NoSQL Key-Value Stores": "7.0%",
+          "Cloud-Native Relational Databases": "4.9%",
+          "NoSQL Wide-Column Stores": "3.3%",
+          "Analytical Databases": "2.1%",
+          "Time Series Databases": "0.4%",
+          "In-Memory Data Grids": "0.4%"
+        }
+      }
+    }
+  ]
+}

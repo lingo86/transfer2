@@ -1,0 +1,168 @@
+{
+  "primary_profile": "Enterprise Platforms",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["CS Fundamentals", "Development Process - Agile Methodologies", "SRE Practices", "Development Process - Lifecycle", "programming_general", "Development Process - Practices", "System Design Practices", "api_general", "CI/CD Practices", "REST API Practices", "devops_general", "Testing Levels", "DB Operations", "Architecture Styles", "DB Design", "Non-REST API Protocols", "Deployment Strategies", "architecture_general", "Data Pipeline Concepts", "Testing Practices", "UI/UX Practices", "ai_ml_general", "Programming Paradigms", "Observability Practices", "testing_general", "Resilience Patterns", "infrastructure_general"],
+    "Programming Languages": ["JVM Languages", "Web Languages", "Python", "Microsoft Ecosystem Languages"],
+    "Project Management & Collaboration": ["Issue Tracking"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "ep_sap",
+        "name": "SAP Developer / Consultant",
+        "description": "Roles in the SAP ecosystem — ABAP, SAP Fiori, SAPUI5, S/4HANA, BTP, SAP PI/PO, CDS views. Includes SAP functional module expertise (SD, MM, FICO).",
+        "defining_categories": [
+          { "category": "SAP Ecosystem", "subcategories": null },
+          { "category": "Enterprise Systems", "subcategories": ["ERP - SAP"] }
+        ],
+        "defining_skills_hint": ["ABAP", "SAP Fiori", "SAPUI5", "SAP S/4HANA", "SAP BTP", "SAP PI/PO", "CDS", "SAP Integration Suite"]
+      },
+      {
+        "id": "ep_salesforce",
+        "name": "Salesforce Developer",
+        "description": "Roles in the Salesforce ecosystem — Apex, Lightning Web Components, Visualforce, SOQL, Salesforce APIs, Sales Cloud, Service Cloud",
+        "defining_categories": [
+          { "category": "Salesforce Ecosystem", "subcategories": null },
+          { "category": "Enterprise Systems", "subcategories": ["Salesforce CRM"] }
+        ],
+        "defining_skills_hint": ["Lightning Web Components", "Apex", "Visualforce", "SOQL", "Apex Triggers", "Salesforce API", "Salesforce Flow", "Sales Cloud", "Service Cloud"],
+        "additional_categories": {
+          "Knowledge": ["frontend_general"]
+        }
+      },
+      {
+        "id": "ep_servicenow",
+        "name": "ServiceNow Developer",
+        "description": "Roles in the ServiceNow ecosystem — ITSM, GlideScript, Flow Designer, IntegrationHub, CMDB, HR Service Delivery",
+        "defining_categories": [
+          { "category": "ServiceNow Ecosystem", "subcategories": null }
+        ],
+        "defining_skills_hint": ["ServiceNow", "ServiceNow ITSM", "IntegrationHub", "GlideScript", "Flow Designer", "CMDB", "Client Scripts", "Script Includes", "UI Policies"],
+        "additional_categories": {
+          "Knowledge": ["Operational Frameworks", "Authentication & Authorization Concepts"]
+        }
+      },
+      {
+        "id": "ep_power_platform",
+        "name": "Microsoft Power Platform / Low-Code",
+        "description": "Roles in low-code/no-code platforms — Power Apps, Power Automate, SharePoint Online, Pega. Citizen developer enablement and enterprise automation.",
+        "defining_categories": [
+          { "category": "Low-Code/No-Code Platforms", "subcategories": null }
+        ],
+        "defining_skills_hint": ["Power Automate", "Power Apps", "Microsoft Power Platform", "SharePoint Online", "Pega Platform"],
+        "additional_categories": {
+          "Systems & Infrastructure": ["_general"]
+        }
+      },
+      {
+        "id": "ep_integration",
+        "name": "Enterprise Integration Developer",
+        "description": "Roles focused on connecting enterprise systems — MuleSoft, middleware, RPA, API-led integration. Platform-agnostic integration specialists.",
+        "defining_categories": [
+          { "category": "Enterprise Integration", "subcategories": null },
+          { "category": "API Development & Integration", "subcategories": null }
+        ],
+        "exclusions_hint": "No dominant named platform (SAP/Salesforce/ServiceNow)",
+        "defining_skills_hint": ["MuleSoft", "RPA", "SAP PI/PO", "SAP Integration Suite", "Data Integration"],
+        "additional_categories": {
+          "Knowledge": ["Messaging & Integration Patterns", "Microservices Patterns", "Encryption & Cryptography"]
+        }
+      },
+      {
+        "id": "ep_other_erp_crm",
+        "name": "Other ERP / CRM Platforms",
+        "description": "Roles on enterprise platforms other than SAP/Salesforce/ServiceNow — Dynamics 365, Workday, Oracle NetSuite, Adobe Experience Platform",
+        "defining_categories": [
+          { "category": "Enterprise Systems", "subcategories": ["CRM Platforms", "ERP - Other", "ERP - Oracle", "Adobe Marketing & Experience", "_general"] }
+        ],
+        "exclusions": ["SAP Ecosystem", "Salesforce Ecosystem", "ServiceNow Ecosystem"],
+        "defining_skills_hint": ["Dynamics 365", "Workday", "Oracle NetSuite", "Adobe Experience Platform", "Adobe Journey Optimizer", "ERP", "CRM"]
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_databases",
+        "name": "Database & Data Management",
+        "description": "SQL, relational databases — data layer for enterprise platforms",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_etl",
+        "name": "ETL & Data Integration",
+        "description": "Data integration, ETL processes — moving data between enterprise systems",
+        "defining_categories": [
+          { "category": "ETL & Data Integration", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_bi",
+        "name": "BI & Reporting",
+        "description": "Business intelligence, reporting — analytics layer on enterprise data",
+        "defining_categories": [
+          { "category": "Business Intelligence & Visualization", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cloud",
+        "name": "Cloud Infrastructure",
+        "description": "AWS/Azure/GCP — cloud hosting for enterprise platforms",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_frontend",
+        "name": "Frontend / UI Development",
+        "description": "Angular, React, HTML/CSS — UI layer for enterprise applications",
+        "defining_categories": [
+          { "category": "Angular Ecosystem", "subcategories": null },
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "Frontend Frameworks & Libraries", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_java_dotnet",
+        "name": "Java / .NET Development",
+        "description": "Backend development alongside enterprise platforms",
+        "defining_categories": [
+          { "category": "Java Ecosystem", "subcategories": null },
+          { "category": ".NET Ecosystem", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cicd_devops",
+        "name": "CI/CD & DevOps",
+        "description": "Version control, CI/CD, containers — engineering practices for enterprise development",
+        "defining_categories": [
+          { "category": "Version Control", "subcategories": null },
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cad",
+        "name": "CAD / Engineering Software",
+        "description": "CAD, PLM, engineering software development",
+        "defining_categories": [
+          { "category": "CAD & Engineering Software", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If SAP Ecosystem present -> ep_sap.",
+    "step_2": "If Salesforce Ecosystem present -> ep_salesforce.",
+    "step_3": "If ServiceNow Ecosystem present -> ep_servicenow.",
+    "step_4": "If Low-Code/No-Code Platforms present -> ep_power_platform.",
+    "step_5": "If Enterprise Integration dominates without a named platform -> ep_integration.",
+    "step_6": "If Enterprise Systems present without SAP/Salesforce/ServiceNow (Dynamics 365, Workday, Adobe, NetSuite) -> ep_other_erp_crm.",
+    "step_7": "Tag auxiliary profiles independently.",
+    "note": "Platform overlaps are ZERO: SAP+Salesforce=0, SAP+ServiceNow=1, Salesforce+ServiceNow=0. These are the most non-interchangeable profiles in the entire taxonomy — completely different languages (ABAP vs Apex vs GlideScript), different ecosystems, different certifications, different labor markets."
+  },
+  "ignored": {
+    "Knowledge": ["Data Analysis Practices", "ML Paradigms", "Security Practices", "Data Visualization Practices", "Data Quality & Governance", "Testing Types", "LLM Practices", "security_general", "DB Programming", "frontend_general", "Performance & Load Testing", "Quality Engineering", "Scaling Strategies", "Resilience & Availability", "Cloud Deployment Models", "Specialized Testing", "Architecture Patterns", "AI Governance", "Code Principles", "Concurrency Concepts"],
+    "note": "Subcategories with scattered low presence across enterprise profiles. Many are platform-specific at very low rates or represent general SWE skills that don't meaningfully differentiate enterprise platform roles."
+  }
+}

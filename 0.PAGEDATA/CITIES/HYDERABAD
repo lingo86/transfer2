@@ -1,0 +1,272 @@
+================================================================
+HYDERABAD — CITY INSIGHTS
+================================================================
+
+
+I. CITY POSITIONING
+━━━━━━━━━━━━━━━━━━
+
+Hyderabad is a MAANG and MNC stronghold with an unusually top-heavy employer
+mix. Three employer classes — MNC Non-Tech, MNC Tech, and MAANG — together
+account for roughly two-thirds of all postings, the highest combined share
+of institutional employers in any Indian city. MAANG alone drives about 18%
+of postings — a concentration rivaled only by Bangalore — giving Hyderabad
+disproportionate access to elite engineering roles. The city leans heavily
+toward backend development, fullstack, and enterprise platforms, with a
+strong data engineering presence driven by banking, wealth management, and
+GCC employers. The startup ecosystem is thin: funded and early-stage startups
+together account for barely 2% of postings. If you want to work inside large,
+well-resourced organizations — particularly in financial services tech —
+Hyderabad is among the best cities in India for it.
+
+
+II. WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MNC Non-Tech companies dominate Hyderabad's hiring at roughly 27% of all
+postings — the highest share of any city and well above the national average
+(~19%). Banking and traditional finance (31% of these companies), wealth
+management (28%), and pharma (16%) define this segment. Their roles lean
+toward enterprise platforms (~20%), backend (~21%), and fullstack (~17%),
+with notable data engineering demand (~10%).
+
+MNC Tech contributes about 22% of postings. Hardware and semiconductors
+(22% of these companies), SaaS (29%), and IT consulting (22%) drive this
+segment. Systems and embedded engineering (~13%), backend (~19%), and
+fullstack (~18%) are the top profiles — a less embedded-heavy mix than
+Pune's MNC Tech, reflecting Hyderabad's stronger SaaS and data analytics
+orientation.
+
+MAANG is Hyderabad's defining feature at roughly 18% of postings — from
+just 8 companies. This is nearly 5x the MAANG share in Pune (~2%) and
+comparable to Bangalore's ~4% (though Bangalore's overall volume is much
+larger). Cloud infrastructure (75% of MAANG companies) and e-commerce
+(38%) drive MAANG's Hyderabad presence. Their roles emphasize backend
+(~19%), DevOps (~14%), AI & LLM applications (~14%), and systems and
+embedded (~9%). Critically, MAANG offices here hire across seniority
+levels, making Hyderabad one of the few cities where a MAANG career path
+is structurally viable.
+
+Established SMEs (~19% of postings) form the mid-market — IT consulting
+and SaaS firms hiring backend (~25%) and fullstack (~23%) engineers.
+
+Soonicorns (~6%) are present but modest. Their profile differs from
+Bangalore's soonicorns — backend (~26%) and fullstack (~20%) dominate,
+with AI & LLM applications at just ~4% versus Bangalore's ~23%. Hyderabad's
+soonicorn scene is more enterprise-SaaS oriented than AI-native.
+
+GCCs contribute about 5% of postings from just a handful of companies —
+healthtech, wealth management, and banking-oriented. Backend (~26%) and
+fullstack (~21%) lead their roles, with solid data engineering demand (~9%).
+
+WITCH companies are minimal at ~1% of postings — far below Bangalore's ~14%.
+
+The startup ecosystem is nearly absent. Funded startups account for about
+2% of postings, early-stage startups under 1%. Indian product companies and
+unicorns are each under 1%. This is the thinnest startup layer among the
+top three cities.
+
+COMPARISON NOTE: Hyderabad's market is the inverse of Bangalore's. Where
+Bangalore distributes hiring broadly across many employer types, Hyderabad
+concentrates it in three: MNC Non-Tech + MNC Tech + MAANG = ~67% of
+postings. In Bangalore, the same three classes account for ~48%.
+
+
+III. ROLE BREAKDOWN — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Backend Development (~21%) leads, above the national average (~19%). Strong
+across every employer class, particularly concentrated in MAANG (~19%),
+MNC Non-Tech (~21%), banking (~32%), and travel/hospitality (~41%).
+
+Fullstack Development (~17%) is the second-largest profile, on par with
+the national average. Especially dominant in soonicorns (~20%),
+established SMEs (~23%), and staffing firms (~28%). ERP/business process
+software roles are heavily fullstack (~29%).
+
+Enterprise Platforms (~11%) is in line with the national average, driven
+by IT consulting (~22% of those postings), MNC Non-Tech (~20%), and ERP
+software (~30%). Concentrated at mid-level seniority (~13% of mid roles)
+with notable drop-off at staff level (~2%) — similar to Pune's pattern
+of limited senior progression.
+
+Data Engineering (~8%) is a Hyderabad standout — well above the national
+average (~5%). The MNC Non-Tech segment drives this (~10% of their roles),
+along with wealth management (~13%), banking (~9%), and T1 Global firms
+(~54% of their small posting count). This reflects the financial services
+concentration — banks and wealth managers need data pipelines.
+
+DevOps & Platform Engineering (~8%) is close to the national average,
+with MAANG (~14%) and cloud infrastructure (~14%) as the primary drivers.
+
+QA & Testing (~7%) is below the national average (~9%) and notably below
+Bangalore (~10%). Hyderabad's employer mix — heavier on MAANG and MNC
+Non-Tech, lighter on WITCH and staffing — explains this: the employers
+that drive QA volume nationally have less presence here.
+
+Systems & Embedded Engineering (~6%) is below Pune (~11%) and Bangalore
+(~11%). Hardware/semiconductor companies are present but fewer, and the
+market skews toward software product work rather than embedded systems.
+Within hardware companies, the concentration is still high (~53% of their
+roles), but the segment itself is smaller.
+
+AI & LLM Applications (~6%) is present, largely driven by MAANG (~14% of
+their roles) and cloud infrastructure firms (~12%). But unlike Bangalore
+where AI demand is distributed across soonicorns, startups, and staffing
+firms, Hyderabad's AI roles are concentrated in a few large employers.
+
+NOTABLE STRENGTHS:
+- Data Engineering: Strongest share among major cities at ~8%
+- Data Analytics & BI: ~1.2%, modest but above the national ~0.6%
+- Backend Development: Deep and consistent across all employer types
+
+NOTABLE GAPS:
+- Mobile Development: Just ~2%, the lowest among top cities
+- Data Science & ML: Under 1%
+- Generalist Software Engineer: ~3%, though this is partly because
+  Hyderabad's employers tend to hire for specific roles rather than
+  general "SWE" positions — a sign of market maturity, not weakness
+
+
+IV. INDUSTRY IDENTITY
+━━━━━━━━━━━━━━━━━━━━━
+
+IT Consulting & Services (~33% of postings) is the largest segment but
+notably below Bangalore (~42%). Enterprise platforms (~22%), backend (~21%),
+and fullstack (~17%) lead. Data engineering is unusually strong within
+IT consulting here (~11%) compared to Bangalore (~5%), reflecting the
+financial services client base.
+
+SaaS (~32%) is the second-largest industry — Hyderabad has the highest
+SaaS concentration among major cities. Fullstack (~21%), backend (~21%),
+and DevOps (~11%) dominate. The SaaS segment here is heavily B2B and
+enterprise-oriented, with soonicorns (70% of which are tagged SaaS) and
+MNC Tech driving volume.
+
+Cloud Infrastructure (~24%) is significantly above the national average
+(~13%), driven by MAANG's heavy cloud presence. Backend (~19%), DevOps
+(~14%), and AI (~12%) are the key profiles.
+
+Data & Analytics Platforms (~11%) is well above the national average (~5%).
+Backend, fullstack, and QA lead, with meaningful AI and data engineering
+demand. This reflects Hyderabad's positioning as a data-oriented market.
+
+E-commerce & Marketplaces (~8%) carries notable AI demand (~15% of these
+roles) and domain-specific development (~20%) — likely Amazon and
+marketplace-adjacent companies.
+
+Wealth Management (~8%) is a Hyderabad specialization rarely seen at this
+scale elsewhere. Backend (~25%), fullstack (~24%), and data engineering
+(~13%) dominate. This is tied to the MNC Non-Tech banking presence.
+
+Banking & Traditional Finance (~7%) complements wealth management, with
+backend (~32%) and fullstack (~20%) leading.
+
+WHAT DISTINGUISHES HYDERABAD'S INDUSTRY MIX:
+The financial services cluster (banking + wealth management + insurance +
+fintech) collectively accounts for roughly a quarter of all postings — a
+concentration that rivals or exceeds Pune's. Combined with the MAANG cloud
+presence and strong data analytics platforms, Hyderabad's identity is
+financial services tech + enterprise cloud + B2B SaaS.
+
+Consumer internet industries — food delivery, gaming, social media,
+edtech — are each under 1% of postings.
+
+
+V. SALARY LANDSCAPE
+━━━━━━━━━━━━━━━━━━━
+
+Salaries in lakhs per annum (₹LPA), estimated.
+
+Entry Level: Typically ₹4L–29L, median around ₹14L. Slightly above Pune
+and Bangalore (~₹12L each), but based on very few postings — treat with
+caution.
+
+Junior Level: Typically ₹7L–38L, median around ₹18L. In line with Pune
+and the national median.
+
+Mid Level: Typically ₹11L–58L, median around ₹29L. On par with Pune and
+the national median. Below Bangalore's ~₹32L.
+
+Senior Level: Typically ₹18L–94L, median around ₹50L. Identical to
+Bangalore and the national median.
+
+Staff Level: Typically ₹27L–180L, median around ₹68L. The median matches
+Pune (~₹68L) and trails Bangalore (~₹75L). However, the ceiling is notably
+high (up to ₹180L), driven entirely by MAANG offices. The average staff
+salary (~₹93L) is actually the highest among all cities — pulled up by
+MAANG's top-of-band compensation.
+
+SALARY TAKEAWAY:
+Hyderabad's median salaries are middle-of-pack at every level. But the
+MAANG concentration creates an extreme bimodal distribution at staff level:
+if you land a MAANG staff role, Hyderabad pays as well as Bangalore. If
+you don't, the broader market (~₹68L median) reflects the SME and MNC
+Non-Tech employer base. The gap between MAANG and non-MAANG compensation
+is wider here than in any other city because the intermediate layer
+(soonicorns, product companies, unicorns) that bridges this gap in
+Bangalore is thin in Hyderabad.
+
+
+VI. BREAKING IN — FRESHERS & EARLY-CAREER ENGINEERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+YOUR MOST LIKELY ENTRY POINTS:
+Established SMEs (~38% of companies) are the widest gateway, followed by
+MNC Tech (~15%) and soonicorns (~13% of companies, though only ~6% of
+postings). WITCH presence is minimal (~1% of postings) — unlike Bangalore
+where WITCH is a major fresher pipeline, Hyderabad lacks this high-volume
+accessible employer. Staffing/outsourcing firms are also smaller here
+(~3% of postings vs ~12% nationally). This makes the entry-level market
+narrower and more competitive than Bangalore's.
+
+YOUR MOST LIKELY FIRST ROLES:
+Junior-level data is limited, but the distribution shows backend (~19%),
+fullstack (~17%), QA (~12%), and DevOps (~10%) as the top profiles.
+Systems and embedded (~9%) and enterprise platforms (~5%) also feature.
+The junior market here is more backend/fullstack heavy and less QA/
+generalist heavy than Bangalore — a sign that even junior roles tend to
+be more technically specific.
+
+YOUR REALISTIC STARTING SALARY:
+Junior median is around ₹18L. A fresher from a tier-2/3 college entering
+through an SME should expect ₹7–15L. The ₹20L+ range opens with MNC Tech
+companies, which are more accessible here than MAANG.
+
+STRATEGIC ADVICE FOR HYDERABAD:
+
+1. Data engineering is Hyderabad's underrated career path. At ~8% of
+   postings — the highest share of any major city — and driven by banking,
+   wealth management, and MNC Non-Tech employers, this is a profile where
+   Hyderabad has structural demand that Bangalore and Pune can't match
+   proportionally.
+
+2. The MAANG opportunity is real but narrow. At ~18% of postings from
+   just 8 companies, the odds of landing a MAANG role are better here than
+   anywhere except Bangalore. But the path in is competitive and there's
+   no large "stepping stone" layer (soonicorns, product companies) to
+   build your way up through.
+
+3. Enterprise platforms is viable but ceiling-limited. ~11% of postings,
+   concentrated at mid-level. Similar to Pune: good entry point, but plan
+   your exit toward backend or data engineering for long-term progression.
+
+4. Financial services domain knowledge is a career multiplier here. With
+   banking, wealth management, and insurance collectively driving ~25% of
+   postings, engineers who understand financial domain concepts (payment
+   systems, regulatory compliance, risk engines) have a structural
+   advantage.
+
+5. Don't expect a startup path in Hyderabad. The funded startup ecosystem
+   is too thin to be a reliable career strategy. If startup experience
+   matters to you, Bangalore is the right choice. Use Hyderabad for MNC
+   and MAANG roles.
+
+6. The WITCH pipeline is not an option here. Unlike Bangalore, Hyderabad's
+   WITCH presence is negligible (~1%). Your accessible large-employer
+   options are MNC Tech and established SMEs — prepare accordingly.
+
+7. Hyderabad's cost of living is lower than Bangalore's. A ₹29L mid-level
+   salary here has roughly the same purchasing power as ₹32-34L in
+   Bangalore. The financial advantage is real, especially if you're in the
+   MNC Non-Tech or MNC Tech tier rather than chasing MAANG compensation.

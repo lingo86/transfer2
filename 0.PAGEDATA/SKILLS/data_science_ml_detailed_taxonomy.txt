@@ -1,0 +1,638 @@
+================================================================================
+DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN) — DATA SCIENCE & ML
+================================================================================
+
+Data Source: Analysis across multiple seniority levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         ENTRY LEVEL (0 years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [MID]: Java
+   └─ Statistical & Scientific Languages [MID]: R
+   └─ Systems Languages [LOW]: C/C++
+
+II. Python Ecosystem
+   └─ Python ML Libraries [HIGH]: scikit-learn, XGBoost
+   └─ Python Data Science Libraries [HIGH]: pandas, NumPy, Matplotlib
+   └─ Python Web Frameworks [MID]: Flask
+
+III. Deep Learning & ML Frameworks
+   └─ Deep Learning Frameworks [MID]: PyTorch, TensorFlow, Keras
+
+IV. Cloud Platforms
+   └─ aws_platform_services [MID]: Amazon SageMaker (Cloud ML Platform)
+
+V. Databases
+   └─ SQL Dialects [MID]: SQL
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+   └─ Cloud-Native NoSQL Databases [LOW]: Google Cloud Bigtable
+   └─ NoSQL Key-Value Stores [LOW]: Redis
+
+VI. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, GitLab
+
+VII. Containerization & Orchestration
+   └─ Container Runtimes [MID]: Docker
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Google
+      Kubernetes Engine, Azure Kubernetes Service
+
+VIII. MLOps & ML Infrastructure
+   └─ Cloud ML Platforms [MID]: Amazon SageMaker, Vertex AI, Azure Machine
+      Learning
+   └─ Experiment Tracking [MID]: MLflow, TensorBoard
+   └─ ML Workflow Orchestration [LOW]: Kubeflow
+
+IX. LLM & AI Application Development
+   └─ LLM Application Frameworks [MID]: LangChain, LangGraph, LlamaIndex
+   └─ LLM Providers & APIs [LOW]: OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API,
+      Azure OpenAI Service, Anthropic Claude/Claude
+   └─ Enterprise AI Platforms [LOW]: Amazon Bedrock, H2O.ai, Microsoft Copilot
+   └─ LLM Observability [LOW]: LangSmith, Langfuse
+   └─ Vector Databases [LOW]: ChromaDB
+   └─ AI Coding Assistants [LOW]: Lovable, Cursor
+
+X. Workflow Orchestration
+   └─ Data Pipeline Orchestration [MID]: Apache Airflow, Google Cloud Composer
+
+KNOWLEDGE CATEGORIES:
+   • ai_ml_general [VERY HIGH]
+   • MLOps Practices [HIGH]
+   • CS Fundamentals [HIGH]
+   • NLP Techniques [HIGH]
+   • DL Architectures [MID]
+   • Computer Vision Techniques [MID]
+   • ML Paradigms [MID]
+   • Statistical & Mathematical Foundations [MID]
+   • ML Techniques [MID]
+   • programming_general [MID]
+   • Data Pipeline Concepts [MID]
+   • System Design Practices [LOW]
+   • Development Process - Practices [LOW]
+   • Data Analysis Practices [LOW]
+   • CI/CD Practices [LOW]
+   • Speech & Audio Processing [LOW]
+   • Development Process - Lifecycle [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       JUNIOR LEVEL (0-2 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [MID]: Java, Scala, Kotlin
+   └─ Systems Languages [LOW]: C/C++, Rust
+   └─ Statistical & Scientific Languages [LOW]: R
+
+II. Python Ecosystem
+   └─ Python ML Libraries [VERY HIGH]: scikit-learn, XGBoost, LightGBM, CatBoost
+   └─ Python Data Science Libraries [HIGH]: pandas, NumPy, Matplotlib, seaborn,
+      SciPy, plotly
+   └─ Python Web Frameworks [LOW]: Flask, FastAPI, Django
+   └─ Python Testing Frameworks [VERY LOW]: pytest
+
+III. Deep Learning & ML Frameworks
+   └─ Deep Learning Frameworks [HIGH]: PyTorch, TensorFlow, Keras, JAX
+   └─ NLP Libraries [MID]: HuggingFace Transformers, spaCy, NLTK
+   └─ Computer Vision Libraries [LOW]: OpenCV, YOLO
+
+IV. Cloud Platforms
+   └─ aws_platform_services [LOW]: Amazon SageMaker (Cloud ML Platform), Amazon
+      S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon EC2 (Compute)
+   └─ azure_platform_services [VERY LOW]: Azure Machine Learning (Cloud ML
+      Platform), Azure Functions (Serverless Compute)
+   └─ gcp_platform_services [VERY LOW]: Vertex AI (Cloud ML Platform), Google
+      Cloud Storage (Object Storage)
+
+V. Databases
+   └─ SQL Dialects [HIGH]: SQL
+   └─ Relational Databases [LOW]: PostgreSQL, MySQL
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+   └─ Search Engines [LOW]: Elasticsearch
+   └─ NoSQL Key-Value Stores [VERY LOW]: Redis
+   └─ Graph Databases [VERY LOW]: Neo4j
+
+VI. Big Data Processing
+   └─ Batch Processing Frameworks [MID]: Apache Spark, PySpark, Apache Hadoop
+
+VII. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, GitLab
+
+VIII. Containerization & Orchestration
+   └─ Container Runtimes [MID]: Docker
+   └─ Kubernetes Distribution & Managed Services [LOW]: Kubernetes, Google
+      Kubernetes Engine, Amazon EKS
+
+IX. MLOps & ML Infrastructure
+   └─ Experiment Tracking [HIGH]: MLflow, Weights & Biases, TensorBoard, Neptune,
+      Comet ML
+   └─ Cloud ML Platforms [MID]: Amazon SageMaker, Vertex AI, Azure Machine
+      Learning, Databricks
+   └─ ML Workflow Orchestration [LOW]: Kubeflow, Metaflow, Apache Airflow
+   └─ Model Registries [VERY LOW]: MLflow Model Registry
+
+X. LLM & AI Application Development
+   └─ LLM Application Frameworks [HIGH]: LangChain, LangGraph, LlamaIndex,
+      Haystack, AutoGen
+   └─ LLM Providers & APIs [MID]: OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API,
+      Azure OpenAI Service, Anthropic Claude/Claude, Google Gemini, Cohere
+   └─ Vector Databases [LOW]: Pinecone, ChromaDB, Weaviate, Milvus, Qdrant
+   └─ LLM Observability [LOW]: LangSmith, Langfuse, Arize Phoenix
+   └─ LLM Serving & Inference [LOW]: vLLM, Ollama
+   └─ Enterprise AI Platforms [VERY LOW]: Amazon Bedrock, H2O.ai
+   └─ Open Source LLMs [VERY LOW]: Llama, Mistral
+   └─ AI Coding Assistants [VERY LOW]: GitHub Copilot
+
+XI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [LOW]: Snowflake, Google BigQuery, Amazon Redshift,
+      Databricks
+   └─ Data Lake Table Formats [VERY LOW]: Delta Lake
+
+XII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [MID]: Apache Airflow, Prefect
+
+XIII. ETL & Data Integration
+   └─ ETL Platforms [VERY LOW]: dbt
+
+XIV. React Ecosystem
+   └─ React [LOW]: React
+
+XV. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [VERY LOW]: Node.js
+
+KNOWLEDGE CATEGORIES:
+   • ai_ml_general [VERY HIGH]
+   • MLOps Practices [VERY HIGH]
+   • NLP Techniques [HIGH]
+   • CS Fundamentals [HIGH]
+   • ML Techniques [HIGH]
+   • DL Architectures [MID]
+   • Computer Vision Techniques [MID]
+   • Statistical & Mathematical Foundations [MID]
+   • ML Paradigms [MID]
+   • programming_general [MID]
+   • Data Pipeline Concepts [MID]
+   • Data Analysis Practices [MID]
+   • System Design Practices [LOW]
+   • CI/CD Practices [LOW]
+   • Development Process - Practices [LOW]
+   • LLM Practices [LOW]
+   • devops_general [LOW]
+   • Development Process - Agile Methodologies [LOW]
+   • architecture_general [LOW]
+   • Testing Practices [LOW]
+   • Observability Practices [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        MID LEVEL (2-5 years)                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [MID]: Java, Scala, Kotlin
+   └─ Systems Languages [MID]: C/C++, Rust
+   └─ Statistical & Scientific Languages [LOW]: R
+   └─ Shell & Scripting Languages [VERY LOW]: Bash
+
+II. Python Ecosystem
+   └─ Python ML Libraries [VERY HIGH]: scikit-learn, XGBoost, LightGBM, CatBoost,
+      statsmodels
+   └─ Python Data Science Libraries [VERY HIGH]: pandas, NumPy, Matplotlib,
+      seaborn, SciPy, plotly, polars
+   └─ Python Web Frameworks [LOW]: FastAPI, Flask, Django
+   └─ Python Testing Frameworks [VERY LOW]: pytest
+
+III. Deep Learning & ML Frameworks
+   └─ Deep Learning Frameworks [VERY HIGH]: PyTorch, TensorFlow, Keras, JAX
+   └─ NLP Libraries [MID]: HuggingFace Transformers, spaCy, NLTK, Gensim,
+      sentence-transformers
+   └─ Computer Vision Libraries [LOW]: OpenCV, YOLO, Detectron2, MMDetection
+   └─ GPU & Accelerator Computing [LOW]: NVIDIA CUDA, NVIDIA TensorRT
+   └─ ML Model Optimization & Inference [VERY LOW]: ONNX, TensorRT, OpenVINO
+
+IV. Cloud Platforms
+   └─ aws_platform_services [LOW]: Amazon SageMaker (Cloud ML Platform), Amazon
+      S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon EC2 (Compute),
+      Amazon Bedrock (Generative AI Service), AWS Glue (ETL Service)
+   └─ azure_platform_services [LOW]: Azure Machine Learning (Cloud ML Platform),
+      Azure Functions (Serverless Compute), Azure OpenAI Service (Generative AI
+      Service), Azure Cognitive Services (AI Services)
+   └─ gcp_platform_services [VERY LOW]: Vertex AI (Cloud ML Platform), Google
+      Cloud Storage (Object Storage), Google BigQuery (Data Warehouse)
+
+V. Databases
+   └─ SQL Dialects [HIGH]: SQL, PL/SQL
+   └─ Relational Databases [LOW]: PostgreSQL, MySQL, Oracle Database
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas, Amazon DynamoDB
+   └─ Search Engines [LOW]: Elasticsearch, Amazon OpenSearch Service
+   └─ NoSQL Key-Value Stores [LOW]: Redis
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+   └─ Graph Databases [VERY LOW]: Neo4j
+   └─ Time Series Databases [VERY LOW]: InfluxDB
+   └─ Analytical Databases [VERY LOW]: ClickHouse
+
+VI. Big Data Processing
+   └─ Batch Processing Frameworks [HIGH]: Apache Spark, PySpark, Apache Hadoop,
+      Dask
+   └─ Stream Processing Frameworks [LOW]: Apache Flink, Kafka Streams, Apache
+      Beam
+
+VII. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, GitLab, Bitbucket
+
+VIII. Containerization & Orchestration
+   └─ Container Runtimes [HIGH]: Docker
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Google
+      Kubernetes Engine, Amazon EKS, Azure Kubernetes Service
+
+IX. MLOps & ML Infrastructure
+   └─ Experiment Tracking [VERY HIGH]: MLflow, Weights & Biases, TensorBoard,
+      Neptune, Comet ML
+   └─ Cloud ML Platforms [HIGH]: Amazon SageMaker, Vertex AI, Azure Machine
+      Learning, Databricks
+   └─ ML Workflow Orchestration [MID]: Kubeflow, Metaflow, Apache Airflow,
+      Kedro
+   └─ Model Registries [LOW]: MLflow Model Registry
+
+X. LLM & AI Application Development
+   └─ LLM Application Frameworks [VERY HIGH]: LangChain, LangGraph, LlamaIndex,
+      Haystack, CrewAI, AutoGen, DSPy
+   └─ LLM Providers & APIs [HIGH]: OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API,
+      Azure OpenAI Service, Anthropic Claude/Claude, Google Gemini, Cohere,
+      Amazon Bedrock, Mistral AI
+   └─ Vector Databases [MID]: Pinecone, ChromaDB, Weaviate, Milvus, Qdrant,
+      Faiss
+   └─ LLM Observability [MID]: LangSmith, Langfuse, Arize Phoenix
+   └─ LLM Serving & Inference [LOW]: vLLM, Ollama, TGI
+   └─ Open Source LLMs [LOW]: Llama, Mistral, Falcon
+   └─ Enterprise AI Platforms [LOW]: Amazon Bedrock, H2O.ai, Databricks
+   └─ AI Coding Assistants [VERY LOW]: GitHub Copilot, Cursor
+   └─ LLM Protocols [VERY LOW]: OpenAI API
+
+XI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [MID]: Snowflake, Google BigQuery, Amazon Redshift,
+      Databricks
+   └─ Data Lake Table Formats [LOW]: Delta Lake, Apache Iceberg
+
+XII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [HIGH]: Apache Airflow, Prefect
+
+XIII. ETL & Data Integration
+   └─ ETL Platforms [LOW]: dbt, Apache Spark, Fivetran
+
+XIV. React Ecosystem
+   └─ React [MID]: React
+
+XV. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [LOW]: Node.js
+   └─ Node.js Frameworks [VERY LOW]: Express.js
+
+XVI. Embedded & IoT
+   └─ Embedded Systems [VERY LOW]: RTOS, Microcontrollers
+
+XVII. CI/CD
+   └─ CI/CD Platforms [VERY LOW]: GitHub Actions
+
+KNOWLEDGE CATEGORIES:
+   • ai_ml_general [VERY HIGH]
+   • MLOps Practices [VERY HIGH]
+   • NLP Techniques [HIGH]
+   • CS Fundamentals [HIGH]
+   • ML Techniques [HIGH]
+   • DL Architectures [HIGH]
+   • Statistical & Mathematical Foundations [MID]
+   • Computer Vision Techniques [MID]
+   • ML Paradigms [MID]
+   • programming_general [MID]
+   • Data Pipeline Concepts [MID]
+   • System Design Practices [MID]
+   • LLM Practices [MID]
+   • Data Analysis Practices [MID]
+   • Development Process - Practices [MID]
+   • CI/CD Practices [LOW]
+   • devops_general [LOW]
+   • architecture_general [LOW]
+   • Development Process - Agile Methodologies [LOW]
+   • Observability Practices [LOW]
+   • Testing Practices [LOW]
+   • Speech & Audio Processing [LOW]
+   • Development Process - Lifecycle [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       SENIOR LEVEL (5-8 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [MID]: Java, Scala, Kotlin
+   └─ Systems Languages [MID]: C/C++, Rust
+   └─ Statistical & Scientific Languages [LOW]: R
+   └─ Shell & Scripting Languages [LOW]: Bash
+   └─ Golang [VERY LOW]: Go
+
+II. Python Ecosystem
+   └─ Python ML Libraries [VERY HIGH]: scikit-learn, XGBoost, LightGBM, CatBoost,
+      statsmodels
+   └─ Python Data Science Libraries [VERY HIGH]: pandas, NumPy, Matplotlib,
+      seaborn, SciPy, plotly
+   └─ Python Web Frameworks [MID]: FastAPI, Flask, Django
+   └─ Python Testing Frameworks [LOW]: pytest
+
+III. Deep Learning & ML Frameworks
+   └─ VERY HIGH: PyTorch, TensorFlow, Keras, JAX
+   └─ NLP Libraries [HIGH]: HuggingFace Transformers, spaCy, NLTK, Gensim,
+      sentence-transformers
+   └─ Computer Vision Libraries [LOW]: OpenCV, YOLO, Detectron2
+   └─ GPU & Accelerator Computing [LOW]: NVIDIA CUDA, NVIDIA TensorRT
+   └─ ML Model Optimization & Inference [LOW]: ONNX, TensorRT, OpenVINO, TFLite
+   └─ Distributed Training [VERY LOW]: DeepSpeed, Horovod
+
+IV. Cloud Platforms
+   └─ aws_platform_services [MID]: Amazon SageMaker (Cloud ML Platform), Amazon
+      S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon Bedrock
+      (Generative AI Service), Amazon EC2 (Compute), AWS Glue (ETL Service),
+      Amazon ECS (Container Orchestration)
+   └─ azure_platform_services [LOW]: Azure Machine Learning (Cloud ML Platform),
+      Azure OpenAI Service (Generative AI Service), Azure Functions (Serverless
+      Compute), Azure Cognitive Services (AI Services)
+   └─ gcp_platform_services [LOW]: Vertex AI (Cloud ML Platform), Google Cloud
+      Storage (Object Storage), Google BigQuery (Data Warehouse)
+
+V. Databases
+   └─ SQL Dialects [HIGH]: SQL, PL/SQL
+   └─ Relational Databases [LOW]: PostgreSQL, MySQL, Oracle Database
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas, Amazon DynamoDB
+   └─ Search Engines [LOW]: Elasticsearch, Amazon OpenSearch Service
+   └─ NoSQL Key-Value Stores [LOW]: Redis
+   └─ Graph Databases [LOW]: Neo4j
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+   └─ NewSQL Databases [VERY LOW]: CockroachDB
+   └─ Cloud-Native Relational Databases [VERY LOW]: Amazon RDS
+
+VI. Big Data Processing
+   └─ Batch Processing Frameworks [VERY HIGH]: Apache Spark, PySpark, Apache
+      Hadoop, Dask
+   └─ Stream Processing Frameworks [LOW]: Apache Flink, Apache Beam, Kafka
+      Streams
+
+VII. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, GitLab
+
+VIII. Containerization & Orchestration
+   └─ Container Runtimes [HIGH]: Docker
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Amazon EKS,
+      Google Kubernetes Engine, Azure Kubernetes Service
+
+IX. MLOps & ML Infrastructure
+   └─ Experiment Tracking [VERY HIGH]: MLflow, Weights & Biases, TensorBoard,
+      Neptune
+   └─ Cloud ML Platforms [VERY HIGH]: Amazon SageMaker, Vertex AI, Azure Machine
+      Learning, Databricks
+   └─ ML Workflow Orchestration [MID]: Kubeflow, Apache Airflow, Metaflow, Kedro
+   └─ Model Registries [LOW]: MLflow Model Registry
+
+X. LLM & AI Application Development
+   └─ LLM Application Frameworks [VERY HIGH]: LangChain, LangGraph, LlamaIndex,
+      Haystack, CrewAI, AutoGen
+   └─ LLM Providers & APIs [HIGH]: OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API,
+      Azure OpenAI Service, Anthropic Claude/Claude, Google Gemini, Amazon
+      Bedrock, Cohere
+   └─ Vector Databases [HIGH]: Pinecone, ChromaDB, Weaviate, Milvus, Qdrant,
+      Faiss
+   └─ LLM Observability [MID]: LangSmith, Langfuse, Arize Phoenix
+   └─ LLM Serving & Inference [MID]: vLLM, Ollama, TGI, LiteLLM
+   └─ Open Source LLMs [LOW]: Llama, Mistral
+   └─ Enterprise AI Platforms [LOW]: Amazon Bedrock, Databricks, H2O.ai
+   └─ AI Coding Assistants [LOW]: GitHub Copilot
+   └─ Open Source Foundation Models [VERY LOW]: Stable Diffusion
+
+XI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [HIGH]: Snowflake, Google BigQuery, Amazon Redshift,
+      Databricks
+   └─ Data Lake Table Formats [LOW]: Delta Lake, Apache Iceberg
+
+XII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [HIGH]: Apache Airflow, Prefect
+
+XIII. ETL & Data Integration
+   └─ ETL Platforms [LOW]: dbt, Fivetran, Apache Spark
+
+XIV. React Ecosystem
+   └─ React [MID]: React
+
+XV. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [MID]: Node.js
+   └─ Node.js Frameworks [LOW]: Express.js
+
+XVI. Embedded & IoT
+   └─ Embedded Systems [LOW]: RTOS, Microcontrollers
+   └─ Automotive Standards [VERY LOW]: AUTOSAR, ISO 26262
+   └─ Robotics [VERY LOW]: ROS
+
+XVII. Messaging & Event Streaming
+   └─ Event Streaming Platforms [LOW]: Apache Kafka
+
+XVIII. CI/CD
+   └─ CI/CD Platforms [LOW]: GitHub Actions, GitLab CI/CD
+
+KNOWLEDGE CATEGORIES:
+   • ai_ml_general [VERY HIGH]
+   • MLOps Practices [VERY HIGH]
+   • NLP Techniques [VERY HIGH]
+   • CS Fundamentals [HIGH]
+   • ML Techniques [HIGH]
+   • DL Architectures [HIGH]
+   • Statistical & Mathematical Foundations [HIGH]
+   • Computer Vision Techniques [MID]
+   • ML Paradigms [MID]
+   • programming_general [MID]
+   • Data Pipeline Concepts [MID]
+   • System Design Practices [MID]
+   • LLM Practices [MID]
+   • Data Analysis Practices [MID]
+   • Development Process - Practices [MID]
+   • CI/CD Practices [MID]
+   • devops_general [LOW]
+   • architecture_general [LOW]
+   • Development Process - Agile Methodologies [LOW]
+   • Observability Practices [LOW]
+   • Testing Practices [LOW]
+   • Development Process - Lifecycle [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        STAFF LEVEL (8+ years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [MID]: Java, Scala
+   └─ Systems Languages [MID]: C/C++
+   └─ Statistical & Scientific Languages [LOW]: R
+
+II. Python Ecosystem
+   └─ Python ML Libraries [VERY HIGH]: scikit-learn, XGBoost, LightGBM
+   └─ Python Data Science Libraries [VERY HIGH]: pandas, NumPy, Matplotlib,
+      seaborn, SciPy
+   └─ Python Web Frameworks [MID]: FastAPI, Flask
+
+III. Deep Learning & ML Frameworks
+   └─ Deep Learning Frameworks [VERY HIGH]: PyTorch, TensorFlow, Keras
+   └─ NLP Libraries [HIGH]: HuggingFace Transformers, spaCy
+   └─ Computer Vision Libraries [LOW]: OpenCV
+   └─ GPU & Accelerator Computing [LOW]: NVIDIA CUDA
+   └─ ML Model Optimization & Inference [LOW]: ONNX, TensorRT
+
+IV. Cloud Platforms
+   └─ aws_platform_services [LOW]: Amazon SageMaker (Cloud ML Platform), Amazon
+      S3 (Object Storage)
+   └─ azure_platform_services [LOW]: Azure Machine Learning (Cloud ML Platform)
+
+V. Databases
+   └─ SQL Dialects [VERY HIGH]: SQL
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+   └─ Search Engines [LOW]: Elasticsearch
+   └─ NoSQL Key-Value Stores [LOW]: Redis
+   └─ Graph Databases [LOW]: Neo4j
+
+VI. Big Data Processing
+   └─ Batch Processing Frameworks [HIGH]: Apache Spark, PySpark
+   └─ Stream Processing Frameworks [LOW]: Apache Flink
+
+VII. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub
+
+VIII. Containerization & Orchestration
+   └─ Container Runtimes [MID]: Docker
+   └─ Kubernetes Distribution & Managed Services [LOW]: Kubernetes
+
+IX. MLOps & ML Infrastructure
+   └─ Experiment Tracking [VERY HIGH]: MLflow, Weights & Biases
+   └─ Cloud ML Platforms [HIGH]: Amazon SageMaker, Databricks
+   └─ ML Workflow Orchestration [MID]: Kubeflow, Apache Airflow
+
+X. LLM & AI Application Development
+   └─ LLM Application Frameworks [VERY HIGH]: LangChain, LangGraph, LlamaIndex
+   └─ LLM Providers & APIs [MID]: OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API
+   └─ Vector Databases [MID]: Pinecone, ChromaDB
+   └─ LLM Serving & Inference [LOW]: vLLM
+
+XI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [MID]: Snowflake, Databricks
+   └─ Data Lake Table Formats [LOW]: Delta Lake
+
+XII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [MID]: Apache Airflow
+
+XIII. React Ecosystem
+   └─ React [MID]: React
+
+XIV. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [LOW]: Node.js
+
+XV. Embedded & IoT
+   └─ Embedded Systems [LOW]: RTOS
+   └─ Robotics [LOW]: ROS
+
+KNOWLEDGE CATEGORIES:
+   • ai_ml_general [VERY HIGH]
+   • MLOps Practices [VERY HIGH]
+   • NLP Techniques [VERY HIGH]
+   • CS Fundamentals [HIGH]
+   • ML Techniques [HIGH]
+   • DL Architectures [HIGH]
+   • Statistical & Mathematical Foundations [HIGH]
+   • programming_general [MID]
+   • ML Paradigms [MID]
+   • Data Pipeline Concepts [MID]
+   • System Design Practices [MID]
+   • LLM Practices [MID]
+   • Computer Vision Techniques [MID]
+   • Development Process - Practices [MID]
+   • Data Analysis Practices [MID]
+   • CI/CD Practices [MID]
+   • architecture_general [LOW]
+   • devops_general [LOW]
+   • Development Process - Agile Methodologies [LOW]
+   • Observability Practices [LOW]
+   • Speech & Audio Processing [LOW]
+
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core ML Domain Focus:
+                              Entry  Junior    Mid  Senior   Staff
+GenAI / LLM Applications     20.0%   30.2%  36.5%   38.4%  30.0%
+Classical ML / Stats         24.0%   37.2%  35.5%   33.9%  40.0%
+NLP / NLU                    24.0%    9.3%  16.2%   17.9%  10.0%
+Computer Vision              20.0%   23.3%   6.1%    4.5%  10.0%
+Speech & Audio                8.0%      --   3.6%    0.9%   5.0%
+Edge / Embedded ML            4.0%      --   1.5%    4.5%   5.0%
+
+Auxiliary Skill Clusters:
+                              Entry  Junior    Mid  Senior   Staff
+MLOps & ML Infra             36.0%   53.5%  60.4%   60.7%  65.0%
+Data Engineering             32.0%   48.8%  51.3%   51.8%  65.0%
+Deep Learning Frameworks     32.0%   51.2%  53.3%   45.5%  50.0%
+Cloud & Infrastructure       36.0%   48.8%  49.2%   55.4%  35.0%
+App Development              16.0%   37.2%  25.4%   25.0%  25.0%
+Big Data Processing             --    7.0%  27.4%   27.7%  25.0%
+
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                                    ENTRY  JUNIOR     MID  SENIOR  STAFF
+------------------------------------------------------------------------------------
+Programming Languages                    VERY HIGH VERY  VERY   VERY    VERY
+                                                   HIGH  HIGH   HIGH    HIGH
+Python Ecosystem                            HIGH   VERY  VERY   VERY    VERY
+                                                   HIGH  HIGH   HIGH    HIGH
+Deep Learning & ML Frameworks                MID   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Cloud Platforms                              MID    LOW   LOW     MID     LOW
+Databases                                    MID   HIGH  HIGH    HIGH    VERY
+                                                                         HIGH
+Big Data Processing                       ABSENT   MID  HIGH   VERY    HIGH
+                                                                HIGH
+Version Control                              MID    MID   MID     MID     MID
+Containerization & Orchestration             MID    MID  HIGH    HIGH     MID
+MLOps & ML Infrastructure                    MID   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+LLM & AI Application Development             MID   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Data Warehouses & Lakehouse               ABSENT   LOW   MID    HIGH     MID
+Workflow Orchestration                       MID    MID  HIGH    HIGH     MID
+ETL & Data Integration                    ABSENT VERY   LOW     LOW  ABSENT
+                                                   LOW
+React Ecosystem                           ABSENT   LOW   MID     MID     MID
+JavaScript & Node.js Ecosystem            ABSENT VERY   LOW     MID     LOW
+                                                   LOW
+Embedded & IoT                            ABSENT ABSENT VERY    LOW     LOW
+                                                         LOW
+CI/CD                                     ABSENT ABSENT VERY    LOW  ABSENT
+                                                         LOW
+Messaging & Event Streaming               ABSENT ABSENT ABSENT  LOW  ABSENT
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.

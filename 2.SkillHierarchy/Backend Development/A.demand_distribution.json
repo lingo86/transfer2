@@ -1,0 +1,560 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Backend Development",
+  "core_distribution": {
+    "aggregate": {
+      "be_java_spring": "59.6%",
+      "be_dotnet": "12.8%",
+      "be_language_agnostic": "10.1%",
+      "be_golang": "6.4%",
+      "be_nodejs": "5.8%",
+      "be_python": "5.3%"
+    },
+    "ENTRY LEVEL": {
+      "be_java_spring": "57.6%",
+      "be_language_agnostic": "20.0%",
+      "be_python": "8.2%",
+      "be_nodejs": "7.1%",
+      "be_dotnet": "3.5%",
+      "be_golang": "3.5%"
+    },
+    "JUNIOR LEVEL": {
+      "be_java_spring": "48.7%",
+      "be_language_agnostic": "12.1%",
+      "be_dotnet": "11.9%",
+      "be_golang": "11.1%",
+      "be_nodejs": "9.3%",
+      "be_python": "6.7%"
+    },
+    "MID LEVEL": {
+      "be_java_spring": "55.8%",
+      "be_language_agnostic": "12.6%",
+      "be_dotnet": "12.5%",
+      "be_golang": "7.2%",
+      "be_python": "6.0%",
+      "be_nodejs": "5.9%"
+    },
+    "SENIOR LEVEL": {
+      "be_java_spring": "65.7%",
+      "be_dotnet": "13.3%",
+      "be_language_agnostic": "6.5%",
+      "be_golang": "5.1%",
+      "be_nodejs": "5.1%",
+      "be_python": "4.3%"
+    },
+    "STAFF LEVEL": {
+      "be_java_spring": "68.6%",
+      "be_dotnet": "15.7%",
+      "be_nodejs": "5.1%",
+      "be_language_agnostic": "4.9%",
+      "be_python": "3.3%",
+      "be_golang": "2.4%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_cloud_containers": "67.5%",
+      "aux_api_design": "62.6%",
+      "aux_devops_cicd": "54.3%",
+      "aux_messaging": "35.9%",
+      "aux_auth_security": "25.3%",
+      "aux_frontend": "19.6%",
+      "aux_ai_llm": "13.0%",
+      "aux_big_data": "9.1%"
+    },
+    "ENTRY LEVEL": {
+      "aux_api_design": "45.9%",
+      "aux_cloud_containers": "30.6%",
+      "aux_frontend": "17.6%",
+      "aux_devops_cicd": "14.1%",
+      "aux_messaging": "11.8%",
+      "aux_auth_security": "7.1%",
+      "aux_ai_llm": "4.7%",
+      "aux_big_data": "3.5%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_api_design": "61.6%",
+      "aux_cloud_containers": "59.8%",
+      "aux_devops_cicd": "44.1%",
+      "aux_messaging": "25.3%",
+      "aux_auth_security": "22.7%",
+      "aux_ai_llm": "14.9%",
+      "aux_frontend": "13.9%",
+      "aux_big_data": "4.9%"
+    },
+    "MID LEVEL": {
+      "aux_cloud_containers": "63.1%",
+      "aux_api_design": "60.1%",
+      "aux_devops_cicd": "52.4%",
+      "aux_messaging": "30.9%",
+      "aux_auth_security": "21.7%",
+      "aux_frontend": "18.0%",
+      "aux_ai_llm": "11.8%",
+      "aux_big_data": "7.6%"
+    },
+    "SENIOR LEVEL": {
+      "aux_cloud_containers": "75.2%",
+      "aux_api_design": "66.7%",
+      "aux_devops_cicd": "58.9%",
+      "aux_messaging": "42.9%",
+      "aux_auth_security": "30.5%",
+      "aux_frontend": "21.9%",
+      "aux_ai_llm": "14.3%",
+      "aux_big_data": "10.4%"
+    },
+    "STAFF LEVEL": {
+      "aux_cloud_containers": "76.7%",
+      "aux_api_design": "65.6%",
+      "aux_devops_cicd": "63.1%",
+      "aux_messaging": "53.7%",
+      "aux_auth_security": "33.3%",
+      "aux_frontend": "27.4%",
+      "aux_big_data": "19.8%",
+      "aux_ai_llm": "15.7%"
+    }
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "74.8%",
+        "JVM Languages": "56.9%",
+        "Python": "23.8%",
+        "Web Languages": "16.8%",
+        "Systems Languages": "8.1%"
+      },
+      "Databases": {
+        "_count": "71.3%",
+        "_general": "39.7%",
+        "Relational Databases": "37.6%",
+        "SQL Dialects": "28.1%",
+        "NoSQL Document Databases": "21.6%",
+        "NoSQL Key-Value Stores": "11.2%",
+        "Search Engines": "6.4%",
+        "NoSQL Wide-Column Stores": "5.8%"
+      },
+      "Version Control": {
+        "_count": "30.8%",
+        "Git Platforms & Tools": "30.8%"
+      },
+      "Systems & Infrastructure": {
+        "_count": "6.9%",
+        "Unix Systems": "6.9%"
+      },
+      "Project Management & Collaboration": {
+        "_count": "6.0%",
+        "Issue Tracking": "6.0%"
+      }
+    },
+    "knowledge": {
+      "Architecture Styles": "53.2%",
+      "CS Fundamentals": "50.8%",
+      "programming_general": "41.1%",
+      "Development Process - Agile Methodologies": "39.6%",
+      "System Design Practices": "39.5%",
+      "CI/CD Practices": "35.8%",
+      "Development Process - Practices": "35.6%",
+      "api_general": "29.4%",
+      "REST API Practices": "28.2%",
+      "devops_general": "22.9%",
+      "Programming Paradigms": "22.0%",
+      "SRE Practices": "18.8%",
+      "Testing Levels": "18.8%",
+      "Resilience Patterns": "18.6%",
+      "architecture_general": "18.3%",
+      "Development Process - Lifecycle": "15.6%",
+      "Observability Practices": "15.2%",
+      "Testing Practices": "13.2%",
+      "ai_ml_general": "12.4%",
+      "Concurrency Concepts": "11.9%",
+      "Non-REST API Protocols": "11.7%",
+      "DB Design": "11.6%",
+      "Security Practices": "10.1%",
+      "Architecture Patterns": "10.0%",
+      "Messaging & Integration Patterns": "9.5%",
+      "DB Operations": "9.2%",
+      "security_general": "7.2%",
+      "Scaling Strategies": "7.1%",
+      "Resilience & Availability": "6.8%",
+      "Deployment Strategies": "5.8%",
+      "Code Principles": "5.3%",
+      "Performance & Load Testing": "5.2%",
+      "infrastructure_general": "4.7%",
+      "testing_general": "4.6%",
+      "frontend_general": "4.2%",
+      "DB Programming": "3.7%",
+      "Authentication & Authorization Concepts": "3.7%",
+      "Microservices Patterns": "2.7%",
+      "Encryption & Cryptography": "2.5%"
+    }
+  },
+  "core": [
+    {
+      "id": "be_java_spring",
+      "defining_categories": {
+        "Java Ecosystem": {
+          "_count": "78.3%",
+          "Java Microservice Frameworks": "59.5%",
+          "Spring Modules": "35.8%",
+          "Java ORM & Persistence": "22.4%",
+          "Java Enterprise Specs & APIs": "18.8%",
+          "Java Build Tools": "18.8%",
+          "Java Testing Frameworks": "13.5%",
+          "Java Web Frameworks": "10.3%",
+          "_general": "7.4%",
+          "Java Mocking Libraries": "6.1%",
+          "Java Application Servers": "5.8%",
+          "Java Core Libraries": "5.3%",
+          "Java Concurrency & Reactive": "1.4%",
+          "Java DI & Component Frameworks": "0.6%",
+          "Java Logging Frameworks": "0.6%",
+          "Java Document & Reporting Libraries": "0.5%",
+          "Java Integration Testing Tools": "0.2%",
+          "Java UI Frameworks": "0.2%",
+          "Kotlin Ecosystem": "0.2%",
+          "Java Native & Interop": "0.2%",
+          "Java Serialization & Data Binding": "0.1%",
+          "Java Resilience Libraries": "0.1%"
+        },
+        "Monitoring & Observability": {
+          "_count": "10.3%",
+          "Log Analytics Platforms": "6.0%",
+          "Metrics & Monitoring - Open Source": "4.6%",
+          "Metrics & Monitoring - Commercial": "2.8%"
+        },
+        "Testing Frameworks & Tools": {
+          "_count": "6.7%",
+          "Code Quality - SonarSource": "3.2%",
+          "BDD Frameworks": "2.0%",
+          "API Testing Tools": "1.7%",
+          "Performance Testing - Open Source": "1.5%"
+        },
+        "Enterprise Integration": {
+          "_count": "2.0%",
+          "Integration Platforms": "2.0%"
+        }
+      },
+      "defining_knowledge": {
+        "Testing Types": "3.4%"
+      }
+    },
+    {
+      "id": "be_dotnet",
+      "defining_categories": {
+        ".NET Ecosystem": {
+          "_count": "94.2%",
+          "_general": "78.0%",
+          ".NET Web Frameworks": "50.2%",
+          ".NET ORM": "21.0%",
+          ".NET Testing Frameworks": "14.1%",
+          ".NET Desktop Frameworks": "6.8%",
+          ".NET Build Tools": "0.9%",
+          ".NET Job Scheduling": "0.3%"
+        },
+        "Systems & Infrastructure": {
+          "_count": "8.0%",
+          "Windows Platforms": "3.5%",
+          "Web Servers": "3.0%",
+          "Windows Internals": "2.4%"
+        },
+        "Project Management & Collaboration": {
+          "_count": "7.0%",
+          "IDEs & Code Editors": "7.0%"
+        },
+        "ETL & Data Integration": {
+          "_count": "1.3%",
+          "Low-Code ETL": "1.3%"
+        },
+        "Business Intelligence & Visualization": {
+          "_count": "1.3%",
+          "Microsoft BI Stack": "1.3%"
+        }
+      },
+      "defining_knowledge": {
+        "Mobile Architecture Patterns": "6.0%",
+        "Quality Engineering": "4.3%"
+      }
+    },
+    {
+      "id": "be_nodejs",
+      "defining_categories": {
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "98.3%",
+          "JavaScript Runtimes": "95.6%",
+          "Node.js Frameworks": "35.6%",
+          "JavaScript Testing Frameworks": "15.3%",
+          "JavaScript Test Utilities": "4.7%",
+          "JavaScript ORMs": "4.7%",
+          "JavaScript Package Managers": "1.1%",
+          "JavaScript Build Tools": "0.8%",
+          "_general": "0.6%",
+          "JavaScript Monorepo Tools": "0.6%"
+        },
+        "Workflow Orchestration": {
+          "_count": "6.9%",
+          "Workflow & Process Engines": "6.9%"
+        }
+      }
+    },
+    {
+      "id": "be_python",
+      "defining_categories": {
+        "Python Ecosystem": {
+          "_count": "90.1%",
+          "Python Web Frameworks": "88.6%",
+          "Python Data Science Libraries": "11.7%",
+          "Python Testing": "11.4%",
+          "Python Task Queues": "10.5%",
+          "Python ORM": "9.9%"
+        }
+      },
+      "defining_knowledge": {
+        "Data Pipeline Concepts": "7.5%"
+      }
+    },
+    {
+      "id": "be_golang",
+      "defining_categories": {
+        "Programming Languages": {
+          "_count": "100.0%",
+          "Golang": "100.0%",
+          "Shell & Scripting Languages": "8.5%"
+        },
+        "Other Language Ecosystems": {
+          "_count": "14.3%",
+          "_general": "14.3%"
+        },
+        "Systems & Infrastructure": {
+          "_count": "5.3%",
+          "Application Protocols": "5.3%"
+        }
+      }
+    },
+    {
+      "id": "be_language_agnostic",
+      "defining_categories": {
+        "Databases": {
+          "_count": "41.1%",
+          "_general": "24.7%",
+          "SQL Dialects": "13.5%",
+          "Relational Databases": "12.7%",
+          "NoSQL Document Databases": "6.8%",
+          "NoSQL Key-Value Stores": "2.2%",
+          "Cloud-Native Relational Databases": "1.9%",
+          "NoSQL Wide-Column Stores": "1.3%",
+          "Analytical Databases": "1.1%",
+          "Search Engines": "0.8%",
+          "Cloud-Native NoSQL Databases": "0.3%",
+          "Graph Databases": "0.2%",
+          "Time Series Databases": "0.2%",
+          "In-Memory Data Grids": "0.2%",
+          "Enterprise Databases": "0.2%"
+        },
+        "Cloud Platforms": {
+          "_count": "34.7%",
+          "_general": "32.6%",
+          "aws_platform_services": "7.2%",
+          "azure_platform_services": "1.0%",
+          "gcp_platform_services": "0.3%",
+          "Backend-as-a-Service": "0.3%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "14.0%",
+          "Container Runtimes": "11.8%",
+          "Kubernetes Distribution & Managed Services": "10.0%",
+          "_general": "5.9%",
+          "Container Orchestration - Non-K8s": "2.5%",
+          "Kubernetes Tooling": "0.2%"
+        }
+      },
+      "defining_knowledge": {
+        "Storage & Network Concepts": "2.7%",
+        "Statistical & Mathematical Foundations": "2.4%",
+        "database_general": "1.9%"
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_messaging",
+      "defining_categories": {
+        "Messaging & Event Streaming": {
+          "_count": "83.0%",
+          "Event Streaming Platforms": "65.2%",
+          "Message Brokers": "29.7%",
+          "Cloud Messaging Services": "20.8%",
+          "Kafka ecosystem tools": "1.3%",
+          "_general": "1.2%",
+          "Messaging Protocols": "0.7%"
+        }
+      }
+    },
+    {
+      "id": "aux_cloud_containers",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "83.5%",
+          "_general": "80.1%",
+          "aws_platform_services": "12.1%",
+          "azure_platform_services": "4.7%",
+          "gcp_platform_services": "1.5%",
+          "Backend-as-a-Service": "0.2%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "63.5%",
+          "Kubernetes Distribution & Managed Services": "50.9%",
+          "Container Runtimes": "47.5%",
+          "_general": "23.4%",
+          "Container Orchestration - Non-K8s": "4.7%",
+          "Kubernetes Tooling": "3.0%",
+          "PaaS Platforms": "1.2%",
+          "Service Mesh": "0.8%"
+        },
+        "Infrastructure as Code": {
+          "_count": "13.3%",
+          "Multi-Cloud Provisioning": "10.1%",
+          "Cloud Provisioning - AWS": "4.5%",
+          "Configuration Management": "2.0%",
+          "Cloud Provisioning - Azure": "0.8%",
+          "_general": "0.7%"
+        }
+      }
+    },
+    {
+      "id": "aux_frontend",
+      "defining_categories": {
+        "React Ecosystem": {
+          "_count": "67.7%",
+          "_general": "67.5%",
+          "React Meta-Frameworks": "2.7%",
+          "React Data Fetching": "1.5%",
+          "React State Management": "0.6%",
+          "React Testing": "0.5%",
+          "React Redux Middleware": "0.2%"
+        },
+        "Frontend Frameworks & Libraries": {
+          "_count": "40.5%",
+          "Web Fundamentals": "33.8%",
+          "Legacy Frontend": "11.7%",
+          "UI Component Libraries": "3.8%",
+          "_general": "1.4%",
+          "CSS Preprocessors": "1.2%",
+          "Other Frontend Frameworks": "1.0%",
+          "Mapping Libraries": "0.5%",
+          "Charting Libraries": "0.2%"
+        },
+        "Angular Ecosystem": {
+          "_count": "40.5%",
+          "_general": "40.4%",
+          "Angular State Management": "0.2%"
+        },
+        "Vue Ecosystem": {
+          "_count": "6.8%",
+          "_general": "6.8%"
+        }
+      }
+    },
+    {
+      "id": "aux_devops_cicd",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "40.7%",
+          "Git Platforms & Tools": "38.9%",
+          "_general": "6.8%",
+          "Legacy VCS": "2.0%"
+        },
+        "CI/CD": {
+          "_count": "40.6%",
+          "CI/CD Platforms": "39.7%",
+          "GitOps Tools": "1.7%",
+          "Deployment Tools": "1.1%",
+          "_general": "0.4%"
+        },
+        "Monitoring & Observability": {
+          "_count": "16.5%",
+          "Log Analytics Platforms": "6.5%",
+          "Metrics & Monitoring - Open Source": "6.5%",
+          "_general": "4.2%",
+          "Metrics & Monitoring - Commercial": "3.7%",
+          "Metrics & Monitoring - Cloud Native": "3.7%",
+          "APM": "3.1%",
+          "Distributed Tracing": "2.4%",
+          "Log Collection & Shipping": "0.7%"
+        }
+      }
+    },
+    {
+      "id": "aux_api_design",
+      "defining_categories": {
+        "API Development & Integration": {
+          "_count": "22.0%",
+          "API Documentation & Design": "7.2%",
+          "Text & Document Data Formats": "6.2%",
+          "API Gateways": "5.6%",
+          "_general": "5.0%",
+          "API Protocols": "1.0%",
+          "Columnar & Binary Data Formats": "0.7%",
+          "XML Processing": "0.4%",
+          "Streaming Protocols": "0.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_auth_security",
+      "defining_categories": {
+        "Authentication & Authorization": {
+          "_count": "30.8%",
+          "Protocols & Standards": "22.9%",
+          "Identity Providers": "7.5%",
+          "Privileged Access": "6.1%"
+        },
+        "Security Tools & Practices": {
+          "_count": "6.4%",
+          "SAST/DAST": "2.5%",
+          "Encryption & PKI": "2.0%",
+          "_general": "1.5%",
+          "Network Security": "0.4%",
+          "SIEM & Cloud Security": "0.2%",
+          "Penetration Testing": "0.1%"
+        }
+      }
+    },
+    {
+      "id": "aux_big_data",
+      "defining_categories": {
+        "Big Data Processing": {
+          "_count": "73.8%",
+          "Batch Processing Frameworks": "39.4%",
+          "_general": "28.7%",
+          "Stream Processing Frameworks": "12.0%",
+          "Managed Stream Processing Services": "9.5%",
+          "Managed Batch Processing Services": "4.2%"
+        },
+        "Data Warehouses & Lakehouse": {
+          "_count": "31.2%",
+          "Cloud Data Warehouses": "29.0%",
+          "_general": "1.6%",
+          "Data Lake Table Formats": "1.4%"
+        }
+      }
+    },
+    {
+      "id": "aux_ai_llm",
+      "defining_categories": {
+        "LLM & AI Application Development": {
+          "_count": "43.1%",
+          "_general": "21.3%",
+          "AI Coding Assistants": "19.6%",
+          "LLM Providers & APIs": "8.1%",
+          "Enterprise AI Platforms": "5.4%",
+          "LLM Application Frameworks": "3.9%",
+          "Vector Databases": "2.1%",
+          "LLM Protocols": "0.7%",
+          "Conversational AI Platforms": "0.5%",
+          "LLM Serving & Inference": "0.1%",
+          "LLM Observability": "0.1%",
+          "Autonomous Agents": "0.1%"
+        }
+      }
+    }
+  ]
+}

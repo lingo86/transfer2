@@ -1,0 +1,137 @@
+{
+  "primary_profile": "Frontend Development",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["CS Fundamentals", "Frontend Rendering Concepts", "Development Process - Agile Methodologies", "programming_general", "UI/UX Practices", "Development Process - Practices", "CI/CD Practices", "api_general", "REST API Practices", "Specialized Testing", "Frontend Performance & Rendering", "Testing Levels", "Accessibility", "frontend_general", "Frontend Architecture Patterns", "System Design Practices", "SRE Practices", "architecture_general", "Programming Paradigms", "Architecture Styles", "Non-REST API Protocols", "devops_general", "Observability Practices", "Testing Practices", "ai_ml_general"],
+    "Programming Languages": ["Web Languages", "JVM Languages"],
+    "Frontend Frameworks & Libraries": ["Web Fundamentals", "UI Component Libraries", "CSS Preprocessors", "_general"],
+    "Version Control": ["Git Platforms & Tools"],
+    "JavaScript & Node.js Ecosystem": ["JavaScript Build Tools"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "fe_react",
+        "name": "React Developer",
+        "description": "React is the sole or clearly dominant framework. No Angular or Vue in top categories, OR React appears with significantly more ecosystem depth (Redux, Next.js, React Testing Library, React Router).",
+        "defining_categories": [
+          { "category": "React Ecosystem", "subcategories": null }
+        ],
+        "exclusions_hint": "Angular Ecosystem and Vue Ecosystem NOT present, or minimal",
+        "defining_skills_hint": ["React", "Redux", "Next.js", "React Testing Library", "React Hooks", "React Context API", "Zustand", "MobX"]
+      },
+      {
+        "id": "fe_angular",
+        "name": "Angular Developer",
+        "description": "Angular is the sole or clearly dominant framework. No React or Vue in top categories, OR Angular appears with ecosystem depth (NgRx, Angular Material, RxJS, AngularJS legacy).",
+        "defining_categories": [
+          { "category": "Angular Ecosystem", "subcategories": null }
+        ],
+        "exclusions_hint": "React Ecosystem and Vue Ecosystem NOT present, or minimal",
+        "defining_skills_hint": ["Angular", "NgRx", "Angular Material", "AngularJS", "RxJS"]
+      },
+      {
+        "id": "fe_vue",
+        "name": "Vue Developer",
+        "description": "Vue.js is the sole or clearly dominant framework. No React or Angular in top categories.",
+        "defining_categories": [
+          { "category": "Vue Ecosystem", "subcategories": null }
+        ],
+        "exclusions_hint": "React Ecosystem and Angular Ecosystem NOT present",
+        "defining_skills_hint": ["Vue.js", "Vuex", "Nuxt.js", "Pinia"],
+        "note": "Small (1.5% exclusive) but distinct when it occurs. Too few postings (8) for statistical enrichment."
+      },
+      {
+        "id": "fe_multi_framework",
+        "name": "Multi-Framework Frontend Developer",
+        "description": "Two or more of React/Angular/Vue present in top categories. These are 'frontend generalist' JDs that require or prefer proficiency across multiple frameworks. Common in enterprise/consulting contexts.",
+        "defining_categories": [
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "Angular Ecosystem", "subcategories": null },
+          { "category": "Vue Ecosystem", "subcategories": null }
+        ],
+        "min_categories": 2,
+        "note": "21.1% of postings. React+Angular is the most common combo (17%). These are NOT misclassified — they genuinely list multiple frameworks.",
+        "additional_categories": {
+          "Knowledge": ["Testing Types"]
+        }
+      },
+      {
+        "id": "fe_framework_agnostic",
+        "name": "Framework-Agnostic Frontend",
+        "description": "No React/Angular/Vue Ecosystem in top categories. Dominated by Frontend Frameworks & Libraries (HTML/CSS), JavaScript & Node.js Ecosystem, or Testing. Core web fundamentals without framework lock-in.",
+        "defining_categories": [
+          { "category": "Frontend Frameworks & Libraries", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null }
+        ],
+        "exclusions": ["React Ecosystem", "Angular Ecosystem", "Vue Ecosystem"],
+        "note": "12.1% of postings. HTML/CSS/JS specialists, testing-focused frontend, or JDs that don't specify a framework."
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_nodejs_backend",
+        "name": "Node.js Backend",
+        "description": "Node.js, Express.js — frontend devs who also do backend JavaScript",
+        "defining_categories": [
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": ["JavaScript Runtimes", "Node.js Frameworks"] }
+        ]
+      },
+      {
+        "id": "aux_testing",
+        "name": "Frontend Testing",
+        "description": "Jest, Cypress, Playwright, React Testing Library, Jasmine, Karma — testing frameworks",
+        "defining_categories": [
+          { "category": "Testing Frameworks & Tools", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": ["JavaScript Testing Frameworks"] }
+        ]
+      },
+      {
+        "id": "aux_cicd_devops",
+        "name": "CI/CD & DevOps",
+        "description": "CI/CD pipelines, Docker, Kubernetes, version control",
+        "defining_categories": [
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cloud",
+        "name": "Cloud Infrastructure",
+        "description": "AWS, Azure, GCP — cloud deployment for frontend",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_mobile",
+        "name": "Mobile / Cross-Platform",
+        "description": "React Native, mobile development overlap",
+        "defining_categories": [
+          { "category": "Mobile Development", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_database",
+        "name": "Database / Backend Data",
+        "description": "SQL, MongoDB — frontend devs touching data layer",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "Count how many of [React Ecosystem, Angular Ecosystem, Vue Ecosystem] are present in validated_categories.",
+    "step_2": "If 2 or more framework ecosystems present -> fe_multi_framework.",
+    "step_3": "If only React Ecosystem present -> fe_react.",
+    "step_4": "If only Angular Ecosystem present -> fe_angular.",
+    "step_5": "If only Vue Ecosystem present -> fe_vue.",
+    "step_6": "If NONE of the three framework ecosystems present -> fe_framework_agnostic.",
+    "step_7": "Tag auxiliary profiles independently.",
+    "note": "Unlike backend (where Java+.NET overlap is 0.1%), frontend framework overlap is 21.1%. Multi-framework roles are a REAL and large category, not an edge case. React+Angular is the most common combo."
+  },
+  "ignored": {
+    "Knowledge": ["Resilience Patterns", "Development Process - Lifecycle", "Security Practices", "Mobile Development Practices", "Code Principles", "testing_general", "Scaling Strategies", "Internationalization & Localization", "security_general", "Performance & Load Testing", "Deployment Strategies", "Resilience & Availability", "Architecture Patterns", "Data Visualization Practices", "DB Design", "DB Operations", "Web Security Vulnerabilities", "Authentication & Authorization Concepts", "analytics_general"],
+    "note": "Frontend profiles differ by framework choice, not by knowledge domain. Almost all knowledge subcategories show uniform distribution across framework-based profiles. The few exceptions (Testing Types for multi-framework) reflect enterprise consulting contexts where A/B testing is more common."
+  }
+}

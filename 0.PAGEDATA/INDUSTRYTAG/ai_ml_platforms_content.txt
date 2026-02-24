@@ -1,0 +1,432 @@
+================================================================================
+            /industries/ai-ml-platforms — AI / ML Platforms
+  Foundation models, MLOps, data labeling, and AI infrastructure
+                      (not AI-powered apps)
+================================================================================
+
+WHAT IS AI / ML PLATFORMS?
+
+This is the industry that builds the AI, not the industry that uses it.
+AI/ML Platforms covers companies creating foundation models, training
+infrastructure, MLOps tooling, data labeling services, vector databases,
+inference engines, and AI developer tools. Think NVIDIA's software stack,
+Hugging Face, Weights & Biases, Scale AI, or the AI infrastructure teams
+at Google, Microsoft, and Amazon. In India, this includes companies like
+Ola Krutrim, sarvam.ai, and the India-based AI research labs of global
+tech giants.
+
+This is distinct from companies that build AI-powered products (like a
+chatbot or recommendation engine). Here, the product IS the AI
+infrastructure itself.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AI/ML Platforms is one of the most technically intense industries in the
+Indian job market. AI & LLM Applications leads the role mix at ~19% —
+nearly 3x the market-wide ~7%. But here's what makes this industry
+genuinely different: the supporting cast isn't the usual backend-fullstack
+duo. Systems & Embedded Engineering at ~12% is well above the market's ~9%,
+reflecting the GPU programming, kernel-level optimization, and hardware-
+software co-design that AI infrastructure demands. Enterprise Platforms at
+~13% is also above average, driven primarily by one massive employer class
+(more on that below). Backend at ~13% and DevOps at ~9% round out the top
+five — the infra backbone that every ML pipeline needs.
+
+The employer landscape is wildly concentrated. MNC Tech alone accounts for
+~46% of all hiring — nearly double its market-wide ~24%. These are
+companies like NVIDIA, Intel, Qualcomm, AMD, and the hardware/infra
+divisions of Cisco and Dell building the compute layer for AI. Soonicorns
+add another ~23%, representing the AI-native startups that have raised
+Series C+ funding. Together, these two classes control almost 70% of the
+market. WITCH is completely absent. MNC Non-Tech is negligible at ~0.3%.
+GCC barely registers. This is not a services industry — it's a deep-tech
+product industry.
+
+Bangalore dominates at ~85% — far above the market-wide ~65%. This is one
+of the most Bangalore-concentrated industries in the entire market. The
+demand has been steady, though recent months show MAANG and Established
+SMEs gaining share as the field matures beyond the early soonicorn wave.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC TECH  ·  ~46% of AI/ML Platforms hiring                       │
+│  NVIDIA, Intel, Qualcomm, AMD, Cisco, Dell, VMware                 │
+│                                                                      │
+│  Enterprise Platforms ~24%  ·  Systems ~14%  ·  DevOps ~12%        │
+│  Backend ~12%  ·  Fullstack ~10%                                   │
+│                                                                      │
+│  Here's the counterintuitive finding: the single largest employer  │
+│  in AI/ML Platforms has Enterprise Platforms — not AI — as its #1  │
+│  profile. Why? Because MNC Tech's India operations manage the      │
+│  cloud platforms, orchestration layers, and deployment pipelines   │
+│  that AI runs on. Think Kubernetes clusters, MLflow deployments,   │
+│  and cloud service configurations. AI/LLM is just ~5% of MNC Tech │
+│  hiring here — the actual model work happens at HQ or in research  │
+│  labs, not in the India eng centers (for now). Systems at ~14%     │
+│  reflects GPU driver work, compiler optimization, and hardware     │
+│  enablement. This class has been the dominant employer consistently │
+│  but its share has been easing in recent months as other classes   │
+│  grow.                                                             │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  SOONICORN  ·  ~23% of AI/ML Platforms hiring                      │
+│  AI-native late-stage startups: Ola Krutrim, sarvam.ai, and       │
+│  similar Series C+ AI infrastructure companies                     │
+│                                                                      │
+│  AI/LLM ~49%  ·  Systems ~13%  ·  Backend ~11%  ·  Data Sci ~5%   │
+│                                                                      │
+│  THIS is where the actual AI work lives. Nearly half of all        │
+│  soonicorn roles are AI & LLM Applications — the highest           │
+│  concentration of any company class in any industry we track.      │
+│  These companies are building foundation models, fine-tuning       │
+│  pipelines, and inference infrastructure. Systems at ~13% adds     │
+│  GPU optimization and custom hardware work. Data Science at ~5%    │
+│  is 3x the market average, confirming real research activity.      │
+│  Soonicorns are 3x their market-wide share (~8%) in this           │
+│  industry, making AI/ML Platforms one of the most soonicorn-       │
+│  heavy industries in the market.                                   │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  ESTABLISHED SME  ·  ~10% of AI/ML Platforms hiring                │
+│  Indian AI product companies and niche ML tooling firms            │
+│                                                                      │
+│  Backend ~24%  ·  Fullstack ~14%  ·  AI/LLM ~10%  ·  Ent Plat ~8% │
+│  DevOps ~8%  ·  QA ~7%  ·  Frontend ~7%                           │
+│                                                                      │
+│  The most well-rounded role mix in this industry. SMEs building    │
+│  AI tools need the full product stack — backend APIs, frontends,   │
+│  testing, and DevOps alongside the AI work itself. AI/LLM at ~10% │
+│  is meaningful but not dominant. These are companies productizing  │
+│  AI capabilities, not doing pure research. This class has been     │
+│  gaining share in recent months, suggesting a maturation of the    │
+│  Indian AI ecosystem beyond pure research into product work.       │
+│  More accessible than soonicorns for mid-level engineers.          │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  LALA  ·  ~6% of AI/ML Platforms hiring                            │
+│  Small AI shops, boutique ML consultancies, AI wrapper startups    │
+│                                                                      │
+│  AI/LLM ~28%  ·  Backend ~15%  ·  DevOps ~11%  ·  QA ~10%        │
+│                                                                      │
+│  Lala's share at ~6% is nearly double its market-wide ~4%. These   │
+│  are tiny teams building AI-powered tools and services. AI/LLM     │
+│  at ~28% confirms they're genuinely AI-focused, not just           │
+│  consulting shops. QA at ~10% is high, suggesting these firms      │
+│  are shipping products and need testing. Pay will be lower and     │
+│  stability uncertain, but you'll get hands-on AI experience that  │
+│  larger companies may not offer at your level.                     │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MAANG  ·  ~5% of AI/ML Platforms hiring                           │
+│  Google, Microsoft, Amazon, Apple, Meta                            │
+│                                                                      │
+│  Generalist SWE ~29%  ·  Systems ~20%  ·  AI/LLM ~19%             │
+│  Data Science ~14%                                                 │
+│                                                                      │
+│  MAANG's AI/ML Platforms footprint is small but elite. The role    │
+│  mix is unlike anything else in this industry: Generalist SWE at   │
+│  ~29% means MAANG hires strong engineers first, assigns AI work    │
+│  second. Data Science at ~14% is nearly 9x the market average,    │
+│  confirming real ML research activity. Systems at ~20% is GPU and  │
+│  compiler work. Backend is a mere ~2%. If you land a MAANG AI      │
+│  role, you'll be doing genuine research or infrastructure-level    │
+│  work. But the bar is extraordinarily high. MAANG's share has been │
+│  climbing in recent months — they're investing more in India-based │
+│  AI teams.                                                         │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  STARTUP FUNDED + STARTUP EARLY  ·  ~8% combined                   │
+│                                                                      │
+│  Funded Startups (~5%): The most product-engineering-oriented      │
+│  class. Backend ~18%, QA ~17%, Fullstack ~14%, Data Engineering    │
+│  ~12%. AI/LLM is only ~8% — these startups need the full stack    │
+│  to ship product, not just ML researchers.                         │
+│                                                                      │
+│  Early Startups (~3%): AI/LLM dominant at ~27%. These are the     │
+│  seed-stage AI companies building from scratch. Data Science at    │
+│  ~7% is 4x market average. High risk, high learning potential.    │
+│                                                                      │
+│  WITCH, MNC Non-Tech, GCC, and Indian Product Large are all       │
+│  essentially absent (under 1% combined). This industry belongs     │
+│  to tech product companies and AI-native startups. Period.         │
+└──────────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: ROLE DEMAND — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AI & LLM APPLICATIONS  ·  ~19%
+
+The defining role of this industry, at nearly 3x the market-wide ~7%. But
+the distribution within AI/ML Platforms tells a sharp story: soonicorns
+hire AI engineers at ~49%, MAANG at ~19%, Lala at ~28%, and Early Startups
+at ~27% — while MNC Tech (the largest employer) hires AI at just ~5%. At
+every seniority level — junior (~19%), mid (~19%), senior (~18%), staff
+(~15%), and entry (~33%) — AI stays in the high teens or above. The entry-
+level share of ~33% is the highest entry-level concentration for any role
+in any industry we track. This is genuinely an entry path. The work spans
+LLM fine-tuning, prompt engineering, RAG pipelines, and model evaluation.
+If you want an AI career, this is the industry to be in.
+
+ENTERPRISE PLATFORMS  ·  ~13%
+
+Above the market-wide ~10%, and this is almost entirely an MNC Tech story
+(~24% of their roles). In AI/ML Platforms, "Enterprise Platforms" means
+managing the cloud orchestration, MLOps tooling (MLflow, Kubeflow, SageMaker),
+and platform configurations that AI workloads run on. At staff level, it's
+~13%. This is not traditional SAP/Salesforce work — it's AI-adjacent
+platform engineering dressed in an Enterprise Platforms label. A solid
+career track if you want to be near AI without doing the actual model work.
+
+BACKEND DEVELOPMENT  ·  ~13%
+
+Below the market-wide ~19%. Backend in AI/ML Platforms means building the
+APIs, data ingestion layers, and serving infrastructure for ML models.
+Established SMEs (~24%), Funded Startups (~18%), and Lala (~15%) lean
+backend-heavy — these are companies building AI products that need robust
+server-side engineering. At staff level, backend is ~18%, tied for #1.
+A backend engineer who understands ML serving, model APIs, and inference
+optimization is extremely valuable in this industry.
+
+SYSTEMS & EMBEDDED ENGINEERING  ·  ~12%
+
+Well above the market-wide ~9%. This is GPU programming, CUDA optimization,
+custom silicon enablement, compiler work, and kernel-level performance
+engineering. Concentrated in MNC Tech (~14%), Soonicorns (~13%), and MAANG
+(~20%). At staff level, Systems is ~18%, tied for #1 with backend. This is
+deep, specialized work — you need C/C++, assembly, and hardware-software
+interface skills. Not accessible to most freshers, but if you have the
+embedded systems foundation from college, this is an elite career path.
+
+FULLSTACK DEVELOPMENT  ·  ~9%
+
+Below market average (~14%). Fullstack exists primarily in Established SMEs
+(~14%), Funded Startups (~14%), and MNC Tech (~10%) — companies building
+user-facing AI products and dashboards. At senior level it rises to ~10%.
+This is a supporting role, not a defining one. If fullstack is your
+primary skill, AI/ML Platforms is not your strongest market — SaaS or
+fintech will have 2x the demand.
+
+DEVOPS & PLATFORM ENGINEERING  ·  ~9%
+
+Right at market average (~8%). DevOps in AI/ML Platforms means managing
+GPU clusters, training pipelines, model deployment infrastructure, and
+Kubernetes-based ML serving. MNC Tech (~12%), Lala (~11%), and Funded
+Startups (~8%) are the main hirers. At staff level, DevOps jumps to ~17%,
+the #3 staff profile. MLOps is the specialized flavor here — if you learn
+tools like Kubeflow, MLflow, and Triton Inference Server on top of standard
+DevOps skills, you become uniquely valuable.
+
+DATA ENGINEERING  ·  ~6%
+
+Right at market average (~6%). Data Engineering in AI means building
+training data pipelines, feature stores, and data versioning systems.
+MNC Tech (~7%), Funded Startups (~12%), and T1 Global (~33% — tiny sample)
+are the main employers. At senior level, Data Engineering rises to ~9%.
+This is a strong complement to AI skills — data quality determines model
+quality, and companies know it.
+
+QA & TESTING  ·  ~5%
+
+Well below the market-wide ~9%. AI/ML Platforms doesn't do much traditional
+QA. What exists is concentrated in Funded Startups (~17%), Lala (~10%), and
+Early Startups (~11%) — product companies that need to test their AI
+applications. At junior level, QA is ~7%. At staff level, it's essentially
+zero (~1%). Not a career track in this industry.
+
+DATA SCIENCE & ML  ·  ~3%
+
+Double the market-wide ~2%, and concentrated in MAANG (~14%), Early Startups
+(~7%), Funded Startups (~6%), and Soonicorns (~5%). This is the research
+track — model architecture, training experiments, evaluation metrics. At
+entry level, Data Science is ~14%, the #2 entry profile. But the absolute
+number of roles is small. This track typically requires strong academic
+credentials (Masters/PhD) or demonstrable research output.
+
+NOTABLE GAPS
+
+Mobile Development at ~2% is minimal. AI products are primarily web-based
+or API-driven, not mobile-first.
+
+Security Engineering at ~1% is thin but present — AI model security and
+adversarial robustness is a nascent field.
+
+Domain-Specific Development at ~3% is below market average. AI platforms
+are horizontal tools, not vertical solutions.
+
+Data Analytics & BI is nearly invisible at ~0.3%. This industry builds
+analytics tools, it doesn't use them.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: SENIORITY STRUCTURE — WHO HAS A CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-Level:     ~54%  — Right at market average (~52%). The bulk of
+                         hiring, spanning AI applications, enterprise
+                         platforms, and backend work.
+
+  Senior-Level:  ~34%  — Also at market average (~33%). Strong senior
+                         demand across AI, systems, and DevOps. This
+                         industry values experience.
+
+  Junior-Level:   ~7%  — Right at market average (~8%). AI/LLM is the
+                         #1 junior profile at ~19%, followed by backend
+                         (~14%) and systems (~13%).
+
+  Staff-Level:    ~3%  — Below market-wide ~6%. Technical leadership
+                         roles are thin — systems, backend, and DevOps
+                         dominate at this level. AI/LLM is ~15% at staff,
+                         confirming some IC career depth.
+
+  Entry-Level:    ~2%  — Right at market average. But the composition is
+                         exceptional: AI/LLM at ~33% and Data Science at
+                         ~14% together are nearly half of entry roles.
+                         This industry is willing to hire fresh AI talent.
+
+WHAT THIS MEANS FOR FRESHERS
+
+AI/ML Platforms is more fresher-accessible than its deep-tech reputation
+suggests. Entry-level and junior combined are ~9%, right at the market
+average. And the quality of those roles is outstanding — you're not being
+put on manual QA or SAP configuration. A third of entry-level roles are
+AI/LLM applications, and ~14% are Data Science.
+
+Here's where junior roles concentrate. AI/LLM at ~19% leads, followed by
+backend (~14%), systems (~13%), and frontend (~9%). Generalist SWE at ~8%
+reflects MAANG's hire-first-assign-later approach.
+
+Your most realistic entry paths:
+
+Path 1 — AI/LLM at a soonicorn or early startup: If you have ML
+fundamentals (PyTorch, transformers, basic fine-tuning), these companies
+will consider you. The soonicorn class hires AI at ~49%.
+
+Path 2 — Backend or fullstack at an Established SME: These companies have
+the broadest role mix and the most conventional hiring bar. Backend at ~24%
+and fullstack at ~14% are strong.
+
+Path 3 — Systems at MNC Tech: If you have strong C/C++ and OS fundamentals
+from college, NVIDIA, Intel, and Qualcomm hire junior systems engineers
+for GPU driver and compiler work. This is a niche but elite path.
+
+MAANG AI roles are exceptionally competitive and typically require research
+credentials. Don't target them as a fresher from a tier 2/3 college —
+build 2-3 years of experience first.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: WHERE THE JOBS ARE — CITY CONCENTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Bangalore:   ~85% of AI/ML Platforms postings
+               Median salary ~₹38L. Range ₹4L–₹200L.
+               This is not just Bangalore-heavy — it's Bangalore-
+               dominated. Twenty percentage points above the market-wide
+               ~65%. Every major employer class — MNC Tech, Soonicorns,
+               MAANG, SMEs — clusters in Bangalore for AI work. The
+               median of ₹38L is a significant premium over the market-
+               wide Bangalore median of ₹32L. The ceiling of ₹200L
+               reflects staff-level MAANG and soonicorn compensation.
+               If you want to work in AI infrastructure in India, you
+               need to be in Bangalore. There is no second option of
+               comparable scale.
+
+  Hyderabad:   ~5% of AI/ML Platforms postings
+               Median salary ~₹27L. Range ₹7L–₹94L.
+               A distant second. The median of ₹27L is below the market-
+               wide Hyderabad median of ₹29L, suggesting a mid-level
+               skew here. MNC Tech offices (Qualcomm, Intel) likely
+               drive most of the volume. Thin but present.
+
+  Pune:        ~4% of AI/ML Platforms postings
+               Median salary ~₹29L. Range ₹7L–₹94L.
+               Similar to Hyderabad in share and salary profile. A few
+               MNC Tech and SME operations. Not a hub you'd relocate for.
+
+  Delhi NCR:   ~3% of AI/ML Platforms postings
+               Median salary ~₹26L. Range ₹4L–₹52L.
+               The low ceiling of ₹52L (vs ₹200L in Bangalore) tells
+               you senior AI roles don't land here. Likely small shops
+               and early startups. The median of ₹26L is below Delhi's
+               market-wide ₹31L.
+
+  Chennai:     ~2%. Median ~₹26L. Minimal AI platform presence.
+
+  Mumbai:      ~1%. Median ~₹18L. The lowest median of any city — this
+               is not where AI infrastructure gets built.
+
+NOTE ON BANGALORE CONCENTRATION: AI/ML Platforms at ~85% Bangalore is
+extreme even by Indian tech standards. If you're not in Bangalore or
+willing to move there, your odds in this industry drop dramatically. The
+salary premium (₹38L vs ₹32L market-wide) partially offsets the higher
+cost of living, and at senior levels, the compensation delta widens
+further.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. YES, THIS INDUSTRY IS WORTH TARGETING — IF YOU HAVE THE RIGHT SKILLS.
+   AI/ML Platforms is more fresher-friendly than you'd expect: entry +
+   junior is ~9%, and a third of entry roles are AI/LLM applications. But
+   "right skills" means ML fundamentals, not just Python. You need to
+   understand transformers, fine-tuning, and inference basics. A portfolio
+   of Hugging Face projects or Kaggle work matters more here than DSA
+   competitive coding.
+
+2. BUILD AROUND AI/LLM OR SYSTEMS — NOT FULLSTACK.
+   AI/LLM is ~19% at every seniority level, and Systems is ~12%. These
+   are the defining profiles. Fullstack and backend exist but are support
+   roles here. If you're going to specialize for this industry, invest in
+   PyTorch, transformer architectures, and LLM evaluation frameworks. If
+   you have a hardware/embedded aptitude, CUDA and GPU programming open
+   the systems track.
+
+3. TARGET SOONICORNS FOR HANDS-ON AI WORK.
+   Soonicorns hire AI at ~49% — you'll be doing actual model work, not
+   platform configuration. Companies like Ola Krutrim, sarvam.ai, and
+   similar Series C+ AI startups are your best bet for meaningful AI
+   experience early in your career. The bar is high but the learning
+   curve is vertical.
+
+4. MNC TECH IS THE VOLUME PLAY — BUT EXPECT PLATFORM WORK, NOT AI.
+   MNC Tech is ~46% of hiring but Enterprise Platforms is their #1 role.
+   You'll likely end up managing cloud infrastructure and MLOps tooling,
+   not building models. That's still valuable experience — MLOps
+   engineers are in high demand — but go in with eyes open.
+
+5. MOVE TO BANGALORE. NO ALTERNATIVE.
+   ~85% of this industry is in Bangalore. Hyderabad and Pune together are
+   under 10%. The salary premium (₹38L median vs ₹32L market-wide) and
+   the ecosystem density make Bangalore the only serious choice. Remote
+   work may be an option at startups, but even they cluster their teams
+   in Bangalore.
+
+6. THE MID-CAREER PLAY: BECOME AN ML INFRASTRUCTURE SPECIALIST.
+   After 2-3 years, the highest-value position in this industry is the
+   intersection of ML knowledge + infrastructure skills. Engineers who
+   can optimize model serving, build training pipelines, and manage GPU
+   clusters command premium salaries. Staff-level roles skew heavily
+   toward systems (~18%), backend (~18%), and DevOps (~17%) — all
+   infrastructure. Pure AI/LLM research roles thin out at staff level
+   unless you go the PhD route.
+
+7. DATA SCIENCE IS A REAL ENTRY PATH — BUT ONLY AT MAANG AND STARTUPS.
+   Data Science at ~14% of entry roles is meaningful. MAANG hires Data
+   Science at ~14% of their (small) AI headcount. Early Startups at ~7%.
+   If you have strong statistics, linear algebra, and ML theory from
+   college, this path exists. But the absolute number of roles is tiny.
+   Treat it as a high-ceiling lottery ticket, not your primary strategy.
+
+================================================================================
+                              END OF CONTENT
+================================================================================

@@ -1,0 +1,165 @@
+{
+  "primary_profile": "Data Analytics & BI",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["Data Visualization Practices", "DB Design", "CS Fundamentals", "Data Analysis Practices", "Data Pipeline Concepts", "Development Process - Agile Methodologies", "SRE Practices", "programming_general", "Development Process - Lifecycle", "Analytics Types", "DB Programming", "Development Process - Practices", "Data Quality & Governance", "DB Operations"],
+    "Databases": ["SQL Dialects", "_general", "Relational Databases"],
+    "Data Warehouses & Lakehouse": ["Cloud Data Warehouses"],
+    "Cloud Platforms": ["_general"],
+    "Project Management & Collaboration": ["Office & Productivity"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "dabi_powerbi",
+        "name": "Power BI / Microsoft BI Stack",
+        "description": "Roles centered on Power BI, DAX, Power Query, and the broader Microsoft BI stack (SSRS, SSAS, Azure Analysis Services)",
+        "defining_categories": [
+          {
+            "category": "Business Intelligence & Visualization",
+            "subcategories": ["Enterprise BI Platforms", "Microsoft BI Stack", "BI Query Languages"]
+          },
+          {
+            "category": "ETL & Data Integration",
+            "subcategories": ["Low-Code ETL"]
+          }
+        ],
+        "defining_skills_hint": ["Power BI", "DAX", "Power Query", "SSRS", "SSAS", "Power BI Service"],
+        "additional_categories": {
+          "Low-Code/No-Code Platforms": ["Microsoft Power Platform"],
+          "Programming Languages": ["Microsoft Ecosystem Languages"],
+          "Databases": ["Analytical Databases"]
+        }
+      },
+      {
+        "id": "dabi_oracle_bi",
+        "name": "Oracle BI / EPM Stack",
+        "description": "Roles focused on Oracle BI Publisher, OBIEE, Oracle Analytics Cloud, and Oracle EPM/Planning",
+        "defining_categories": [
+          {
+            "category": "Business Intelligence & Visualization",
+            "subcategories": ["Oracle BI Stack"]
+          }
+        ],
+        "defining_skills_hint": ["Oracle BI Publisher", "Oracle OBIEE", "Oracle Analytics Cloud", "Oracle EPM", "Oracle Planning Cloud"],
+        "additional_categories": {
+          "Enterprise Integration": ["Integration Platforms"]
+        }
+      },
+      {
+        "id": "dabi_cloud_analytics",
+        "name": "Cloud Data Warehouse & Analytics",
+        "description": "Roles combining cloud data warehouses (Snowflake, Redshift, BigQuery, Synapse, Databricks) with BI tooling — heavier on the data platform side",
+        "defining_categories": [
+          {
+            "category": "Data Warehouses & Lakehouse",
+            "subcategories": ["Cloud Data Warehouses", "_general"]
+          },
+          {
+            "category": "Cloud Platforms",
+            "subcategories": null
+          }
+        ],
+        "defining_skills_hint": ["Snowflake", "Azure Synapse Analytics", "Databricks", "Amazon Redshift", "Google BigQuery", "Microsoft Fabric"]
+      },
+      {
+        "id": "dabi_db_analyst",
+        "name": "SQL / Database-Heavy Analyst",
+        "description": "Roles where core work revolves around SQL, relational databases, stored procedures, and query optimization with BI as a reporting layer",
+        "defining_categories": [
+          {
+            "category": "Databases",
+            "subcategories": ["Relational Databases", "SQL Dialects", "SQL Server Tools", "Analytical Databases", "Enterprise Databases"]
+          }
+        ],
+        "defining_skills_hint": ["SQL", "T-SQL", "PL/SQL", "Microsoft SQL Server", "Stored Procedures", "Query Optimization"],
+        "additional_categories": {
+          "Knowledge": ["api_general"]
+        }
+      },
+      {
+        "id": "dabi_other_bi_platform",
+        "name": "Other BI Platforms",
+        "description": "Roles centered on Tableau, Qlik, SAP BI, Looker, MicroStrategy, or other non-Microsoft/Oracle BI tools",
+        "defining_categories": [
+          {
+            "category": "Business Intelligence & Visualization",
+            "subcategories": ["Enterprise BI Platforms", "SAP BI Stack", "Qlik Ecosystem", "Google BI", "Open Source BI", "Planning & Analytics Platforms"]
+          }
+        ],
+        "exclusions_skills": ["Power BI"],
+        "defining_skills_hint": ["Tableau", "Qlik Sense", "SAP Analytics Cloud", "Google Cloud Looker", "MicroStrategy", "Apache Superset"]
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_etl_integration",
+        "name": "ETL & Data Integration",
+        "description": "ETL pipeline building and data integration capabilities beyond simple Power Query",
+        "defining_categories": [
+          {
+            "category": "ETL & Data Integration",
+            "subcategories": ["ETL Platforms", "Data Ingestion & CDC", "_general"]
+          },
+          {
+            "category": "Workflow Orchestration",
+            "subcategories": ["Data Pipeline Orchestration"]
+          }
+        ]
+      },
+      {
+        "id": "aux_programming",
+        "name": "Programming / Scripting",
+        "description": "Python, R, or other programming languages for data manipulation and automation",
+        "defining_categories": [
+          {
+            "category": "Programming Languages",
+            "subcategories": ["Python", "Statistical & Scientific Languages", "Web Languages"]
+          },
+          {
+            "category": "Python Ecosystem",
+            "subcategories": ["Python Data Science Libraries", "Python Visualization"]
+          }
+        ]
+      },
+      {
+        "id": "aux_data_governance",
+        "name": "Data Governance & Modeling",
+        "description": "Data modeling, dimensional modeling, data quality, and governance practices",
+        "defining_categories": [
+          {
+            "category": "Data Governance & Catalog",
+            "subcategories": null
+          }
+        ],
+        "defining_knowledge": ["DB Design", "Data Quality & Governance"]
+      },
+      {
+        "id": "aux_devops",
+        "name": "DevOps / Engineering Practices",
+        "description": "Version control, CI/CD, containers — indicating a more engineering-oriented BI role",
+        "defining_categories": [
+          {
+            "category": "Version Control",
+            "subcategories": null
+          },
+          {
+            "category": "CI/CD",
+            "subcategories": null
+          },
+          {
+            "category": "Containerization & Orchestration",
+            "subcategories": null
+          }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "Assign ONE core secondary profile based on the dominant BI platform/tool cluster. If Power BI + Oracle BI both present, pick the one with more skill terms. If cloud DWH dominates over BI tools, assign cloud_analytics. If Databases dominates with minimal BI platform skills, assign db_analyst.",
+    "step_2": "Tag all matching auxiliary profiles independently (zero or more)"
+  },
+  "ignored": {
+    "Knowledge": ["System Design Practices", "infrastructure_general", "etl_general", "ai_ml_general", "CI/CD Practices", "Deployment Strategies", "architecture_general"],
+    "note": "Subcategories with very low counts (<5 total across 80 postings) or no profile concentration"
+  }
+}

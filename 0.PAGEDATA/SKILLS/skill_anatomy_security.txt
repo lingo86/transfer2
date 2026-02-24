@@ -1,0 +1,338 @@
+================================================================================
+DOCUMENT 1: SKILL ANATOMY (4-LAYER MODEL)
+================================================================================
+Primary Profile: Security Engineering
+Target Audience: Fresh Graduates
+
+================================================================================
+CORE TECHNOLOGIES — SECURITY SPECIALIZATIONS (100%)
+================================================================================
+
+Security Engineering divides into four distinct specializations, each securing
+different layers of the technology stack. Entry opportunities concentrate in
+Application Security (44.4%) and Infrastructure Security (22.2%), with IAM and
+Cloud Security emerging primarily at mid+ levels.
+
+--------------------------------------------------------------------------------
+Distribution Across Specializations:
+--------------------------------------------------------------------------------
+  IAM / Identity Engineer                32.9%
+  Cloud Security / DevSecOps Engineer    30.8%
+  Application Security Engineer          21.6%
+  Infrastructure / Network Security      14.0%
+
+Note: Entry-level roles are limited to AppSec (44.4%) and Infra/Network
+(22.2%). IAM opportunities open at mid level (42.3%), while Cloud/DevSecOps
+peaks at staff level (42.9%).
+
+--------------------------------------------------------------------------------
+
+IAM / Identity Engineer Ecosystem (32.9% of postings):
+
+  Identity engineers build and maintain authentication, authorization, and
+  access control systems. This is the most specialized security track, with
+  minimal entry opportunities but strong mid+ demand.
+
+  Authentication Protocols & Standards (71.9%)
+    • OAuth 2.0, SAML, OpenID Connect, SCIM
+    • JWT/JSON Web Token, LDAP, Kerberos
+    
+  Identity Providers (46.9%)
+    • Microsoft Entra ID/Azure AD, Okta, Microsoft Active Directory
+    • SailPoint, Ping Identity, Auth0, Keycloak, ForgeRock
+    
+  Privileged Access Management (8.3%)
+    • CyberArk, HashiCorp Vault, Azure Key Vault, AWS Secrets Manager
+
+
+Cloud Security / DevSecOps Engineer Ecosystem (30.8% of postings):
+
+  Focuses on securing cloud infrastructure, containers, and CI/CD pipelines.
+  This track combines security expertise with cloud-native engineering,
+  emerging strongly at junior+ levels.
+
+  Cloud Platforms (85.6%)
+    • AWS, Azure, GCP (general cloud security posture)
+    • AWS: Lambda, IAM, VPC, EC2, S3, Security Groups
+    • Azure: App Service, Functions, Virtual Network
+    
+  Container Security (75.6%)
+    • Kubernetes, Amazon EKS, GKE, AKS, Red Hat OpenShift
+    • Docker, container runtimes
+    • Istio, Envoy Proxy (service mesh)
+    • OPA (policy engines), Helm
+    
+  Infrastructure as Code Security (40.0%)
+    • Terraform, Ansible
+    • AWS CloudFormation, AWS CDK
+    • Configuration management and IaC scanning
+
+
+Application Security Engineer Ecosystem (21.6% of postings):
+
+  AppSec engineers embed security into software development, focusing on secure
+  coding, vulnerability testing, and compliance. Strongest entry opportunity
+  (44.4%) but decreases at senior levels.
+
+  Security Testing Tools (22.2%)
+    • SAST/DAST: Snyk, Checkmarx, Black Duck, Synopsys Coverity
+    • OWASP ZAP, Trivy, Qualys, Tenable
+    
+  Secure Development Practices
+    • Secure coding, threat modeling, secure API design
+    • Code review with security focus
+    • OWASP standards, PCI DSS compliance
+
+
+Infrastructure / Network Security Ecosystem (14.0% of postings):
+
+  Traditional infrastructure security covering network defense, penetration
+  testing, and security monitoring. Second-strongest entry path (22.2%) but
+  smaller overall market.
+
+  Network Security Tools (34.1%)
+    • Firewalls, FortiGate, Forescout, AppArmor
+    • IDS/IPS systems
+    
+  Penetration Testing (14.6%)
+    • Burp Suite, Nmap, Metasploit, Ghidra, Frida, Kali Linux
+    
+  Network Infrastructure
+    • TCP/IP, routing protocols (BGP, OSPF)
+    • VPN, IPSec, subnets, NAT, VLAN, switching
+    • Cisco, Juniper network hardware
+    • Wireshark, tcpdump analysis
+    
+  Operating Systems
+    • Linux/Unix, Windows Platforms
+    • macOS, GPO, Windows Internals
+
+
+================================================================================
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (100% baseline)
+================================================================================
+
+These baseline skills appear across all security specializations, forming the
+common technical foundation regardless of which security domain you enter.
+
+--------------------------------------------------------------------------------
+
+Programming Languages (71.6%):
+
+  Python dominates security work (49.7%) for automation, scripting, and
+  security tooling. Java and the JVM ecosystem (36.0%) matter heavily in
+  enterprise security and application security contexts. Systems programming
+  languages like C/C++ (23.3%) are critical for low-level security work,
+  reverse engineering, and understanding exploits. Go (22.6%) appears
+  frequently in cloud-native security and DevSecOps tooling. Web languages
+  (19.2%) — JavaScript and TypeScript — are essential for AppSec roles working
+  with web applications. Shell scripting (17.5%) is universal for automation
+  and system administration.
+
+Security & System Architecture (87.8%):
+
+  Generic security awareness (37.7%) and security practices (30.1%) — threat
+  modeling, secure coding, data privacy — form the conceptual foundation.
+  System design practices (26.4%) and architecture styles (24.0%) like
+  microservices and cloud-native design shape how security is embedded into
+  systems. Authentication and authorization concepts (20.5%) including RBAC,
+  SSO, MFA, and Zero Trust are universal. Architecture knowledge (9.6%) covers
+  software architecture patterns and reliability engineering. Resilience
+  patterns (7.2%) address scalability and application resiliency from a
+  security perspective.
+
+Development & Operations Practices (68.2%):
+
+  CI/CD practices (29.5%) are increasingly central as security shifts left into
+  development pipelines. CS fundamentals (26.7%) provide the algorithmic and
+  problem-solving foundation. SRE practices (25.0%) — incident management,
+  troubleshooting, root cause analysis — are critical for security operations.
+  Agile methodologies (23.6%) frame team collaboration. DevOps culture (18.5%)
+  bridges development and security operations. Development practices (13.4%)
+  include code reviews and TDD. SDLC knowledge (12.7%) and programming
+  paradigms (12.7%) round out the engineering baseline.
+
+APIs & Observability (47.4%):
+
+  API knowledge (16.8%) and REST API practices (15.8%) matter deeply since APIs
+  are often attack surfaces. Observability practices (15.4%) — monitoring,
+  logging, alerting — enable security event detection. Testing practices
+  (11.3%) and generic testing knowledge (7.9%) support security validation.
+  AI/ML awareness (16.4%) is emerging even in security contexts, particularly
+  for anomaly detection and LLM security. Programming fundamentals (15.8%)
+  cover debugging, performance optimization, and design patterns.
+
+
+================================================================================
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (variable %)
+================================================================================
+
+These auxiliary clusters layer onto any core specialization, creating hybrid
+roles and expanding what security engineers can tackle.
+
+--------------------------------------------------------------------------------
+
+Application Development Overlap (62.0% of postings):
+
+  Many security roles involve building features alongside security work. The
+  Java ecosystem (22.1%) includes Spring, Hibernate, Maven/Gradle, and JUnit
+  for enterprise applications. JavaScript/Node.js (23.2%) with frameworks like
+  NestJS and Express supports full-stack development. React (19.3%) for
+  frontend work appears in roles building security dashboards and internal
+  tools. .NET ecosystem (17.7%) with ASP.NET Core shows up in Microsoft-heavy
+  environments. This overlap grows from 51.5% at junior to 71.4% at staff
+  level, indicating senior security engineers increasingly build tooling.
+
+Security Monitoring & Observability (34.2% of postings):
+
+  Specialized monitoring for security events and threat detection. Log
+  analytics platforms (27.0%) like Splunk, Sumo Logic, and Kibana are central
+  to security operations. Metrics and monitoring tools (20.0% commercial,
+  18.0% open source) include Datadog, Prometheus, and Grafana. APM tools
+  (16.0%) provide application performance insights. Cloud-native monitoring
+  (5.0%) covers CloudWatch and Azure Monitor. Incident management (5.0%)
+  platforms like PagerDuty coordinate response. This capability matters
+  consistently from junior (24.2%) through staff (31.4%) levels.
+
+Database Security (32.5% of postings):
+
+  Database access control, encryption at rest, and secure database design.
+  SQL dialects (50.5%) and general database knowledge (45.3%) are baseline.
+  Relational databases (41.1%) — PostgreSQL, MySQL, Oracle, SQL Server —
+  dominate. NoSQL document stores (14.7%) include MongoDB and DynamoDB.
+  Key-value stores (11.6%) like Redis, search engines (7.4%) like
+  Elasticsearch, and wide-column stores (4.2%) like Cassandra appear in
+  specific contexts. This cluster grows from 18.2% at junior to 37.5% at
+  senior levels.
+
+Cryptography & Encryption (20.2% of postings):
+
+  Deep cryptographic expertise beyond basic TLS/SSL. Knowledge encompasses PKI,
+  SSL/TLS, cryptographic protocols, FIPS standards, and encryption algorithms.
+  Tools include OpenSSL, AWS KMS, and Azure Key Vault. This specialized
+  knowledge appears in 15.2% of junior roles, peaks at 26.9% for senior roles,
+  then drops to 8.6% at staff level (where it's assumed as baseline).
+
+Compliance & Standards (18.5% of postings):
+
+  Regulatory compliance and security frameworks. OWASP, GDPR, PCI DSS, SOC 2,
+  FIPS, HIPAA, and CWE standards guide secure development and operations. This
+  capability is critical early (36.4% at junior, 33.3% at entry) but becomes
+  less explicitly mentioned at senior levels (11.4% at staff) as it's assumed
+  knowledge.
+
+
+================================================================================
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+================================================================================
+
+Knowledge areas representing professional security practices, methodologies,
+and frameworks. Listed by aggregate prevalence across the domain.
+
+--------------------------------------------------------------------------------
+
+Security General (37.7%):
+  Cybersecurity, security terminology, IAM, application security. The
+  professional language of security work.
+
+Security Practices (30.1%):
+  Threat modeling, secure coding, secure API design, data privacy, database
+  security. How to build secure systems.
+
+CI/CD Practices (29.5%):
+  Continuous integration, continuous deployment, IaC, release management,
+  GitOps. Security in the delivery pipeline.
+
+CS Fundamentals (26.7%):
+  Problem solving, data structures, algorithms. Analytical foundation for
+  security engineering.
+
+System Design Practices (26.4%):
+  Distributed systems, cloud architecture, high/low-level design, OOAD.
+  Architecting secure systems at scale.
+
+SRE Practices (25.0%):
+  Incident management, troubleshooting, root cause analysis, site reliability.
+  Keeping secure systems operational.
+
+Architecture Styles (24.0%):
+  Microservices, cloud-native design, serverless, API-first, SOA. Modern
+  architectural patterns.
+
+Development Process - Agile (23.6%):
+  Agile, Scrum, SAFe. Team collaboration frameworks.
+
+Authentication & Authorization Concepts (20.5%):
+  Authentication, RBAC, authorization, SSO, MFA, Zero Trust, ACLs. Identity
+  and access fundamentals.
+
+DevOps General (18.5%):
+  CI/CD, DevOps culture, observability, metrics, operations. Breaking down
+  silos.
+
+API General (16.8%):
+  APIs, web APIs, API development, web services. Understanding API attack
+  surfaces.
+
+AI/ML General (16.4%):
+  AI awareness, LLMs, generative AI, machine learning, AI tools. Emerging
+  security considerations.
+
+Programming General (15.8%):
+  Debugging, performance optimization, design patterns. Engineering craft.
+
+REST API Practices (15.8%):
+  REST design, API integration, rate limiting, versioning, documentation.
+  Securing RESTful services.
+
+Observability Practices (15.4%):
+  Monitoring, logging, alerting, telemetry, distributed tracing. Seeing into
+  systems for security events.
+
+Development Process - Practices (13.4%):
+  Code reviews, TDD, shift left, rapid prototyping. Secure development
+  practices.
+
+Development Process - Lifecycle (12.7%):
+  SDLC, change management, requirements analysis, ALM. Project lifecycle.
+
+Programming Paradigms (12.7%):
+  OOP, reactive programming, asynchronous patterns. Code organization.
+
+Testing Practices (11.3%):
+  Test automation, code coverage, continuous testing. Building confidence in
+  security.
+
+Architecture General (9.6%):
+  Software architecture, middleware, full-stack development. Structural
+  thinking.
+
+Testing General (7.9%):
+  Automation frameworks, testing terminology. Testing literacy.
+
+Resilience Patterns (7.2%):
+  Scalability, application resiliency. Building robust secure systems.
+
+Specialized Testing (5.4% aggregate):
+  Security testing, penetration testing, SAST, DAST, API testing. Security
+  validation techniques.
+
+Compliance Standards (4.3% aggregate):
+  PCI DSS, GDPR, SOC 2, OWASP, FIPS, HIPAA, CWE. Regulatory frameworks.
+
+Encryption & Cryptography (3.7% aggregate):
+  PKI, SSL/TLS, encryption, cryptography. Cryptographic fundamentals.
+
+Operational Frameworks (3.5% aggregate):
+  DevSecOps, secret management, ITIL. Operational methodologies.
+
+Testing Levels (2.7% aggregate):
+  Unit testing, integration testing, end-to-end testing. Testing scope.
+
+Resilience & Availability (2.3% aggregate):
+  High availability, failover, fault tolerance, disaster recovery. System
+  uptime.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

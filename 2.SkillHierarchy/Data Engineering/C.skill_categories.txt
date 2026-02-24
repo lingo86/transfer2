@@ -1,0 +1,381 @@
+# This file lists skill categories, subcategories, and their constituent skills per seniority level for a job profile. Each line shows a category>subcategory pair with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+Programming Languages > Python: [VERY HIGH] Python
+Programming Languages > JVM Languages: [VERY HIGH] Java, Scala
+Programming Languages > Web Languages: [MID] JavaScript
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#
+Programming Languages > Systems Languages: [MID] C/C++, Rust
+Programming Languages > Golang: [LOW] Go
+Databases > SQL Dialects: [VERY HIGH] SQL, T-SQL
+Databases > Relational Databases: [HIGH] PostgreSQL, MySQL, Oracle Database, Microsoft SQL Server, IBM Db2
+Databases > NoSQL Document Databases: [HIGH] MongoDB/MongoDB Atlas, Azure Cosmos DB, Amazon DynamoDB
+Databases > Analytical Databases: [MID] Presto/Trino
+Databases > Cloud-Native Relational Databases: [LOW] Azure SQL Database
+Databases > NoSQL Key-Value Stores: [LOW] Redis, Memcached
+Databases > NoSQL Wide-Column Stores: [LOW] Apache Cassandra
+Cloud Platforms > gcp_platform_services: [MID] Google Cloud Run (Serverless Containers), Google Cloud Functions (Serverless Compute)
+Cloud Platforms > azure_platform_services: [LOW] Azure Database for PostgreSQL (Managed PostgreSQL)
+Big Data Processing > Batch Processing Frameworks: [HIGH] Apache Spark, Apache Hadoop, Apache Hive
+Big Data Processing > Managed Stream Processing Services: [MID] Google Cloud Dataflow
+Big Data Processing > Managed Batch Processing Services: [MID] Google Cloud Dataproc
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [HIGH] Google BigQuery, Databricks, Microsoft Fabric, Azure Synapse Analytics, Snowflake, Amazon Redshift
+ETL & Data Integration > Data Ingestion & CDC: [LOW] DataStream
+ETL & Data Integration > ETL Platforms: [LOW] Azure Data Factory
+Messaging & Event Streaming > Cloud Messaging Services: [HIGH] Google Cloud Pub/Sub, Azure Service Bus, Azure Event Grid, Amazon Kinesis
+Messaging & Event Streaming > Event Streaming Platforms: [MID] Apache Kafka
+Messaging & Event Streaming > Message Brokers: [LOW] RabbitMQ
+Frontend Frameworks & Libraries > Legacy Frontend: [HIGH] Ext JS, Backbone.js, jQuery
+Frontend Frameworks & Libraries > Other Frontend Frameworks: [MID] Ember.js
+Frontend Frameworks & Libraries > UI Component Libraries: [MID] Bootstrap
+Version Control > Git Platforms & Tools: [MID] Git, GitHub
+Systems & Infrastructure > Unix Systems: [MID] Linux
+Systems & Infrastructure > Windows Platforms: [MID] Microsoft Windows
+JavaScript & Node.js Ecosystem > JavaScript Runtimes: [MID] Node.js
+Containerization & Orchestration > Container Runtimes: [MID] Docker
+Monitoring & Observability > Metrics & Monitoring - Cloud Native: [MID] Google Cloud Operations Suite
+Infrastructure as Code > Multi-Cloud Provisioning: [MID] Terraform
+Mobile Development > iOS Development Platforms: [MID] iOS
+Mobile Development > Android Development Platforms: [MID] Android/AOSP
+
+## JUNIOR LEVEL
+
+Programming Languages > Python: [VERY HIGH] Python
+Programming Languages > JVM Languages: [HIGH] Java, Scala, Kotlin
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#, VBA
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Bash
+Programming Languages > Statistical & Scientific Languages: [LOW] R
+Programming Languages > Golang: [LOW] Go
+Cloud Platforms > aws_platform_services: [MID] Amazon S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon EC2 (Compute), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management)
+Cloud Platforms > azure_platform_services: [LOW] Azure Database for PostgreSQL (Managed PostgreSQL), Azure Data Lake Storage (Analytical Storage), Service Fabric (Microservices Platform), Azure Functions (Serverless Compute), Azure Blob Storage (Object Storage)
+Cloud Platforms > gcp_platform_services: [LOW] Google Cloud Storage (Object Storage)
+Databases > SQL Dialects: [VERY HIGH] SQL, PL/SQL, T-SQL
+Databases > Relational Databases: [MID] PostgreSQL, Oracle Database, MySQL, Microsoft SQL Server, Microsoft Access
+Databases > NoSQL Document Databases: [MID] Amazon DynamoDB, Azure Cosmos DB, MongoDB/MongoDB Atlas
+Databases > Cloud-Native Relational Databases: [LOW] Azure SQL Database, Google Cloud SQL, Google Cloud Spanner, Amazon RDS
+Databases > Analytical Databases: [LOW] Presto/Trino, Amazon Athena, Apache Impala, Apache Pinot, ClickHouse
+Databases > NoSQL Wide-Column Stores: [LOW] Apache HBase, Apache Cassandra
+Databases > Cloud-Native NoSQL Databases: [LOW] Google Cloud Bigtable
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis, Memcached
+Databases > Search Engines: [VERY LOW] Elasticsearch
+Big Data Processing > Batch Processing Frameworks: [HIGH] Apache Spark, Apache Hadoop, Apache Hive, Apache Beam
+Big Data Processing > Stream Processing Frameworks: [MID] Apache Flink, Apache Samza
+Big Data Processing > Managed Batch Processing Services: [LOW] Amazon EMR
+Big Data Processing > Managed Stream Processing Services: [LOW] Google Cloud Dataflow, Confluent ksqlDB
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [HIGH] Snowflake, Databricks, Google BigQuery, Amazon Redshift, Azure Synapse Analytics, Microsoft Fabric, SAP Datasphere
+Data Warehouses & Lakehouse > Data Lake Table Formats: [VERY LOW] Delta Lake
+ETL & Data Integration > ETL Platforms: [HIGH] Azure Data Factory, AWS Glue, Informatica, Fivetran, Airbyte, IBM DataStage, Apache Sqoop, Talend
+ETL & Data Integration > Data Ingestion & CDC: [LOW] Apache NiFi, Debezium, Apache Flume
+ETL & Data Integration > Low-Code ETL: [LOW] Alteryx, SQL Server Integration Services, Power Query
+Messaging & Event Streaming > Event Streaming Platforms: [HIGH] Apache Kafka, Redpanda
+Messaging & Event Streaming > Cloud Messaging Services: [MID] Amazon Kinesis, Azure Service Bus, Azure Event Grid, Azure Event Hubs
+Messaging & Event Streaming > Message Brokers: [VERY LOW] RabbitMQ
+Messaging & Event Streaming > Kafka ecosystem tools: [VERY LOW] Kafka Streams, Kafka Connect
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Amazon EKS, Google Kubernetes Engine, Azure Kubernetes Service
+Containerization & Orchestration > Container Runtimes: [MID] Docker
+Containerization & Orchestration > Container Orchestration - Non-K8s: [LOW] Amazon ECS, Apache Mesos
+Workflow Orchestration > Data Pipeline Orchestration: [MID] Apache Airflow, Google Cloud Composer, Luigi
+Workflow Orchestration > Enterprise Job Schedulers: [LOW] Azkaban, BMC Control-M
+Python Ecosystem > Python Data Science Libraries: [MID] Pandas, NumPy, SciPy
+Python Ecosystem > Python Interactive/Demo Frameworks: [LOW] Jupyter, Streamlit
+Python Ecosystem > Python ML Libraries: [LOW] XGBoost, Scikit-learn
+Python Ecosystem > Python Web Frameworks: [LOW] Django, FastAPI, Django REST Framework, Flask
+Python Ecosystem > Python Visualization: [VERY LOW] Plotly
+Python Ecosystem > Python WSGI & ASGI Servers: [VERY LOW] Gunicorn
+Python Ecosystem > Python Testing: [VERY LOW] pytest
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, GitLab, Bitbucket
+Business Intelligence & Visualization > Enterprise BI Platforms: [MID] Power BI, Tableau
+Business Intelligence & Visualization > Google BI: [LOW] Google Cloud Looker SDK
+Business Intelligence & Visualization > Microsoft BI Stack: [VERY LOW] SQL Server Analysis Services
+Business Intelligence & Visualization > Open Source BI: [VERY LOW] Apache Superset
+CI/CD > CI/CD Platforms: [MID] Jenkins, GitHub Actions, Azure DevOps, GitLab CI/CD, Azure Pipelines
+Systems & Infrastructure > Unix Systems: [LOW] Linux, Unix
+Systems & Infrastructure > Application Protocols: [LOW] SFTP
+Systems & Infrastructure > Other Operating Systems: [LOW] macOS
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows
+Systems & Infrastructure > Web Servers: [VERY LOW] NGINX
+Systems & Infrastructure > Windows Internals: [VERY LOW] Win32/Win32 API
+Java Ecosystem > Java Microservice Frameworks: [LOW] Spring Boot
+Java Ecosystem > Java Build Tools: [LOW] Maven, Gradle, Apache Ant
+Java Ecosystem > Java Document & Reporting Libraries: [VERY LOW] Apache PDFBox
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] JDBC
+Infrastructure as Code > Multi-Cloud Provisioning: [LOW] Terraform, OpenTofu
+Infrastructure as Code > Configuration Management: [LOW] Ansible
+Infrastructure as Code > Cloud Provisioning - AWS: [LOW] AWS CloudFormation
+
+## MID LEVEL
+
+Databases > SQL Dialects: [VERY HIGH] SQL, PL/SQL, T-SQL, PL/pgSQL
+Databases > Relational Databases: [MID] PostgreSQL, Microsoft SQL Server, Oracle Database, MySQL, IBM Db2
+Databases > Analytical Databases: [MID] Presto/Trino, Amazon Athena, Teradata, ClickHouse, Apache Druid, Apache Impala, Apache Pinot, Vertica, DuckDB, Azure Data Explorer, StarRocks
+Databases > NoSQL Document Databases: [MID] MongoDB/MongoDB Atlas, Amazon DynamoDB, Azure Cosmos DB, Couchbase, Amazon DocumentDB
+Databases > Cloud-Native Relational Databases: [LOW] Azure SQL Database, Amazon RDS, Amazon Aurora, Google Cloud SQL, Google Cloud Spanner
+Databases > NoSQL Wide-Column Stores: [LOW] Apache Cassandra, Apache HBase, ScyllaDB, DataStax Enterprise
+Databases > Search Engines: [LOW] Elasticsearch, Amazon OpenSearch Service, Apache Solr, Apache Lucene
+Databases > NoSQL Key-Value Stores: [LOW] Redis, Memcached
+Databases > Cloud-Native NoSQL Databases: [VERY LOW] Google Cloud Bigtable, Google Cloud Firestore, Amazon ElastiCache
+Databases > SQL Server Tools: [VERY LOW] SQL Server Management Studio (SSMS), Azure Data Studio
+Databases > In-Memory Data Grids: [VERY LOW] Apache Ignite, Ehcache, GridGain
+Databases > Time Series Databases: [VERY LOW] kdb+, TimescaleDB
+Databases > Enterprise Databases: [VERY LOW] SAP Sybase ASE, SAP HANA
+Databases > Graph Databases: [VERY LOW] Neo4j
+Databases > Database Migration Tools: [VERY LOW] Liquibase
+Databases > NewSQL Databases: [VERY LOW] CockroachDB
+Programming Languages > Python: [VERY HIGH] Python
+Programming Languages > JVM Languages: [HIGH] Java, Scala, Kotlin, Groovy, Clojure
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript, PHP, ECMAScript
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Bash, Ruby, Perl, Korn Shell
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Systems Languages: [LOW] C/C++, Rust, Carbon
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] R, SAS, MATLAB
+Programming Languages > Functional Languages: [VERY LOW] Elixir, Haskell
+Cloud Platforms > aws_platform_services: [MID] Amazon S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon EC2 (Compute), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), AWS Fargate (Serverless Containers), Amazon CloudFront (CDN), Amazon VPC (Virtual Network), Amazon EBS (Block Storage), Amazon Route 53 (DNS), AWS Transfer Family (File Transfer), Security Groups (Network Security Groups)
+Cloud Platforms > azure_platform_services: [LOW] Azure Data Lake Storage (Analytical Storage), Azure Functions (Serverless Compute), Azure Database for PostgreSQL (Managed PostgreSQL), Azure Blob Storage (Object Storage), Azure Virtual Network (Virtual Network), Azure Storage (General Storage), Azure App Service (PaaS), Azure Application Gateway (Load Balancer & WAF), Azure Portal (Management Console), Azure CLI (Command Line Interface)
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Cloud Storage (Object Storage), Google Cloud Run (Serverless Containers), Google Cloud Functions (Serverless Compute)
+Big Data Processing > Batch Processing Frameworks: [HIGH] Apache Spark, Apache Hadoop, Apache Hive, Apache Beam, Apache Pig
+Big Data Processing > Stream Processing Frameworks: [LOW] Apache Flink, Spark Streaming, Apache Storm, Apache Samza
+Big Data Processing > Managed Batch Processing Services: [LOW] Amazon EMR, Google Cloud Dataproc, Cloudera, Azure HDInsight
+Big Data Processing > Managed Stream Processing Services: [LOW] Google Cloud Dataflow, Confluent ksqlDB, Azure Stream Analytics
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [HIGH] Snowflake, Databricks, Google BigQuery, Amazon Redshift, Azure Synapse Analytics, Microsoft Fabric
+Data Warehouses & Lakehouse > Data Lake Table Formats: [LOW] Delta Lake, Apache Iceberg, Apache Hudi
+ETL & Data Integration > ETL Platforms: [MID] Azure Data Factory, AWS Glue, Informatica, Talend, Ab Initio, IBM DataStage, Fivetran, Apache Sqoop, AWS Database Migration Service, Oracle Data Integrator (ODI), HVR, SAP BusinessObjects Data Services, Airbyte
+ETL & Data Integration > Low-Code ETL: [LOW] SQL Server Integration Services, Alteryx, Power Query
+ETL & Data Integration > Data Ingestion & CDC: [VERY LOW] Apache NiFi, Debezium, DataStream, Apache Flume
+Messaging & Event Streaming > Event Streaming Platforms: [MID] Apache Kafka, Confluent Cloud, Redpanda, Apache Pulsar
+Messaging & Event Streaming > Cloud Messaging Services: [LOW] Amazon Kinesis, Amazon SQS, Amazon SNS, Amazon EventBridge, Google Cloud Pub/Sub, Azure Service Bus, Azure Event Grid, Azure Event Hubs
+Messaging & Event Streaming > Message Brokers: [VERY LOW] RabbitMQ, MQ/IBM MQ, Solace PubSub+
+Messaging & Event Streaming > Kafka ecosystem tools: [VERY LOW] Kafka Connect, Kafka Streams
+Messaging & Event Streaming > Messaging Protocols: [VERY LOW] AMQP, MQTT
+Workflow Orchestration > Data Pipeline Orchestration: [MID] Apache Airflow, Google Cloud Composer, Apache Oozie, Luigi, Prefect, Dagster, Amazon MWAA
+Workflow Orchestration > Enterprise Job Schedulers: [LOW] BMC Control-M, Broadcom AutoSys, Azkaban, Rundeck
+Workflow Orchestration > Workflow & Process Engines: [LOW] AWS Step Functions, Temporal
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Amazon EKS, Google Kubernetes Engine, Azure Kubernetes Service, Red Hat OpenShift
+Containerization & Orchestration > Container Runtimes: [MID] Docker, Podman
+Containerization & Orchestration > Container Orchestration - Non-K8s: [LOW] Amazon ECS, Docker Swarm, Apache Mesos
+Containerization & Orchestration > Kubernetes Tooling: [VERY LOW] Helm, Kubernetes Operators
+Containerization & Orchestration > PaaS Platforms: [VERY LOW] Docker Compose
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, GitLab, Bitbucket
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion, ClearCase
+Business Intelligence & Visualization > Enterprise BI Platforms: [MID] Power BI, Tableau, IBM Cognos, Qlik Sense, Amazon QuickSight, MicroStrategy, Domo, TIBCO Spotfire, ThoughtSpot
+Business Intelligence & Visualization > Microsoft BI Stack: [LOW] SQL Server Reporting Services, Azure Analysis Services, SQL Server Analysis Services
+Business Intelligence & Visualization > Planning & Analytics Platforms: [VERY LOW] Palantir Foundry
+Business Intelligence & Visualization > Google BI: [VERY LOW] Google Cloud Looker
+Business Intelligence & Visualization > Open Source BI: [VERY LOW] Apache Superset, Metabase, Eclipse BIRT
+Business Intelligence & Visualization > SAP BI Stack: [VERY LOW] SAP BusinessObjects
+Business Intelligence & Visualization > BI Query Languages: [VERY LOW] DAX, MDX
+Business Intelligence & Visualization > Web & Product Analytics: [VERY LOW] Google Analytics, PostHog
+Business Intelligence & Visualization > Oracle BI Stack: [VERY LOW] Oracle Analytics Cloud, Oracle BI Publisher
+CI/CD > CI/CD Platforms: [MID] Jenkins, GitHub Actions, Azure DevOps, GitLab CI/CD, Azure Pipelines, Google Cloud Build, AWS CodePipeline, AWS CodeBuild, JetBrains TeamCity, Harness, GoCD, CircleCI, Tekton
+CI/CD > GitOps Tools: [VERY LOW] Argo CD, Flux CD, Argo Rollouts
+CI/CD > Deployment Tools: [VERY LOW] Octopus Deploy, Spinnaker
+Java Ecosystem > Java Microservice Frameworks: [LOW] Spring Boot, Vert.x, Dropwizard
+Java Ecosystem > Spring Modules: [LOW] Spring/Spring Core/Spring Framework, Spring Cloud, Spring Batch, Spring Data/Spring Data JPA
+Java Ecosystem > Java Build Tools: [LOW] Maven, Gradle, Apache Ant
+Java Ecosystem > Java Testing Frameworks: [VERY LOW] JUnit
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] Hibernate, JDBC, JPA, HQL
+Java Ecosystem > Java Enterprise Specs & APIs: [VERY LOW] JEE/J2EE, Java Servlets, JSP
+Java Ecosystem > Java Application Servers: [VERY LOW] Apache Tomcat
+Java Ecosystem > Scala Ecosystem: [VERY LOW] ScalaTest, SBT
+Java Ecosystem > Java Core Libraries: [VERY LOW] Java SDK, Java Collections Framework
+Java Ecosystem > Java Mocking Libraries: [VERY LOW] Mockito
+Java Ecosystem > Java Resilience Libraries: [VERY LOW] Hystrix
+Java Ecosystem > Java Document & Reporting Libraries: [VERY LOW] Apache PDFBox
+Java Ecosystem > Java DI & Component Frameworks: [VERY LOW] Google Guice
+Systems & Infrastructure > Unix Systems: [LOW] Linux, Unix
+Systems & Infrastructure > Windows Platforms: [VERY LOW] Microsoft Windows, Microsoft Windows Server
+Systems & Infrastructure > Application Protocols: [VERY LOW] HTTP/HTTPS, SFTP, FTP, SSH
+Systems & Infrastructure > Windows Internals: [VERY LOW] Windows Services, Win32/Win32 API
+Systems & Infrastructure > Web Servers: [VERY LOW] NGINX, Microsoft IIS
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Red Hat Enterprise Linux, FreeBSD
+Systems & Infrastructure > Build Systems: [VERY LOW] Make
+Systems & Infrastructure > Compilers: [VERY LOW] GCC
+Systems & Infrastructure > Linux Internals: [VERY LOW] File Systems
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+
+## SENIOR LEVEL
+
+Databases > SQL Dialects: [VERY HIGH] SQL, PL/SQL, T-SQL
+Databases > Relational Databases: [HIGH] PostgreSQL, Oracle Database, Microsoft SQL Server, MySQL, IBM Db2
+Databases > NoSQL Document Databases: [MID] MongoDB/MongoDB Atlas, Azure Cosmos DB, Amazon DynamoDB, Couchbase, Apache CouchDB, Amazon DocumentDB
+Databases > Analytical Databases: [MID] Presto/Trino, Amazon Athena, Teradata, Apache Druid, ClickHouse, Apache Pinot, Apache Impala, StarRocks, Yellowbrick, Vertica, DuckDB, Greenplum, Azure Data Explorer
+Databases > Cloud-Native Relational Databases: [MID] Azure SQL Database, Amazon RDS, Google Cloud SQL, Amazon Aurora, Google Cloud Spanner
+Databases > NoSQL Wide-Column Stores: [LOW] Apache Cassandra, Apache HBase, ScyllaDB
+Databases > Search Engines: [LOW] Elasticsearch, Amazon OpenSearch Service, Apache Solr
+Databases > NoSQL Key-Value Stores: [LOW] Redis, Aerospike, Memcached, etcd
+Databases > Cloud-Native NoSQL Databases: [VERY LOW] Google Cloud Bigtable, Google Cloud Datastore
+Databases > Graph Databases: [VERY LOW] Neo4j
+Databases > Time Series Databases: [VERY LOW] TimescaleDB, InfluxDB
+Databases > SQL Server Tools: [VERY LOW] SQL Server Management Studio (SSMS), SQL Server Profiler
+Databases > In-Memory Data Grids: [VERY LOW] Apache Ignite
+Databases > Enterprise Databases: [VERY LOW] SAP Sybase ASE
+Databases > Oracle Tools & Features: [VERY LOW] Oracle Exadata
+Programming Languages > Python: [VERY HIGH] Python
+Programming Languages > JVM Languages: [HIGH] Java, Scala, Kotlin, Groovy, Clojure
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Bash, Perl, Ruby, Korn Shell, Zsh, AWK, Lua, Tcl
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript, PHP
+Programming Languages > Systems Languages: [LOW] C/C++, Rust
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#, Visual Basic
+Programming Languages > Statistical & Scientific Languages: [LOW] R, SAS, Minitab, Julia, MATLAB, Wolfram Mathematica
+Programming Languages > Functional Languages: [VERY LOW] Elixir
+Cloud Platforms > azure_platform_services: [MID] Azure Data Lake Storage (Analytical Storage), Azure Blob Storage (Object Storage), Azure Functions (Serverless Compute), Azure Storage (General Storage), Azure Virtual Network (Virtual Network), Azure Database for PostgreSQL (Managed PostgreSQL), Azure App Service (PaaS), Azure Application Gateway (Load Balancer & WAF), Service Fabric (Microservices Platform)
+Cloud Platforms > aws_platform_services: [MID] Amazon S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon EC2 (Compute), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), Amazon VPC (Virtual Network), AWS Fargate (Serverless Containers), Amazon ALB (Application Load Balancer), Amazon SES (Email Service), Amazon ELB (Classic Load Balancer)
+Cloud Platforms > gcp_platform_services: [LOW] Google Cloud Storage (Object Storage), Google Cloud Functions (Serverless Compute), Google Cloud Run (Serverless Containers), Google Compute Engine (Compute), Google App Engine (PaaS), Google Cloud Internal Load Balancer (Load Balancer), Google Cloud SDK (CLI & Tooling)
+Big Data Processing > Batch Processing Frameworks: [HIGH] Apache Spark, Apache Hadoop, Apache Hive, Apache Beam, Apache Pig
+Big Data Processing > Stream Processing Frameworks: [MID] Apache Flink, Spark Streaming, Apache Storm, Apache Samza
+Big Data Processing > Managed Batch Processing Services: [LOW] Amazon EMR, Google Cloud Dataproc, Cloudera, Azure HDInsight
+Big Data Processing > Managed Stream Processing Services: [LOW] Google Cloud Dataflow, Azure Stream Analytics, Confluent ksqlDB
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [HIGH] Databricks, Snowflake, Google BigQuery, Azure Synapse Analytics, Amazon Redshift, Microsoft Fabric
+Data Warehouses & Lakehouse > Data Lake Table Formats: [LOW] Delta Lake, Apache Iceberg, Apache Hudi
+ETL & Data Integration > ETL Platforms: [HIGH] Azure Data Factory, AWS Glue, Informatica, Ab Initio, Apache Sqoop, Talend, IBM DataStage, Fivetran, SAP BusinessObjects Data Services, SnapLogic, Airbyte, Oracle Data Integrator (ODI)
+ETL & Data Integration > Low-Code ETL: [LOW] SQL Server Integration Services, Power Query, Alteryx
+ETL & Data Integration > Data Ingestion & CDC: [LOW] Apache NiFi, Debezium, Apache Flume, DataStream
+Messaging & Event Streaming > Event Streaming Platforms: [MID] Apache Kafka, Confluent Cloud, Apache Pulsar, Redpanda
+Messaging & Event Streaming > Cloud Messaging Services: [LOW] Amazon Kinesis, Amazon SQS, Google Cloud Pub/Sub, Azure Event Hubs, Amazon SNS, Azure Event Grid, Azure Service Bus, Amazon EventBridge
+Messaging & Event Streaming > Message Brokers: [LOW] RabbitMQ, MQ/IBM MQ, Apache ActiveMQ/Apache Artemis, Solace PubSub+
+Messaging & Event Streaming > Kafka ecosystem tools: [VERY LOW] Kafka Streams, Kafka Connect
+Messaging & Event Streaming > Messaging Protocols: [VERY LOW] AMQP
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Google Kubernetes Engine, Red Hat OpenShift, Azure Kubernetes Service, Amazon EKS, Rancher, Google Cloud Anthos
+Containerization & Orchestration > Container Runtimes: [MID] Docker
+Containerization & Orchestration > Kubernetes Tooling: [VERY LOW] Helm, Kubernetes Operators
+Containerization & Orchestration > Container Orchestration - Non-K8s: [VERY LOW] Amazon ECS
+Containerization & Orchestration > Service Mesh: [VERY LOW] Istio
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, Bitbucket, GitLab
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion, CVS (Concurrent Versions System), Team Foundation Version Control
+CI/CD > CI/CD Platforms: [MID] Azure DevOps, Jenkins, GitHub Actions, GitLab CI/CD, Azure Pipelines, CircleCI, AWS CodePipeline, JetBrains TeamCity, GoCD, Bamboo, Harness, Google Cloud Build, AWS CodeBuild
+CI/CD > Deployment Tools: [VERY LOW] IBM UrbanCode Deploy, Octopus Deploy, Spinnaker
+CI/CD > GitOps Tools: [VERY LOW] Argo CD
+Workflow Orchestration > Data Pipeline Orchestration: [MID] Apache Airflow, Google Cloud Composer, Prefect, Apache Oozie, Dagster, Luigi
+Workflow Orchestration > Enterprise Job Schedulers: [LOW] Broadcom AutoSys, BMC Control-M, Azkaban, IBM Workload Automation, Concord, Rundeck
+Workflow Orchestration > Workflow & Process Engines: [VERY LOW] AWS Step Functions, Temporal
+Systems & Infrastructure > Unix Systems: [MID] Linux, Unix
+Systems & Infrastructure > Application Protocols: [VERY LOW] HTTP/HTTPS, SFTP, FTP, NFS
+Systems & Infrastructure > Windows Platforms: [VERY LOW] Microsoft Windows
+Systems & Infrastructure > Linux Internals: [VERY LOW] File Systems, Linux Kernel
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Red Hat Enterprise Linux
+Systems & Infrastructure > Web Servers: [VERY LOW] NGINX, Apache HTTP Server
+Systems & Infrastructure > Virtualization: [VERY LOW] VMware, Citrix
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > Network Analysis: [VERY LOW] PCAP, tcpdump, Wireshark
+Java Ecosystem > Java Microservice Frameworks: [LOW] Spring Boot, Micronaut, Dropwizard, Quarkus
+Java Ecosystem > Spring Modules: [LOW] Spring/Spring Core/Spring Framework, Spring Cloud, Spring Data/Spring Data JPA, Spring Batch, Spring Security
+Java Ecosystem > Java Build Tools: [LOW] Gradle, Maven
+Java Ecosystem > Java Testing Frameworks: [LOW] JUnit, Spock, TestNG
+Java Ecosystem > Java ORM & Persistence: [LOW] Hibernate, JDBC, JPA, HQL
+Java Ecosystem > Java Enterprise Specs & APIs: [VERY LOW] JEE/J2EE, Java Servlets, JSP
+Java Ecosystem > Java Mocking Libraries: [VERY LOW] Mockito
+Java Ecosystem > Java Web Frameworks: [VERY LOW] Spring MVC, Play Framework, Apache Struts
+Java Ecosystem > Java Concurrency & Reactive: [VERY LOW] RxJava, Streams API
+Java Ecosystem > Java Application Servers: [VERY LOW] Apache Tomcat, JBoss EAP
+Java Ecosystem > Java Core Libraries: [VERY LOW] Java SDK, Java Collections Framework
+Java Ecosystem > Java DI & Component Frameworks: [VERY LOW] Google Guice
+Java Ecosystem > Java Document & Reporting Libraries: [VERY LOW] Apache PDFBox
+Java Ecosystem > Scala Ecosystem: [VERY LOW] ScalaTest
+Business Intelligence & Visualization > Enterprise BI Platforms: [LOW] Power BI, Tableau, IBM Cognos, Amazon QuickSight, MicroStrategy
+Business Intelligence & Visualization > Microsoft BI Stack: [LOW] Azure Analysis Services, SQL Server Analysis Services, SQL Server Reporting Services, Power BI Service
+Business Intelligence & Visualization > BI Query Languages: [VERY LOW] DAX, MDX
+Business Intelligence & Visualization > Planning & Analytics Platforms: [VERY LOW] Palantir Foundry, AtScale, Cube
+Business Intelligence & Visualization > Web & Product Analytics: [VERY LOW] Google Analytics
+Business Intelligence & Visualization > Open Source BI: [VERY LOW] Apache Superset
+Business Intelligence & Visualization > Oracle BI Stack: [VERY LOW] Oracle OBIEE
+Business Intelligence & Visualization > Google BI: [VERY LOW] Google Cloud Looker
+Business Intelligence & Visualization > SAP BI Stack: [VERY LOW] SAP BusinessObjects
+Infrastructure as Code > Multi-Cloud Provisioning: [LOW] Terraform, Pulumi
+Infrastructure as Code > Cloud Provisioning - AWS: [LOW] AWS CloudFormation, AWS CDK
+Infrastructure as Code > Cloud Provisioning - Azure: [LOW] Azure Resource Manager Templates, Bicep
+Infrastructure as Code > Configuration Management: [VERY LOW] Ansible, Chef
+Monitoring & Observability > Log Analytics Platforms: [LOW] Splunk/SPL, Kibana
+Monitoring & Observability > Metrics & Monitoring - Open Source: [LOW] Grafana, Prometheus/PromQL, Mimir
+Monitoring & Observability > Metrics & Monitoring - Cloud Native: [LOW] Amazon CloudWatch, Azure Monitor/KQL, Google Cloud Operations Suite
+Monitoring & Observability > Metrics & Monitoring - Commercial: [LOW] Datadog, New Relic
+Monitoring & Observability > Distributed Tracing: [VERY LOW] OpenTelemetry
+Monitoring & Observability > Log Collection & Shipping: [VERY LOW] Logstash
+Monitoring & Observability > APM: [VERY LOW] Dynatrace, Instana
+
+## STAFF LEVEL
+
+Programming Languages > JVM Languages: [VERY HIGH] Java, Scala, Kotlin
+Programming Languages > Python: [VERY HIGH] Python
+Programming Languages > Systems Languages: [MID] C/C++, Rust
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Ruby
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] R, SAS
+Programming Languages > Functional Languages: [VERY LOW] Elixir
+Databases > SQL Dialects: [VERY HIGH] SQL, PL/SQL
+Databases > Analytical Databases: [MID] Apache Pinot, Presto/Trino, ClickHouse, Teradata, Amazon Athena, Apache Druid, Vertica, DuckDB, Apache Impala
+Databases > Relational Databases: [MID] PostgreSQL, Oracle Database, MySQL, Microsoft SQL Server, IBM Db2
+Databases > NoSQL Document Databases: [MID] Azure Cosmos DB, MongoDB/MongoDB Atlas, Amazon DynamoDB
+Databases > Search Engines: [MID] Elasticsearch, Amazon OpenSearch Service, Apache Solr, Apache Lucene
+Databases > NoSQL Wide-Column Stores: [LOW] Apache Cassandra, Apache HBase, ScyllaDB
+Databases > NoSQL Key-Value Stores: [LOW] Redis, Memcached, Aerospike, etcd
+Databases > Cloud-Native Relational Databases: [LOW] Amazon RDS, Amazon Aurora, Azure SQL Database, Google Cloud Spanner, Google Cloud SQL
+Databases > In-Memory Data Grids: [VERY LOW] Apache Ignite
+Databases > SQL Server Tools: [VERY LOW] SQL Server Profiler
+Databases > NewSQL Databases: [VERY LOW] TiDB, Vitess
+Databases > Graph Databases: [VERY LOW] Neo4j
+Databases > Cloud-Native NoSQL Databases: [VERY LOW] Google Cloud Bigtable
+Databases > Time Series Databases: [VERY LOW] TimescaleDB, InfluxDB
+Big Data Processing > Batch Processing Frameworks: [VERY HIGH] Apache Spark, Apache Hadoop, Apache Hive
+Big Data Processing > Stream Processing Frameworks: [MID] Apache Flink, Spark Streaming, Apache Samza, Apache Storm
+Big Data Processing > Managed Batch Processing Services: [MID] Amazon EMR, Azure HDInsight, Google Cloud Dataproc, Cloudera
+Big Data Processing > Managed Stream Processing Services: [VERY LOW] Google Cloud Dataflow
+Cloud Platforms > aws_platform_services: [MID] Amazon S3 (Object Storage), AWS Lambda (Serverless Compute), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), Amazon EC2 (Compute), Security Groups (Network Security Groups), AWS Fargate (Serverless Containers)
+Cloud Platforms > azure_platform_services: [LOW] Azure Data Lake Storage (Analytical Storage), Azure Blob Storage (Object Storage), Azure Database for PostgreSQL (Managed PostgreSQL), Azure Application Gateway (Load Balancer & WAF), Azure Virtual Network (Virtual Network)
+Cloud Platforms > gcp_platform_services: [LOW] Google Cloud Storage (Object Storage), Google Cloud Run (Serverless Containers)
+Data Warehouses & Lakehouse > Cloud Data Warehouses: [HIGH] Databricks, Snowflake, Amazon Redshift, Google BigQuery, Azure Synapse Analytics, Microsoft Fabric, SAP Datasphere
+Data Warehouses & Lakehouse > Data Lake Table Formats: [MID] Delta Lake, Apache Iceberg, Apache Hudi
+Messaging & Event Streaming > Event Streaming Platforms: [HIGH] Apache Kafka, Confluent Cloud
+Messaging & Event Streaming > Cloud Messaging Services: [LOW] Amazon Kinesis, Azure Event Hubs, Azure Service Bus, Azure Event Grid, Amazon SQS, Amazon EventBridge, Amazon SNS, Google Cloud Pub/Sub
+Messaging & Event Streaming > Message Brokers: [LOW] RabbitMQ
+Messaging & Event Streaming > Kafka ecosystem tools: [LOW] Kafka Connect, Kafka Streams
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [HIGH] Kubernetes, Red Hat OpenShift, Azure Kubernetes Service, Amazon EKS
+Containerization & Orchestration > Container Runtimes: [HIGH] Docker
+Containerization & Orchestration > Kubernetes Tooling: [LOW] Helm, Kubernetes Operators
+Containerization & Orchestration > Container Orchestration - Non-K8s: [VERY LOW] Amazon ECS
+Containerization & Orchestration > Service Mesh: [VERY LOW] Istio, Envoy Proxy
+ETL & Data Integration > ETL Platforms: [MID] Azure Data Factory, AWS Glue, Informatica, Airbyte, AWS Database Migration Service, IBM DataStage, Apache Sqoop, Fivetran, Talend, Ab Initio
+ETL & Data Integration > Low-Code ETL: [LOW] SQL Server Integration Services, Power Query
+ETL & Data Integration > Data Ingestion & CDC: [LOW] Apache NiFi
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub, GitLab, Bitbucket
+Workflow Orchestration > Data Pipeline Orchestration: [MID] Apache Airflow, Apache Oozie, Luigi, Amazon MWAA, Google Cloud Composer
+Workflow Orchestration > Enterprise Job Schedulers: [LOW] Azkaban, Broadcom AutoSys, Concord, BMC Control-M
+Workflow Orchestration > Workflow & Process Engines: [VERY LOW] AWS Step Functions
+Java Ecosystem > Java Microservice Frameworks: [MID] Spring Boot, Quarkus
+Java Ecosystem > Java Build Tools: [MID] Maven, Gradle
+Java Ecosystem > Java Testing Frameworks: [LOW] JUnit
+Java Ecosystem > Java Mocking Libraries: [LOW] Mockito
+Java Ecosystem > Spring Modules: [LOW] Spring/Spring Core/Spring Framework, Spring Batch, Spring Cloud
+Java Ecosystem > Java ORM & Persistence: [LOW] Hibernate
+Java Ecosystem > Java Enterprise Specs & APIs: [LOW] JEE/J2EE
+CI/CD > CI/CD Platforms: [MID] Jenkins, Azure DevOps, GitLab CI/CD, GitHub Actions, JetBrains TeamCity, Azure Pipelines, Google Cloud Build
+CI/CD > Deployment Tools: [VERY LOW] Octopus Deploy
+Business Intelligence & Visualization > Enterprise BI Platforms: [MID] Power BI, Tableau, MicroStrategy, ThoughtSpot
+Business Intelligence & Visualization > Open Source BI: [VERY LOW] Apache Superset
+Business Intelligence & Visualization > Planning & Analytics Platforms: [VERY LOW] Palantir Foundry, AtScale
+Business Intelligence & Visualization > Microsoft BI Stack: [VERY LOW] SQL Server Reporting Services
+Monitoring & Observability > Log Analytics Platforms: [LOW] Splunk/SPL, Kibana
+Monitoring & Observability > Metrics & Monitoring - Open Source: [LOW] Grafana, Prometheus/PromQL
+Monitoring & Observability > Metrics & Monitoring - Cloud Native: [LOW] Amazon CloudWatch
+Monitoring & Observability > Log Collection & Shipping: [VERY LOW] Logstash
+Monitoring & Observability > Distributed Tracing: [VERY LOW] OpenTelemetry, Jaeger
+Monitoring & Observability > APM: [VERY LOW] Cisco AppDynamics
+Monitoring & Observability > Metrics & Monitoring - Commercial: [VERY LOW] Datadog
+Monitoring & Observability > Incident Management: [VERY LOW] PagerDuty
+Systems & Infrastructure > Unix Systems: [MID] Linux, Unix
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS, DNS, DHCP, FTP, SFTP
+Systems & Infrastructure > Windows Platforms: [VERY LOW] Microsoft Windows
+Systems & Infrastructure > Virtualization: [VERY LOW] VMware
+Systems & Infrastructure > Network Analysis: [VERY LOW] Wireshark, tcpdump
+API Development & Integration > Columnar & Binary Data Formats: [LOW] Feather, Apache Parquet, Apache Avro, Apache ORC
+API Development & Integration > Text & Document Data Formats: [LOW] JSON, XML, JSON Schema, CSV
+API Development & Integration > API Gateways: [VERY LOW] Amazon API Gateway, Google Cloud Apigee
+API Development & Integration > API Documentation & Design: [VERY LOW] OpenAPI/Swagger
+Infrastructure as Code > Multi-Cloud Provisioning: [LOW] Terraform
+Infrastructure as Code > Cloud Provisioning - AWS: [LOW] AWS CloudFormation, AWS CDK
+Infrastructure as Code > Cloud Provisioning - Azure: [VERY LOW] Azure Resource Manager Templates

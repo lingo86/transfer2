@@ -1,0 +1,348 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Data Science & ML",
+  "core_distribution": {
+    "aggregate": {
+      "dsml_classical_ml": "35.6%",
+      "dsml_genai_llm": "33.0%",
+      "dsml_nlp": "15.5%",
+      "dsml_cv": "10.7%",
+      "dsml_speech_audio": "3.0%",
+      "dsml_edge_embedded_ml": "1.8%"
+    },
+    "ENTRY LEVEL": {
+      "dsml_cv": "28.9%",
+      "dsml_nlp": "21.1%",
+      "dsml_genai_llm": "21.1%",
+      "dsml_classical_ml": "21.1%",
+      "dsml_speech_audio": "5.3%",
+      "dsml_edge_embedded_ml": "2.6%"
+    },
+    "JUNIOR LEVEL": {
+      "dsml_classical_ml": "38.7%",
+      "dsml_cv": "22.7%",
+      "dsml_genai_llm": "21.3%",
+      "dsml_nlp": "16.0%",
+      "dsml_speech_audio": "1.3%"
+    },
+    "MID LEVEL": {
+      "dsml_genai_llm": "36.6%",
+      "dsml_classical_ml": "34.2%",
+      "dsml_nlp": "15.3%",
+      "dsml_cv": "8.1%",
+      "dsml_speech_audio": "4.1%",
+      "dsml_edge_embedded_ml": "1.4%"
+    },
+    "SENIOR LEVEL": {
+      "dsml_classical_ml": "38.8%",
+      "dsml_genai_llm": "35.3%",
+      "dsml_nlp": "15.9%",
+      "dsml_cv": "5.9%",
+      "dsml_edge_embedded_ml": "2.9%",
+      "dsml_speech_audio": "1.2%"
+    },
+    "STAFF LEVEL": {
+      "dsml_classical_ml": "42.9%",
+      "dsml_genai_llm": "28.6%",
+      "dsml_cv": "10.7%",
+      "dsml_nlp": "7.1%",
+      "dsml_speech_audio": "3.6%",
+      "dsml_edge_embedded_ml": "3.6%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_mlops": "59.1%",
+      "aux_data_engineering": "52.5%",
+      "aux_dl_frameworks": "51.7%",
+      "aux_cloud_infra": "50.8%",
+      "aux_app_development": "27.7%",
+      "aux_big_data": "22.1%"
+    },
+    "ENTRY LEVEL": {
+      "aux_dl_frameworks": "39.5%",
+      "aux_data_engineering": "31.6%",
+      "aux_cloud_infra": "28.9%",
+      "aux_mlops": "26.3%",
+      "aux_app_development": "10.5%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_mlops": "58.7%",
+      "aux_dl_frameworks": "54.7%",
+      "aux_cloud_infra": "52.0%",
+      "aux_data_engineering": "52.0%",
+      "aux_app_development": "37.3%",
+      "aux_big_data": "6.7%"
+    },
+    "MID LEVEL": {
+      "aux_mlops": "62.0%",
+      "aux_dl_frameworks": "53.2%",
+      "aux_cloud_infra": "52.5%",
+      "aux_data_engineering": "51.9%",
+      "aux_app_development": "27.8%",
+      "aux_big_data": "25.1%"
+    },
+    "SENIOR LEVEL": {
+      "aux_mlops": "60.6%",
+      "aux_data_engineering": "56.5%",
+      "aux_cloud_infra": "54.7%",
+      "aux_dl_frameworks": "50.0%",
+      "aux_big_data": "27.1%",
+      "aux_app_development": "26.5%"
+    },
+    "STAFF LEVEL": {
+      "aux_mlops": "64.3%",
+      "aux_data_engineering": "64.3%",
+      "aux_dl_frameworks": "53.6%",
+      "aux_cloud_infra": "35.7%",
+      "aux_big_data": "32.1%",
+      "aux_app_development": "32.1%"
+    }
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "79.2%",
+        "Python": "73.9%",
+        "JVM Languages": "18.8%",
+        "Systems Languages": "12.5%",
+        "Statistical & Scientific Languages": "7.6%"
+      },
+      "Python Ecosystem": {
+        "_count": "32.3%",
+        "Python ML Libraries": "27.4%",
+        "Python Data Science Libraries": "18.2%"
+      },
+      "Version Control": {
+        "_count": "16.5%",
+        "Git Platforms & Tools": "16.5%"
+      }
+    },
+    "knowledge": {
+      "ai_ml_general": "70.6%",
+      "MLOps Practices": "56.9%",
+      "CS Fundamentals": "40.6%",
+      "NLP Techniques": "32.7%",
+      "ML Techniques": "26.6%",
+      "programming_general": "25.9%",
+      "Data Pipeline Concepts": "23.3%",
+      "ML Paradigms": "23.3%",
+      "DL Architectures": "19.8%",
+      "Statistical & Mathematical Foundations": "19.6%",
+      "Computer Vision Techniques": "19.6%",
+      "System Design Practices": "17.8%",
+      "Development Process - Practices": "16.3%",
+      "Data Analysis Practices": "15.3%",
+      "CI/CD Practices": "15.3%",
+      "architecture_general": "12.4%",
+      "devops_general": "11.9%",
+      "Development Process - Agile Methodologies": "10.1%",
+      "Observability Practices": "8.9%",
+      "Speech & Audio Processing": "7.4%",
+      "Development Process - Lifecycle": "6.9%"
+    }
+  },
+  "core": [
+    {
+      "id": "dsml_nlp",
+      "defining_categories": {
+        "Deep Learning & ML Frameworks": {
+          "_count": "45.7%",
+          "Deep Learning Frameworks": "44.7%",
+          "NLP Libraries": "21.3%"
+        }
+      },
+      "defining_knowledge": {
+        "NLP Techniques": "85.1%"
+      }
+    },
+    {
+      "id": "dsml_cv",
+      "defining_categories": {
+        "Deep Learning & ML Frameworks": {
+          "_count": "69.2%",
+          "Deep Learning Frameworks": "69.2%",
+          "Computer Vision Libraries": "29.2%"
+        }
+      },
+      "defining_knowledge": {
+        "Computer Vision Techniques": "93.8%"
+      }
+    },
+    {
+      "id": "dsml_genai_llm",
+      "defining_categories": {
+        "LLM & AI Application Development": {
+          "_count": "49.5%",
+          "LLM Application Frameworks": "33.0%",
+          "_general": "22.5%",
+          "LLM Providers & APIs": "13.5%"
+        }
+      },
+      "defining_knowledge": {
+        "LLM Practices": "45.5%"
+      }
+    },
+    {
+      "id": "dsml_classical_ml",
+      "defining_categories": {
+        "Python Ecosystem": {
+          "_count": "39.8%",
+          "Python ML Libraries": "34.7%",
+          "Python Data Science Libraries": "25.0%"
+        },
+        "Systems & Infrastructure": {
+          "_count": "8.3%",
+          "_general": "8.3%"
+        }
+      },
+      "defining_knowledge": {
+        "ML Techniques": "31.9%",
+        "Statistical & Mathematical Foundations": "26.4%",
+        "Testing Practices": "13.0%",
+        "Resilience Patterns": "12.5%",
+        "ML Paradigms": "12.0%",
+        "analytics_general": "6.9%"
+      }
+    },
+    {
+      "id": "dsml_speech_audio",
+      "defining_categories": {},
+      "defining_knowledge": {
+        "Speech & Audio Processing": "100.0%",
+        "infrastructure_general": "50.0%",
+        "security_general": "44.4%",
+        "UI/UX Practices": "44.4%"
+      }
+    },
+    {
+      "id": "dsml_edge_embedded_ml",
+      "defining_categories": {
+        "Embedded & IoT": {
+          "_count": "81.8%",
+          "_general": "81.8%",
+          "Robotics": "27.3%",
+          "Automotive Standards": "18.2%",
+          "HDL & Chip Design": "9.1%",
+          "Control Systems Simulation": "9.1%"
+        },
+        "Deep Learning & ML Frameworks": {
+          "_count": "81.8%",
+          "ML Model Optimization & Inference": "81.8%"
+        }
+      },
+      "defining_knowledge": {
+        "infrastructure_general": "27.3%"
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_dl_frameworks",
+      "defining_categories": {
+        "Deep Learning & ML Frameworks": {
+          "_count": "97.4%",
+          "Deep Learning Frameworks": "95.8%",
+          "GPU & Accelerator Computing": "2.6%"
+        }
+      }
+    },
+    {
+      "id": "aux_mlops",
+      "defining_categories": {
+        "MLOps & ML Infrastructure": {
+          "_count": "28.2%",
+          "Experiment Tracking": "19.6%",
+          "Cloud ML Platforms": "17.0%",
+          "ML Workflow Orchestration": "9.8%",
+          "_general": "2.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_big_data",
+      "defining_categories": {
+        "Big Data Processing": {
+          "_count": "98.5%",
+          "Batch Processing Frameworks": "73.9%",
+          "_general": "46.3%",
+          "Stream Processing Frameworks": "6.0%",
+          "Managed Stream Processing Services": "1.5%",
+          "Managed Batch Processing Services": "0.7%"
+        }
+      }
+    },
+    {
+      "id": "aux_cloud_infra",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "80.2%",
+          "_general": "77.3%",
+          "aws_platform_services": "7.1%",
+          "azure_platform_services": "3.6%",
+          "gcp_platform_services": "1.0%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "47.7%",
+          "Container Runtimes": "41.6%",
+          "Kubernetes Distribution & Managed Services": "38.0%",
+          "_general": "10.1%",
+          "Container Orchestration - Non-K8s": "3.2%",
+          "Kubernetes Tooling": "0.6%",
+          "PaaS Platforms": "0.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_data_engineering",
+      "defining_categories": {
+        "Databases": {
+          "_count": "53.1%",
+          "SQL Dialects": "40.9%",
+          "_general": "19.8%",
+          "NoSQL Document Databases": "7.2%",
+          "Relational Databases": "6.3%",
+          "Search Engines": "4.4%",
+          "NoSQL Key-Value Stores": "3.5%",
+          "NoSQL Wide-Column Stores": "2.8%",
+          "Graph Databases": "1.9%",
+          "Analytical Databases": "0.9%",
+          "Cloud-Native Relational Databases": "0.9%",
+          "Time Series Databases": "0.3%",
+          "NewSQL Databases": "0.3%",
+          "Cloud-Native NoSQL Databases": "0.3%"
+        },
+        "Data Warehouses & Lakehouse": {
+          "_count": "13.8%",
+          "Cloud Data Warehouses": "12.3%",
+          "_general": "2.8%",
+          "Data Lake Table Formats": "0.3%"
+        },
+        "ETL & Data Integration": {
+          "_count": "5.7%",
+          "_general": "3.1%",
+          "ETL Platforms": "2.8%",
+          "Low-Code ETL": "0.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_app_development",
+      "defining_categories": {
+        "Python Ecosystem": {
+          "_count": "36.3%",
+          "Python Web Frameworks": "36.3%"
+        },
+        "React Ecosystem": {
+          "_count": "18.5%",
+          "_general": "18.5%"
+        },
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "10.1%",
+          "JavaScript Runtimes": "10.1%",
+          "Node.js Frameworks": "4.2%"
+        }
+      }
+    }
+  ]
+}

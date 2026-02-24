@@ -1,0 +1,82 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Security Engineering",
+  "core_distribution": {
+    "aggregate": {
+      "sec_iam_identity": "31.4%",
+      "sec_cloud_devsecops": "27.8%",
+      "sec_appsec": "24.0%",
+      "sec_infra_network": "16.3%"
+    },
+    "ENTRY LEVEL": {
+      "sec_appsec": "50.0%",
+      "sec_infra_network": "20.0%",
+      "sec_iam_identity": "10.0%"
+    },
+    "JUNIOR LEVEL": {
+      "sec_appsec": "32.5%",
+      "sec_cloud_devsecops": "30.0%",
+      "sec_infra_network": "27.5%",
+      "sec_iam_identity": "10.0%"
+    },
+    "MID LEVEL": {
+      "sec_iam_identity": "39.4%",
+      "sec_appsec": "25.3%",
+      "sec_cloud_devsecops": "20.6%",
+      "sec_infra_network": "14.7%"
+    },
+    "SENIOR LEVEL": {
+      "sec_cloud_devsecops": "34.4%",
+      "sec_iam_identity": "29.9%",
+      "sec_appsec": "22.1%",
+      "sec_infra_network": "13.6%"
+    },
+    "STAFF LEVEL": {
+      "sec_cloud_devsecops": "37.2%",
+      "sec_iam_identity": "30.2%",
+      "sec_infra_network": "20.9%",
+      "sec_appsec": "11.6%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_app_development": "61.2%",
+      "aux_monitoring": "33.6%",
+      "aux_databases": "30.7%",
+      "aux_cryptography": "22.1%",
+      "aux_compliance": "21.8%"
+    },
+    "ENTRY LEVEL": {
+      "aux_compliance": "40.0%",
+      "aux_monitoring": "20.0%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_app_development": "47.5%",
+      "aux_compliance": "40.0%",
+      "aux_monitoring": "22.5%",
+      "aux_cryptography": "20.0%",
+      "aux_databases": "15.0%"
+    },
+    "MID LEVEL": {
+      "aux_app_development": "64.7%",
+      "aux_monitoring": "34.1%",
+      "aux_databases": "30.6%",
+      "aux_cryptography": "24.1%",
+      "aux_compliance": "19.4%"
+    },
+    "SENIOR LEVEL": {
+      "aux_app_development": "63.0%",
+      "aux_monitoring": "38.3%",
+      "aux_databases": "35.7%",
+      "aux_cryptography": "25.3%",
+      "aux_compliance": "21.4%"
+    },
+    "STAFF LEVEL": {
+      "aux_app_development": "67.4%",
+      "aux_databases": "34.9%",
+      "aux_monitoring": "27.9%",
+      "aux_compliance": "11.6%",
+      "aux_cryptography": "9.3%"
+    }
+  }
+}

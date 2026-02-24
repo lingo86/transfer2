@@ -1,0 +1,156 @@
+{
+  "primary_profile": "Domain-Specific Development",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["CS Fundamentals", "Development Process - Agile Methodologies", "programming_general", "System Design Practices", "Development Process - Practices", "CI/CD Practices", "devops_general", "Architecture Styles", "Development Process - Lifecycle", "api_general", "SRE Practices", "REST API Practices", "Testing Levels", "Testing Practices", "ai_ml_general", "architecture_general", "Resilience Patterns", "Programming Paradigms", "Observability Practices", "Deployment Strategies"],
+    "Programming Languages": ["JVM Languages", "Python", "Web Languages", "Microsoft Ecosystem Languages", "Systems Languages"],
+    "Databases": ["SQL Dialects", "_general", "Relational Databases"],
+    "Systems & Infrastructure": ["Unix Systems"],
+    "Project Management & Collaboration": ["Issue Tracking"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "ds_fintech",
+        "name": "Fintech / Payments Developer",
+        "description": "Roles requiring financial services domain expertise — payments, banking systems, trading platforms, regulatory compliance. Domain knowledge is the differentiator, not the tech stack.",
+        "defining_categories": [
+          { "category": "Fintech & Banking", "subcategories": null }
+        ],
+        "defining_skills_hint": ["Payments"],
+        "additional_categories": {
+          "Knowledge": ["Concurrency Concepts", "Testing Types"],
+          "Programming Languages": ["Shell & Scripting Languages"]
+        }
+      },
+      {
+        "id": "ds_cms_content",
+        "name": "CMS / Content Platform Developer",
+        "description": "Roles building on content management systems — AEM (Adobe Experience Manager), Apache Sling, headless CMS. Specific platform expertise required.",
+        "defining_categories": [
+          { "category": "Web CMS & Content Platforms", "subcategories": null }
+        ],
+        "defining_skills_hint": ["AEM", "Apache Sling", "Adobe Granite"],
+        "additional_categories": {
+          "Knowledge": ["Non-REST API Protocols", "UI/UX Practices", "frontend_general"]
+        }
+      },
+      {
+        "id": "ds_cad_engineering",
+        "name": "CAD / Engineering Software Developer",
+        "description": "Roles developing CAD, CAE, simulation, and engineering software — computational geometry, stress analysis, finite element methods. Requires engineering domain knowledge.",
+        "defining_categories": [
+          { "category": "CAD & Engineering Software", "subcategories": null }
+        ],
+        "defining_skills_hint": ["CAD", "CAE", "Stress Analysis"],
+        "additional_categories": {
+          "Knowledge": ["infrastructure_general", "Data Visualization Practices", "Quality Engineering"]
+        }
+      },
+      {
+        "id": "ds_healthcare",
+        "name": "Healthcare / Life Sciences Developer",
+        "description": "Roles requiring healthcare domain expertise — HL7/FHIR, clinical systems, regulatory compliance (HIPAA), medical device software",
+        "defining_categories": [
+          { "category": "Healthcare & Life Sciences IT", "subcategories": null }
+        ],
+        "note": "Small (3.4%) but domain expertise is non-negotiable — regulatory and clinical knowledge.",
+        "additional_categories": {
+          "Knowledge": ["Non-REST API Protocols", "UI/UX Practices", "frontend_general", "security_general", "Authentication & Authorization Concepts", "Encryption & Cryptography"]
+        }
+      },
+      {
+        "id": "ds_game",
+        "name": "Game Developer",
+        "description": "Game development roles — game engines, graphics programming, game design patterns",
+        "defining_categories": [
+          { "category": "Game Development", "subcategories": null }
+        ],
+        "note": "Very small (0.6%) but completely non-interchangeable. Game development is a distinct discipline. Too few postings (4) for statistical enrichment."
+      },
+      {
+        "id": "ds_general_swe",
+        "name": "General Software Engineer (Domain Company)",
+        "description": "Standard backend/fullstack engineering roles at domain-specific companies. No domain-specific category in top 3 — tech stack is generic (Java, Databases, Cloud, React). Classified here by company/industry context, not by distinct technical requirements.",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null },
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Java Ecosystem", "subcategories": null }
+        ],
+        "exclusions": ["Fintech & Banking", "Healthcare & Life Sciences IT", "Web CMS & Content Platforms", "CAD & Engineering Software", "Game Development"],
+        "note": "Largest group (~61%). These are SWEs who happen to work at fintech/healthcare/etc companies but whose day-to-day is standard engineering. The primary baseline reflects this profile."
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_frontend",
+        "name": "Frontend / UI Development",
+        "description": "React, Angular, Vue — frontend layer for domain applications",
+        "defining_categories": [
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "Angular Ecosystem", "subcategories": null },
+          { "category": "Vue Ecosystem", "subcategories": null },
+          { "category": "Frontend Frameworks & Libraries", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_messaging",
+        "name": "Messaging & Event-Driven",
+        "description": "Kafka, event streaming — particularly relevant for fintech/real-time systems",
+        "defining_categories": [
+          { "category": "Messaging & Event Streaming", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cloud_infra",
+        "name": "Cloud & Container Infrastructure",
+        "description": "AWS/Azure/GCP, Docker, Kubernetes",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null },
+          { "category": "Infrastructure as Code", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_devops_cicd",
+        "name": "CI/CD & DevOps",
+        "description": "Version control, CI/CD, monitoring",
+        "defining_categories": [
+          { "category": "Version Control", "subcategories": null },
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Monitoring & Observability", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_mobile",
+        "name": "Mobile Development",
+        "description": "Mobile apps — particularly fintech/banking mobile applications",
+        "defining_categories": [
+          { "category": "Mobile Development", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_enterprise",
+        "name": "Enterprise Systems Overlap",
+        "description": "ERP/CRM integration — domain roles touching enterprise platforms",
+        "defining_categories": [
+          { "category": "Enterprise Systems", "subcategories": null },
+          { "category": "Enterprise Integration", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If Fintech & Banking in top categories -> ds_fintech.",
+    "step_2": "If Web CMS & Content Platforms in top categories -> ds_cms_content.",
+    "step_3": "If CAD & Engineering Software in top categories -> ds_cad_engineering.",
+    "step_4": "If Healthcare & Life Sciences IT in top categories -> ds_healthcare.",
+    "step_5": "If Game Development in top categories -> ds_game.",
+    "step_6": "If no domain-specific category in top 3 -> ds_general_swe.",
+    "step_7": "Tag auxiliary profiles independently.",
+    "note": "Cross-domain overlaps are ZERO (Fintech+Healthcare=0, Fintech+CMS=0, etc.). Domain expertise is the non-interchangeable element — the tech stacks often overlap (Java, Cloud, Databases) but domain knowledge doesn't transfer. The large ds_general_swe group reflects that many 'domain-specific' postings are actually standard SWE roles at domain companies."
+  },
+  "ignored": {
+    "Knowledge": ["Security Practices", "Scaling Strategies", "Resilience & Availability", "Data Analysis Practices", "DB Design", "DB Operations", "testing_general", "Messaging & Integration Patterns", "Performance & Load Testing", "Data Pipeline Concepts", "Compliance Standards", "Architecture Patterns", "Statistical & Mathematical Foundations", "NLP Techniques", "ML Techniques", "Mobile Development Practices", "Code Principles", "DB Programming", "Memory & Systems Programming", "analytics_general"],
+    "note": "Subcategories with scattered low presence or insufficient significance. Many of these would be expected in general SWE roles but don't rise to PRIMARY threshold across the domain-specific profiles."
+  }
+}

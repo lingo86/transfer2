@@ -1,0 +1,430 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Enterprise Platforms",
+  "core_distribution": {
+    "aggregate": {
+      "ep_sap": "24.6%",
+      "ep_other_erp_crm": "22.4%",
+      "ep_integration": "17.9%",
+      "ep_salesforce": "15.6%",
+      "ep_power_platform": "10.6%",
+      "ep_servicenow": "8.8%"
+    },
+    "ENTRY LEVEL": {
+      "ep_other_erp_crm": "43.5%",
+      "ep_salesforce": "26.1%",
+      "ep_integration": "21.7%",
+      "ep_power_platform": "8.7%"
+    },
+    "JUNIOR LEVEL": {
+      "ep_other_erp_crm": "23.2%",
+      "ep_sap": "19.5%",
+      "ep_integration": "19.1%",
+      "ep_power_platform": "15.4%",
+      "ep_salesforce": "13.0%",
+      "ep_servicenow": "9.3%"
+    },
+    "MID LEVEL": {
+      "ep_sap": "27.9%",
+      "ep_other_erp_crm": "19.3%",
+      "ep_integration": "16.9%",
+      "ep_salesforce": "16.2%",
+      "ep_power_platform": "10.7%",
+      "ep_servicenow": "8.8%"
+    },
+    "SENIOR LEVEL": {
+      "ep_other_erp_crm": "28.9%",
+      "ep_integration": "20.0%",
+      "ep_sap": "18.3%",
+      "ep_salesforce": "13.9%",
+      "ep_power_platform": "9.7%",
+      "ep_servicenow": "9.0%"
+    },
+    "STAFF LEVEL": {
+      "ep_sap": "29.5%",
+      "ep_salesforce": "20.5%",
+      "ep_other_erp_crm": "18.9%",
+      "ep_integration": "15.9%",
+      "ep_servicenow": "8.3%",
+      "ep_power_platform": "6.1%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_etl": "44.2%",
+      "aux_databases": "40.0%",
+      "aux_cicd_devops": "33.0%",
+      "aux_cloud": "29.4%",
+      "aux_frontend": "24.3%",
+      "aux_java_dotnet": "22.8%",
+      "aux_bi": "14.5%",
+      "aux_cad": "1.8%"
+    },
+    "ENTRY LEVEL": {
+      "aux_frontend": "39.1%",
+      "aux_etl": "30.4%",
+      "aux_databases": "26.1%",
+      "aux_java_dotnet": "21.7%",
+      "aux_bi": "13.0%",
+      "aux_cicd_devops": "13.0%",
+      "aux_cloud": "4.3%",
+      "aux_cad": "4.3%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_databases": "43.5%",
+      "aux_etl": "42.7%",
+      "aux_cicd_devops": "28.9%",
+      "aux_frontend": "21.5%",
+      "aux_bi": "19.9%",
+      "aux_java_dotnet": "19.9%",
+      "aux_cloud": "18.7%",
+      "aux_cad": "1.2%"
+    },
+    "MID LEVEL": {
+      "aux_etl": "42.6%",
+      "aux_databases": "39.0%",
+      "aux_cicd_devops": "30.0%",
+      "aux_cloud": "25.9%",
+      "aux_frontend": "24.8%",
+      "aux_java_dotnet": "18.9%",
+      "aux_bi": "12.4%",
+      "aux_cad": "1.7%"
+    },
+    "SENIOR LEVEL": {
+      "aux_etl": "47.8%",
+      "aux_databases": "41.4%",
+      "aux_cicd_devops": "39.2%",
+      "aux_cloud": "37.8%",
+      "aux_java_dotnet": "31.4%",
+      "aux_frontend": "24.4%",
+      "aux_bi": "17.5%",
+      "aux_cad": "2.0%"
+    },
+    "STAFF LEVEL": {
+      "aux_etl": "47.7%",
+      "aux_cloud": "47.7%",
+      "aux_cicd_devops": "46.2%",
+      "aux_databases": "43.2%",
+      "aux_java_dotnet": "29.5%",
+      "aux_frontend": "16.7%",
+      "aux_bi": "15.9%",
+      "aux_cad": "2.3%"
+    }
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "32.8%",
+        "Web Languages": "19.0%",
+        "JVM Languages": "12.5%",
+        "Python": "9.0%",
+        "Microsoft Ecosystem Languages": "6.5%"
+      },
+      "Project Management & Collaboration": {
+        "_count": "5.5%",
+        "Issue Tracking": "5.5%"
+      }
+    },
+    "knowledge": {
+      "CS Fundamentals": "46.1%",
+      "Development Process - Agile Methodologies": "39.8%",
+      "SRE Practices": "32.0%",
+      "Development Process - Lifecycle": "26.0%",
+      "programming_general": "20.2%",
+      "api_general": "19.8%",
+      "Development Process - Practices": "19.2%",
+      "System Design Practices": "14.4%",
+      "REST API Practices": "14.0%",
+      "devops_general": "13.4%",
+      "CI/CD Practices": "12.2%",
+      "Non-REST API Protocols": "11.5%",
+      "architecture_general": "10.2%",
+      "Testing Levels": "9.6%",
+      "DB Operations": "9.6%",
+      "Deployment Strategies": "9.6%",
+      "Architecture Styles": "9.0%",
+      "DB Design": "8.8%",
+      "Data Pipeline Concepts": "8.1%",
+      "Testing Practices": "8.0%",
+      "UI/UX Practices": "6.6%",
+      "ai_ml_general": "6.3%",
+      "Programming Paradigms": "5.4%",
+      "Observability Practices": "5.4%",
+      "testing_general": "5.4%",
+      "Resilience Patterns": "5.3%",
+      "infrastructure_general": "3.9%"
+    }
+  },
+  "core": [
+    {
+      "id": "ep_sap",
+      "defining_categories": {
+        "SAP Ecosystem": {
+          "_count": "78.8%",
+          "sap_development_tools": "63.1%",
+          "SAP Functional Modules": "18.0%",
+          "SAP Administration": "10.9%"
+        },
+        "Enterprise Systems": {
+          "_count": "59.2%",
+          "ERP - SAP": "59.2%"
+        }
+      }
+    },
+    {
+      "id": "ep_salesforce",
+      "defining_categories": {
+        "Enterprise Systems": {
+          "_count": "91.3%",
+          "Salesforce CRM": "91.3%"
+        },
+        "Salesforce Ecosystem": {
+          "_count": "73.5%",
+          "Salesforce Development": "73.3%",
+          "_general": "1.1%"
+        }
+      },
+      "defining_knowledge": {
+        "frontend_general": "8.7%"
+      }
+    },
+    {
+      "id": "ep_servicenow",
+      "defining_categories": {
+        "ServiceNow Ecosystem": {
+          "_count": "99.0%",
+          "ServiceNow Platform": "91.7%",
+          "ServiceNow Modules": "76.0%",
+          "ServiceNow Development": "45.2%",
+          "_general": "4.5%"
+        }
+      },
+      "defining_knowledge": {
+        "Operational Frameworks": "28.2%",
+        "Authentication & Authorization Concepts": "8.3%"
+      }
+    },
+    {
+      "id": "ep_power_platform",
+      "defining_categories": {
+        "Low-Code/No-Code Platforms": {
+          "_count": "97.1%",
+          "Microsoft Power Platform": "58.7%",
+          "Enterprise LCNC": "41.3%",
+          "Citizen Developer Tools": "0.5%"
+        },
+        "Systems & Infrastructure": {
+          "_count": "8.3%",
+          "_general": "8.3%"
+        }
+      }
+    },
+    {
+      "id": "ep_integration",
+      "defining_categories": {
+        "Enterprise Integration": {
+          "_count": "40.3%",
+          "Integration Platforms": "23.2%",
+          "_general": "11.4%",
+          "iPaaS & Automation": "7.7%",
+          "RPA": "4.6%"
+        },
+        "API Development & Integration": {
+          "_count": "22.0%",
+          "_general": "8.5%",
+          "Text & Document Data Formats": "7.6%",
+          "API Gateways": "7.1%",
+          "API Documentation & Design": "5.5%",
+          "XML Processing": "4.1%",
+          "API Protocols": "1.1%",
+          "Columnar & Binary Data Formats": "0.3%",
+          "API Debugging Tools": "0.2%"
+        }
+      },
+      "defining_knowledge": {
+        "Messaging & Integration Patterns": "18.6%",
+        "Microservices Patterns": "12.2%",
+        "Encryption & Cryptography": "8.7%"
+      }
+    },
+    {
+      "id": "ep_other_erp_crm",
+      "defining_categories": {
+        "Enterprise Systems": {
+          "_count": "46.7%",
+          "_general": "16.1%",
+          "ERP - Other": "12.4%",
+          "ERP - Oracle": "11.8%",
+          "CRM Platforms": "9.4%",
+          "Adobe Marketing & Experience": "5.6%"
+        }
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_databases",
+      "defining_categories": {
+        "Databases": {
+          "_count": "76.0%",
+          "SQL Dialects": "42.5%",
+          "_general": "31.4%",
+          "Relational Databases": "23.8%",
+          "Enterprise Databases": "9.5%",
+          "NoSQL Document Databases": "5.7%",
+          "Search Engines": "1.6%",
+          "Cloud-Native Relational Databases": "1.4%",
+          "NoSQL Key-Value Stores": "1.3%",
+          "Oracle Tools & Features": "0.9%",
+          "NoSQL Wide-Column Stores": "0.7%",
+          "Analytical Databases": "0.4%",
+          "SQL Server Tools": "0.4%",
+          "Time Series Databases": "0.2%",
+          "Cloud-Native NoSQL Databases": "0.2%",
+          "Graph Databases": "0.1%"
+        }
+      }
+    },
+    {
+      "id": "aux_etl",
+      "defining_categories": {
+        "ETL & Data Integration": {
+          "_count": "27.1%",
+          "_general": "20.6%",
+          "ETL Platforms": "10.4%",
+          "Low-Code ETL": "1.7%",
+          "Data Ingestion & CDC": "1.0%"
+        }
+      }
+    },
+    {
+      "id": "aux_bi",
+      "defining_categories": {
+        "Business Intelligence & Visualization": {
+          "_count": "57.2%",
+          "Enterprise BI Platforms": "28.5%",
+          "Oracle BI Stack": "10.2%",
+          "Web & Product Analytics": "6.2%",
+          "SAP BI Stack": "5.3%",
+          "Microsoft BI Stack": "4.9%",
+          "Planning & Analytics Platforms": "2.1%",
+          "Open Source BI": "2.0%",
+          "Digital Experience Analytics": "1.4%",
+          "BI Query Languages": "1.0%",
+          "Google BI": "0.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_cloud",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "71.4%",
+          "_general": "67.0%",
+          "azure_platform_services": "9.2%",
+          "aws_platform_services": "4.3%",
+          "gcp_platform_services": "0.3%",
+          "Backend-as-a-Service": "0.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_frontend",
+      "defining_categories": {
+        "Frontend Frameworks & Libraries": {
+          "_count": "39.3%",
+          "Web Fundamentals": "36.4%",
+          "Legacy Frontend": "6.2%",
+          "UI Component Libraries": "2.1%",
+          "Other Frontend Frameworks": "1.8%",
+          "_general": "0.8%",
+          "CSS Preprocessors": "0.2%",
+          "Template Engines": "0.2%",
+          "Micro Frontend Tools": "0.1%",
+          "Charting Libraries": "0.1%",
+          "Mapping Libraries": "0.1%"
+        },
+        "Angular Ecosystem": {
+          "_count": "19.0%",
+          "_general": "19.0%"
+        },
+        "React Ecosystem": {
+          "_count": "17.0%",
+          "_general": "16.9%",
+          "React Meta-Frameworks": "0.6%",
+          "React Data Fetching": "0.1%"
+        }
+      }
+    },
+    {
+      "id": "aux_java_dotnet",
+      "defining_categories": {
+        "Java Ecosystem": {
+          "_count": "35.6%",
+          "Java Enterprise Specs & APIs": "11.8%",
+          "Spring Modules": "10.7%",
+          "Java Microservice Frameworks": "10.3%",
+          "_general": "8.7%",
+          "Java Build Tools": "6.4%",
+          "Java ORM & Persistence": "5.2%",
+          "Java Application Servers": "5.2%",
+          "Java Testing Frameworks": "4.2%",
+          "Java Web Frameworks": "3.8%",
+          "Java Core Libraries": "0.6%",
+          "Java Template Engines": "0.5%",
+          "Java Mocking Libraries": "0.4%",
+          "Java Logging Frameworks": "0.4%",
+          "Java DI & Component Frameworks": "0.1%"
+        },
+        ".NET Ecosystem": {
+          "_count": "24.3%",
+          "_general": "21.9%",
+          ".NET Web Frameworks": "7.4%",
+          ".NET ORM": "1.4%",
+          ".NET Desktop Frameworks": "0.6%",
+          ".NET Testing Frameworks": "0.5%",
+          ".NET Build Tools": "0.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_cicd_devops",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "34.9%",
+          "Git Platforms & Tools": "31.3%",
+          "_general": "10.5%",
+          "Legacy VCS": "1.5%"
+        },
+        "CI/CD": {
+          "_count": "28.4%",
+          "CI/CD Platforms": "28.2%",
+          "GitOps Tools": "0.3%",
+          "Deployment Tools": "0.3%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "15.1%",
+          "Container Runtimes": "10.5%",
+          "Kubernetes Distribution & Managed Services": "10.3%",
+          "_general": "6.8%",
+          "PaaS Platforms": "1.1%",
+          "Container Orchestration - Non-K8s": "0.4%",
+          "Kubernetes Tooling": "0.3%",
+          "Service Mesh": "0.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_cad",
+      "defining_categories": {
+        "CAD & Engineering Software": {
+          "_count": "92.2%",
+          "_general": "67.2%",
+          "PLM": "64.1%",
+          "CAD Tools": "20.3%",
+          "Engineering Analysis & Simulation": "1.6%"
+        }
+      }
+    }
+  ]
+}

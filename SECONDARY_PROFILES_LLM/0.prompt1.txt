@@ -1,0 +1,123 @@
+I am a job market analyst for software engineering roles. I each software job post has been assigned a single primary profile among the 15 given below. 
+
+rs0 [direct: primary] astrid> db.postingmeta.distinct('primary_profile')
+[
+  'AI & LLM Applications',
+  'Backend Development',
+  'Data Analytics & BI',
+  'Data Engineering',
+  'Data Science & ML',
+  'DevOps & Platform Engineering',
+  'Domain-Specific Development',
+  'Enterprise Platforms',
+  'Frontend Development',
+  'Fullstack Development',
+  'Generalist Software Engineer',
+  'Mobile Development',
+  'QA & Testing',
+  'Security Engineering',
+  'Systems & Embedded Engineering'
+]
+
+
+
+
+
+You will receive 4 input files for a specific software engineering profile:
+
+1. **secondary_profiles** — Description of all Secondary profiles for the given primary profile. Note a given job post may only have a single Secondary profile assigned but may have multiple auxiliary roles.
+2. **knowledge_categories** — Knowledge areas organized by seniority level, each with category → subcategory → specific items
+3. **skill_categories** — Applied skills organized by seniority level, each with category → subcategory → specific items
+4. **demand_distribution** — specifying demand distribution across secondary profiles & auxiliary roles. And also distribution of demand across important skill categories and subcategories for each.
+
+YOUR TASK: Produce a single plain-text document called "SKILL ANATOMY (4-LAYER MODEL)" that organizes ALL skills and knowledge from the input files into exactly 4 layers.
+
+─────────────────────────────────────────────
+OUTPUT FORMAT (follow this structure exactly):
+─────────────────────────────────────────────
+
+================================================================================
+DOCUMENT 1: SKILL ANATOMY (4-LAYER MODEL)
+================================================================================
+
+CORE TECHNOLOGIES — {SHORT_LABEL} ({aggregate_%} mention)
+--------------------------------------------------------------------------------
+
+{Distribution summary table showing the core secondary profiles and their market share percentages, derived from the secondary_profiles.core entries and any percentage data in the input files.}
+
+{For each core secondary profile variant, list its ecosystem:}
+{Variant Name} Ecosystem ({_%} of postings):
+  {Subcategory} ({_%})
+    • {specific skills, comma-separated}
+
+  {Subcategory} ({_%})
+    • {specific skills}
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS ({aggregate_%} mention)
+--------------------------------------------------------------------------------
+
+{These are the skills from primary_profile_additional_categories that nearly every posting mentions — the shared baseline. Group them into logical clusters.}
+
+{Cluster Name} ({_%} of postings):
+  {Subcategory} ({_%})
+    • {specific skills}
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION ({aggregate_%} mention)
+--------------------------------------------------------------------------------
+
+{These map to secondary_profiles.auxiliary — the add-on capability clusters. Each auxiliary profile becomes a group here.}
+
+{Auxiliary Cluster Name} ({_%} of postings):
+  {Subcategory} ({_%})
+    • {specific skills}
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+{These come from the knowledge_categories file. List each knowledge area as a flat group with its prevalence percentage, sorted from highest to lowest prevalence.}
+
+{Knowledge Area} ({_%})
+  • {specific items}
+
+─────────────────────────────────────────────
+RULES:
+─────────────────────────────────────────────
+
+1. LAYER ASSIGNMENT LOGIC:
+   - CORE = the defining_categories from secondary_profiles.core (what differentiates variants)
+   - FOUNDATION = primary_profile_additional_categories (shared baseline across all variants)
+   - AUXILIARY = defining_categories from secondary_profiles.auxiliary (add-on clusters)
+   - KNOWLEDGE = everything from knowledge_categories (practices, principles, concepts)
+
+2. PERCENTAGES:
+   - FOR SECONARY PROFILES & AXILIARY ROLES: Use the prevalence percentages from the input data as-is. 
+   - FOR SKILL CATEGORIES: NO PERCENTAGES BUT CREATE A GIT OF THE TYPES OF SKILLS REQUIRED, Stessing on prominence.
+   - If a category appears at multiple seniority levels, use the AGGREGATE / OVERALL prevalence (not a single seniority level). If only seniority-level data exists, compute a representative value (e.g., weighted average or the mid-level value as proxy).
+
+3. FORMATTING:
+   - ASCII! Plain text only. No markdown. No bold/italic.
+   - Use the exact separator styles shown: ═══ for major headers, ─── for layer headers.
+   - Bullet points with • for skill lists.
+   - Keep lines under 80 characters where possible.
+
+4. ORDERING:
+   - Within each layer, order groups by descending prevalence.
+   - Within each group, order subcategories by descending prevalence.
+   - In the Knowledge layer, order all entries by descending prevalence.
+
+5. INCLUDE BRIEF EDITORIAL CONTENT in narrative prose whereever relevant.
+
+6. OUTPUT FORMAT: ASCII  AND NOT .md
+
+─────────────────────────────────────────────
+NOTE: 
+Layer 1 — keep the structured skill lists but strip all percentages from categories and sub-categories
+Layers 2, 3, and 4 — write as flowing editorial prose. Instead of bullet lists with prominence scores, each section now reads as a narrative that tells fresh grads what matters and why, mentioning specific tools only as illustrative examples within sentences.
+
+I want very brief editorialized content. 2-3 sentences (max 4 short sentences) for each subsection in lieu of the list of skillsets, capturing only the gist.
+ANd in Layer1 where the skillset list is mentioned I want it concise and relevant to the Secondary role definition. ie. shorten the tail!
+
+NOTE: my target audience is fresh graduates and I dont want to overwhelm them

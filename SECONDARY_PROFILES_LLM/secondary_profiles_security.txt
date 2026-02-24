@@ -1,0 +1,25 @@
+================================================================================
+SECONDARY PROFILES: Security Engineering
+================================================================================
+
+Differentiator: SECURITY DOMAIN
+
+Core variants:
+  IAM / Identity Engineer              — OAuth 2.0, SAML, OpenID Connect, SCIM, Active Directory, Entra ID, LDAP, SSO, RBAC, MFA, Zero Trust, CyberArk
+  Infrastructure / Network Security    — Firewalls, IDS/IPS, SIEM, network security, penetration testing, Burp Suite, OpenSSL, AppArmor, encryption & PKI
+  Application Security Engineer        — Secure coding, threat modeling, SAST/DAST, OWASP, code review, secure API design, PCI DSS, performance engineering
+  Cloud Security / DevSecOps Engineer  — Cloud security posture, container security, IaC security, secret management, Terraform, Kubernetes, Docker
+
+Auxiliary tags (layered on any variant):
+  Cryptography & Encryption       — PKI, SSL/TLS, FIPS, OpenSSL, cryptographic protocols
+  Compliance & Standards          — FIPS, PCI DSS, OWASP, data privacy regulations
+  Security Monitoring & Observability — Log analysis, SIEM, security event monitoring
+  Application Development Overlap — Java, React, Node.js, .NET (security engineers who also build features)
+  Database Security               — Database access control, encryption at rest
+
+Shared baseline (across all variants and tags):
+  Languages: Python, JVM Languages, Golang, Web Languages, Systems Languages, Shell & Scripting
+  Knowledge: Security Practices, System Design, CI/CD, CS Fundamentals, SRE,
+    Architecture Styles, DevOps, Agile, AI/ML, API Design, Observability,
+    REST APIs, SDLC, Programming Paradigms, Resilience Patterns, Testing,
+    Authentication & Authorization Concepts

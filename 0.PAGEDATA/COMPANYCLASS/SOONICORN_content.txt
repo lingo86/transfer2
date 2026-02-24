@@ -1,0 +1,365 @@
+================================================================================
+              /companies/soonicorn — SOONICORN
+                    Late-stage startups (Series C+), approaching
+                    or targeting unicorn valuation (>$1B)
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: COMPANY CLASS POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SOONICORN is where AI meets product-market fit. The headline number: AI &
+LLM Applications at ~18% is nearly triple the market average (~6.4%) and
+the highest AI concentration of any company class. Backend (~20%) leads
+overall, but the AI share is what defines this class. These are late-stage
+startups that have raised Series C+ funding, found their market, and are
+now scaling aggressively — often with AI at the core of their product.
+Fullstack (~14%), QA (~9%), and systems & embedded (~8%) round out the top
+five. The breadth of the role distribution tells you these companies are
+building complete engineering organizations, not just hiring for one
+function.
+
+The hiring shape is mid-senior: ~55% mid-level and ~33% senior together hold
+88% of all postings. Junior is ~6% and entry is ~1%. Staff is ~4%. This is
+a class that wants proven engineers, not freshers — but it's less
+experience-locked than MAANG or GCC. Hiring volume is steady, with a
+notable surge in early 2026 (300+ postings/week in W02-W03) before settling
+to 100-125. Bangalore dominates at ~72%, with Delhi NCR (~9%), Hyderabad
+(~7%), and Pune (~6%) as secondary hubs.
+
+The positioning: SOONICORN is where you go to build AI-native products at
+scale. These companies have the funding to hire, the ambition to ship, and
+the AI-first mindset that separates them from legacy enterprise companies.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHAT THEY HIRE FOR — ROLE PROFILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Backend Development (~20%) is the largest overall role, roughly in line with
+the market average (~18.5%). At SOONICORNs, backend means building the
+APIs, microservices, and data pipelines that power AI-driven products —
+fintech engines, cybersecurity detection systems, logistics platforms.
+Fintech concentrates backend at ~30%, travel/hospitality at ~45%, and
+logistics at ~36%. The seniority pattern is flat from junior through senior
+(~19-20%) and then jumps to ~26% at staff. Backend is the durable constant
+at every level and the strongest staff-level role. At entry, backend is
+~18% — tied for the top entry role.
+
+AI & LLM Applications (~18%) is the defining role. Nearly triple the market
+average (~6.4%) and higher than even MAANG (~13%). The AI/ML platforms
+industry segment concentrates AI at ~50% — half of all roles in that
+segment are AI. Staffing-tagged postings are ~62% AI, which reveals
+something important: many SOONICORN AI roles are being filled through
+staffing channels, suggesting high demand outpacing direct hiring capacity.
+The seniority pattern is revealing: ~19% at senior, ~19% at mid, ~17% at
+junior, but only ~5% at staff. AI is present at every level except the
+top — suggesting these companies are still building AI teams, not yet
+promoting AI leaders into architecture roles. At entry, AI is ~9%.
+AI share has been volatile across weeks — peaking at ~26% in W48 and
+dropping to ~4% in W04-W05 — but the structural presence is real.
+
+Fullstack Development (~14%) is in line with the market (~13.8%). SaaS
+concentrates fullstack at ~26%, ERP at ~48%, and nonprofit/gov at ~60%.
+The seniority pattern is steady at 14-15% from mid through senior, rising
+to ~14% at staff. At junior, fullstack is ~9%. Fullstack at SOONICORN is
+a product engineering role — building the web applications that customers
+interact with.
+
+QA & Testing (~9%) is near market average (~9.3%). Fintech (~12%),
+cybersecurity (~12%), and sales/marketing tech (~18%) concentrate QA. At
+junior level, QA is ~16% — the third-largest junior role. At entry, QA is
+~18% — tied for the top entry role alongside backend and generalist. QA
+drops to ~7% at staff. The same stepping-stone pattern, but the junior
+share makes it a genuine entry vector at SOONICORN.
+
+Systems & Embedded Engineering (~8%) runs below market (~9.4%) but is still
+substantial. The industrial manufacturing segment concentrates systems at
+~50%. AI/ML platforms also carry ~13% systems, reflecting the hardware-
+software interface in AI inference and edge computing. At senior level,
+systems rises to ~11%, and at staff it's ~7%. Systems at SOONICORN is
+niche but deep — concentrated in specific companies building hardware-
+adjacent AI products.
+
+DevOps & Platform Engineering (~6%) is below market (~8.5%). Cloud
+infrastructure (~21%) and developer tools (~20%) concentrate DevOps. The
+seniority trajectory shows DevOps at ~6% mid, ~5% senior, rising to ~14%
+at staff. DevOps is a late-career escalator at SOONICORN — low volume
+early, high value late.
+
+Data Engineering (~5%) is near market (~5.5%). Data analytics platforms
+concentrate data engineering at ~16%. At staff level, data engineering is
+~7%. Consistent but unremarkable. The data engineering work here is
+building pipelines for AI model training and analytics — closely tied to
+the AI mission.
+
+Frontend Development (~5%) is above market (~4.3%). Gaming (~23%), edtech
+(~19%), and sales/marketing tech (~8%) drive frontend. At mid-level,
+frontend holds ~6%. Stable.
+
+Enterprise Platforms (~5%) is below market (~10.4%). ERP-tagged roles hit
+~19% enterprise, and IT consulting ~11%. Enterprise platforms drops from
+~5% at mid to ~3% at senior and ~9% at staff — the staff spike is
+unusual and likely reflects a handful of late-stage companies building
+on enterprise frameworks.
+
+NOTABLE ABSENCES
+
+Mobile Development (~2%) is low — below market (~2.7%) and far below
+IN_PRODUCT_L (~10%). SOONICORNs are building web-first and API-first
+products, not mobile apps.
+
+Domain-Specific Development (~3%) is below market (~4.9%). The specialized
+work at SOONICORNs gets classified under AI or backend.
+
+Security Engineering (~1.6%) is modest but concentrated — cybersecurity
+segment is ~11% security.
+
+Generalist Software Engineer (~1.3%) is below market (~2.9%) except at
+entry level (~18%), where it's used as a catch-all hiring title.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: SENIORITY STRUCTURE — THE HIRING SHAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The shape is a mid-senior sandwich — two heavy bands with thin tails. Less
+extreme than MAANG's mid-level monolith, more balanced between mid and senior.
+
+  Mid-Level:     ~55%  — Above market (~51%). Backend (~20%), AI (~19%),
+                         and fullstack (~15%) lead. The typical SOONICORN
+                         hire is a 3-5 year engineer who can build AI-
+                         powered products independently.
+
+  Senior-Level:  ~33%  — At market (~34%). Backend (~20%), AI (~19%), and
+                         fullstack (~15%) mirror mid-level almost exactly.
+                         The senior band looks like a scaled-up version of
+                         mid — same roles, higher expectations.
+
+  Junior-Level:   ~6%  — Below market (~7.8%). Backend (~19%), AI (~17%),
+                         and QA (~16%) are the big three. The AI junior
+                         share (~17%) is extraordinary — no other class
+                         offers this much junior-level AI hiring. If you're
+                         a junior engineer with AI/ML skills, SOONICORN is
+                         one of your best markets.
+
+  Staff-Level:    ~4%  — Below market (~5.7%). Backend (~26%) and fullstack
+                         (~14%) dominate alongside DevOps (~14%). AI drops
+                         to ~5% at staff — these companies haven't yet
+                         created AI-specific staff architecture roles.
+
+  Entry-Level:   ~1%   — Thin. Backend (~18%), generalist (~18%), and QA
+                         (~18%) split the top three equally. Small numbers,
+                         so don't overread.
+
+The seniority mix has been stable — mid-level holding at 47-62% and senior
+at 25-47%. No visible structural shift.
+
+
+SENIORITY × ROLE SHIFTS
+
+AI & LLM Applications holds steady at ~17-19% from junior through senior,
+then drops to ~5% at staff. This is the flat-then-drop pattern — AI is
+equally present at early and mid-career but doesn't yet translate to the
+most senior architecture roles. Compare to MAANG, where AI goes from ~19%
+entry to ~21% staff. SOONICORN's AI career track hasn't matured to the top
+yet — the companies themselves are too young.
+
+Backend Development grows from ~18-20% across junior, mid, and senior to
+~26% at staff. The same compounding pattern seen across most classes.
+Backend is the safe career bet everywhere, and SOONICORN is no exception.
+
+DevOps & Platform Engineering goes from ~4% at junior to ~6% at mid, ~5%
+at senior, and ~14% at staff. The late-career surge mirrors the pattern
+at GCC and MNC_NONTECH — DevOps becomes architecturally critical at scale.
+
+Systems & Embedded Engineering is ~4% at junior, ~7% at mid, ~11% at
+senior, and ~7% at staff. The senior peak reflects the deep specialization
+these companies need for AI hardware integration and edge computing.
+
+QA & Testing is ~18% at entry, ~16% at junior, ~8% at mid, ~8% at senior,
+and ~7% at staff. Less dramatic decline than at most classes — QA at
+SOONICORN is more durable because the testing challenges (AI model
+validation, security testing) are more specialized.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: INDUSTRY FOOTPRINT — WHERE THEY OPERATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SaaS:  ~31%
+The largest segment. Late-stage SaaS companies building subscription
+products. Fullstack (~26%) and backend (~24%) dominate — classic product
+engineering work. DevOps (~8%) and QA (~9%) reflect the maturity of these
+companies' engineering practices. If you join a SOONICORN SaaS company,
+expect to build customer-facing web applications and the backend systems
+that power them.
+
+AI/ML Platforms:  ~30%
+Nearly a third of SOONICORN postings are AI-platform companies. AI/LLM
+Applications is ~50% of roles in this segment — half of all engineers at
+AI-platform SOONICORNs are doing AI work. Systems & embedded (~13%) is
+notably high, reflecting the hardware-software interface in AI inference.
+This is where the cutting-edge AI engineering happens in Indian startups.
+
+Staffing & Outsourcing:  ~22%
+One in five SOONICORN postings carries a staffing tag, and ~62% of those
+are AI roles. This is the clearest signal in the data: SOONICORN AI demand
+is so high that companies are using staffing agencies to fill positions.
+If you see a SOONICORN AI role through a staffing firm, the actual work
+may be at a high-growth AI company — but ask about compensation, equity,
+and employment terms carefully.
+
+IT Consulting Services:  ~17%
+Backend (~26%), fullstack (~14%), QA (~13%), and systems (~11%) lead. This
+reflects the consulting and professional services arms of late-stage
+startups or their enterprise customers.
+
+Data Analytics Platforms:  ~12%
+Backend (~22%), fullstack (~21%), and data engineering (~16%) dominate.
+These are companies building analytics, BI, and data infrastructure
+products. The data engineering concentration here is the highest of any
+SOONICORN segment.
+
+Cybersecurity:  ~11%
+Backend (~27%), fullstack (~13%), QA (~12%), and security engineering (~11%)
+lead. These are cybersecurity startups building detection, response, and
+compliance products. The security engineering share here (~11%) is the
+highest of any industry segment at SOONICORN.
+
+Fintech:  ~7%
+Backend (~30%) and fullstack (~19%) lead, with domain-specific (~12%) and
+QA (~12%) present. Late-stage fintech companies building payment, lending,
+and investment products.
+
+Sales & Marketing Tech:  ~5%
+QA (~18%), fullstack (~18%), and backend (~20%) dominate. Marketing
+automation and sales enablement platforms.
+
+What's below 5%: Cloud infrastructure (~5%), ERP (~5%), healthtech (~4%),
+HR tech (~4%), e-commerce (~3%), industrial manufacturing (~3%), network
+security (~3%), developer tools (~3%), and many more small segments. The
+industry long tail is diverse — SOONICORNs operate across dozens of
+verticals, united by their late-stage funding and growth trajectory.
+
+WHAT'S ABSENT: Banking (<1%), food delivery (<1%), social media (<1%). The
+traditional finance and consumer delivery verticals are served by GCC,
+MNC_NONTECH, and IN_PRODUCT_L, not by SOONICORNs.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: SALARY LANDSCAPE — CITY × COMPENSATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Salaries are blended across seniority levels. With ~55% mid-level and ~33%
+senior, the median reflects a mid-to-senior mix. SOONICORN pays above the
+broader market but below MAANG and GCC — the trade-off is equity upside
+and earlier ownership of meaningful systems.
+
+  Bangalore:    ~72% of SOONICORN postings
+                Median salary ~₹38L. Range ₹15L–₹68L.
+                Above the market-wide Bangalore median (~₹32L) by ~19%.
+                The ₹15L floor confirms some junior hiring. The ₹68L
+                ceiling is well below MAANG (~₹195L) and GCC (~₹165L) but
+                competitive for the stage. Equity may close the gap — ask
+                about it.
+
+  Delhi NCR:    ~9% of SOONICORN postings
+                Median salary ~₹36L. Range ₹14L–₹64L.
+                Above market (~₹31L). The ₹14L floor means junior roles
+                exist. AI-heavy SOONICORNs with NCR offices drive this.
+
+  Hyderabad:    ~7% of SOONICORN postings
+                Median salary ~₹34L. Range ₹14L–₹61L.
+                Above market (~₹29L). Modest volume.
+
+  Pune:         ~6% of SOONICORN postings
+                Median salary ~₹34L. Range ₹14L–₹61L.
+                Identical to Hyderabad. Above market (~₹29L).
+
+  Mumbai Region: ~3% of SOONICORN postings
+                Median salary ~₹34L. Range ₹18L–₹61L.
+                The ₹18L floor is the highest outside Bangalore, meaning
+                less junior hiring.
+
+  Chennai:      ~3% of SOONICORN postings
+                Median salary ~₹32L. Range ₹17L–₹57L.
+                At market (~₹28L). Smallest presence, likely one or two
+                companies.
+
+COMPARISON NOTE: SOONICORN sits between MNC_TECH (~₹32L Bangalore median)
+and IN_PRODUCT_L (~₹48L). The ~₹38L Bangalore median reflects the mid-to-
+senior mix and the reality that late-stage startups can't match Big Tech
+on cash alone. The value proposition includes equity: a pre-IPO SOONICORN
+with strong fundamentals can deliver significant upside if the valuation
+multiplies. Factor this in when comparing against the ₹48-68L medians at
+IN_PRODUCT_L and GCC.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER & EARLY-CAREER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THE HONEST ASSESSMENT: SOONICORN is accessible at 2-4 years of
+   experience, targeting the mid-level band (~55%). Junior is ~6% and entry
+   is ~1% — slim but not zero. Direct fresher hiring is rare; the realistic
+   path is 1-3 years at ESTABLISHED_SME, WITCH, or a funded startup, then
+   targeting SOONICORN mid-level. If you have genuine AI/ML skills (not just
+   course certificates — actual model training, deployment, or inference
+   optimization experience), the junior door opens wider here than
+   anywhere else.
+
+2. THE BEST ENTRY ROLES: At junior level, backend (~19%), AI (~17%), and QA
+   (~16%) are the big three. The AI junior share is the most important
+   number on this page for the target persona: ~17% of SOONICORN junior
+   roles are AI, compared to ~7% market-wide. If you have AI skills and 1-2
+   years of experience, SOONICORN is where you have the best shot at landing
+   an AI role early in your career. Backend is the safe universal play. QA
+   is the accessible door.
+
+3. THE DEEP CAREER TRACK: Backend development compounds from ~19% at junior
+   to ~26% at staff — the same pattern everywhere. But the unique SOONICORN
+   play is AI/LLM Applications: it's ~17-19% from junior through senior,
+   offering years of sustained AI engineering work. The career risk is that
+   AI drops to ~5% at staff, meaning these companies haven't yet built AI
+   leadership paths. The hedge: AI experience at a SOONICORN positions you
+   for AI staff roles at MAANG or GCC, where those paths do exist.
+
+4. THE "DON'T COME HERE FOR" WARNING: Mobile Development (~2%) is nearly
+   absent — go to IN_PRODUCT_L. Enterprise Platforms (~5%) is half market
+   average — go to MNC_NONTECH. Domain-Specific Development (~3%) is thin.
+   If you're a fullstack developer, SOONICORN is viable at ~14%, but you'd
+   have more options at ESTABLISHED_SME or MNC_NONTECH.
+
+5. THE CITY STRATEGY: Bangalore (~72%) is the dominant target. Delhi NCR
+   (~9%) is the best secondary market with a ₹14L floor confirming junior
+   hiring. Hyderabad and Pune (~6-7% each) are options with identical salary
+   profiles. Mumbai and Chennai are thin. If you're targeting SOONICORN AI
+   roles specifically, Bangalore is essentially your only option — the AI
+   companies are concentrated there.
+
+6. THE STEPPING-STONE PLAY: If you can't crack a SOONICORN directly, start
+   at ESTABLISHED_SME or STARTUP_FUNDED in a backend or AI-adjacent role.
+   Build 2 years of depth in Python, cloud services, and ideally some ML
+   framework experience (PyTorch, LangChain, vector databases). Then target
+   SOONICORN mid-level. The alternative path: join a staffing firm that
+   places engineers at SOONICORNs (the ~22% staffing tag tells you this
+   pipeline is real) — you'll get the experience even if the employment
+   structure is less ideal. Convert to direct hire after 6-12 months.
+
+7. THE EMERGING TREND: AI is not a trend at SOONICORN — it's the identity.
+   ~18% of all roles and ~30% of industry tags are AI/ML-platform companies.
+   But the more interesting trend is the maturation signal: the AI share in
+   weekly data has been drifting down from ~20-26% in late 2025 to ~4-6% in
+   recent weeks, while backend and fullstack have risen. This suggests
+   SOONICORNs are moving from "build the AI" to "build the product around
+   the AI" — the engineering is diversifying as these companies
+   commercialize. The engineer who combines AI fluency with solid product
+   engineering skills (backend, DevOps, fullstack) is exactly what maturing
+   SOONICORNs need next.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

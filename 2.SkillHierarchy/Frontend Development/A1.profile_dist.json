@@ -1,0 +1,95 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Frontend Development",
+  "core_distribution": {
+    "aggregate": {
+      "fe_react": "51.7%",
+      "fe_multi_framework": "23.7%",
+      "fe_angular": "13.1%",
+      "fe_framework_agnostic": "10.0%",
+      "fe_vue": "1.5%"
+    },
+    "ENTRY LEVEL": {
+      "fe_react": "48.3%",
+      "fe_framework_agnostic": "27.6%",
+      "fe_multi_framework": "20.7%"
+    },
+    "JUNIOR LEVEL": {
+      "fe_react": "53.1%",
+      "fe_multi_framework": "21.0%",
+      "fe_framework_agnostic": "12.6%",
+      "fe_angular": "9.1%",
+      "fe_vue": "4.2%"
+    },
+    "MID LEVEL": {
+      "fe_react": "49.9%",
+      "fe_multi_framework": "25.4%",
+      "fe_angular": "12.9%",
+      "fe_framework_agnostic": "10.5%",
+      "fe_vue": "1.3%"
+    },
+    "SENIOR LEVEL": {
+      "fe_react": "55.5%",
+      "fe_multi_framework": "21.3%",
+      "fe_angular": "15.4%",
+      "fe_framework_agnostic": "6.6%",
+      "fe_vue": "1.2%"
+    },
+    "STAFF LEVEL": {
+      "fe_react": "50.0%",
+      "fe_multi_framework": "20.6%",
+      "fe_angular": "17.6%",
+      "fe_framework_agnostic": "11.8%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_testing": "50.6%",
+      "aux_cicd_devops": "40.3%",
+      "aux_cloud": "23.5%",
+      "aux_nodejs_backend": "21.1%",
+      "aux_database": "15.8%",
+      "aux_mobile": "8.3%"
+    },
+    "ENTRY LEVEL": {
+      "aux_testing": "17.2%",
+      "aux_nodejs_backend": "13.8%",
+      "aux_database": "13.8%",
+      "aux_cicd_devops": "10.3%",
+      "aux_cloud": "3.4%",
+      "aux_mobile": "3.4%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_testing": "44.8%",
+      "aux_cicd_devops": "29.4%",
+      "aux_cloud": "21.0%",
+      "aux_nodejs_backend": "16.1%",
+      "aux_database": "13.3%",
+      "aux_mobile": "9.8%"
+    },
+    "MID LEVEL": {
+      "aux_testing": "48.5%",
+      "aux_cicd_devops": "38.3%",
+      "aux_cloud": "20.7%",
+      "aux_nodejs_backend": "19.7%",
+      "aux_database": "16.2%",
+      "aux_mobile": "7.9%"
+    },
+    "SENIOR LEVEL": {
+      "aux_testing": "60.2%",
+      "aux_cicd_devops": "50.5%",
+      "aux_cloud": "31.3%",
+      "aux_nodejs_backend": "26.3%",
+      "aux_database": "16.1%",
+      "aux_mobile": "9.0%"
+    },
+    "STAFF LEVEL": {
+      "aux_testing": "41.2%",
+      "aux_cicd_devops": "41.2%",
+      "aux_cloud": "29.4%",
+      "aux_nodejs_backend": "20.6%",
+      "aux_database": "14.7%",
+      "aux_mobile": "5.9%"
+    }
+  }
+}

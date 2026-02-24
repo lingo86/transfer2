@@ -1,0 +1,84 @@
+================================================================================
+            /industries/sports-fitness — Sports & Fitness Tech
+   Fitness apps, sports training, sports clubs, and athletic technology
+================================================================================
+
+WHAT IS SPORTS & FITNESS TECH?
+
+This covers companies building fitness apps, sports training platforms,
+athletic performance tools, and sports club management software. Think
+cult.fit, HealthifyMe, Dream11's tech side, or globally, Strava and
+Peloton. It spans everything from workout tracking and coaching apps to
+stadium tech and sports analytics. In India, this is a nascent vertical —
+not yet a meaningful engineering employer.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Let's be blunt: Sports & Fitness is not a real engineering job market in
+India right now. The total number of tracked postings is negligible — we're
+talking about a handful of roles, not a hiring pipeline. There is no
+meaningful employer diversity, no seniority ladder, and no city where this
+industry has critical mass.
+
+The profile mix is mobile-first: roughly a third of the (very few) roles
+are mobile development, another quarter are fullstack, and the rest scatter
+across QA, data engineering, backend, and data science. This makes sense —
+fitness and sports products are overwhelmingly consumer mobile apps.
+
+Almost all hiring comes from a single soonicorn (likely a fantasy sports or
+fitness platform) and a couple of small shops. No MAANG, no MNC Tech, no
+WITCH, no GCC presence whatsoever. Established SMEs barely register.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT LITTLE WE KNOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ROLES: Mobile development dominates (~33%), followed by fullstack (~25%)
+and QA (~17%). Backend, data engineering, and data science each appear in
+trace amounts. There is zero demand for DevOps, frontend specialists,
+security, AI/LLM, enterprise platforms, or systems engineering. This is a
+consumer-app industry with a consumer-app role mix.
+
+SENIORITY: Over 90% of roles are mid-level. There is essentially one entry-
+level opening (mobile). No junior, senior, or staff roles at all. This
+means the industry is not hiring freshers and has no visible career ladder.
+
+EMPLOYERS: One soonicorn accounts for ~58% of postings. Small shops (Lala)
+are ~25%. Established SMEs are ~17%. That's it. Three employer classes,
+negligible volumes in each.
+
+CITIES: Delhi NCR has half the postings, Bangalore a quarter, and Hyderabad
+and Chennai split the rest. Salary data is too thin to draw conclusions,
+but the ranges suggest ₹12L–₹36L, which sits on the lower end of the
+broader tech market.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. DO NOT TARGET THIS INDUSTRY FOR YOUR FIRST JOB.
+   There simply aren't enough openings. You'd be betting your career start
+   on a market that barely exists in India's engineering hiring landscape.
+
+2. IF YOU'RE PASSIONATE ABOUT SPORTS TECH, BUILD MOBILE SKILLS.
+   Mobile development (Flutter, React Native, or native iOS/Android) is the
+   dominant profile. Pair that with fullstack ability and you cover the two
+   roles that account for the majority of the minuscule hiring pool.
+
+3. USE AN ADJACENT INDUSTRY AS YOUR ENTRY POINT.
+   Consumer tech, e-commerce, or healthtech all have overlapping skill
+   requirements (mobile-first, consumer UX, real-time data) and vastly more
+   hiring volume. Get 2-3 years of mobile or fullstack experience there,
+   then lateral into sports tech when (and if) the market matures.
+
+4. WATCH THIS SPACE — BUT DON'T WAIT FOR IT.
+   Fantasy sports platforms like Dream11 and fitness-tech companies like
+   cult.fit have raised significant capital, but their engineering hiring
+   in India remains tiny relative to SaaS, fintech, or e-commerce. The
+   potential is there. The jobs, right now, are not.
+
+================================================================================
+                              END OF CONTENT
+================================================================================

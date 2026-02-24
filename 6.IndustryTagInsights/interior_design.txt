@@ -1,0 +1,72 @@
+# Industry-tag-level job market snapshot for interior_design. All counts are per job posting. A posting with multiple industry tags counts in each tag file. Cross-tabulations show seniority vs profile and company class vs profile overlap. Includes city-wise salary distributions, weekly trends, and top companies in this industry.
+
+Total postings: 2
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION (2 postings)
+============================================================
+    Domain-Specific Development: 1 (50.0%)
+    Backend Development: 1 (50.0%)
+
+============================================================
+SENIORITY DISTRIBUTION (2 postings)
+============================================================
+    MID LEVEL: 1 (50.0%)
+    JUNIOR LEVEL: 1 (50.0%)
+
+============================================================
+CITY × SALARY DISTRIBUTION (2 postings)
+============================================================
+
+  Bangalore: 2 postings (100.0%)
+    Salary data available: 2 postings
+    Min salary range: 5.0 - 10.0 LPA
+    Max salary range: 10.0 - 20.0 LPA
+    Estimated salary — median: 11.5, avg: 11.5, min: 8.0, max: 15.0 LPA
+
+============================================================
+COMPANY CLASS DISTRIBUTION (2 postings)
+============================================================
+    ESTABLISHED_SME: 1 (50.0%)
+    LALA: 1 (50.0%)
+
+============================================================
+SENIORITY × PRIMARY PROFILE
+============================================================
+
+  MID LEVEL (1 postings, 50.0% of industry):
+    Domain-Specific Development 100.0%
+
+  JUNIOR LEVEL (1 postings, 50.0% of industry):
+    Backend Development 100.0%
+
+============================================================
+COMPANY CLASS × PRIMARY PROFILE
+============================================================
+
+  ESTABLISHED_SME (1 postings, 50.0% of industry):
+    Domain-Specific Development 100.0%
+
+  LALA (1 postings, 50.0% of industry):
+    Backend Development 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: COMPANY CLASS
+============================================================
+
+  2026-W01 (2 postings):
+    ESTABLISHED_SME 50.0%, LALA 50.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2026-W01 (2 postings):
+    Domain-Specific Development 50.0%, Backend Development 50.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: SENIORITY
+============================================================
+
+  2026-W01 (2 postings):
+    MID LEVEL 50.0%, JUNIOR LEVEL 50.0%

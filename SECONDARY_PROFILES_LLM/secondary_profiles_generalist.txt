@@ -1,0 +1,27 @@
+================================================================================
+SECONDARY PROFILES: Generalist Software Engineer
+================================================================================
+
+Differentiator: TECHNOLOGY LEAN (or lack thereof)
+
+Core variants:
+  Process & Knowledge-Centric — SDLC, system design, debugging, testing;
+                                no specific tech ecosystem, pure methodology focus
+  Infrastructure-Leaning      — Some cloud/systems/DB/networking signal but
+                                insufficient depth for Backend or DevOps
+  App-Development-Leaning     — Some .NET/Java/React/Angular signal but
+                                too shallow for Backend/Fullstack classification
+  Mobile-Leaning              — Generic mobile mentions without platform depth;
+                                distinctive NLP and accessibility testing signals
+
+Auxiliary tags (layered on any variant):
+  Version Control          — Git
+  Project Management       — Jira, Confluence
+  Testing                  — Testing frameworks (QA overlap)
+  AI / ML Awareness        — Generic AI/ML knowledge, not specialized
+
+Shared baseline (across all variants and tags):
+  Knowledge: CS Fundamentals, General Programming, System Design, Agile,
+    SDLC, General Architecture, Data Visualization, CI/CD, Testing,
+    SRE, Resilience, DevOps, Deployment Strategies, Observability,
+    General Security, General Infrastructure

@@ -1,0 +1,177 @@
+{
+  "primary_profile": "AI & LLM Applications",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["ai_ml_general", "System Design Practices", "CS Fundamentals", "Architecture Styles", "devops_general", "programming_general", "CI/CD Practices", "Development Process - Practices", "MLOps Practices", "NLP Techniques", "architecture_general", "api_general", "Data Pipeline Concepts", "Observability Practices", "REST API Practices", "Development Process - Agile Methodologies", "Testing Practices", "Resilience Patterns", "SRE Practices", "Development Process - Lifecycle", "Security Practices", "Programming Paradigms", "LLM Practices", "Non-REST API Protocols", "Scaling Strategies", "Messaging & Integration Patterns", "UI/UX Practices", "Architecture Patterns"],
+    "Programming Languages": ["Python", "JVM Languages", "Web Languages", "Golang", "Systems Languages", "Microsoft Ecosystem Languages"],
+    "Python Ecosystem": ["Python Web Frameworks"],
+    "LLM & AI Application Development": ["AI Coding Assistants"],
+    "Java Ecosystem": ["Java Microservice Frameworks"],
+    "API Development & Integration": ["API Gateways", "Text & Document Data Formats", "API Documentation & Design"],
+    "Authentication & Authorization": ["Protocols & Standards"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "ai_llm_app_builder",
+        "name": "LLM Application Developer",
+        "description": "Roles focused on building applications using LLMs — RAG pipelines, agents, multi-agent systems, prompt engineering, vector databases, LLM frameworks. The core AI-native developer.",
+        "defining_categories": [
+          {
+            "category": "LLM & AI Application Development",
+            "subcategories": ["LLM Application Frameworks", "LLM Providers & APIs", "Vector Databases", "LLM Protocols", "_general", "Autonomous Agents", "LLM Observability", "Open Source LLMs"]
+          }
+        ],
+        "defining_knowledge": ["LLM Practices"],
+        "defining_skills_hint": ["LangChain", "LangGraph", "LlamaIndex", "RAG", "Agentic AI", "Agent Orchestration", "Multi-Agent Architectures", "Prompt Engineering", "Embeddings", "Vector Databases", "Pinecone", "FAISS", "Weaviate", "Function Calling", "Model Context Protocol", "OpenAI GPT", "Anthropic Claude"],
+        "additional_categories": {
+          "Deep Learning & ML Frameworks": ["Deep Learning Frameworks", "NLP Libraries"],
+          "MLOps & ML Infrastructure": ["Cloud ML Platforms", "Experiment Tracking", "ML Workflow Orchestration"],
+          "Workflow Orchestration": ["Data Pipeline Orchestration", "Workflow & Process Engines"],
+          "Python Ecosystem": ["Python Async & Concurrency"],
+          "Authentication & Authorization": ["Privileged Access"],
+          "Enterprise Integration": ["iPaaS & Automation"]
+        }
+      },
+      {
+        "id": "ai_ml_engineer",
+        "name": "ML / DL Engineer (Model-Centric)",
+        "description": "Roles focused on training, fine-tuning, and optimizing ML/DL models for AI applications — PyTorch, TensorFlow, model deployment, MLOps. Deeper ML expertise than pure LLM app developers.",
+        "defining_categories": [
+          {
+            "category": "Deep Learning & ML Frameworks",
+            "subcategories": ["Deep Learning Frameworks", "NLP Libraries", "ML Model Optimization & Inference", "GPU & Accelerator Computing"]
+          },
+          {
+            "category": "MLOps & ML Infrastructure",
+            "subcategories": null
+          }
+        ],
+        "defining_skills_hint": ["PyTorch", "TensorFlow", "Keras", "HuggingFace", "LLM Fine-Tuning", "MLflow", "Kubeflow", "Vertex AI", "SageMaker", "NVIDIA CUDA", "Distributed Training"],
+        "additional_categories": {
+          "Knowledge": ["Statistical & Mathematical Foundations", "Computer Vision Techniques", "DL Architectures", "ML Techniques", "Data Analysis Practices", "ML Paradigms"],
+          "Deep Learning & ML Frameworks": ["_general", "Distributed Training"],
+          "LLM & AI Application Development": ["LLM Serving & Inference", "LLM Providers & APIs"],
+          "Python Ecosystem": ["Python ML Libraries", "Python Data Science Libraries", "Python Visualization"],
+          "Business Intelligence & Visualization": ["Enterprise BI Platforms"]
+        }
+      },
+      {
+        "id": "ai_conversational",
+        "name": "Conversational / Voice AI",
+        "description": "Roles building chatbots, voice assistants, and spoken conversational AI systems — combines NLP, speech processing, and dialogue management",
+        "defining_categories": [
+          {
+            "category": "LLM & AI Application Development",
+            "subcategories": ["Conversational AI Platforms"]
+          }
+        ],
+        "defining_knowledge": ["Speech & Audio Processing", "NLP Techniques"],
+        "defining_skills_hint": ["Chatbot Development", "Spoken Conversational AI", "Speech Processing", "NLP", "NLU"],
+        "additional_categories": {
+          "Networking & Telecom": ["Voice & Contact Center"],
+          "Enterprise Systems": ["_general"]
+        }
+      },
+      {
+        "id": "ai_swe_integration",
+        "name": "AI-Integrated Software Engineer",
+        "description": "Software engineers building products that incorporate AI/LLM capabilities. Core skills are in backend/fullstack engineering (cloud, databases, containers, APIs) with AI as a feature layer, not the primary expertise. Would not be hired as an AI specialist.",
+        "defining_categories": [
+          {
+            "category": "Cloud Platforms",
+            "subcategories": null
+          },
+          {
+            "category": "Databases",
+            "subcategories": null
+          },
+          {
+            "category": "Containerization & Orchestration",
+            "subcategories": null
+          }
+        ],
+        "exclusions": ["LLM & AI Application Development", "Deep Learning & ML Frameworks"],
+        "note": "Largest group (~54%). These are SWEs on AI-product teams, not AI specialists. Classified here because the job posting is for an AI product company or team.",
+        "additional_categories": {
+          "Knowledge": ["Deployment Strategies", "Concurrency Concepts", "Testing Levels"],
+          ".NET Ecosystem": ["_general"],
+          "Programming Languages": ["Shell & Scripting Languages"],
+          "JavaScript & Node.js Ecosystem": ["JavaScript Runtimes"],
+          "Java Ecosystem": ["Spring Modules"],
+          "LLM & AI Application Development": ["LLM Application Frameworks", "Vector Databases"],
+          "Enterprise Integration": ["Integration Platforms"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_cloud_containers",
+        "name": "Cloud & Container Infrastructure",
+        "description": "AWS/Azure/GCP, Docker, Kubernetes, Terraform — deployment infrastructure",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null },
+          { "category": "Infrastructure as Code", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_frontend",
+        "name": "Frontend / UI Development",
+        "description": "React, Angular, Next.js — building user-facing AI interfaces",
+        "defining_categories": [
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "Angular Ecosystem", "subcategories": null },
+          { "category": "Vue Ecosystem", "subcategories": null },
+          { "category": "Frontend Frameworks & Libraries", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_backend_data",
+        "name": "Backend & Data Layer",
+        "description": "Databases, messaging, data pipelines — backend infrastructure supporting AI applications",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null },
+          { "category": "Messaging & Event Streaming", "subcategories": null },
+          { "category": "Big Data Processing", "subcategories": null },
+          { "category": "Data Warehouses & Lakehouse", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": ["JavaScript Runtimes"] }
+        ]
+      },
+      {
+        "id": "aux_devops_cicd",
+        "name": "DevOps / CI/CD / Observability",
+        "description": "Version control, CI/CD, monitoring — engineering maturity signals",
+        "defining_categories": [
+          { "category": "Version Control", "subcategories": null },
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Monitoring & Observability", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_ai_governance",
+        "name": "AI Governance & Ethics",
+        "description": "Responsible AI, AI governance, GenAI ethics — safety and compliance awareness",
+        "defining_knowledge": ["AI Governance"],
+        "defining_skills_hint": ["Responsible AI", "AI Governance", "GenAI Ethics"]
+      },
+      {
+        "id": "aux_enterprise_ai",
+        "name": "Enterprise AI Platforms",
+        "description": "Amazon Bedrock, Azure AI Foundry, enterprise-grade managed AI services",
+        "defining_categories": [
+          {
+            "category": "LLM & AI Application Development",
+            "subcategories": ["Enterprise AI Platforms"]
+          }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If LLM & AI Application Development is present in top categories AND Conversational AI / Speech skills dominate → ai_conversational.",
+    "step_2": "If Deep Learning & ML Frameworks or MLOps & ML Infrastructure dominate (cat_1 or strong cat_2) with model training/fine-tuning skills → ai_ml_engineer.",
+    "step_3": "If LLM & AI Application Development is in top 3 with LLM frameworks/practices (LangChain, RAG, agents, vector DBs) → ai_llm_app_builder.",
+    "step_4": "If none of LLM, DL, or MLOps appear in top 3 → ai_swe_integration.",
+    "step_5": "Tag all matching auxiliary profiles independently."
+  }
+}

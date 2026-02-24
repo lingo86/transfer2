@@ -1,0 +1,1264 @@
+{
+  "taxonomy_version": "3.0",
+  "description": "Comprehensive hierarchical skills taxonomy with strictly mutually exclusive leaf categories. Categorization logic: basic infrastructure tools use 'what it is' classification; specialized tools use 'what it is used for' classification. Major version shifts are preserved when they represent fundamentally different skill sets.",
+
+  "categories": {
+    "Programming Languages": {
+      "_description": "General-purpose and specialized programming languages organized by primary ecosystem, paradigm, or domain of use.",
+      "_general": [
+       "STL (C++ Standard Library)",
+       "XAML (Microsoft UI Markup Language)"
+      ],
+      "Python": ["Python"],
+      "Golang": ["Go"],
+      "JVM Languages": ["Java", "Kotlin", "Scala", "Clojure", "Groovy"],
+      "Web Languages": ["JavaScript", "TypeScript", "ECMAScript", "PHP", "Adobe ColdFusion"],
+      "Systems Languages": ["C/C++", "Rust", "Ada","Carbon"],
+      "Microsoft Ecosystem Languages": ["C#", "F#", "Visual Basic", "VBA", "VBScript", "X++"],
+      "Apple Ecosystem Languages": ["Objective-C","Swift"],
+      "Functional Languages": ["Haskell", "Elixir"],
+      "Shell & Scripting Languages": ["Bash", "Zsh", "Korn Shell", "Unix Shell", "AWK", "Perl", "Ruby", "Lua", "Tcl"],
+      "Statistical & Scientific Languages": ["Minitab", "R", "Julia", "MATLAB", "SAS", "Wolfram Mathematica"],
+      "Low-Level Languages": ["Assembler", "Embedded C"],
+      "Mainframe & Enterprise Legacy Languages": ["COBOL", "RPG", "REXX", "Delphi"],
+      "Domain-Specific Languages": ["CAPL", "Gosu", "LabVIEW", "APL"]
+    },
+    "Java Ecosystem": {
+      "_description": "Frameworks, libraries, build tools, and runtime components for Java, Kotlin, and Scala development on the JVM.",
+      "_general": [
+          "Akka (Actor & Distributed Computing)",
+          "Amazon Corretto (Java Distributions)",
+          "Drools (Rule Engines)",
+          "JCR (Content & Repository)",
+          "Jersey (API Frameworks)",
+          "JMS (Messaging & Middleware)",
+          "JVM (Java Runtime)"
+        ],
+      "Java Web Frameworks": ["Apache Struts", "GWT", "Grails", "JSF", "Play Framework", "Spring MVC", "Spring WebFlux"],
+      "Java Microservice Frameworks": ["Dropwizard", "Helidon", "Micronaut", "Quarkus", "Spring Boot", "Vert.x"],
+      "Java Enterprise Specs & APIs": ["EJB", "Java Servlets", "JAX-RS", "JAX-WS", "JEE/J2EE", "JSP", "JSTL"],
+      "Java Template Engines": ["FreeMarker", "HTL (HTML Template Language)", "Thymeleaf"],
+      "Spring Modules": ["Spring/Spring Core/Spring Framework", "Spring AOP", "Spring Batch", "Spring Cloud", "Spring Cloud GCP", "Spring Data/Spring Data JPA", "Spring Integration", "Spring Security"],
+      "Java ORM & Persistence": ["Apache MyBatis", "Hibernate", "HQL", "JDBC", "JPA", "jOOQ"],
+      "Java Build Tools": ["Apache Ant", "Gradle", "Maven"],
+      "Java Testing Frameworks": ["JBehave", "JUnit", "Spock", "TestNG"],
+      "Java Mocking Libraries": ["Mockito", "PowerMock"],
+      "Java Integration Testing Tools": ["Selenide", "WireMock"],
+      "Java Application Servers": ["Apache Karaf", "Apache Tomcat", "IBM WebSphere", "JBoss EAP", "Jetty", "Open Liberty", "Oracle WebLogic", "WildFly"],
+      "Java Resilience Libraries": ["Hystrix", "Resilience4j"],
+      "Java UI Frameworks": ["JavaFX", "Swing"],
+      "Java Serialization & Data Binding": ["Gson", "JAXB"],
+      "Java Logging Frameworks": ["Apache Log4j", "SLF4J"],
+      "Java Document & Reporting Libraries": ["Apache PDFBox", "Apache POI", "JasperReports"],
+      "Java Concurrency & Reactive": ["RxJava", "Streams API"],
+      "Java DI & Component Frameworks": ["Google Guice", "OSGi"],
+      "Java Native & Interop": ["JNI", "JNDI"],
+      "Java Core Libraries": ["Java Collections Framework", "Java SDK"],
+      "Kotlin Ecosystem": ["Kotlin Coroutines", "Ktor", "MockK"],
+      "Scala Ecosystem": ["SBT", "ScalaTest"]
+    },
+    ".NET Ecosystem": {
+      "_description": "Microsoft .NET frameworks, libraries, ORMs, and tooling for building Windows, web, and cross-platform applications.",
+      "_general": [
+        ".NET/.NET Framework 4.x",
+        ".NET MAUI (.NET Cross-Platform)",
+        "LINQ (.NET Language Features)",
+        "CSOM (.NET SharePoint)",
+        "MediatR (.NET Messaging Patterns)",
+        "RestSharp (.NET HTTP Clients)",
+        "WCF (.NET Service Communication)",
+        "AWS SDK for .NET (.NET Cloud SDKs)",
+        "SignalR (.NET Realtime)",
+        "Moq (.NET Mocking)",
+        "Razor (templating syntax)",
+        "Minimal APIs (ASP.NET Core feature)"
+      ],
+      ".NET Web Frameworks": ["ASP.NET/ASP.NET Core", "ASP.NET MVC", "ASP.NET Web Forms", "ASP.NET Web API", "Blazor"],
+      ".NET Desktop Frameworks": ["UWP", "WinForms", "WPF"],
+      ".NET ORM": ["ADO.NET", "Dapper", "Entity Framework/EF Core", "NHibernate"],
+      ".NET Testing Frameworks": ["MSTest", "NUnit", "xUnit"],
+      ".NET Job Scheduling": ["Hangfire", "Quartz.NET"],
+      ".NET Profiling": ["PerfView", "dotTrace"],
+      ".NET Build Tools": ["dotnet CLI", "MSBuild", "NuGet"]
+    },
+    "Python Ecosystem": {
+      "_description": "Python frameworks, libraries, and tools spanning web development, data science, ML, automation, and scientific computing.",
+      "_general": [
+        "Alembic (Python Database Migrations)",
+        "Pydantic (Python Data Validation)",
+        "Requests (Python HTTP Clients)",
+        "IronPython (Python Alternative Implementations)",
+        "pip (Python Package Management)",
+        "Scrapy (Python Web Scraping)",
+        "PyCharm (Python IDEs)",
+        "Astropy (Python Astronomy Libraries)",
+        "NetCDF (Python Data Format Libraries)"
+      ],
+      "Python Web Frameworks": ["Django", "Django REST Framework", "Falcon", "FastAPI", "Flask", "Pyramid"],
+      "Python Data Science Libraries": ["Dask", "NumPy", "Pandas", "Polars", "SciPy"],
+      "Python Visualization": ["Matplotlib", "Plotly", "Seaborn"],
+      "Python ML Libraries": ["LightGBM", "Optuna", "Scikit-learn", "XGBoost"],
+      "Python Interactive/Demo Frameworks": ["Gradio", "Streamlit", "Jupyter"],
+      "Python Task Queues": ["Celery", "Dramatiq", "RQ"],
+      "Python Testing": ["Nose", "pytest", "unittest"],
+      "Python Async & Concurrency": ["asyncio", "concurrent.futures"],
+      "Python WSGI & ASGI Servers": ["Gunicorn", "Uvicorn"],
+      "Python ORM": ["Django ORM", "SQLAlchemy"],
+      "Python Code Quality": ["isort", "mypy", "Pylint"],
+      "Python GUI": ["PyQt", "Tkinter"],
+      "Python Geospatial": ["GDAL", "GeoPandas", "Rasterio", "Shapely"],
+      "Python Optimization": ["Gurobi", "PuLP", "Pyomo"]
+    },
+    "Other Language Ecosystems": {
+      "_description": "Frameworks and tooling for PHP, Go, Elixir, Rust, and other languages without dedicated top-level categories.",
+      "_general": [
+        "Gin (Go Web Frameworks)",
+        "Goroutines (Go Concurrency)"
+      ],
+      "PHP Frameworks": ["CakePHP", "CodeIgniter", "Laravel", "Symfony"],
+      "Elixir Frameworks": ["Phoenix Framework", "Phoenix LiveView"]
+    },
+    "Ruby Ecosystem": {
+      "_description": "Ruby frameworks, background job processors, and testing tools centered around Rails and web development.",
+      "_general": [
+        "Hotwire (Rails Frontend)",
+        "Ruby on Rails (Ruby Web Frameworks)",
+        "Sidekiq (Ruby Task Queues)"
+      ],
+      "Ruby Testing": ["RSpec", "Minitest"]
+    },
+    "JavaScript & Node.js Ecosystem": {
+      "_description": "Server-side JavaScript runtimes, frameworks, build tools, package managers, and utility libraries for Node.js development.",
+      "_general": [
+        "ESLint (JavaScript Linting & Formatting)",
+        "PM2 (JavaScript Process Managers)",
+        "Axios (JavaScript HTTP Clients)",
+        "ExcelJS (JavaScript File Processing)",
+        "Lodash (JavaScript Utility Libraries)"
+      ],
+      "JavaScript Runtimes": ["Bun", "Node.js"],
+      "Node.js Frameworks": ["Express.js", "Fastify", "Hapi.js", "Koa", "LoopBack", "NestJS", "Sails.js"],
+      "JavaScript Testing Frameworks": ["Jasmine", "Jest", "Karma", "Mocha", "Vitest"],
+      "JavaScript Test Utilities": ["Chai", "Sinon", "SuperTest"],
+      "JavaScript Build Tools": ["Babel", "Parcel", "Rollup", "Rspack", "Vite", "Webpack"],
+      "JavaScript Task Runners": ["Grunt", "Gulp"],
+      "JavaScript Package Managers": ["npm", "pnpm", "Yarn"],
+      "JavaScript Monorepo Tools": ["Nx", "Turborepo"],
+      "JavaScript ORMs": ["Mongoose", "Prisma", "Sequelize", "TypeORM"]
+    },
+    "React Ecosystem": {
+      "_description": "React core, state management, data fetching, testing, and meta-frameworks for building React applications.",
+      "_general": [
+        "React",
+        "React Hooks (React Core Features)",
+        "React Context API (React Core Features)",
+        "React Profiler (React Core Features)",
+        "Formik (React Form Libraries)",
+        "Recharts (React Charting)",
+        "React Router (React Routing)"
+      ],
+      "React State Management": ["MobX", "Recoil", "Redux/Redux Toolkit", "Zustand"],
+      "React Redux Middleware": ["Redux Saga", "Redux Thunk"],
+      "React Data Fetching": ["Relay", "RTK Query", "TanStack Query"],
+      "React Testing": ["Enzyme", "React Testing Library"],
+      "React Meta-Frameworks": ["Gatsby", "Next.js"]
+    },
+    "Angular Ecosystem": {
+      "_description": "Angular core framework, UI component libraries, and state management for Angular applications.",
+      "_general": [
+        "Angular",
+        "AngularJS (Angular Legacy)",
+        "Angular Material (Angular UI Components)",
+        "PrimeNG (Angular UI Components)"
+      ],
+      "Angular State Management": ["Akita", "NgRx"]
+    },
+    "Vue Ecosystem": {
+      "_description": "Vue core framework, meta-frameworks, UI component libraries, and state management for Vue applications.",
+      "_general": [
+        "Vue.js/Vue",
+        "Nuxt (Vue Meta-Frameworks)",
+        "PrimeVue (Vue UI Components)",
+        "Vuetify (Vue UI Components)"
+      ],
+      "Vue State Management": ["Pinia", "Vuex"]
+    },
+    "Frontend Frameworks & Libraries": {
+      "_description": "Client-side frameworks, UI component libraries, CSS tools, charting, animation, and browser-based development technologies.",
+      "_general": [
+        "Canvas (Web Graphics APIs)",
+        "DevExpress (Frontend UI Suites)",
+        "Storybook (Component Development)",
+        "AG Grid (Data Grid Libraries)",
+        "Electron (Desktop with Web)",
+        "Fetch API (Web APIs)",
+        "RxJS (Reactive Programming)",
+        "Web Components (Web Standards)"
+      ],
+      "Micro Frontend Tools": ["Module Federation", "single-spa"],
+      "CSS Preprocessors": ["Less", "Sass/SCSS", "Stylus"],
+      "CSS-in-JS Solutions": ["CSS-in-JS", "Styled Components"],
+      "UI Component Libraries": ["Ant Design", "Bootstrap", "Chakra UI", "DaisyUI", "MUI", "Radix UI", "shadcn/ui", "Tailwind CSS"],
+      "Web Fundamentals": ["AJAX", "CSS/CSS3", "CSS Grid", "DOM", "Flexbox", "DHTML", "HTML/HTML5", "XHTML"],
+      "Other Frontend Frameworks": ["Astro", "Ember.js", "Lit", "Oracle JET", "Preact", "SolidJS", "Stencil", "Svelte", "OpenUI5", "Progress Kendo UI", "Progress Telerik"],
+      "Animation Libraries": ["Framer Motion", "GSAP", "Lottie", "Tween.js"],
+      "Charting Libraries": ["Apache ECharts", "Chart.js", "D3.js", "Highcharts"],
+      "3D & Graphics": ["Three.js", "WebGL"],
+      "Mapping Libraries": ["CesiumJS", "Leaflet", "Mapbox", "OpenLayers", "Turf.js", "Google Maps"],
+      "Template Engines": ["Handlebars", "Liquid", "Pug"],
+      "Legacy Frontend": ["Backbone.js", "CanJS", "Dojo", "Ext JS", "jQuery", "Knockout.js", "RequireJS"]
+    },
+    "Mobile Development": {
+      "_description": "Native Android and iOS development tools, cross-platform frameworks, mobile testing, and app deployment infrastructure.",
+
+      "_general": [
+        "Mobile (Generic Mobile Development)",
+        "WebView (Embedded Browser Component)",
+        "Dart (Cross-Platform Mobile Language)",
+        "Realm (Cross-Platform Mobile Database)",
+        "Hermes (React Native JS Engine)",
+        "Metro Bundler (React Native Bundler)",
+        "TurboModules (React Native Native Modules)",
+        "React Native Reanimated (React Native Animation)",
+        "CodePush (Mobile OTA Updates)"
+      ],
+      "android_platform_libraries": [
+        "Android Framework (Android Core Framework)",
+        "Android Core Services (Android Core Framework)",
+        "Jetpack (Android Component Library)",
+        "NDK (Android Native Development)",
+        "App Actions (Android App Integration)",
+        "SharedPreferences (Android Local Storage)",
+        "Room (Android Local Database)"
+      ],
+      "ios_platform_frameworks": [
+        "Foundation (iOS Core Framework)",
+        "Cocoa (iOS Application Framework)",
+        "Core Data (iOS Persistence)",
+        "MapKit (iOS Maps)",
+        "ARKit (iOS Augmented Reality)",
+        "StoreKit (iOS In-App Purchases)",
+        "SiriKit (iOS Voice Assistant Integration)",
+        "CallKit (iOS Telephony Integration)",
+        "EventKit (iOS Calendar Integration)",
+        "Contacts Framework/AddressBook (iOS Contacts)",
+        "PDFKit (iOS PDF Rendering)",
+        "FileManager (iOS File System)",
+        "Keychain (iOS Secure Storage)",
+        "UserDefaults (iOS Local Storage)",
+        "GCD (iOS Concurrency)",
+        "XPC (iOS Inter-Process Communication)"
+      ],
+      "Android Development Platforms": ["Android/AOSP", "Android TV", "Android Auto/Android Automotive OS", "Wear OS"],
+      "Android IDEs": ["Android Studio", "Android SDK"],
+      "Android Build & Tooling": ["Android Toolchain", "AOSP Build System", "ADB", "Logcat"],
+      "Android Profiling Tools": ["Android Profiler", "Systrace", "Perfetto"],
+      "Android Emulators": ["Genymotion", "Cuttlefish"],
+      "Android UI & Layout": ["Jetpack Compose", "MotionLayout"],
+      "Android Lifecycle & Async": ["LiveData", "WorkManager"],
+      "Android Graphics & Media": ["Android Graphics", "Android Multimedia Framework", "ExoPlayer/Media3"],
+      "Android Hardware & System Interfaces": ["HAL", "Audio HAL", "HIDL", "AIDL", "Android Telephony Stack", "NFC", "Qualcomm Platform"],
+      "Android Dependency Injection": ["Dagger", "Hilt", "Koin"],
+      "Android Image Loading Libraries": ["Coil", "Picasso"],
+      "Android Networking Libraries": ["Retrofit", "OkHttp"],
+      "Android Testing Frameworks": ["Espresso", "Robolectric", "Robotium", "UIAutomator2"],
+      "Android Compliance & Verification": ["CTS", "VTS"],
+      "Android Packaging & Runtime": ["APKs", "Dalvik Virtual Machine"],
+      "iOS IDEs & Tooling": ["Xcode", "XcodeGen", "Instruments", "iOS SDK"],
+      "iOS Development Platforms": ["iOS", "watchOS", "CarPlay"],
+      "iOS Dependency Managers": ["CocoaPods", "Carthage", "Swift Package Manager"],
+      "iOS UI Frameworks": ["UIKit", "SwiftUI"],
+      "iOS Layout Tools": ["Auto Layout", "SnapKit"],
+      "iOS Graphics & Animation": ["Core Graphics", "Core Animation", "Metal"],
+      "iOS Reactive Frameworks": ["Combine", "RxSwift", "ReactiveSwift"],
+      "iOS Media Playback": ["AVFoundation", "AVPlayer"],
+      "iOS Networking": ["CFNetwork", "URLSession"],
+      "iOS Testing Frameworks": ["XCTest", "XCUITest", "TestFlight"],
+      "Mobile Push Notification Services": ["APNs", "FCM"],
+      "Cross-Platform Mobile Frameworks": ["React Native", "Flutter", "Ionic", "Xamarin", "Apache Cordova/Capacitor", "Kotlin Multiplatform", "Expo"],
+      "Flutter State Management": ["Riverpod", "GetX"],
+      "Mobile Testing & Debugging Tools": ["Firebase Crashlytics", "Flipper", "Maestro"],
+      "Mobile CI/CD": ["Fastlane", "Visual Studio App Center"]
+    },
+    "Testing Frameworks & Tools": {
+      "_description": "Cross-language testing frameworks, automation tools, performance testing, test management, and code quality platforms.",
+      "_general": [
+        "Chrome DevTools (Browser Developer Tools)",
+        "Gherkin (BDD Specification Language)",
+        "Newman (Postman CLI Runner)",
+        "Pact (Contract Testing)",
+        "Mountebank (Service Virtualization)",
+        "Testkube (Kubernetes Test Orchestration)",
+        "Testcontainers (Integration Test Containers)",
+        "Parasoft (Enterprise Testing Suite)",
+        "Runscope (API Monitoring)",
+        "GUI Automation (Generic GUI Testing)"
+      ],
+      "Embedded/Safety-Critical Testing": ["LDRA", "QA Systems Cantata", "Razorcat Tessy", "Vector VectorCAST"],
+      "Web UI Automation - Open Source": ["Selenium", "Playwright", "Puppeteer", "Cypress", "WebdriverIO", "Protractor", "TestCafe", "Watir"],
+      "Web UI Automation - Commercial": ["Katalon", "Tricentis Tosca", "Tricentis Testim", "Micro Focus UFT", "SmartBear TestComplete", "Ranorex", "Eggplant", "Functionize", "Mabl", "Virtuoso", "Qt Squish", "Worksoft"],
+      "Windows Desktop UI Automation": ["FlaUI", "TestStack.White"],
+      "Mobile Automation": ["Appium", "Detox"],
+      "API Testing Tools": ["REST Assured", "Karate", "SoapUI", "SmartBear ReadyAPI"],
+      "BDD Frameworks": ["Cucumber", "SpecFlow", "Behave", "FitNesse", "Robot Framework"],
+      "Go Testing Frameworks": ["Ginkgo", "Godog"],
+      "Performance Testing - Open Source": ["Apache JMeter", "Gatling", "Locust", "k6"],
+      "Performance Testing - Commercial": ["BlazeMeter", "Micro Focus LoadRunner", "NeoLoad", "LoadNinja", "SOASTA"],
+      "Network & Protocol Performance Testing": ["Spirent/Spirent Landslide", "SIPp", "Breaking Point", "IxLoad", "Keysight Ixia"],
+      "Web Performance Auditing": ["Lighthouse/Google Lighthouse", "WebPageTest"],
+      "Test Reporting Frameworks": ["Allure", "ExtentReports"],
+      "Test Management Platforms": ["TestRail", "Xray", "Zephyr", "Micro Focus ALM", "Microsoft Test Manager", "qMetry", "Tricentis qTest"],
+      "Cloud Testing Platforms": ["BrowserStack", "Sauce Labs", "AWS Device Farm", "LambdaTest", "HeadSpin", "Kobiton", "pCloudy", "DeviceAnywhere"],
+      "Code Quality - SonarSource": ["SonarQube", "SonarCloud", "SonarLint"],
+      "Code Quality - Static Analysis": ["PMD", "Embold"],
+      "Accessibility Testing": ["Deque Axe", "WAVE"],
+      "C++ Testing": ["Catch2", "Google Test"]
+    },
+    "Databases": {
+      "_description": "Relational, NoSQL, analytical, and specialized databases plus tools for migration, replication, and administration.",
+      "_general": [
+        "Open Database Connectivity (ODBC) (Database Connectivity Standard)",
+        "DACPAC (SQL Server Deployment Package)",
+        "EventStoreDB (Event Sourcing Database)",
+        "Databases/Database Management Systems (Generic Database Term)",
+        "RDBMS/Relational Databases (Generic Relational Database Term)",
+        "NoSQL/NoSQL Databases (Generic NoSQL Database Term)",
+        "Toad (Database Administration Client)"
+      ],
+      "Relational Databases": ["Microsoft SQL Server", "IBM Db2", "MariaDB", "Microsoft Access", "MySQL", "Oracle Database", "PostgreSQL", "SQLite"],
+      "NoSQL Document Databases": ["Amazon DocumentDB", "Amazon DynamoDB", "Azure Cosmos DB", "Apache CouchDB", "Couchbase", "IBM Cloudant", "MongoDB/MongoDB Atlas"],
+      "NoSQL Key-Value Stores": ["Aerospike", "etcd", "Memcached", "Redis"],
+      "NoSQL Wide-Column Stores": ["Apache Cassandra", "Apache HBase", "DataStax Enterprise", "ScyllaDB"],
+      "Graph Databases": ["ArangoDB", "Neo4j", "TigerGraph"],
+      "Time Series Databases": ["AVEVA Historian", "InfluxDB", "kdb+", "TimescaleDB", "OpenTSDB"],
+      "Search Engines": ["Apache Lucene", "Apache Solr", "Amazon OpenSearch Service", "Azure AI Search", "Elasticsearch", "Meilisearch"],
+      "NewSQL Databases": ["CockroachDB", "TiDB", "Vitess", "YugabyteDB"],
+      "Analytical Databases": ["Apache Drill", "Apache Druid", "Apache Impala", "Apache Pinot", "Amazon Athena", "Azure Data Explorer", "Presto/Trino", "ClickHouse", "DuckDB", "Greenplum", "StarRocks", "Teradata", "Vertica", "Yellowbrick"],
+      "In-Memory Data Grids": ["Apache Ignite", "TIBCO ActiveSpaces", "Hazelcast", "GridGain", "Oracle Coherence", "Ehcache"],
+      "Enterprise Databases": ["SAP HANA", "SAP Sybase ASE"],
+      "Cloud-Native Relational Databases": ["Amazon Aurora", "Amazon RDS", "Google Cloud Spanner", "Google Cloud SQL", "Azure SQL Database", "Supabase"],
+      "Cloud-Native NoSQL Databases": ["Amazon ElastiCache", "Google Cloud Bigtable", "Google Cloud Datastore", "Google Cloud Firestore"],
+      "Database Migration Tools": ["Flyway", "Liquibase"],
+      "Geospatial Databases": ["PostGIS", "GeoServer"],
+      "SQL Server Tools": ["SQL Server Management Studio (SSMS)", "Azure Data Studio", "SQL Server Profiler"],
+      "Oracle Tools & Features": ["Oracle Exadata", "Oracle Active Session History (ASH)", "Oracle Automatic Database Diagnostic Monitor (ADDM)", "Oracle Automatic Workload Repository (AWR)", "Oracle Data Guard", "Oracle GoldenGate", "Oracle RAC", "Oracle RMAN"],
+      "Database HA & Replication": ["Galera Cluster", "Patroni", "Percona", "pgBackRest", "ProxySQL"],
+      "SQL Dialects": ["SQL", "T-SQL", "PL/SQL", "PL/pgSQL"]
+    },
+    "Messaging & Event Streaming": {
+      "_description": "Message brokers, event streaming platforms, messaging protocols, and distributed coordination systems.",
+      "_general": [
+        "Apache ZooKeeper (Distributed Coordination)",
+        "Confluent Schema Registry (Schema Management)",
+        "Strimzi (Kafka on Kubernetes Operator)",
+        "Amazon MSK (Managed Kafka Service)"
+      ],
+      "Message Brokers": ["Apache ActiveMQ/Apache Artemis", "RabbitMQ", "MQ/IBM MQ", "Microsoft Message Queuing", "NATS", "Red Hat AMQ", "Solace PubSub+", "TIBCO EMS", "ZeroMQ", "Beanstalkd"],
+      "Event Streaming Platforms": ["Apache Kafka", "Confluent Cloud", "Apache Pulsar", "Redpanda", "Aeron"],
+      "Kafka ecosystem tools": ["Kafka Streams", "Kafka Connect"],
+      "Messaging Protocols": ["AMQP", "MQTT"],
+      "Cloud Messaging Services": ["Amazon EventBridge", "Amazon Kinesis", "Amazon SNS", "Amazon SQS", "Azure Event Grid", "Azure Event Hubs", "Azure Service Bus", "Google Cloud Pub/Sub"]
+    },
+    "Cloud Platforms": {
+      "_description": "Major cloud providers (AWS, Azure, GCP), their core services, and platform-as-a-service offerings.",
+      "_general": [
+        "Acquia Cloud (Drupal Cloud Hosting)",
+        "DigitalOcean (Cloud Infrastructure Provider)",
+        "IBM Cloud (Cloud Infrastructure Provider)",
+        "OpenStack (Open Source Cloud Platform)",
+        "Oracle Cloud Infrastructure (Cloud Infrastructure Provider)",
+        "Google Cloud Datalab (GCP Notebooks - Deprecated)",
+        "Akamai (CDN & Edge Platform)",
+        "Cloudflare (CDN & Edge Platform)",
+        "Amazon Web Services (AWS Umbrella Term)",
+        "Microsoft Azure (Azure Umbrella Term)",
+        "Google Cloud Platform (GCP Umbrella Term)",
+        "Microsoft Graph API (Azure Integration API)",
+        "Cloud/Cloud Computing/Cloud Technologies/Cloud Infrastructure/Cloud Services/Cloud Platforms (Generic Cloud Term)"
+      ],
+      "Jamstack Hosting Platforms": ["Netlify", "Vercel"],
+      "aws_platform_services": [
+        "Amazon EC2 (Compute)",
+        "AWS Lambda (Serverless Compute)",
+        "AWS Fargate (Serverless Containers)",
+        "AWS Elastic Beanstalk (PaaS)",
+        "Amazon S3 (Object Storage)",
+        "Amazon EBS (Block Storage)",
+        "Amazon EFS (File Storage)",
+        "Amazon VPC (Virtual Network)",
+        "Amazon Route 53 (DNS)",
+        "Amazon CloudFront (CDN)",
+        "AWS NAT Gateway (Network Address Translation)",
+        "AWS Transit Gateway (Network Hub)",
+        "AWS Internet Gateway (Internet Access)",
+        "AWS Network ACL (Network Security)",
+        "Security Groups (Network Security Groups)",
+        "Amazon ALB (Application Load Balancer)",
+        "Amazon NLB (Network Load Balancer)",
+        "Amazon ELB (Classic Load Balancer)",
+        "AWS Gateway Load Balancer (Appliance Load Balancer)",
+        "Amazon SES (Email Service)",
+        "Amazon WorkSpaces (Virtual Desktop)",
+        "AWS Transfer Family (File Transfer)",
+        "AWS IoT Core (IoT Platform)",
+        "AWS Application Integration (Integration Services)",
+        "AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management)",
+        "Amazon Connect (Contact Center)"
+      ],
+      "azure_platform_services": [
+        "Azure Portal (Management Console)",
+        "Azure CLI (Command Line Interface)",
+        "Azure App Service (PaaS)",
+        "Azure Functions (Serverless Compute)",
+        "Azure Virtual Machines (Compute)",
+        "Azure Virtual Desktop (Virtual Desktop)",
+        "Azure Blob Storage (Object Storage)",
+        "Azure Data Lake Storage (Analytical Storage)",
+        "Azure Storage (General Storage)",
+        "Azure Application Gateway (Load Balancer & WAF)",
+        "Azure Virtual Network (Virtual Network)",
+        "Service Fabric (Microservices Platform)",
+        "Azure Database for PostgreSQL (Managed PostgreSQL)",
+        "Azure Cognitive Services (AI Services)"
+      ],
+      "gcp_platform_services": [
+        "Google Compute Engine (Compute)",
+        "Google App Engine (PaaS)",
+        "Google Cloud Run (Serverless Containers)",
+        "Google Cloud Functions (Serverless Compute)",
+        "Google Cloud Storage (Object Storage)",
+        "Google Cloud Internal Load Balancer (Load Balancer)",
+        "Google Cloud SDK (CLI & Tooling)",
+        "Google Cloud Client Libraries for Java (Java SDK)"
+      ],
+      "Backend-as-a-Service": ["Google Firebase", "AWS Amplify", "Heroku", "Twilio"]
+    },
+    "Data Warehouses & Lakehouse": {
+      "_description": "Cloud data warehouses, lakehouse architectures, and open table formats for analytical workloads.",
+      "_general": [
+        "Snowpark (Snowflake Developer Framework)",
+        "Databricks Workflows (Databricks Orchestration)",
+        "Data Lake (Generic Data Lake Term)",
+        "Data Lakehouse (Lakehouse Architecture Pattern)"
+      ],
+      "Cloud Data Warehouses": ["Amazon Redshift", "Azure Synapse Analytics", "Microsoft Fabric", "Databricks", "Google BigQuery", "Snowflake", "SAP Datasphere"],
+      "Data Lake Table Formats": ["Apache Hudi", "Apache Iceberg", "Delta Lake"]
+    },
+    "Big Data Processing": {
+      "_description": "Distributed batch and stream processing frameworks for large-scale data transformation and analytics.",
+      "_general": [
+        "Apache Hadoop HDFS (Distributed File System)",
+        "Apache Hadoop YARN (Resource Manager)",
+        "Apache Hadoop MapReduce (MapReduce Engine)",
+        "PySpark (Spark Python API)",
+        "Spark SQL (Spark SQL Module)",
+        "Big Data (Generic Big Data Term)"
+      ],
+      "Batch Processing Frameworks": ["Apache Spark", "Apache Hadoop", "Apache Beam", "Apache Hive", "Apache Pig"],
+      "Managed Batch Processing Services": ["Amazon EMR", "Azure HDInsight", "Google Cloud Dataproc", "Cloudera"],
+      "Stream Processing Frameworks": ["Apache Flink", "Apache Storm", "Apache Samza", "Spark Streaming"],
+      "Managed Stream Processing Services": ["Azure Stream Analytics", "Google Cloud Dataflow", "Confluent ksqlDB"]
+    },
+    "ETL & Data Integration": {
+      "_description": "Data extraction, transformation, loading platforms, CDC tools, and low-code data integration solutions.",
+      "_general": [
+        "Arrow Database Connectivity (ADBC) (Data Connectivity Standard)",
+        "Oracle BI Cloud Connector (BICC) (Oracle Data Extraction)",
+        "Oracle File-Based Data Import (FBDI) (Oracle Data Import)",
+        "dbt (SQL-Based Data Transformation)",
+        "Data Integration (Generic Data Integration Term)"
+      ],
+      "ETL Platforms": ["Apache Sqoop", "AWS Database Migration Service", "AWS Glue", "Azure Data Factory", "Airbyte", "Fivetran", "IBM DataStage", "Informatica", "Ab Initio", "Oracle Data Integrator (ODI)", "Talend", "HVR", "SAP Data Intelligence", "SAP SLT", "SAP BusinessObjects Data Services", "SnapLogic"],
+      "Data Ingestion & CDC": ["Apache Flume", "Apache NiFi", "Debezium", "DataStream"],
+      "Low-Code ETL": ["Power Query", "SQL Server Integration Services", "Alteryx", "Tableau Prep", "Google Cloud Dataprep"]
+    },
+
+    "Workflow Orchestration": {
+      "_description": "Job schedulers, data pipeline orchestrators, and workflow engines for coordinating complex processes.",
+      "_general": [
+        "Cron (System Job Scheduler)"
+      ],
+      "Enterprise Job Schedulers": ["BMC Control-M", "Broadcom AutoSys", "IBM Workload Automation", "Rundeck", "Azkaban", "Concord"],
+      "Data Pipeline Orchestration": ["Apache Airflow", "Apache Oozie", "Amazon MWAA", "Google Cloud Composer", "Dagster", "Luigi", "Prefect"],
+      "Workflow & Process Engines": ["AWS Step Functions", "Temporal", "Camunda", "jBPM", "Oracle Workflow", "SAP Workflow"]
+    },
+    "Business Intelligence & Visualization": {
+      "_description": "BI platforms, dashboarding tools, web analytics, and query languages for business reporting and insights.",
+      "_general": [
+        "MetricFlow (Metrics Layer Framework)",
+        "LookML (Looker Modeling Language)",
+        "Airbus Skywise (Aviation Analytics)",
+        "Seeq (Industrial Analytics)",
+        "Siemens XHQ (Industrial Operations BI)",
+        "Dashboard Studio (Dashboard Builder)",
+        "AppsFlyer (Mobile Attribution)"
+      ],
+      "Enterprise BI Platforms": ["Tableau", "Power BI", "MicroStrategy", "Qlik Sense", "TIBCO Spotfire", "ThoughtSpot", "Domo", "IBM Cognos", "Amazon QuickSight"],
+      "Microsoft BI Stack": ["Power BI Embedded", "Power BI Service", "SQL Server Analysis Services", "SQL Server Reporting Services", "Azure Analysis Services"],
+      "Oracle BI Stack": ["Oracle Analytics Cloud", "Oracle OBIEE", "Oracle BI Publisher", "Oracle Reports", "Oracle Transactional BI", "Oracle Essbase", "Hyperion", "Oracle Planning Cloud", "Oracle EPM"],
+      "SAP BI Stack": ["SAP BusinessObjects", "SAP Lumira", "SAP Analytics Cloud"],
+      "Qlik Ecosystem": ["Qlik Cloud", "Qlik Management Console", "Qlik NPrinting", "Qlik Automations"],
+      "Google BI": ["Google Cloud Looker", "Google Cloud Looker SDK"],
+      "Open Source BI": ["Apache Superset", "Metabase", "Eclipse BIRT"],
+      "Planning & Analytics Platforms": ["Anaplan", "Celonis", "Palantir Foundry", "AtScale", "Cube", "Klipfolio"],
+      "Web & Product Analytics": ["Google Analytics", "Google Tag Manager", "Google Analytics for Firebase", "Adobe Analytics", "Adobe CJA", "Amplitude", "Mixpanel", "PostHog"],
+      "Digital Experience Analytics": ["Medallia Decibel", "Quantum Metric", "Tealeaf", "Qualtrics", "Tealium"],
+      "BI Query Languages": ["DAX", "MDX"]
+    },
+    "Data Governance & Catalog": {
+      "_description": "Data catalogs, lineage tracking, metadata management, and data quality tools for governance compliance.",
+      "_general": [
+        "erwin Data Modeler (Data Modeling Tool)",
+        "IBM Databand (Data Observability)",
+        "OpenLineage (Data Lineage Standard)",
+        "SAP LeanIX (Enterprise Architecture)",
+        "Castor (Data Documentation)"
+      ],
+      "Data Catalogs": ["Alation", "Atlan", "Collibra", "LinkedIn DataHub"],
+      "Data Quality": ["Great Expectations", "Monte Carlo", "Informatica Data Quality"]
+    },
+    "Deep Learning & ML Frameworks": {
+      "_description": "Neural network frameworks, model optimization tools, NLP/CV libraries, and GPU computing platforms.",
+      "_general": [
+        "ESPnet (Speech Processing)",
+        "Adam (Optimizer)",
+        "MLIR (Compiler Infrastructure)",
+        "QLoRA (Quantized Fine-Tuning)",
+        "Word2Vec (Word Embeddings)",
+        "HF Datasets (HuggingFace Datasets Library)",
+        "GPU (Generic GPU Computing Term)",
+        "BERT (Pre-trained Language Model)"
+      ],
+      "Deep Learning Frameworks": ["Caffe", "JAX", "Keras", "PyTorch", "PyTorch Lightning", "TensorFlow", "Theano"],
+      "ML Model Optimization & Inference": ["Intel OpenVINO", "NVIDIA TensorRT", "ONNX", "ONNX Runtime", "TFLite", "TVM"],
+      "NLP Libraries": ["Flair", "HuggingFace", "NLTK", "Sentence Transformers", "spaCy"],
+      "Computer Vision Libraries": ["Detectron2", "MediaPipe", "Open3D", "OpenCV", "PCL", "Scikit-image", "ITK"],
+      "GPU & Accelerator Computing": ["NVIDIA CUDA", "NVIDIA NCCL", "AMD ROCm", "AMD RCCL", "OpenCL", "SYCL"],
+      "TPU Platforms": ["Google Cloud TPU", "Coral TPU"],
+      "Reinforcement Learning": ["Gymnasium", "Stable Baselines"],
+      "Model Interpretability": ["InterpretML", "LIME", "SHAP"],
+      "Distributed Training": ["Ray", "torchrun"]
+    },
+
+    "LLM & AI Application Development": {
+      "_description": "LLM providers, application frameworks, vector databases, AI agents, and enterprise AI platforms for GenAI development.",
+      "_general": [
+          "LangChain Agents (LangChain Agent Module)",
+          "LiteLLM (LLM API Proxy)",
+          "DocArray (ML Data Structure Library)",
+          "AI copilots (Generic AI Coding Assistant Term)",
+          "Vector Databases (Generic Vector Database Term)"
+      ],
+      "LLM Providers & APIs": ["Azure OpenAI Service", "Gemini", "Google AI", "Anthropic Claude/Claude", "Cohere", "Groq", "IBM Granite", "Mistral AI", "OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API", "Perplexity AI"],
+      "LLM Application Frameworks": ["Semantic Kernel", "Guardrails AI", "Microsoft AutoGen", "Swarm AI", "CrewAI", "DSPy", "Haystack", "LangChain", "LangGraph", "LlamaIndex", "Pydantic AI"],
+      "Vector Databases": ["ChromaDB", "FAISS", "Milvus", "Pinecone", "Qdrant", "Weaviate", "pgvector"],
+      "Conversational AI Platforms": ["Amazon Lex", "Alexa/Echo Show/Echo Spot", "Google Cloud Dialogflow", "Rasa"],
+      "LLM Serving & Inference": ["Hugging Face TGI", "LM Studio", "NVIDIA TensorRT-LLM", "NVIDIA Triton Inference Server", "Ollama", "SGLang", "vLLM"],
+      "LLM Observability": ["Langfuse", "LangSmith", "PromptLayer"],
+      "AI Coding Assistants": ["Amazon CodeWhisperer", "Aider", "Claude Code", "Cline", "Codeium", "Continue", "Cursor", "GitHub Copilot", "Lovable", "Windsurf"],
+      "Autonomous Agents": ["Google Agent Development Kit", "Agno", "AutoGPT"],
+      "RAG Systems": ["GraphRAG", "RAGFlow"],
+      "Open Source LLMs": ["GLM", "Google Gemma", "Mistral AI Mixtral", "LLaMA"],
+      "Open Source Vision Models": ["ViT", "YOLO"],
+      "Open Source Speech Models": ["Whisper", "Wav2Vec2", "Conformer"],
+      "Open Source Foundation Models": ["BERT", "T5"],
+      "LLM Benchmarks": ["HELM Benchmark", "MMLU Benchmark"],
+      "LLM Protocols": ["FastMCP", "Model Context Protocol", "A2A"],
+      "Enterprise AI Platforms": ["Amazon Bedrock", "Amazon Q", "Azure AI Foundry", "Azure AI Services", "Microsoft Copilot", "Dataiku", "H2O.ai", "IBM watsonx", "Oracle Cloud AI Services", "SymphonyAI"],
+      "AI Media Generation": ["Google Veo", "Kuaishou Kling", "Needle", "Omi"]
+    },
+    "MLOps & ML Infrastructure": {
+      "_description": "ML experiment tracking, workflow orchestration, feature stores, model serving, and cloud ML platforms.",
+      "_general": [
+        "TrueFoundry (ML Deployment Platform)",
+        "Tecton (Feature Store)",
+        "Evidently AI (ML Monitoring)",
+        "TorchServe (Model Serving)"
+      ],
+      "Experiment Tracking": ["DVC", "MLflow", "TensorBoard", "Weights & Biases", "WhyLabs"],
+      "ML Workflow Orchestration": ["Kubeflow", "TFX"],
+      "Cloud ML Platforms": ["Amazon SageMaker", "Azure Machine Learning", "Vertex AI"]
+    },
+    "Containerization & Orchestration": {
+      "_description": "Container runtimes, Kubernetes and orchestration platforms, service mesh, and cloud-native networking tools.",
+      "_general": [
+        "Cilium (Container Networking & Security)",
+        "Container Network Interface (CNI) (Container Networking Standard)",
+        "Dapr (Distributed Application Runtime)",
+        "Velero (Kubernetes Backup)",
+        "Containers/Containerization (Generic Container Term)",
+        "Service Mesh (Generic Service Mesh Term)",
+        "cgroups (Linux Resource Isolation)"
+      ],
+      "Container Runtimes": ["Docker", "Podman"],
+      "Kubernetes Distribution & Managed Services": ["Kubernetes", "Amazon EKS", "Azure Kubernetes Service", "Google Kubernetes Engine", "Red Hat OpenShift", "Rancher", "VMware Tanzu", "Google Cloud Anthos"],
+      "Kubernetes Tooling": ["Helm", "Kustomize", "kubectl", "Kubernetes Operators", "Custom Resource Definitions (CRDs)", "Karpenter"],
+      "Kubernetes Policy Engines": ["OPA", "Kyverno"],
+      "Kubernetes Certifications": ["CKA", "CKAD"],
+      "Container Orchestration - Non-K8s": ["Amazon ECS", "Docker Swarm", "Apache Mesos", "Marathon", "HashiCorp Nomad", "D2iQ"],
+      "PaaS Platforms": ["VMware Tanzu Application Service/Cloud Foundry", "Docker Compose"],
+      "Service Mesh": ["AWS App Mesh", "Envoy Proxy", "HashiCorp Consul", "Istio", "Linkerd"]
+    },
+    "Infrastructure as Code": {
+      "_description": "Infrastructure provisioning tools, configuration management systems, and declarative infrastructure automation.",
+      "_general": [
+        "Chef Omnibus (Chef Packaging Tool)",
+        "HashiCorp Configuration Language (HCL) (IaC Language)",
+        "HashiCorp Packer (Machine Image Builder)",
+        "Serverless Framework (Serverless Deployment)"
+      ],
+      "Cloud Provisioning - AWS": ["AWS CDK", "AWS CloudFormation", "AWS SAM"],
+      "Cloud Provisioning - Azure": ["Azure Resource Manager Templates", "Bicep"],
+      "Multi-Cloud Provisioning": ["Terraform", "Terragrunt", "OpenTofu", "Pulumi", "Crossplane"],
+      "Configuration Management": ["Ansible", "Chef", "Nix", "Puppet", "SaltStack"]
+    },
+    "CI/CD": {
+      "_description": "Continuous integration and deployment platforms, GitOps tools, release automation, and feature flag systems.",
+      "_general": [
+        "Digital.ai Release (Release Orchestration)",
+        "HashiCorp Waypoint (Application Deployment)",
+        "PowerShell App Deployment Toolkit (Windows Deployment)"
+      ],
+      "CI/CD Platforms": ["Bamboo", "AWS CodeBuild", "AWS CodePipeline", "AWS CodeStar", "Azure DevOps", "Azure Pipelines", "Team Foundation Server", "Bitrise", "Buildkite", "CircleCI", "Cirrus CI", "Codemagic", "Concourse CI", "Drone CI", "GitHub Actions", "GitLab CI/CD", "GoCD", "Harness", "Hudson", "Jenkins", "JetBrains TeamCity", "Tekton", "Travis CI", "Google Cloud Build"],
+      "GitOps Tools": ["Argo CD", "Argo Rollouts", "Flux CD"],
+      "Deployment Tools": ["IBM UrbanCode Deploy", "Octopus Deploy", "Spinnaker"],
+      "Feature Flags": ["LaunchDarkly", "Split", "Unleash"]
+    },
+    "Version Control": {
+      "_description": "Git-based platforms, version control systems, code review tools, and legacy source control solutions.",
+      "_general": [
+        "SmartBear Collaborator (Code Review Tool)",
+        "Version Control (Generic Version Control Term)"
+      ],
+      "Git Platforms & Tools": ["Git", "GitHub", "GitLab", "Bitbucket", "Gerrit", "GitBucket", "SourceTree", "libgit2"],
+      "Legacy VCS": ["Team Foundation Version Control", "Apache Subversion", "CVS (Concurrent Versions System)", "Mercurial", "ClearCase", "Perforce Helix Core"]
+    },
+    "Artifact & Package Management": {
+      "_description": "Binary artifact repositories, container registries, and package management systems for build artifacts.",
+      "_general": [
+        "Snapcraft (Snap Package Builder)"
+      ],
+      "Artifact Repositories": ["JFrog Artifactory", "Sonatype Nexus Repository", "Conan"],
+      "Container Registries": ["Amazon ECR", "Azure Container Registry", "Google Cloud Artifact Registry", "Harbor"]
+    },
+
+    "Monitoring & Observability": {
+      "_description": "Metrics collection, APM, logging, distributed tracing, and incident management for system observability.",
+      "_general": [
+        "VMware Aria (VMware Observability Suite)",
+        "ELK Stack (Elasticsearch/Logstash/Kibana Bundle)",
+        "EFK Stack (Elasticsearch/Fluentd/Kibana Bundle)",
+        "Stackdriver (Legacy GCP Monitoring)"
+      ],
+      "Metrics & Monitoring - Open Source": ["Prometheus/PromQL", "Grafana", "Graphite", "Nagios", "Zabbix", "Sensu", "Cortex", "Mimir", "Thanos", "VictoriaMetrics"],
+      "Metrics & Monitoring - Commercial": ["Datadog", "New Relic", "SolarWinds", "LogicMonitor", "PRTG", "Wavefront", "IBM Netcool", "ITRS Geneos", "Percona Monitoring and Management (PMM)"],
+      "Metrics & Monitoring - Cloud Native": ["Amazon CloudWatch", "Azure Monitor/KQL", "Google Cloud Operations Suite"],
+      "APM": ["Dynatrace", "Cisco AppDynamics", "Azure Application Insights", "Instana", "Sentry", "Airbrake", "Catchpoint", "Stackify"],
+      "Log Collection & Shipping": ["Logstash", "Fluentd", "Fluent Bit", "Elastic Beats", "AWS CloudTrail", "Elastic Flow Logs"],
+      "Log Analytics Platforms": ["Splunk/SPL", "Grafana Loki", "Kibana", "Sumo Logic", "Scalyr", "Observe", "OpenObserve", "SentinelOne"],
+      "Distributed Tracing": ["OpenTelemetry", "AWS X-Ray", "Jaeger", "Zipkin"],
+      "Incident Management": ["PagerDuty", "BigPanda", "Moogsoft"]
+    },
+    "API Development & Integration": {
+      "_description": "API protocols, documentation tools, gateways, data serialization formats, and real-time communication technologies.",
+      "_general": [
+        "API Gateway/API Management/API Gateways (Generic API Gateway Term)",
+        "Pushpin (Realtime Push Proxy)"
+      ],
+      "API Protocols": ["Apollo GraphQL", "Apollo Federation", "gRPC-Web", "OData", "Socket.IO", "Thrift", "DMTF Redfish", "Open Service Broker", "Beckn"],
+      "API Documentation & Design": ["OpenAPI/Swagger", "Postman", "Bruno", "Insomnia", "RAML", "WSDL"],
+      "API Gateways": ["Kong API Gateway", "Amazon API Gateway", "AWS AppSync", "Azure API Management", "Google Cloud Apigee", "IBM API Connect", "IBM DataPower", "Ocelot"],
+      "Columnar & Binary Data Formats": ["Apache Avro", "Apache ORC", "Apache Parquet", "Feather", "Google FlatBuffers", "Protocol Buffers (Protobuf)"],
+      "Text & Document Data Formats": ["JSON", "JSON Schema", "XML", "XML Schema (XSD)", "YAML", "CSV"],
+      "XML Processing": ["XPath", "XSL", "XSLT"],
+      "Geospatial Data Formats": ["GeoJSON", "Shapefiles", "KML"],
+      "API Debugging Tools": ["Charles Proxy", "Proxyman", "Telerik Fiddler"],
+      "Streaming Protocols": ["HTTP Live Streaming", "MPEG-DASH", "RTP", "RTSP", "WebRTC"]
+    },    
+    "Authentication & Authorization": {
+      "_description": "Identity protocols, authentication standards, identity providers, and privileged access management solutions.",
+      "Protocols & Standards": ["OAuth 2.0", "OpenID", "OpenID Connect", "SAML", "SCIM", "LDAP", "Kerberos", "JWT/JSON Web Token", "JSON Web Encryption", "JSON Web Signature", "Basic Authentication", "Windows Authentication"],
+      "Identity Providers": ["Amazon Cognito", "ADFS", "Microsoft Entra ID/Azure AD", "Google Cloud IAM", "Auth0", "ForgeRock", "Microsoft Active Directory", "Microsoft ADAM", "Okta", "Ping Identity PingAccess", "PingID", "IdentityNow", "SiteMinder", "Keycloak", "One Identity", "OpenLDAP", "SailPoint", "Saviynt"],
+      "Privileged Access": ["AWS Secrets Manager", "Azure Key Vault", "HashiCorp Boundary", "HashiCorp Vault", "CyberArk"]
+    },
+    "Security Tools & Practices": {
+      "_description": "Application security testing, vulnerability scanning, network security, SIEM, encryption, and penetration testing tools.",
+      "_general": [
+        "AppSealing (Mobile App Protection)",
+        "Oracle Data Security (Oracle Data Security)",
+        "Apache Ranger (Data Access Control)",
+        "Network Security (Generic Network Security Term)",
+        "SIEM (Generic SIEM Term)",
+        "Secure Boot (Firmware Security)",
+        "IDS (Intrusion Detection System)"
+      ],
+      "SAST/DAST": ["Black Duck", "HCL AppScan", "MobSF", "OpenText Fortify", "OWASP ZAP", "Snyk", "Synopsys Coverity", "Nessus", "Trivy", "Checkmarx", "Qualys", "Rapid7", "Tenable", "Veracode"],
+      "Network Security": ["Proofpoint", "AppArmor", "Forescout", "FortiGate", "Firewalls", "WireGuard", "Zscaler"],
+      "Penetration Testing": ["Frida", "Burp Suite", "Ghidra", "Kali Linux", "Metasploit", "Nmap"],
+      "SIEM & Cloud Security": ["Amazon GuardDuty", "Prisma Cloud", "YARA", "Falco", "Wiz", "Microsoft Defender for Cloud"],
+      "Encryption & PKI": ["AWS KMS", "Microsoft AIP", "liboqs", "NaCl", "Thawte", "BoringSSL", "OpenSSL"]
+    },
+    "Enterprise Integration": {
+      "_description": "Enterprise service buses, integration platforms, iPaaS solutions, and robotic process automation tools.",
+      "_general": [
+        "OpenText (Enterprise Content Management)",
+        "ESQL (Message Broker Query Language)",
+        "DataWeave (MuleSoft Transformation Language)",
+        "EDI (Electronic Data Interchange)",
+        "RPA (Generic RPA Term)"
+      ],
+      "Integration Platforms": ["Apache Camel", "Boomi", "IBM Enterprise Service Bus (ESB)", "IBM Integration Bus", "Microsoft BizTalk", "MuleSoft", "MuleSoft CloudHub", "Oracle Integration Cloud (OIC)", "Software AG webMethods", "TIBCO BusinessWorks", "SAP Integration Suite", "SAP PI/PO", "Tuxedo", "IBM WebSphere Transformation Extender"],
+      "iPaaS & Automation": ["Azure Logic Apps", "Azure Integration Services", "n8n", "Zapier", "Workato", "Integromat"],
+      "RPA": ["UiPath", "Automation Anywhere", "Blue Prism"]
+    },
+    "Enterprise Systems": {
+      "_description": "CRM, ERP, e-commerce platforms, marketing automation, and core business application systems.",
+      "_general": [
+        "Zoho Books (Accounting Software)",
+        "Ivalua (Procurement Platform)",
+        "ConnectWise (IT Service Management)",
+        "Loftware NiceLabel (Label Printing)",
+        "Cybra Mark Magic (Label Printing)",
+        "SmartComm (Customer Communications)",
+        "Greenhouse (Recruiting Platform)",
+        "DocuSign (E-signature)",
+        "CRM (Generic CRM Term)",
+        "ERP (Generic ERP Term)"
+      ],
+      "Salesforce CRM": ["Salesforce", "Salesforce API", "Salesforce CLI", "Salesforce Data Cloud", "Salesforce Field Service", "Salesforce Flow", "Salesforce Lightning", "Salesforce Service Cloud", "Sales Cloud", "Agentforce", "Copado", "CRM Analytics", "Financial Services Cloud", "Gearset", "Health Cloud", "MavensMate", "Nonprofit Cloud", "Provar", "Public Sector Cloud", "Revenue Cloud"],
+      "CRM Platforms": ["Dynamics 365", "Siebel", "Freshworks", "LeadSquared", "Oracle CPQ", "Oracle Sales Cloud", "Zendesk", "Vendavo", "Intercom", "Pricefx", "Genesys PureCloud", "Pipedrive"],
+      "ERP - SAP": ["SAP", "SAP S/4HANA", "SAP Business Technology Platform", "SAP BEx", "SAP Build Apps", "SAP Ariba", "Quintiq"],
+      "ERP - Oracle": ["Oracle NetSuite", "NetSuite RESTlets", "NetSuite SuiteTalk", "NetSuite SuiteScript", "SuiteBuilder", "SuiteFlow", "Oracle EBS", "Oracle Financials", "Oracle Fusion", "Oracle PeopleSoft", "Oracle ADF Desktop Integration", "OUAF"],
+      "ERP - Other": ["Odoo", "Workday", "Workday Studio", "Workday Integrations", "Manhattan Associates", "Cegid", "IBM Sterling Order Management", "Microsoft AX POS Retail"],
+      "E-commerce - SAP": ["SAP Commerce Cloud", "SAP Commerce Accelerators", "SAP Commerce Backoffice", "SAP Commerce Order Management", "SAP Commerce Promotion Engine", "Spartacus", "ImpEx"],
+      "E-commerce Platforms": ["Shopify", "WooCommerce", "Magento", "Magento PWA Studio", "Adobe Commerce", "Commercetools", "Intershop", "Akeneo", "Salsify", "Xstore", "Shiprocket", "ORPOS"],
+      "Marketing Platforms": ["Salesforce Marketing Cloud", "HubSpot", "Marketo", "Optimizely", "Thunderhead", "Mailchimp"],
+      "Adobe Marketing & Experience": ["Adobe Campaign", "Adobe Marketing Cloud", "Adobe Target", "Adobe Experience Platform (AEP)", "Adobe Journey Optimizer (AJO)", "Adobe Launch (Tags)", "AEP Web SDK", "AEP Segmentation UI"],
+      "Identity Resolution & Stitching": ["Identity Namespaces", "Identity Graphs", "Identity Resolution", "Cross-Device Stitching", "Offer Decisioning"],
+      "Ad Platforms": ["Google Ad Manager", "Google Ads", "Meta Ads"]
+    },
+    "ServiceNow Ecosystem": {
+      "_description": "ServiceNow platform development, ITSM modules, and related enterprise service management tools.",
+      "_general": [
+        "BMC Remedy (ITSM Platform)"
+      ],
+      "ServiceNow Platform": ["ServiceNow", "ServiceNow Now Assist"],
+      "ServiceNow Development": ["GlideScript", "Flow Designer", "UI Policies", "Client Scripts", "Script Includes"],
+      "ServiceNow Modules": ["ServiceNow CMDB", "ServiceNow IntegrationHub", "ServiceNow Performance Analytics", "ServiceNow Service Portal", "ServiceNow ITSM", "HR Service Delivery", "ServiceNow CAS", "ServiceNow CAD", "Service Catalog"]
+    },
+    
+    "Salesforce Ecosystem": {
+      "_description": "Salesforce platform development tools, Apex, Lightning components, and CRM customization technologies.",
+      "_general": [
+        "Apttus (CPQ & Contract Management)"
+      ],
+      "Salesforce Development": ["Apex", "Apex Triggers", "SOQL", "SOSL", "SAQL", "Visualforce", "Aura", "Lightning Web Components", "Salesforce Shield", "Permission Sets", "Validation Rules", "Experience Cloud", "Force.com", "Einstein", "AppExchange", "OmniStudio", "SFDX"]
+    },
+    "SAP Ecosystem": {
+      "_description": "SAP development languages, frameworks, integration tools, and S/4HANA technologies.",
+      "sap_development_tools": [
+        "ABAP (Core Language)",
+        "ABAP Managed Database Procedures (AMDP)",
+        "ABAP RESTful Application Programming Model (RAP)",
+        "ABAP BAdI (Enhancement Framework)",
+        "ABAP Proxies (Service Integration)",
+        "ABAP Cloud/SAP ABAP Cloud (Cloud ABAP)",
+        "ALV (List Viewer)",
+        "BAPI (Business API)",
+        "Core Data Services (Data Modeling)",
+        "SAPUI5 (UI Framework)",
+        "SAP Fiori (UX Platform)",
+        "SAP Fiori Elements (UI Templates)",
+        "SAP Cloud Application Programming Model (Cloud Dev Framework)",
+        "SAP BTP Extension Suite (Cloud Extensions)",
+        "SAP BTP Application Development (Cloud App Dev)",
+        "SAP BTP Integration Suite (Cloud iPaaS)",
+        "SAP S/4HANA Migration Cockpit (Migration Tool)",
+        "Data Management Framework (Data Migration)",
+        "Legacy System Migration Workbench (Data Migration)",
+        "SAP Integration Flows (Integration Development)",
+        "SAP BW (Data Warehouse)",
+        "SAP BW/4HANA (HANA Data Warehouse)",
+        "SAP Adobe Forms (Form Design)",
+        "SmartForms (Form Design)",
+        "SAPscript (Legacy Forms)",
+        "IDoc (Document Exchange)",
+        "Application Link Enabling (System Integration)",
+        "Application Integration Framework (Integration)",
+        "Enterprise Integration Builder (Integration Design)",
+        "Business Transaction Events (Event Framework)",
+        "Post Processing Framework (Output Management)",
+        "Vistex (Pricing & Incentives)"
+      ],
+      "SAP Functional Modules": ["SAP FI S/4HANA Accounting", "SAP Finance/Controlling module", "Sales & Distribution module", "Materials Management module", "SAP EWM"],
+      "SAP Administration": ["SAP Basis Administration", "SAP ECC", "SAP Test Management"]
+    },
+
+    "Low-Code/No-Code Platforms": {
+      "_description": "Enterprise low-code platforms, Microsoft Power Platform, and citizen developer tools for rapid application building.",
+      "Enterprise LCNC": ["Appian", "Linx", "Mendix", "Oracle APEX", "Oracle Visual Builder", "OutSystems", "Pega Platform", "Nintex", "Oracle Forms"],
+      "Microsoft Power Platform": ["AI Builder", "Microsoft Power Platform", "Power Apps", "Power Automate", "Power Pages", "SharePoint Framework", "SharePoint Online", "Microsoft Dataverse", "Sharegate", "InfoPath", "Plumsail", "Power Virtual Agents"],
+      "Citizen Developer Tools": ["Retool", "Webflow", "Bubble"]
+    },
+
+    "Web CMS & Content Platforms": {
+      "_description": "Open source CMS, headless content platforms, and enterprise content management systems.",
+      "_general": [
+        "Apache Sling (Java Web Framework)",
+        "Adobe Granite (AEM Platform Layer)"
+      ],
+      "Open Source CMS": ["Drupal", "WordPress", "Elementor", "Jekyll"],
+      "Headless CMS": ["Strapi", "Contentful"],
+      "Enterprise CMS": ["AEM", "Sitecore", "Episerver", "Acquia"]
+    },
+
+
+    "Fintech & Banking": {
+      "_description": "Core banking systems, payment processing, insurance technology, and blockchain development platforms.",
+      "_general": [
+        "Blockchain (Generic Blockchain Term)",
+        "Payments (Generic Payments Term)"
+      ],
+      "Core Banking": ["Adenza", "Calypso", "Charles River IMS", "Oracle Revenue Management and Billing", "NICE Actimize", "Bloomberg", "Finacle", "Murex", "nCino", "Oracle FLEXCUBE"],
+      "Payment Systems": ["UPI", "FIX Protocol", "SWIFT", "Cashfree", "Chargebee", "Clear2Pay", "PayPal", "Paytm", "Razorpay"],
+      "Insurance Technology": ["Guidewire", "Guidewire Digital Portal", "Duck Creek Policy"],
+      "Blockchain Platforms": ["Bitcoin", "Ethereum", "Polygon", "Solana", "Stellar", "Sui", "Hyperledger", "Corda", "Quorum"],
+      "Blockchain Languages": ["Solidity", "Vyper", "Move"],
+      "Blockchain Development Tools": ["Hardhat", "Truffle", "Ganache", "OpenZeppelin", "Etherscan", "Chainlink", "Substrate"],
+      "Blockchain Web3 Libraries": ["Web3.js", "Ethers.js", "Viem", "Wagmi", "WalletConnect"]
+    },
+
+
+    "Healthcare & Life Sciences IT": {
+      "_description": "Healthcare interoperability standards, clinical systems, and life sciences data management platforms.",
+      "_general": [
+        "JReview (Clinical Data Review)"
+      ],
+      "Healthcare Standards": ["CDISC", "DICOM", "HL7", "HL7 FHIR", "IEC 62304"],
+      "Clinical Systems": ["Medidata Rave", "Pinnacle 21", "ValGenesis", "RxClaim", "QNXT", "Cerner"]
+    },
+
+    "Game Development": {
+      "_description": "Game engines, graphics APIs, and development tools for video game and interactive media creation.",
+      "_general": [
+        "OpenGL (Graphics API)",
+        "Unreal Datasmith (Unreal Data Import)"
+      ],
+      "Game Engines": ["Cocos", "Unity", "Unreal Engine"]
+    },
+    "Systems & Infrastructure": {
+      "_description": "Operating systems, virtualization, web servers, compilers, build systems, and low-level system utilities.",
+      "_general": [
+        "Dazel (Build Tool)",
+        "GDB (Debugger)",
+        "LLDB (Debugger)",
+        "WinDbg (Windows Debugger)",
+        "Microsoft SCCM (Systems Management)",
+        "cPanel (Hosting Control Panel)",
+        "Ceph (Distributed Storage)",
+        "LVM (Logical Volume Manager)",
+        "Cockpit (Server Management UI)",
+        "PuTTY (SSH Client)",
+        "WinSCP (File Transfer Client)",
+        "Valgrind (Memory Analysis)",
+        "Kaseya (IT Management)",
+        "NinjaRMM (IT Management)",
+        "OpenMP (Parallel Computing)",
+        "MPI (Message Passing Interface)",
+        "Slurm (HPC Workload Manager)",
+        "GStreamer (Multimedia Framework)",
+        "SDL (Media Library)",
+        "FFmpeg (Media Processing)",
+        "iostat (I/O Statistics)",
+        "perf (Performance Profiling)",
+        "strace (System Call Tracing)",
+        "jq (JSON Processing)",
+        "TSM (Backup Management)",
+        "SOGo (Groupware Server)",
+        "cURL (Data Transfer Tool)",
+        "Microsoft Exchange (Email Server)",
+        "PowerShell (Windows Automation Shell)",
+        "Compilers (Generic Compiler Term)",
+        "Operating Systems (Generic OS Term)",
+        "Virtualization/Virtual Machines (Generic Virtualization Term)",
+        "Load Balancers (Generic Load Balancer Term)",
+        "ILOG (Optimization Library)",
+        "Reverse Proxy (Proxy Pattern)",
+        "BIOS (System Boot & Firmware)"
+      ],
+      "Linux Distributions": ["CentOS", "Debian", "Red Hat Enterprise Linux", "SUSE Linux", "Ubuntu", "Ubuntu Core", "FreeBSD"],
+      "Unix Systems": ["Linux", "Unix", "Solaris", "AIX"],
+      "Linux Internals": ["Linux Kernel", "systemd", "eBPF", "D-Bus", "ALSA", "Wayland", "iptables", "File Systems"],
+      "Windows Platforms": ["Microsoft Windows", "Microsoft Windows Server"],
+      "Windows Internals": ["Win32/Win32 API", "COM", "Windows Internals", "Windows Services", "GPO", "ACPI"],
+      "Other Operating Systems": ["macOS", "OpenVMS"],
+      "Virtualization": ["VMware", "VMware ESXi", "VMware vCenter", "VMware vSphere", "VMware Horizon", "Microsoft Hyper-V", "Citrix", "KVM", "QEMU", "Xen", "Nutanix", "Oracle VM", "ZStack", "Omnissa"],
+      "Build Systems": ["Bazel", "CMake", "Make", "makepp", "Meson", "Ninja"],
+      "Application Protocols": ["HTTP/HTTPS", "DNS", "DHCP", "FTP", "SFTP", "SSH", "SMTP", "SMB", "NFS", "iSCSI", "Apple Bonjour"],
+      "Network Analysis": ["PCAP", "Ping", "tcpdump", "Wireshark"],
+      "Web Servers": ["Apache HTTP Server", "Microsoft IIS", "NGINX", "Varnish"],
+      "Load Balancers": ["HAProxy", "F5 Load Balancer"],
+      "Compilers": ["GCC", "LLVM"],
+      "C++ Libraries": ["Boost", "MFC"],
+      "Graphics APIs": ["Direct3D", "DirectX", "EGL", "Vulkan"],
+      "Storage Systems": ["SAN", "NAS", "DAS", "NVMe", "RAID", "Persistent Memory", "Virtual Tape Libraries"],
+      "Mobile Device Management": ["AirWatch", "Intune", "Jamf"]
+    },
+    "Embedded & IoT": {
+      "_description": "RTOS, embedded frameworks, IoT protocols, automotive software, industrial automation, and robotics platforms.",
+      "_general": [
+        "Rightware Kanzi (Embedded UI Toolkit)",
+        "Crestron SIMPL (AV Control Programming)",
+        "dSPACE (HIL Simulation Platform)",
+        "Inductive Automation Ignition (Industrial SCADA)",
+        "QSC Q-SYS (AV Control Platform)",
+        "Schneider Electric ControlBuild (PLC Programming)",
+        "Siemens WinCC (HMI/SCADA)",
+        "PCIe (High-Speed Bus Interface)",
+        "PCI (Bus Interface)",
+        "SCSI (Storage Interface)",
+        "Advantest 93K (Semiconductor Test)",
+        "NI TestStand (Test Sequencer)",
+        "UEFI EDK2 (Firmware Development)",
+        "PX4 (Drone Autopilot)",
+        "Lauterbach (Debug Hardware)",
+        "EGPWS (Aviation Safety System)",
+        "Biamp (AV Audio Processing)",
+        "Extron (AV Control Systems)",
+        "SCADE (Safety-Critical Development)",
+        "TRACE32 (Debug Tool)",
+        "Embedded Systems (Generic Embedded Term)",
+        "Firmware (Embedded Software)",
+        "IoT (Generic IoT Term)",
+        "RTOS/Real-time Systems (Generic RTOS Term)",
+        "DMA (Direct Memory Access)",
+        "ADC (Analog-to-Digital Converter)",
+        "GPIO (General Purpose I/O)",
+        "JTAG (Debug Interface)",
+        "eMMC (Embedded Storage)",
+        "SoC (System on Chip)",
+        "Microcontrollers (Generic MCU Term)",
+        "Bootloaders (Boot Software)",
+        "IEC 61508 (Safety Standards)",
+        "MAVLink (Aerial Communication Protocols)"
+      ],
+      "RTOS": ["FreeRTOS", "VxWorks", "QNX", "ThreadX", "LynxOS", "RTLinux", "Tornado"],
+      "Embedded Frameworks": ["Qt", "QML", "LVGL", "RDK Media Framework"],
+      "Serial Communication Protocols": ["CAN Bus", "SPI", "I2C", "UART", "USB", "LIN", "SOME/IP"],
+      "Industrial Communication Protocols": ["Modbus", "OPC", "OPC UA", "Allen-Bradley CIP", "ABTCP", "DDS"],
+      "Wireless Communication Protocols": ["Bluetooth", "Bluetooth Low Energy", "LoRaWAN", "CoAP"],
+      "Processor Architectures": ["ARM", "x86", "RISC-V"],
+      "Hardware Platforms": ["Arduino", "ESP32", "STM32", "EEPROM", "SSD", "Universal Flash Storage"],
+      "HDL & Chip Design": ["Verilog", "SystemVerilog", "VHDL", "SystemC", "FPGA", "ASIC", "Electronic Design Automation (EDA)"],
+      "HDL Verification Tools": ["Siemens Questa", "Synopsys Verdi", "Universal Verification Methodology", "Cadence Tools"],
+      "Control Systems Simulation": ["MathWorks Simulink", "Gazebo", "Stateflow", "VeriStand"],
+      "Embedded Linux": ["Embedded Linux", "Yocto Project", "BitBake", "Buildroot", "Das U-Boot", "Linux BSP", "V4L2", "OpenBMC", "OpenWrt"],
+      "Automotive Standards": ["ISO 26262", "ASPICE", "AUTOSAR"],
+      "Automotive Tools": ["Vector CANoe", "Vector CANape", "Vector VTest Studio", "Vector VTSystem", "TraceTronic ECU-TEST", "CANalyzer", "INCA", "PREEvision", "SystemDesk", "TargetLink", "XCP", "MCAL", "ETAS", "ETAS HIL", "Unified Diagnostic Services"],
+      "Industrial Automation": ["SIMATIC", "AVEVA MES", "Beckhoff TwinCAT", "CODESYS", "SCADA", "FDT", "Honeywell Forge", "InTouch SCADA", "SDI Material Sorter HMI", "Siemens TIA Portal"],
+      "Test Equipment": ["Oscilloscope", "Logic Analyzer"],
+      "Robotics": ["ROS", "ROS 2", "ArduPilot"]
+    },
+    "Mainframe Systems": {
+      "_description": "Mainframe programming languages, databases, transaction processors, and administration tools for IBM z/OS and AS/400.",
+      "_general": [
+        "Mainframe (Generic Mainframe Term)"
+      ],
+      "Mainframe Languages": ["JCL", "CLLE", "ILE", "CL", "CLIST", "RPGLE"],
+      "Mainframe Databases": ["IBM IMS", "Software AG Adabas", "VSAM"],
+      "Mainframe Tools": ["IBM ISPF", "IBM Sysplex", "IBM TSO", "RACF", "Omegamon", "AS/400", "Synon", "CICS", "z/OS", "z/VM"]
+    },
+    "Networking & Telecom": {
+      "_description": "Network hardware vendors, routing protocols, telecom standards, and network testing tools.",
+      "_general": [
+        "Cloud Native Network Function (CNF) (Cloud-Native Networking)",
+        "Open vSwitch (Virtual Switch)",
+        "InfiniBand (High-Speed Interconnect)",
+        "RDMA over Converged Ethernet (Low-Latency Networking)",
+        "Switchdev (Linux Network Offload)",
+        "DOCA (NVIDIA Network SDK)",
+        "VPP (Vector Packet Processing)",
+        "DPDK (Data Plane Acceleration)",
+        "Networks (Generic Networking Term)",
+        "hostapd (Wireless AP Daemon)",
+        "FRR (Routing Software Suite)"
+      ],
+      "Network Hardware": ["Arista", "Cisco", "Cisco NCS", "Juniper Networks", "SONiC"],
+      "Transport Protocols": ["TCP/IP", "UDP", "IP", "IPv6", "Ethernet", "Fibre Channel"],
+      "Routing Protocols": ["BGP", "OSPF", "IS-IS", "MPLS", "Routing"],
+      "Network Management Protocols": ["NETCONF", "RESTCONF", "gNMI", "SNMP", "YANG"],
+      "Network Overlay & Segmentation": ["VXLAN", "VLAN", "Layer 2", "Layer 3", "Switching", "SD-WAN"],
+      "Network Security & Tunneling": ["VPN", "IPSec", "NAT", "Subnets", "QoS", "Multicast", "IGMP", "Wi-Fi"],
+      "Telecom Standards": ["5G", "5G User Plane Function", "LTE", "Diameter", "SIP", "SDP", "SMPP", "UDR", "PGW", "HSS", "HLR", "RTCP"],
+      "Telecom Platforms": ["NetCracker", "Amdocs", "WinFIOL", "SingleView"],
+      "Voice & Contact Center": ["VoIP", "IVR", "CCaaS"],
+      "Network Testing": ["pyATS", "InfoVista", "TRex", "Xena"]
+    },
+    "CAD & Engineering Software": {
+      "_description": "Computer-aided design, BIM, engineering simulation, GIS, and product lifecycle management tools.",
+      "_general": [
+        "CAD (Generic CAD Term)",
+        "CAE (Generic Engineering Simulation Term)",
+        "PLM (Generic PLM Term)",
+        "SysML (Systems Modeling Language)"
+      ],
+      "CAD Tools": ["Autodesk AutoCAD", "Autodesk FBX", "Blender", "Cubit", "Dassault 3DEXPERIENCE", "USD", "NX", "NX Open", "Fusion 360", "Inventor", "Maya", "CATIA", "SolidWorks"],
+      "EDA Tools": ["EAGLE", "KiCad"],
+      "BIM": ["Autodesk Revit", "Navisworks"],
+      "Engineering Analysis & Simulation": ["ETAP", "Stress Analysis"],
+      "Aerospace Simulation": ["STK", "FreeFlyer", "GMAT", "Orekit", "Poliastro"],
+      "GIS": ["QGIS", "Survey123"],
+      "PLM": ["Teamcenter", "Windchill", "Aras", "ENOVIA"]
+    },
+
+    "Project Management & Collaboration": {
+      "_description": "Issue tracking, project management tools, design collaboration, requirements management, and productivity software.",
+      "_general": [
+        "Slack (Team Messaging)",
+        "Confluence (Wiki & Documentation)",
+        "Microsoft Teams (Team Collaboration)",
+        "Zoom (Video Conferencing)",
+        "JQL (Jira Query Language)"
+      ],
+      "Issue Tracking": ["Jira", "Trello", "Broadcom Rally", "Bugzilla", "Digital.ai Agility"],
+      "IDEs & Code Editors": ["Visual Studio", "Visual Studio Code", "IntelliJ IDEA", "Eclipse"],
+      "Design Tools": ["Adobe Illustrator", "Adobe XD", "Adobe Photoshop", "Canva", "Figma", "Framer", "InVision", "Sketch", "Lucidchart"],
+      "Requirements Management": ["Polarion", "IBM DOORS"],
+      "Office & Productivity": ["Microsoft 365/Office 365", "Microsoft Excel", "Microsoft Word", "Microsoft PowerPoint", "Outlook", "Google Workspace"]
+    },
+
+    "Knowledge": {
+      "_description": "Conceptual skills, methodologies, patterns, and domain knowledge distinct from specific tools or technologies.",
+
+      "ai_ml_general": [
+        "Artificial Intelligence/AI (Generic AI Term)",
+        "Machine Learning (Generic ML Term)",
+        "AI/ML (Generic AI/ML Term)",
+        "AI tools (Generic AI Tooling Term)",
+        "Deep Learning (Generic DL Term)",
+        "Generative AI/GenAI (Generic GenAI Term)",
+        "LLMs/Large Language Models (Generic LLM Term)",
+        "Functions (Generic Programming/Serverless Term)",
+        "CLI (Generic Command Line Term)"
+      ],
+
+      "ML Paradigms": ["Active Learning", "Supervised Learning", "Unsupervised Learning", "Self-Supervised Learning", "Reinforcement Learning", "Transfer Learning", "Few-Shot Learning", "Zero-Shot Learning", "Ensemble Learning", "Semi-Supervised Learning"],
+
+      "ML Techniques": ["PCA", "k-NN", "SVM", "Random Forest", "Gradient Boosting", "Classification", "Clustering", "Regression", "Decision Trees", "Anomaly Detection", "Feature Engineering", "Feature Extraction", "Recommendation Systems", "Personalization Engines", "Credit Risk Modeling", "Fraud Detection"],
+
+      "DL Architectures": ["Attention Mechanism", "Neural Networks", "CNN", "RNN", "Transformers", "GANs", "VAEs", "Diffusion Models", "LSTM"],
+
+      "NLP Techniques": ["NLP", "NLU", "NER", "Sentiment Analysis", "Text Analytics", "Tokenization", "Semantic Search", "Vector Search", "Enterprise Search", "Information Retrieval", "BM25", "Knowledge Graphs"],
+
+      "Computer Vision Techniques": ["Computer Vision", "Image Processing", "Medical Image Processing", "CV Algorithms", "Video Analytics"],
+
+      "Speech & Audio Processing": ["Speech Processing", "Signal Processing", "Spoken Conversational AI", "Speech LLMs", "Conversational Analytics"],
+
+      "LLM Practices": ["Prompt Engineering", "Function Calling", "RAG", "Context Engineering", "LLM APIs", "LLM Fine-Tuning", "Agentic AI", "Agent Orchestration", "Multi-Agent Architectures", "Chatbot Development", "AI evaluation frameworks", "Embeddings", "LLMOps"],
+
+      "LLM Training Techniques": ["RLHF", "DPO", "PEFT", "Distillation", "Pruning", "Quantization"],
+
+      "MLOps Practices": ["MLOps", "Model Deployment", "Model Evaluation", "Model Monitoring", "Model Versioning", "Distributed Training"],
+
+      "AI Governance": ["AI Governance", "GenAI Ethics", "Responsible AI"],
+
+      "Statistical & Mathematical Foundations": ["Statistics", "Statistical Modeling", "Probability", "Linear Algebra", "Bayesian Inference", "Numerical Optimization", "Linear Programming", "Nonlinear Optimization", "Time Series Analysis", "Time Series Forecasting"],
+
+    "api_general": [
+        "APIs (Generic API Term)",
+        "Web Services (Generic Web Services Term)",
+        "Web API/Web APIs (Generic Web API Term)",
+        "API Development (Generic API Development Term)",
+        "SDKs (Generic SDK Term)"
+      ],
+
+      "REST API Practices": ["REST", "REST API Design", "API Versioning", "API Documentation", "API Lifecycle Management", "API Discovery", "API Integration", "Rate Limiting", "SDK Development"],
+
+      "Non-REST API Protocols": ["SOAP", "GraphQL", "GraphQL Design", "gRPC", "WebSockets", "SSE", "Webhooks"],
+
+      "architecture_general": [
+        "Software Architecture (Generic Architecture Term)",
+        "Architectural Design Patterns (Generic Pattern Term)",
+        "Full-Stack Development (Generic Full-Stack Term)",
+        "Middleware (Generic Middleware Term)",
+        "Reliability (Generic Reliability Term)",
+        "UML (Modeling Notation)",
+        "Business Rules (Rules Engine Concept)",
+        "ViewModel (MVVM Component)"
+      ],
+
+      "Architecture Styles": ["Microservices", "Monolithic", "Modular", "Serverless", "SOA", "Cloud-Native Design", "API-First Design", "Layered (N-Tier)", "Hexagonal", "Clean Architecture"],
+
+      "Architecture Patterns": ["CQRS", "Event Sourcing", "Event-Driven (EDA)", "BFF (Backend for Frontend)", "Domain-Driven Design (DDD)"],
+
+      "Resilience Patterns": ["Circuit Breaker", "Application Resiliency", "Scalability"],
+
+      "Microservices Patterns": ["Service Discovery", "Service Registry", "System Integration"],
+
+      "System Design Practices": ["Distributed System Design", "Distributed Systems", "System Design", "High-Level Design (HLD)", "Low-Level Design (LLD)", "Cloud Architecture", "Data Architecture", "OOAD"],
+
+      "Frontend Architecture Patterns": ["JAMstack", "Micro Frontends", "CSR", "SSR", "SSG", "BLoC", "Redux/Flux"],
+
+      "Mobile Architecture Patterns": ["MVC", "MVI", "MVP", "MVVM", "VIPER"],
+
+      "Stack Archetypes": ["MEAN Stack", "MERN Stack", "LAMP Stack"],
+
+      "analytics_general": [
+        "Analytics (Generic Analytics Term)",
+        "Data Science (Generic Data Science Term)"
+      ],
+
+      "Analytics Types": ["Business Intelligence", "Real-Time Analytics", "Predictive Analytics", "Behavioral Analytics", "Product Analytics", "OLAP"],
+
+      "Data Analysis Practices": ["Data Analysis", "Data Interpretation", "Exploratory Data Analysis", "Data Mining", "Pattern Recognition"],
+
+      "Data Visualization Practices": ["Data Visualization", "Data Storytelling", "Dashboarding", "Report Generation"],
+
+      "database_general": [
+        "Query Systems (Generic Query Term)",
+        "Indexing Systems (Generic Indexing Term)"
+      ],
+
+      "DB Design": ["Schema Design", "Data Modeling", "Dimensional Modeling", "ORM", "Database Partitioning", "OLTP"],
+
+      "DB Programming": ["Stored Procedures", "Triggers", "Views", "Indexing"],
+
+      "DB Operations": ["Query Optimization", "Database Performance Tuning", "DB Administration", "DB Migration", "DB Monitoring", "Replication"],
+
+      "Development Process - Agile Methodologies": ["Agile", "Scrum", "Kanban", "Waterfall", "Lean", "SAFe", "XP (Extreme Programming)"],
+
+      "Development Process - Lifecycle": ["SDLC", "STLC", "ALM", "Requirements Analysis", "Impact Analysis", "Change Management"],
+
+      "Development Process - Practices": ["Design Thinking", "Rapid Prototyping", "POC Development", "TDD", "BDD", "ATDD", "Shift Left", "Code Reviews"],
+
+      "devops_general": [
+        "DevOps (Generic DevOps Term)",
+        "CI/CD (Generic CI/CD Term)",
+        "Observability (Generic Observability Term)",
+        "Source Control Management (Generic VCS Term)",
+        "Build Processes (Generic Build Term)",
+        "Operations (Generic Ops Term)",
+        "Metrics (Generic Metrics Term)",
+        "Workflows (Generic Workflow Term)"
+      ],
+
+      "CI/CD Practices": ["Continuous Integration", "Continuous Deployment", "Release Management", "Git Flow", "GitOps", "IaC", "Merge Policies"],
+
+      "Deployment Strategies": ["Blue-Green Deployment", "Canary Releases", "Deployment Strategies", "Configuration Management"],
+
+      "Observability Practices": ["Monitoring", "Logging", "Log Analytics", "Distributed Tracing", "Alerting", "Telemetry", "Instrumentation", "Profiling", "Performance Analysis"],
+
+      "SRE Practices": ["Site Reliability Engineering (SRE)", "SLOs", "Error Budgets", "Incident Management", "Root Cause Analysis", "Troubleshooting", "Problem Management", "Chaos Engineering", "Live Ops", "FinOps"],
+
+      "Operational Frameworks": ["ITIL", "DevSecOps", "AIOps", "Secret Management"],
+
+      "etl_general": [
+        "Data Engineering (Generic Data Engineering Term)"
+      ],
+
+      "Data Pipeline Concepts": ["ETL Processes", "ELT", "Data Pipelines", "Data Processing", "Data Transformation", "Data Cleansing", "Data Wrangling", "Change Data Capture", "Medallion Architecture"],
+
+      "Data Quality & Governance": ["Data Quality", "Data Governance", "Data Warehousing", "Data Fabric"],
+
+      "frontend_general": [
+        "Web Applications (Generic Web App Term)",
+        "Web Development (Generic Web Dev Term)"
+      ],
+
+      "UI/UX Practices": ["UI Design", "UX Design", "Usability", "Wireframes", "Design Systems", "Material Design", "Apple HIG", "Component Architecture"],
+
+      "Frontend Performance & Rendering": ["Frontend Performance", "Core Web Vitals", "PWA", "SEO", "Responsive Design", "State Management"],
+
+      "Mobile Development Practices": ["Mobile App Development", "Cross-Platform Development", "Native Development", "Mobile-First", "Offline-First", "Deep Linking", "Push Notifications", "App Store Deployment", "Play Store Deployment"],
+
+      "Accessibility": ["A11y Best Practices", "WCAG"],
+
+      "Internationalization & Localization": ["Internationalization", "Localization"],
+
+      "Frontend Rendering Concepts": ["Responsive Design", "State Management"],
+
+      "infrastructure_general": [
+        "Storage (Generic Storage Term)",
+        "Data Storage (Generic Data Storage Term)",
+        "Networking (Generic Networking Term)",
+        "SaaS (Service Delivery Model)",
+        "PaaS/Platform as a Service (Service Delivery Model)",
+        "IaaS (Service Delivery Model)",
+        "Management Information Systems (MIS) (Business Systems Term)",
+        "Simulations (Generic Simulation Term)"
+      ],
+
+      "Cloud Deployment Models": ["Multi-Cloud", "Hybrid Cloud", "Private Cloud", "Public Cloud"],
+
+      "Resilience & Availability": ["High Availability (HA)", "Fault Tolerance", "Failover", "Disaster Recovery", "Backup & Recovery"],
+
+      "Scaling Strategies": ["Autoscaling", "Horizontal Scaling", "Capacity Planning", "Load Balancing", "Caching"],
+
+      "Messaging & Integration Patterns": ["Message Queuing", "Pub/Sub", "Event-Driven Messaging", "Enterprise Integration Patterns", "Stream Processing", "Batch Processing", "CEP"],
+
+      "Storage & Network Concepts": ["Distributed Storage", "CDN", "Edge Network"],
+
+      "programming_general": [
+        "Design Patterns (Generic Design Pattern Term)",
+        "Performance Optimization (Generic Optimization Term)",
+        "Debugging (General Debugging Skill)",
+        "Exception Handling (Error Handling Concept)",
+        "Channels (Concurrency Primitive)"
+      ],
+
+      "Creational Design Patterns": ["Builder", "Factory", "Singleton"],
+
+      "Structural Design Patterns": ["Adapter", "Decorator", "Facade", "Repository Pattern", "Proxy Pattern"],
+
+      "Behavioral Design Patterns": ["Mediator", "Observer", "Strategy"],
+
+      "Programming Paradigms": ["OOP", "Functional Programming", "Reactive Programming", "AOP", "Event-Driven Programming", "Asynchronous Programming/async/await"],
+
+      "Code Principles": ["SOLID", "DRY", "KISS", "YAGNI", "Dependency Injection"],
+
+      "CS Fundamentals": ["Algorithms", "Data Structures", "Complexity Analysis", "Problem Solving"],
+
+      "Concurrency Concepts": ["Multi-Threading", "Parallel Processing", "Concurrency", "Synchronization"],
+
+      "Memory & Systems Programming": ["Memory Management", "Garbage Collection", "IPC/Inter-Process Communication", "Socket Programming"],
+
+      "Device Driver Development": ["Device Drivers", "Linux device drivers", "I/O device drivers"],
+
+      "Quality Engineering": ["Failure Mode and Effects Analysis (FMEA)", "Software Validation"],
+
+      "security_general": [
+        "Security (Generic Security Term)",
+        "Cybersecurity (Generic Cybersecurity Term)",
+        "IAM/Identity and Access Management (Generic IAM Term)",
+        "Application Security (Generic AppSec Term)"
+      ],
+
+      "Authentication & Authorization Concepts": ["Authentication", "MFA", "SSO", "Passkeys", "Authorization", "RBAC", "ACLs", "Zero Trust"],
+
+      "Compliance Standards": ["OWASP", "HIPAA", "PCI DSS", "GDPR", "SOC 2", "FIPS", "FedRAMP", "CWE", "SEI CERT"],
+
+      "Web Security Vulnerabilities": ["XSS", "CSRF", "CORS"],
+
+      "Encryption & Cryptography": ["Encryption", "SSL/TLS", "mTLS", "PKI", "Cryptography", "RSA", "DRM"],
+
+      "Security Practices": ["Secure API Design", "Secure Coding", "Threat Modeling", "Data Privacy", "Anonymization", "DB Security"],
+
+      "testing_general": [
+        "Testing (Generic Testing Term)",
+        "Automation Frameworks (Generic Test Framework Term)",
+        "Web Testing (Generic Web Testing Term)",
+        "ISTQB (Testing Certification)"
+      ],
+
+      "Testing Levels": ["Unit Testing", "Component Testing", "Integration Testing", "System Testing", "End-to-End Testing", "User Acceptance Testing (UAT)"],
+
+      "Testing Types": ["Functional Testing", "Regression Testing", "Smoke Testing", "Exploratory Testing", "Manual Testing", "UI Testing", "A/B Testing", "Contract Testing", "Model-Based Testing"],
+
+      "Testing Practices": ["Test Automation", "Test Data Management", "Test Case Design", "Defect Tracking", "Code Coverage", "Page Object Model", "Bi-directional Traceability Matrix", "Continuous Testing", "Benchmarking"],
+
+      "Performance & Load Testing": ["Load Testing", "Performance Testing", "Stress Testing", "Performance Engineering"],
+
+      "Specialized Testing": ["API Testing", "Mobile Testing", "Accessibility Testing", "Cross-Browser Testing", "Cross-Device Testing", "Security Testing", "SAST", "DAST", "Penetration Testing"]
+    }
+  }
+}

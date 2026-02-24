@@ -1,0 +1,80 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Mobile Development",
+  "core_distribution": {
+    "aggregate": {
+      "mob_cross_platform": "45.8%",
+      "mob_android": "37.0%",
+      "mob_ios": "17.1%"
+    },
+    "ENTRY LEVEL": {
+      "mob_cross_platform": "58.1%",
+      "mob_android": "32.3%",
+      "mob_ios": "9.7%"
+    },
+    "JUNIOR LEVEL": {
+      "mob_cross_platform": "42.7%",
+      "mob_android": "39.6%",
+      "mob_ios": "17.7%"
+    },
+    "MID LEVEL": {
+      "mob_cross_platform": "49.4%",
+      "mob_android": "35.7%",
+      "mob_ios": "14.9%"
+    },
+    "SENIOR LEVEL": {
+      "mob_android": "38.8%",
+      "mob_cross_platform": "38.8%",
+      "mob_ios": "22.0%"
+    },
+    "STAFF LEVEL": {
+      "mob_android": "44.4%",
+      "mob_cross_platform": "29.6%",
+      "mob_ios": "25.9%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_backend_api": "66.1%",
+      "aux_cicd_devops": "54.7%",
+      "aux_testing": "46.4%",
+      "aux_web_frontend": "17.8%",
+      "aux_fintech": "17.5%"
+    },
+    "ENTRY LEVEL": {
+      "aux_backend_api": "67.7%",
+      "aux_cicd_devops": "32.3%",
+      "aux_testing": "29.0%",
+      "aux_web_frontend": "29.0%",
+      "aux_fintech": "9.7%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_backend_api": "69.8%",
+      "aux_cicd_devops": "47.9%",
+      "aux_testing": "37.5%",
+      "aux_web_frontend": "18.8%",
+      "aux_fintech": "18.8%"
+    },
+    "MID LEVEL": {
+      "aux_backend_api": "68.0%",
+      "aux_cicd_devops": "54.6%",
+      "aux_testing": "47.4%",
+      "aux_fintech": "16.2%",
+      "aux_web_frontend": "15.8%"
+    },
+    "SENIOR LEVEL": {
+      "aux_cicd_devops": "62.6%",
+      "aux_backend_api": "59.0%",
+      "aux_testing": "50.7%",
+      "aux_web_frontend": "21.1%",
+      "aux_fintech": "19.4%"
+    },
+    "STAFF LEVEL": {
+      "aux_backend_api": "70.4%",
+      "aux_cicd_devops": "40.7%",
+      "aux_testing": "40.7%",
+      "aux_fintech": "33.3%",
+      "aux_web_frontend": "14.8%"
+    }
+  }
+}

@@ -1,0 +1,226 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL) — DATA SCIENCE & ML
+================================================================================
+
+Data scientists and ML engineers build intelligent systems that learn from data.
+You design, train, and deploy models that power everything from recommendation
+engines to autonomous vehicles, working at the intersection of statistics,
+software engineering, and domain expertise.
+
+Success requires both mathematical rigor and engineering discipline—building
+models that generalize well while deploying them reliably at scale.
+
+
+CORE TECHNOLOGIES — ML DOMAIN SPECIALIZATIONS (100% of postings)
+--------------------------------------------------------------------------------
+
+The ML market splits evenly between GenAI/LLM work (35%) and classical ML/stats
+(35%), with NLP at 16%, computer vision at 9%, and specialized domains like
+speech/audio (3%) and edge ML (3%) rounding out the landscape.
+
+GenAI / LLM Applications Ecosystem (35.0% of postings):
+  LLM Application Frameworks
+    • LangChain, LlamaIndex, Haystack, AutoGen, CrewAI
+
+  LLM Providers & APIs
+    • OpenAI GPT/ChatGPT/GPT-4, Anthropic Claude, Google Gemini, Azure OpenAI,
+      Amazon Bedrock, Cohere
+
+  LLM Serving & Infrastructure
+    • vLLM, TGI, Ollama, LiteLLM
+
+
+Classical ML / Stats Ecosystem (34.8% of postings):
+  Python ML Libraries
+    • scikit-learn, XGBoost, LightGBM, CatBoost, statsmodels
+
+  Python Data Science Libraries
+    • pandas, NumPy, SciPy, Matplotlib, seaborn, plotly
+
+
+NLP / NLU Ecosystem (16.1% of postings):
+  Deep Learning Frameworks
+    • PyTorch, TensorFlow, Keras
+
+  NLP Libraries
+    • HuggingFace Transformers, spaCy, NLTK, Gensim
+
+
+Computer Vision Ecosystem (8.6% of postings):
+  Deep Learning Frameworks
+    • PyTorch, TensorFlow, Keras
+
+  Computer Vision Libraries
+    • OpenCV, YOLO, Detectron2, MMDetection
+
+
+Speech & Audio Ecosystem (2.8% of postings):
+  Speech Processing
+    • Whisper, Kaldi, speech recognition, signal processing
+
+
+Edge / Embedded ML Ecosystem (2.5% of postings):
+  Model Optimization & Inference
+    • ONNX, TensorRT, OpenVINO, TFLite, CoreML
+
+  Embedded & IoT
+    • RTOS, microcontrollers, robotics, automotive (AUTOSAR, ISO 26262)
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (77% mention)
+--------------------------------------------------------------------------------
+
+Python dominates at 72%, with core ML libraries (26%) and data science tools
+(17%) forming the standard toolkit. Java (19%), C/C++ (14%), and R (8%) serve
+specialized roles—Java for production pipelines, C++ for performance-critical
+code, R for statistical analysis.
+
+Git version control (15%) is baseline for collaboration and experiment tracking.
+
+Knowledge foundations start with AI/ML fundamentals (72%)—understanding loss
+functions, optimization, overfitting, and model evaluation. MLOps practices
+(57%) including experiment tracking, model versioning, and deployment pipelines
+separate research from production-ready ML.
+
+CS fundamentals (39%) provide algorithmic thinking for feature engineering and
+model optimization. NLP techniques (34%) reflect widespread text data, while
+ML techniques like classification, regression, and clustering (27%) form the
+classical toolkit.
+
+Programming practices (25%) and ML paradigms including supervised, unsupervised,
+and reinforcement learning (24%) guide model selection. Data pipeline knowledge
+(22%) handles preprocessing and feature engineering. Deep learning architectures
+(20%)—CNNs, RNNs, Transformers—power modern neural approaches.
+
+Statistical foundations (20%) including probability, hypothesis testing, and
+experimental design underpin rigorous ML. Computer vision techniques (18%)
+and system design practices (18%) complete the professional baseline. CI/CD
+(16%), data analysis (15%), and development practices (14%) round out the
+engineering discipline required for production ML.
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (58% mention)
+--------------------------------------------------------------------------------
+
+MLOps & ML Infrastructure (58.4% of postings):
+Experiment tracking with MLflow, Weights & Biases, and Neptune (18%) manages
+model iterations. Cloud ML platforms like SageMaker, Vertex AI, and Azure ML
+(14%) provide managed training and deployment. Workflow orchestration through
+Kubeflow, Airflow, and Metaflow (9%) coordinates multi-step pipelines. These
+tools bridge research and production.
+
+Data Engineering Overlap (50.6% of postings):
+SQL proficiency (39%) queries feature stores and data warehouses. NoSQL systems
+like MongoDB and Elasticsearch (7-5%) handle unstructured data. Cloud data
+warehouses including Snowflake, BigQuery, and Redshift (12%) aggregate training
+data at scale. ETL platforms (4%) prepare datasets for modeling.
+
+Deep Learning Frameworks (49.4% of postings):
+PyTorch and TensorFlow (96%) are near-universal for neural networks. GPU
+computing with NVIDIA CUDA (3%) accelerates training. Framework choice often
+depends on domain—PyTorch dominates research and NLP, TensorFlow remains strong
+in production and mobile deployment.
+
+Cloud & Infrastructure (49.4% of postings):
+AWS, Azure, and GCP (80%) host training clusters and inference endpoints. Docker
+and Kubernetes (48%) containerize models for deployment. Container orchestration
+enables scalable serving and A/B testing of model variants.
+
+App Development (25.9% of postings):
+Python web frameworks like FastAPI, Flask, and Django (32%) build model APIs.
+React (18%) creates ML dashboards and annotation interfaces. Node.js (9%)
+powers real-time prediction services. These skills deploy models as applications.
+
+Big Data Processing (23.4% of postings):
+Apache Spark and PySpark (76%) process massive datasets for feature extraction.
+Hadoop ecosystem tools (45%) manage distributed storage. Stream processing (7%)
+handles real-time inference pipelines. Big data skills matter most for
+recommendation systems and large-scale NLP.
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+AI & ML General Concepts (72.3%)
+Loss functions, optimization algorithms, regularization, cross-validation,
+and model evaluation metrics form the conceptual foundation.
+
+MLOps Practices (56.7%)
+Model versioning, experiment tracking, A/B testing, model monitoring, and
+deployment strategies operationalize ML at scale.
+
+CS Fundamentals (39.3%)
+Algorithms, data structures, and complexity analysis optimize feature
+engineering and model training efficiency.
+
+NLP Techniques (34.0%)
+Tokenization, embeddings, named entity recognition, semantic search, and
+language modeling process text data.
+
+ML Techniques (26.7%)
+Classification, regression, clustering, dimensionality reduction, ensemble
+methods, and feature engineering solve predictive problems.
+
+Programming General Concepts (25.4%)
+Design patterns, debugging, performance optimization, and code organization
+maintain production ML systems.
+
+ML Paradigms (24.2%)
+Supervised, unsupervised, semi-supervised, reinforcement, transfer, and
+active learning guide model selection.
+
+Data Pipeline Concepts (22.4%)
+ETL processes, data transformation, feature stores, and data versioning
+manage training datasets.
+
+DL Architectures (19.9%)
+Transformers, CNNs, RNNs, GANs, VAEs, and attention mechanisms power modern
+neural networks.
+
+Statistical & Mathematical Foundations (19.6%)
+Probability, statistics, linear algebra, calculus, and optimization theory
+underpin rigorous ML.
+
+Computer Vision Techniques (18.1%)
+Object detection, segmentation, image classification, and video processing
+handle visual data.
+
+System Design Practices (17.9%)
+Distributed systems, scalability, and architectural patterns deploy ML at
+production scale.
+
+CI/CD Practices (16.4%)
+Automated testing, continuous training, model deployment pipelines, and
+version control manage ML workflows.
+
+Data Analysis Practices (15.1%)
+Exploratory analysis, visualization, and statistical testing inform model
+development.
+
+Development Process - Practices (14.1%)
+Code reviews, documentation, and collaborative development maintain team
+productivity.
+
+DevOps General Concepts (11.8%)
+Infrastructure automation, monitoring, and operational practices support
+production ML systems.
+
+Architecture General Concepts (11.8%)
+Software architecture principles guide ML system design and component
+integration.
+
+Development Process - Agile Methodologies (10.3%)
+Iterative development, sprints, and stakeholder collaboration structure ML
+projects.
+
+Observability Practices (8.8%)
+Monitoring, logging, and alerting track model performance and data drift
+in production.
+
+Speech & Audio Processing (7.6%)
+Speech recognition, audio feature extraction, and signal processing handle
+acoustic data.
+
+Development Process - Lifecycle (6.3%)
+SDLC phases and change management integrate ML into broader software
+development processes.

@@ -1,0 +1,180 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL) — DATA ANALYTICS & BI
+================================================================================
+
+Data analysts and BI developers transform raw data into actionable insights.
+You build dashboards that executives rely on, design reports that drive business
+decisions, and create self-service analytics platforms that democratize data
+access across organizations.
+
+Success requires balancing technical skills with business acumen, translating
+stakeholder needs into visualizations that tell compelling data stories.
+
+
+CORE TECHNOLOGIES — BI PLATFORM / TOOL STACK (100% of postings)
+--------------------------------------------------------------------------------
+
+The BI market is dominated by Power BI/Microsoft BI (57%), followed by other
+enterprise platforms (24%), SQL-focused database analysts (10%), Oracle BI (5%),
+and cloud analytics specialists (4%).
+
+Power BI / Microsoft BI Ecosystem (56.9% of postings):
+  Core BI Platform
+    • Power BI, Power BI Service, DAX, Power Query, M language
+
+  Microsoft BI Stack
+    • SQL Server Reporting Services (SSRS), SQL Server Analysis Services (SSAS),
+      Azure Analysis Services, Power BI Report Server
+
+  Low-Code ETL
+    • Power Query, SSIS (SQL Server Integration Services)
+
+  Microsoft Power Platform
+    • Power Apps, Power Automate
+
+
+Other BI Platforms Ecosystem (23.8% of postings):
+  Enterprise BI Tools
+    • Tableau, Qlik Sense, MicroStrategy, IBM Cognos, TIBCO Spotfire, Amazon
+      QuickSight
+
+  Qlik Ecosystem
+    • Qlik NPrinting, Qlik Management Console, Qlik Cloud, Qlik Automations
+
+  SAP & Oracle BI
+    • SAP Analytics Cloud, Looker, Palantir Foundry, Anaplan
+
+
+Oracle BI / EPM Ecosystem (5.4% of postings):
+  Oracle BI Stack
+    • Oracle OBIEE, Oracle Analytics Cloud, Oracle BI Publisher
+
+  Oracle EPM
+    • Oracle Planning Cloud, Oracle EPM, Oracle Transactional BI
+
+  Integration
+    • Oracle Integration Cloud, enterprise integration platforms
+
+
+Cloud DWH & Analytics Ecosystem (3.8% of postings):
+  Cloud Data Warehouses
+    • Snowflake, Amazon Redshift, Google BigQuery, Azure Synapse, Databricks,
+      Microsoft Fabric
+
+  Data Lake Formats
+    • Delta Lake
+
+
+SQL / Database-Heavy Ecosystem (10.0% of postings):
+  Relational Databases
+    • Microsoft SQL Server, Oracle Database, PostgreSQL, MySQL, IBM Db2
+
+  SQL & Programming
+    • SQL, PL/SQL, T-SQL, stored procedures, query optimization
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (54% mention)
+--------------------------------------------------------------------------------
+
+SQL proficiency (47%) is non-negotiable—querying, joins, aggregations, and
+window functions form daily work. Relational databases (22%) including SQL
+Server, Oracle, and PostgreSQL store source data. Cloud data warehouses (20%)
+like Snowflake and BigQuery centralize analytics workloads.
+
+Cloud platforms (19%) provide infrastructure, with Office productivity tools
+(12%) supporting documentation and collaboration.
+
+Knowledge starts with data visualization practices (52%)—choosing chart types,
+designing dashboards, and telling data stories. Database design (49%) including
+dimensional modeling and star schemas structures analytical data. CS fundamentals
+(42%) provide algorithmic thinking for query optimization.
+
+Data analysis practices (35%) encompass exploratory analysis and statistical
+methods. Data pipeline concepts (30%) cover ETL processes and data transformation.
+Agile methodologies (30%) structure iterative development. Data quality and
+governance (29%) ensure trustworthy reporting.
+
+SRE practices (19%), programming concepts (18%), SDLC processes (17%), analytics
+types (17%), and database operations (17%) round out professional knowledge.
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (45% mention)
+--------------------------------------------------------------------------------
+
+ETL & Integration (44.6% of postings):
+ETL platforms including Azure Data Factory, Talend, Informatica, and AWS Glue
+(21%) automate data movement. Power Query, SSIS, and Tableau Prep (27%) provide
+low-code transformation. Apache Airflow (3%) orchestrates complex workflows.
+
+Programming & Scripting (30.0% of postings):
+Python (62%) enables advanced analytics and automation. R (21%) handles
+statistical analysis. JavaScript (26%) customizes web-based dashboards. pandas,
+NumPy, and visualization libraries (10%) process and plot data.
+
+DevOps / Engineering (24.6% of postings):
+Git and version control (47%) manage report definitions and code. CI/CD platforms
+(22%) automate deployments. Docker and Kubernetes (13%) containerize BI
+infrastructure for engineering-oriented roles.
+
+Data Governance & Modeling (16.9% of postings):
+Dimensional modeling, data quality frameworks, and governance practices ensure
+analytical integrity and compliance.
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+Data Visualization Practices (51.5%)
+Chart selection, dashboard design, report generation, data storytelling, and
+visual best practices communicate insights effectively.
+
+Database Design (48.5%)
+Dimensional modeling, star/snowflake schemas, data modeling, and schema design
+optimize analytical queries.
+
+CS Fundamentals (42.3%)
+Algorithms, data structures, and problem-solving skills optimize transformations
+and query performance.
+
+Data Analysis Practices (35.4%)
+Exploratory analysis, statistical methods, data interpretation, and analytical
+thinking inform business recommendations.
+
+Data Pipeline Concepts (30.0%)
+ETL processes, data cleansing, transformation, wrangling, and pipeline design
+prepare data for analysis.
+
+Development Process - Agile Methodologies (30.0%)
+Agile, Scrum, and SAFe frameworks structure iterative BI development with
+business stakeholders.
+
+Data Quality & Governance (28.5%)
+Data warehousing, data governance, quality frameworks, and validation ensure
+trustworthy analytics.
+
+SRE Practices (18.5%)
+Troubleshooting, root cause analysis, and incident management maintain BI
+platform reliability.
+
+Programming General Concepts (17.7%)
+Design patterns, debugging, performance optimization, and code organization
+support analytical applications.
+
+Development Process - Lifecycle (16.9%)
+SDLC phases, requirements analysis, and change management integrate BI with
+broader development processes.
+
+Analytics Types (16.9%)
+Business intelligence, OLAP, predictive analytics, and real-time analytics
+serve diverse analytical needs.
+
+Database Operations (16.9%)
+Database administration, query optimization, and performance tuning maximize
+analytical throughput.
+
+Database Programming (12.3%)
+Stored procedures, views, indexes, and triggers implement analytical logic
+within databases.
+
+Development Process - Practices (10.0%)
+Code reviews, documentation, and collaboration maintain BI development standards.

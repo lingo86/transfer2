@@ -1,0 +1,29 @@
+================================================================================
+SECONDARY PROFILES: Systems & Embedded Engineering
+================================================================================
+
+Differentiator: HARDWARE/SYSTEMS LAYER
+
+Core variants:
+  Embedded / Firmware Engineer       — C/C++, RTOS, device drivers, firmware, microcontrollers, ARM, RISC-V, Linux kernel
+  Automotive Embedded                — AUTOSAR, CAN bus, ISO 26262, ASPICE, automotive-specific safety and protocols
+  HDL / Chip Design / FPGA           — Verilog, SystemVerilog, FPGA, ASIC design, EDA tools (hardware, not firmware)
+  Systems / Kernel / OS Engineer     — Linux kernel, OS internals, storage systems, build systems, compilers, performance optimization
+  Network / Telecom Systems Engineer — TCP/IP, routing, SDN, 5G/LTE, network stack programming, telecom protocols
+  Mainframe Engineer                 — COBOL, JCL, z/OS, CICS, DB2, VSAM, TSO/ISPF (completely isolated labor market)
+  Android Platform / BSP Engineer    — AOSP, Android Framework, BSP, HAL, kernel customization (system-level, not app dev)
+
+Auxiliary tags (layered on any variant):
+  Testing & Validation        — Test automation, test equipment, hardware-in-the-loop
+  Wireless / IoT Protocols    — BLE, Zigbee, WiFi, LoRa, MQTT
+  CAD / Engineering Software  — EDA tools, CAD, simulation
+  Security / Cryptography     — Embedded security, encryption, secure boot
+  ML / Edge AI                — Deep learning on device, model optimization, inference at the edge
+  Cloud & Containers          — Cloud connectivity, containerized deployments
+  CI/CD & DevOps              — Build systems, CI/CD, version control
+
+Shared baseline (across all variants and tags):
+  Languages: C/C++, Python, Shell & Scripting, Low-Level Languages (Assembly)
+  Knowledge: CS Fundamentals, System Design, SRE, Agile, Testing,
+    SDLC, CI/CD, Concurrency, AI/ML, Programming Paradigms,
+    DevOps, Memory & Systems Programming

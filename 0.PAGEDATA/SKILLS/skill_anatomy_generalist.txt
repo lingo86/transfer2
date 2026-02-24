@@ -1,0 +1,85 @@
+================================================================================
+DOCUMENT 1: SKILL ANATOMY (4-LAYER MODEL)
+================================================================================
+Primary Profile: Generalist Software Engineer
+Target Audience: Fresh Graduates
+
+================================================================================
+CORE TECHNOLOGIES — TECHNOLOGY LEAN (OR LACK THEREOF) (100%)
+================================================================================
+
+Generalist engineers lack deep specialization in specific tech stacks, instead
+showing broad methodology knowledge or light exposure to multiple domains.
+
+Distribution Across Variants:
+  Process & Knowledge-Centric        43.6%
+  App-Development-Leaning            22.5%
+  Infrastructure-Leaning             19.1%
+  Mobile-Leaning                     11.2%
+
+Process & Knowledge-Centric (43.6%): Pure methodology focus—SDLC, system
+design, testing, SRE practices—without specific technology ecosystems. Emphasizes
+development lifecycle (75.3%), general programming (62.7%), system design (57.3%),
+and SRE/testing practices.
+
+App-Development-Leaning (22.5%): Light exposure to .NET (29.6%), Java (15.1%),
+React (9.9%), Angular (7.9%), or frontend frameworks without sufficient depth for
+Backend/Fullstack classification. Knowledge leans toward architecture styles (26.3%)
+and programming paradigms (21.1%).
+
+Infrastructure-Leaning (19.1%): Surface-level cloud/systems/database exposure.
+Generic infrastructure knowledge (53.5%), basic databases (28.7%), cloud awareness
+(22.5%), networking concepts (10.9%). Insufficient depth for Backend/DevOps roles.
+
+Mobile-Leaning (11.2%): Generic mobile mentions without platform depth. UI/UX
+focus (47.4%), NLP techniques (46.1%), specialized testing (31.6%). Notable for
+accessibility testing signals.
+
+================================================================================
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (100% baseline)
+================================================================================
+
+Knowledge-centric foundation across all variants:
+
+Programming & Methodology (56.6%): Debugging, performance optimization, design
+patterns form the craft baseline. SDLC knowledge (55.5%), system design (51.1%),
+testing practices (38.6%), CS fundamentals (38.3%).
+
+Operations & Reliability (64.0%): SRE practices (38.0%), CI/CD (37.4%),
+observability (26.9%), DevOps culture (11.5%), deployment strategies (9.2%).
+
+Architecture & Infrastructure (47.8%): Data visualization (26.0%), generic
+infrastructure knowledge (25.8%), architecture awareness (22.0%), resilience
+patterns (12.1%), security awareness (10.8%).
+
+Agile & Development (25.7%): Agile methodologies, development practices (21.1%).
+
+================================================================================
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (variable %)
+================================================================================
+
+Testing (61.6%): Dominant auxiliary. Generic test frameworks (3.1% tools),
+primarily knowledge-based testing capability.
+
+AI/ML Awareness (19.9%): Generic AI/ML knowledge (88.1%) without specialization.
+
+Project Management (18.2%): Jira (17.1%), collaboration tools (13.0%), basic
+office productivity (5.7%).
+
+Version Control (12.9%): Git (63.2%), legacy VCS (10.3%).
+
+================================================================================
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+================================================================================
+
+Programming General (56.6%), Development Process - Lifecycle (55.5%), System
+Design Practices (51.1%), Testing Practices (38.6%), CS Fundamentals (38.3%),
+SRE Practices (38.0%), CI/CD Practices (37.4%), Observability Practices (26.9%),
+Data Visualization Practices (26.0%), Infrastructure General (25.8%), Development
+Process - Agile (25.7%), Architecture General (22.0%), Development Process -
+Practices (21.1%), Resilience Patterns (12.1%), DevOps General (11.5%), Security
+General (10.8%), Deployment Strategies (9.2%).
+
+================================================================================
+END OF DOCUMENT
+================================================================================

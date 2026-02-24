@@ -1,0 +1,152 @@
+# Industry-tag-level job market snapshot for events_weddings_tech. All counts are per job posting. A posting with multiple industry tags counts in each tag file. Cross-tabulations show seniority vs profile and company class vs profile overlap. Includes city-wise salary distributions, weekly trends, and top companies in this industry.
+
+Total postings: 9
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION (9 postings)
+============================================================
+    Frontend Development: 3 (33.3%)
+    Enterprise Platforms: 2 (22.2%)
+    Mobile Development: 2 (22.2%)
+    Fullstack Development: 1 (11.1%)
+    Domain-Specific Development: 1 (11.1%)
+
+============================================================
+SENIORITY DISTRIBUTION (9 postings)
+============================================================
+    JUNIOR LEVEL: 4 (44.4%)
+    MID LEVEL: 3 (33.3%)
+    ENTRY LEVEL: 2 (22.2%)
+
+============================================================
+CITY × SALARY DISTRIBUTION (9 postings)
+============================================================
+
+  Bangalore: 6 postings (66.7%)
+    Salary data available: 6 postings
+    Min salary range: 3.0 - 35.0 LPA
+    Max salary range: 5.0 - 60.0 LPA
+    Estimated salary — median: 10.0, avg: 15.8, min: 4.0, max: 48.0 LPA
+
+  Mumbai Region: 3 postings (33.3%)
+    Salary data available: 3 postings
+    Min salary range: 4.0 - 18.0 LPA
+    Max salary range: 9.0 - 32.0 LPA
+    Estimated salary — median: 7.0, avg: 13.0, min: 7.0, max: 25.0 LPA
+
+============================================================
+COMPANY CLASS DISTRIBUTION (9 postings)
+============================================================
+    ESTABLISHED_SME: 5 (55.6%)
+    LALA: 2 (22.2%)
+    IN_PRODUCT_L: 2 (22.2%)
+
+============================================================
+SENIORITY × PRIMARY PROFILE
+============================================================
+
+  JUNIOR LEVEL (4 postings, 44.4% of industry):
+    Enterprise Platforms 50.0%, Frontend Development 25.0%, Mobile Development 25.0%
+
+  MID LEVEL (3 postings, 33.3% of industry):
+    Frontend Development 33.3%, Fullstack Development 33.3%, Domain-Specific Development 33.3%
+
+  ENTRY LEVEL (2 postings, 22.2% of industry):
+    Frontend Development 50.0%, Mobile Development 50.0%
+
+============================================================
+COMPANY CLASS × PRIMARY PROFILE
+============================================================
+
+  ESTABLISHED_SME (5 postings, 55.6% of industry):
+    Enterprise Platforms 40.0%, Frontend Development 40.0%, Fullstack Development 20.0%
+
+  LALA (2 postings, 22.2% of industry):
+    Mobile Development 50.0%, Domain-Specific Development 50.0%
+
+  IN_PRODUCT_L (2 postings, 22.2% of industry):
+    Frontend Development 50.0%, Mobile Development 50.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: COMPANY CLASS
+============================================================
+
+  2025-W44 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2025-W46 (1 postings):
+    LALA 100.0%
+
+  2025-W47 (1 postings):
+    LALA 100.0%
+
+  2026-W01 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2026-W03 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2026-W05 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2026-W07 (2 postings):
+    IN_PRODUCT_L 50.0%, ESTABLISHED_SME 50.0%
+
+  2026-W08 (1 postings):
+    IN_PRODUCT_L 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2025-W44 (1 postings):
+    Frontend Development 100.0%
+
+  2025-W46 (1 postings):
+    Domain-Specific Development 100.0%
+
+  2025-W47 (1 postings):
+    Mobile Development 100.0%
+
+  2026-W01 (1 postings):
+    Frontend Development 100.0%
+
+  2026-W03 (1 postings):
+    Enterprise Platforms 100.0%
+
+  2026-W05 (1 postings):
+    Enterprise Platforms 100.0%
+
+  2026-W07 (2 postings):
+    Frontend Development 50.0%, Fullstack Development 50.0%
+
+  2026-W08 (1 postings):
+    Mobile Development 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: SENIORITY
+============================================================
+
+  2025-W44 (1 postings):
+    JUNIOR LEVEL 100.0%
+
+  2025-W46 (1 postings):
+    MID LEVEL 100.0%
+
+  2025-W47 (1 postings):
+    ENTRY LEVEL 100.0%
+
+  2026-W01 (1 postings):
+    ENTRY LEVEL 100.0%
+
+  2026-W03 (1 postings):
+    JUNIOR LEVEL 100.0%
+
+  2026-W05 (1 postings):
+    JUNIOR LEVEL 100.0%
+
+  2026-W07 (2 postings):
+    MID LEVEL 100.0%
+
+  2026-W08 (1 postings):
+    JUNIOR LEVEL 100.0%

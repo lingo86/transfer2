@@ -1,0 +1,377 @@
+================================================================================
+                    /levels/mid — MID-LEVEL SOFTWARE ENGINEER
+                           (3-5 Years Experience)
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  LEVEL CLASSIFICATION · 3–5 YEARS EXPERIENCE
+
+  Mid-Level Software Engineer
+
+  The market's center of gravity — and your window of maximum optionality.
+
+  At mid-level, you own features end-to-end, mentor juniors, and make
+  scoped technical decisions independently. Roughly half of all software
+  engineering postings target this level — more jobs here than at any other
+  stage. That means real negotiating leverage. But the market has shifted:
+  specialization is expected. You're no longer treated as fungible. Pick a
+  lane, and the market opens up.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: ROLE LANDSCAPE AT MID-LEVEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Backend and Fullstack together account for roughly 1 in 3 mid-level
+  jobs — the safest bets, but also the most crowded lanes.
+
+  Enterprise Platforms peaks at mid-level, driven by MNC Non-Tech and IT
+  consulting demand for SAP/Salesforce/ServiceNow implementers. If you're
+  on this track, 3–5 years is your structural sweet spot.
+
+  Systems & Embedded, DevOps, and Security Engineering are all
+  under-represented at mid — these roles demand deeper experience and
+  open up meaningfully at senior level. If you're mid-level in any of
+  these, you're competing in a smaller pool, which is an advantage.
+
+  Data Science & ML barely registers (<2%). At mid-level, the market
+  frames this work as "AI & LLM Applications" instead — applied, not
+  research.
+
+  Generalist Software Engineer: ~3%. The market doesn't reward staying
+  generalist past junior. Specialize.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Who hires mid-level engineers, what they hire for, and where your
+  specialization has the most leverage.
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC NON-TECH  ·  ~22% of mid-level market  (vs ~19% overall)      │
+  │  Goldman Sachs, JP Morgan, Deloitte, Barclays etc.                  │
+  │                                                                      │
+  │  ▲ PEAKS AT MID-LEVEL — this is where they build tech teams.        │
+  │                                                                      │
+  │  Enterprise Platforms ~28%  |  Fullstack ~17%  |  Backend ~15%      │
+  │                                                                      │
+  │  Over a quarter of their mid-level hiring is Enterprise Platforms.  │
+  │  If you're on the SAP/Salesforce/ServiceNow track, these are your   │
+  │  highest-volume employers. Fullstack and Backend fill in the rest   │
+  │  for internal product/platform teams.                               │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC TECH (LEGACY)  ·  ~22% of mid-level market  (vs ~25% overall) │
+  │  IBM, Cisco, Oracle, SAP, Qualcomm, VMware etc.                     │
+  │                                                                      │
+  │  ▼ Slightly under-indexed — these companies prefer senior hires.    │
+  │                                                                      │
+  │  Backend ~16%  |  Enterprise Platforms ~15%  |  Systems & Emb ~15%  │
+  │  DevOps ~11%   |  Fullstack ~12%                                    │
+  │                                                                      │
+  │  Broadest role distribution of any company class. Strong in          │
+  │  Systems & Embedded and DevOps — roles that are thin elsewhere      │
+  │  at mid-level. If you're mid-level in either of these, legacy       │
+  │  MNCs are disproportionately hiring you.                            │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  ESTABLISHED SME  ·  ~20% of mid-level market                       │
+  │  Scaled, profitable companies — often ones you haven't heard of.    │
+  │                                                                      │
+  │  Backend ~22%  |  Fullstack ~18%  |  QA ~14%                        │
+  │                                                                      │
+  │  Nearly 1 in 5 mid-level jobs. Bread-and-butter product dev roles.  │
+  │  Don't overlook these: stable revenue, real ownership, and they     │
+  │  often pay competitively without the brand-name interview gauntlet. │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  WITCH  ·  ~9% of mid-level market                                  │
+  │  TCS, Infosys, Wipro, HCL, Cognizant etc.                          │
+  │                                                                      │
+  │  Structurally declining at mid-level — many engineers leave after   │
+  │  2–3 years, and MNC Non-Tech is absorbing the territory.            │
+  │                                                                      │
+  │  QA ~19%  |  Generalist ~15%  |  DevOps ~14%  |  Backend only ~9%  │
+  │                                                                      │
+  │  Still heavily operational even at 3–5 years. If you're at a WITCH  │
+  │  company and want to grow into Backend/Fullstack product roles,     │
+  │  the data suggests the path forward is outward — to SMEs, funded    │
+  │  startups, or GCCs.                                                 │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  SOONICORN  ·  ~8% of mid-level market                              │
+  │  Late-stage startups approaching unicorn status (Series C+)         │
+  │                                                                      │
+  │  AI/LLM ~19%  |  Backend ~20%  |  Fullstack ~16%                    │
+  │                                                                      │
+  │  Highest AI/LLM concentration of ANY company class at mid-level.    │
+  │  If you want to work on AI at 3–5 years experience, soonicorns     │
+  │  are your best bet — not MAANG.                                     │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MAANG  ·  ~7% of mid-level market  (vs ~5% overall)                │
+  │  Google, Meta, Apple, Amazon, Microsoft, Netflix                    │
+  │                                                                      │
+  │  ▲ OVER-INDEXED — mid-level is the MAANG hiring sweet spot.         │
+  │                                                                      │
+  │  Backend ~22%  |  Systems & Embedded ~14%  |  AI/LLM ~12%          │
+  │  Almost no QA (<1%)  |  Minimal Enterprise Platforms (~2%)          │
+  │                                                                      │
+  │  Highly specialized hiring. MAANG doesn't take mid-level            │
+  │  generalists. If you're going to make the jump, this is the         │
+  │  realistic window — they hire proportionally more at mid than at    │
+  │  any other stage.                                                    │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  GCC  ·  ~3% of mid-level market                                    │
+  │  Walmart Labs, Target India, Goldman GCC etc.                       │
+  │                                                                      │
+  │  Backend ~29%  |  Fullstack ~18%  |  Data Engineering ~12%          │
+  │                                                                      │
+  │  Data Engineering at ~12% vs ~5% market average — GCCs love         │
+  │  mid-level data engineers. Underrated move: good salary, global     │
+  │  exposure, solid work-life balance.                                  │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  INDIAN PRODUCT (LARGE)  ·  ~2% of mid-level market                 │
+  │  Flipkart, Razorpay, Swiggy, PhonePe, Zerodha etc.                 │
+  │                                                                      │
+  │  Backend ~37%  |  QA ~15%  |  Mobile ~11%  |  Frontend ~10%         │
+  │                                                                      │
+  │  Extreme backend concentration. If you're not a backend or mobile   │
+  │  developer, your odds at these companies are slim at mid-level.     │
+  │  But if you are — this is where Indian product engineering lives.   │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  FUNDED STARTUPS & EARLY STARTUPS  ·  ~4% combined                  │
+  │                                                                      │
+  │  Funded:  Backend ~23%  |  Fullstack ~19%  |  QA ~13%               │
+  │  Early:   Backend ~25%  |  AI/LLM ~15%    |  Fullstack ~14%         │
+  │                                                                      │
+  │  Funded startups want builders — balanced Backend/Fullstack mix.    │
+  │  Early startups lean harder into AI/LLM (~15%), second only to      │
+  │  soonicorns. If you want to be early on AI at a small company,      │
+  │  this is the pocket.                                                │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  UNICORN · ~1%  |  T1 GLOBAL · <1%                                  │
+  │                                                                      │
+  │  Small share at mid-level. Unicorns have the broadest role spread   │
+  │  (no single role above 20%). T1 Global (Uber, Stripe etc.) is      │
+  │  mostly Data Engineering and DevOps at mid.                         │
+  │                                                                      │
+  │  Both are real options but volume is low — treat as opportunistic   │
+  │  targets, not a primary strategy.                                    │
+  └──────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: INDUSTRY × ROLE MATCHMAKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Which industries want your specific profile at mid-level. Not a market
+  share table — a matchmaking guide.
+
+  IF YOU'RE A BACKEND DEVELOPER:
+    → Fintech wants you most: ~29% of fintech mid-level postings are
+      backend — the highest concentration of any major industry.
+    → Also strong: e-commerce (~27%), travel/hospitality (~37%),
+      social media (~40%), gaming (~29%), retail (~27%).
+    → Weakest fit: hardware/semi (<8%), pharma (<9%),
+      industrial manufacturing (<9%).
+
+  IF YOU'RE A FULLSTACK DEVELOPER:
+    → Logistics/supply chain (~29%), ERP/business process software (~35%),
+      real estate/proptech (~46%), and edtech (~31%) lean heavily on
+      fullstack at mid.
+    → Also strong: healthtech (~23%), SaaS (~22%),
+      data analytics platforms (~22%).
+    → Weakest fit: hardware/semi (~7%), social media (~6%).
+
+  IF YOU'RE IN ENTERPRISE PLATFORMS:
+    → IT consulting (~23%) is your dominant employer — nearly a quarter
+      of consulting mid-level roles are EP.
+    → Also: energy/oil & gas (~36%), ERP software (~18%),
+      pharma (~12%), industrial manufacturing (~11%).
+    → Industries with complex legacy systems that need engineers who
+      know SAP, Salesforce, ServiceNow inside out.
+
+  IF YOU'RE IN QA & TESTING:
+    → Logistics (~14%), healthtech (~18%), pharma (~18%),
+      legaltech (~21%), digital agencies (~14%) — industries with
+      compliance requirements and complex workflows.
+    → Weakest fit: e-commerce (<3%), retail (~5%).
+    → QA at mid is real demand, but concentrated in specific sectors.
+
+  IF YOU'RE IN SYSTEMS & EMBEDDED:
+    → Hardware/semiconductors: over half (~51%) of their postings are
+      Systems & Embedded. This industry IS your industry.
+    → Also: network security infra (~32%), industrial manufacturing
+      (~29%), automotive/mobility (~28%), telecom (~22%).
+    → Nearly invisible in: fintech (~1%), healthtech (~5%).
+
+  IF YOU'RE IN DEVOPS & PLATFORM ENGINEERING:
+    → Cloud infrastructure (~14%), cybersecurity (~12%),
+      social media (~15%), developer tools (~12%).
+    → Broad but shallow demand across most industries — DevOps is
+      needed everywhere but rarely the dominant hire.
+
+  IF YOU'RE IN AI & LLM APPLICATIONS:
+    → AI/ML platforms (~21%) is the obvious home.
+    → But also: e-commerce (~10%), HR tech (~10%).
+    → ~6% of overall mid-level market. Concentrated in growth-stage
+      companies, not evenly spread.
+
+  IF YOU'RE IN DATA ENGINEERING:
+    → Retail (~14%), food delivery (~15%), banking (~9%),
+      data analytics platforms (~10%).
+    → GCCs over-index on mid-level data engineers (~12% of GCC hiring).
+    → T1 Global companies (Uber, Stripe) — nearly 1 in 4 of their
+      mid-level hires are data engineers.
+
+  IF YOU'RE IN MOBILE DEVELOPMENT:
+    → Food delivery (~28%) — the most mobile-concentrated industry
+      by a wide margin.
+    → Also: gaming (~7%), automotive (~6%), e-commerce (~6%).
+    → ~3% of overall mid-level market. Niche, but the demand pockets
+      are very specific.
+
+  IF YOU'RE IN FRONTEND DEVELOPMENT:
+    → Travel/hospitality (~13%), edtech (~12%), media (~12%).
+    → ~5% of mid-level market. Frontend-specific roles are thinner
+      than you'd expect — many companies absorb frontend into
+      fullstack at this level.
+
+  IF YOU'RE IN DOMAIN-SPECIFIC DEVELOPMENT:
+    → Insurance (~17%), fintech (~12%), e-commerce (~11%),
+      banking (~11%).
+    → Industries with complex business logic that need engineers
+      who understand the domain, not just the stack.
+
+  IF YOU'RE IN DATA SCIENCE & ML:
+    → ~1% of mid-level market. Barely registers.
+    → This is fundamentally a senior-level role. At mid, the market
+      calls it "AI & LLM Applications" instead.
+
+  IF YOU'RE IN SECURITY ENGINEERING:
+    → Cybersecurity industry: ~10% of their postings. That's it.
+    → <1% of the overall mid-level market. This is a senior role.
+      Build the foundation now, harvest the demand at 6+ years.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: THE MID-LEVEL CROSSROADS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-level is where career trajectories diverge. The decisions you make
+  here — what to specialize in, where to work, what to build toward —
+  compound over the next decade.
+
+
+  THE SPECIALIZATION QUESTION
+
+    Generalist Software Engineer = ~3% of mid-level jobs. The market has
+    spoken.
+
+    But "specialize" doesn't mean "narrow." The top 3 roles (Backend,
+    Fullstack, Enterprise Platforms) account for ~45% of mid-level jobs —
+    safe but crowded. The sweet spot is deep expertise in one role with
+    working fluency in adjacent areas.
+
+    Low-competition niches exist: Security Engineering (<1%) and Data
+    Analytics (<1%) have far fewer postings but also far fewer qualified
+    candidates. If you're building toward these, the payoff comes at
+    senior level.
+
+
+  THE COMPANY CLASS MIGRATION
+
+    WITCH's structural decline at mid-level tells a clear story: this is
+    when engineers move on. The data shows natural destinations:
+
+    → Established SMEs (~20% of market): real ownership, competitive pay,
+      no brand-name interview gauntlet.
+    → GCCs: global exposure, work-life balance, and they over-hire data
+      engineers at mid.
+    → Funded startups: smaller but builder-oriented roles.
+    → MAANG at ~7% (vs ~5% overall): mid-level is the realistic window.
+      If it's going to happen, it's now.
+
+
+  THE AI QUESTION
+
+    AI/LLM is ~6% of the mid-level market. Present but not dominant.
+
+    It's concentrated in soonicorns (~19% of their hiring) and early
+    startups (~15%). MAANG AI hiring at mid is ~12% — meaningful but
+    selective.
+
+    Pragmatic advice: build AI-adjacent skills (LLM APIs, RAG pipelines,
+    prompt engineering) alongside your core foundation. An all-in pivot
+    away from a strong Backend/Fullstack base is premature at 3–5 years.
+    The engineers who will benefit most from the AI wave are the ones who
+    can build production systems around it — and that's a backend skill.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: TRANSITION GUIDE — MID → SENIOR (6–10 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  WHAT CHANGES
+
+    → Ownership scope: feature → system or service
+    → You're expected to DRIVE technical decisions, not just execute
+    → Cross-team influence and stakeholder management become hiring signals
+    → Mentoring track record matters — even informal
+    → "Senior" at a 30-person startup ≠ "Senior" at MAANG. Calibrate.
+
+
+  SKILLS TO BUILD NOW
+
+    → System design and architecture thinking
+    → Cross-functional communication (product, design, business)
+    → Technical leadership signals: design docs, code reviews, onboarding
+      new engineers
+    → Deep expertise in one domain + working breadth in adjacent areas
+
+
+  COMMON ROLE SHIFTS AT THIS TRANSITION
+
+    → Fullstack engineers often specialize into Backend at senior level —
+      the market rewards depth over breadth at 6+ years
+    → QA engineers need to move toward SDET / platform QA / test infra.
+      Generic manual QA thins out dramatically at senior.
+    → Enterprise Platforms engineers either go deep (architect-level
+      SAP/Salesforce) or pivot toward Backend/DevOps
+    → DevOps at senior starts looking like Platform Engineering / SRE —
+      the title and scope shift upward
+
+
+  COMPANY CLASS DYNAMICS AT SENIOR (preview)
+
+    → MNC Tech's share grows at senior — they prefer experienced hires
+    → MAANG's window narrows. Senior MAANG hiring is more selective and
+      often referral-driven.
+    → Startups may promote you to "senior" faster, but the title may not
+      transfer to larger companies. Calibrate for where you want to be
+      in 5 years, not just the next title bump.
+
+
+================================================================================
+                              END OF CONTENT PLAN
+================================================================================

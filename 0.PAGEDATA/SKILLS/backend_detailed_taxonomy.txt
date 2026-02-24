@@ -1,0 +1,257 @@
+================================================================================
+DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN) — BACKEND DEVELOPMENT
+================================================================================
+
+Data Source: Analysis across multiple seniority levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+Note: Due to file size constraints, this document presents the framework and
+key categories. Full skill enumeration available in source data files.
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         ENTRY LEVEL (0 years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES (20+):
+- Programming Languages (VERY HIGH): Java, Python, JavaScript, C/C++, C#, Go
+- Databases (HIGH): PostgreSQL, MySQL, SQL, MongoDB, Redis
+- Java Ecosystem (MID): Spring Boot, Maven, Hibernate, JUnit
+- Version Control (MID): Git, GitHub
+- Cloud Platforms (LOW): AWS, Azure, GCP services
+- Containerization & Orchestration (LOW): Docker, Kubernetes
+- React Ecosystem (LOW): React
+- Messaging & Event Streaming (LOW): Kafka
+
+TOP KNOWLEDGE CATEGORIES (15+):
+- CS Fundamentals [VERY HIGH]
+- Architecture Styles [HIGH]: Microservices, API-first
+- System Design Practices [HIGH]
+- REST API Practices [MID]
+- Observability Practices [MID]
+- Development Process - Agile Methodologies [MID]
+- CI/CD Practices [LOW]
+- Programming General Concepts [LOW]
+- Security General [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       JUNIOR LEVEL (0-2 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES (30+):
+- Programming Languages (VERY HIGH): Java, Python, JavaScript/TypeScript, Go,
+  C/C++, C#
+- Databases (VERY HIGH): PostgreSQL, MySQL, Oracle, SQL Server, MongoDB,
+  DynamoDB, Redis, Elasticsearch
+- Java Ecosystem (HIGH): Spring Boot, Spring Framework, Hibernate, Maven,
+  Gradle, JUnit, Spring Security
+- Cloud Platforms (HIGH): AWS, Azure, GCP services
+- Containerization & Orchestration (HIGH): Docker, Kubernetes, EKS
+- Version Control (HIGH): Git, GitHub, GitLab
+- Messaging & Event Streaming (MID): Kafka, RabbitMQ, SQS
+- React Ecosystem (MID): React
+- CI/CD (MID): Jenkins, GitHub Actions, GitLab CI/CD
+
+TOP KNOWLEDGE CATEGORIES (40+):
+- CS Fundamentals [VERY HIGH]
+- Architecture Styles [VERY HIGH]: Microservices, SOA, Cloud-native
+- System Design Practices [HIGH]
+- REST API Practices [HIGH]
+- CI/CD Practices [HIGH]
+- Development Process - Agile Methodologies [HIGH]
+- Observability Practices [MID]
+- Programming General [MID]
+- DevOps General [MID]
+- Concurrency Concepts [MID]
+- DB Design [MID]
+- Security General [MID]
+- Resilience Patterns [MID]
+- Testing Practices [MID]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        MID LEVEL (2-5 years)                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES (40+):
+- Programming Languages (VERY HIGH): Java, Python, JavaScript/TypeScript, Go,
+  C/C++, C#, Scala, Kotlin
+- Databases (VERY HIGH): PostgreSQL, MySQL, Oracle, SQL Server, MongoDB,
+  DynamoDB, Redis, Elasticsearch, Cassandra
+- Java Ecosystem (VERY HIGH): Spring Boot, Spring Framework, Spring Security,
+  Hibernate, Maven, Gradle, JUnit, Spring Cloud, Spring Data
+- Cloud Platforms (VERY HIGH): AWS, Azure, GCP services across compute, storage,
+  databases, messaging
+- Containerization & Orchestration (VERY HIGH): Docker, Kubernetes, EKS, AKS,
+  GKE, Helm
+- Messaging & Event Streaming (HIGH): Kafka, RabbitMQ, cloud messaging
+- Version Control (HIGH): Git, GitHub, GitLab
+- CI/CD (HIGH): Jenkins, GitHub Actions, GitLab CI/CD, Azure DevOps
+- React Ecosystem (MID): React
+- Monitoring & Observability (MID): Prometheus, Grafana, Datadog
+
+TOP KNOWLEDGE CATEGORIES (50+):
+- Architecture Styles [VERY HIGH]: Microservices, SOA, Serverless, Event-driven
+- System Design Practices [VERY HIGH]: Distributed systems, Cloud architecture
+- CS Fundamentals [VERY HIGH]
+- REST API Practices [VERY HIGH]
+- CI/CD Practices [VERY HIGH]
+- Development Process - Agile [HIGH]
+- Observability Practices [HIGH]
+- Programming General [HIGH]
+- DevOps General [HIGH]
+- Concurrency Concepts [MID]
+- DB Design & Operations [MID]
+- Security General [MID]
+- Resilience Patterns [MID]
+- Testing Practices [MID]
+- API General [MID]
+- Scaling Strategies [MID]
+- Authentication & Authorization [MID]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       SENIOR LEVEL (5-8 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES (45+):
+- Programming Languages (VERY HIGH): Java, Python, JavaScript/TypeScript, Go,
+  C/C++, C#, Scala, Kotlin
+- Databases (VERY HIGH): PostgreSQL, MySQL, Oracle, SQL Server, MongoDB,
+  DynamoDB, Redis, Elasticsearch, Cassandra, HBase
+- Java Ecosystem (VERY HIGH): Spring Boot, Spring Framework, Spring Security,
+  Spring Cloud, Hibernate, Maven, Gradle, JUnit, Spring Data
+- Cloud Platforms (VERY HIGH): Comprehensive AWS, Azure, GCP service coverage
+- Containerization & Orchestration (VERY HIGH): Docker, Kubernetes, managed
+  services, Helm, Istio
+- Messaging & Event Streaming (VERY HIGH): Kafka, RabbitMQ, cloud messaging
+- Version Control (VERY HIGH): Git, GitHub, GitLab
+- CI/CD (VERY HIGH): Jenkins, GitHub Actions, GitLab CI/CD, comprehensive
+  automation
+- Monitoring & Observability (HIGH): Prometheus, Grafana, Datadog, distributed
+  tracing
+- Infrastructure as Code (MID): Terraform, CloudFormation
+
+TOP KNOWLEDGE CATEGORIES (55+):
+- Architecture Styles [VERY HIGH]
+- System Design Practices [VERY HIGH]
+- CS Fundamentals [VERY HIGH]
+- REST API Practices [VERY HIGH]
+- CI/CD Practices [VERY HIGH]
+- Development Process - Agile [VERY HIGH]
+- Observability Practices [HIGH]
+- Programming General [HIGH]
+- DevOps General [HIGH]
+- Concurrency Concepts [HIGH]
+- DB Design & Operations [HIGH]
+- Security General [HIGH]
+- Resilience Patterns [HIGH]
+- Testing Practices [HIGH]
+- API General [HIGH]
+- Scaling Strategies [HIGH]
+- Authentication & Authorization [MID]
+- Deployment Strategies [MID]
+- Encryption & Cryptography [MID]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        STAFF LEVEL (8+ years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES (50+):
+- Programming Languages (VERY HIGH): Java, Python, JavaScript/TypeScript, Go,
+  C/C++, Scala, Kotlin
+- Databases (VERY HIGH): PostgreSQL, Oracle, MySQL, MongoDB, Redis,
+  Elasticsearch, Cassandra
+- Java Ecosystem (VERY HIGH): Spring Boot, Spring Framework, Spring Security,
+  Spring Cloud, comprehensive ecosystem mastery
+- Cloud Platforms (VERY HIGH): Deep AWS, Azure, GCP expertise
+- Containerization & Orchestration (VERY HIGH): Kubernetes, Docker, service
+  mesh, advanced patterns
+- Messaging & Event Streaming (VERY HIGH): Kafka ecosystem mastery
+- Version Control (VERY HIGH): Git platforms
+- CI/CD (VERY HIGH): Advanced automation and delivery
+- Monitoring & Observability (VERY HIGH): Comprehensive observability stack
+- Infrastructure as Code (HIGH): Terraform, multi-cloud provisioning
+
+TOP KNOWLEDGE CATEGORIES (60+):
+- Architecture Styles [VERY HIGH]
+- System Design Practices [VERY HIGH]
+- CS Fundamentals [VERY HIGH]
+- REST API Practices [VERY HIGH]
+- CI/CD Practices [VERY HIGH]
+- Development Process - Agile [VERY HIGH]
+- Observability Practices [VERY HIGH]
+- Programming General [VERY HIGH]
+- DevOps General [VERY HIGH]
+- Concurrency Concepts [HIGH]
+- DB Design & Operations [HIGH]
+- Security General [HIGH]
+- Resilience Patterns [HIGH]
+- Testing Practices [HIGH]
+- API General [HIGH]
+- Scaling Strategies [HIGH]
+- Authentication & Authorization [HIGH]
+- Deployment Strategies [HIGH]
+- Encryption & Cryptography [MID]
+- Messaging & Integration Patterns [MID]
+
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core Language Ecosystem:
+                              Entry  Junior    Mid  Senior   Staff
+Java / Spring                62.7%   48.1%  54.2%   60.6%  64.3%
+C# / .NET                     3.4%   13.7%  13.1%   13.0%  10.7%
+Language-Agnostic            18.6%   12.2%  12.3%    7.8%   7.1%
+Go Backend                    1.7%   10.4%   7.6%    6.5%   7.1%
+Node.js / JS Backend          6.8%    8.9%   6.6%    5.6%   3.6%
+Python Backend                6.8%    6.7%   6.1%    6.5%   7.1%
+
+Auxiliary Skill Clusters:
+                              Entry  Junior    Mid  Senior   Staff
+Messaging & Event-Driven     20.3%   53.3%  60.5%   61.1%  57.1%
+Cloud & Infrastructure       32.2%   59.3%  61.7%   58.3%  50.0%
+API Design & Integration     35.6%   53.3%  54.9%   52.8%  35.7%
+DevOps / CI/CD               32.2%   48.9%  52.2%   48.1%  42.9%
+Frontend Overlap             18.6%   27.4%  30.7%   29.6%  21.4%
+Auth & Security              15.3%   23.7%  26.6%   25.0%  14.3%
+Big Data                      1.7%    3.7%   4.4%    5.6%   7.1%
+AI / LLM Integration          1.7%    3.0%   4.4%    4.6%   7.1%
+
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                                    ENTRY  JUNIOR     MID  SENIOR  STAFF
+------------------------------------------------------------------------------------
+Programming Languages                    VERY HIGH VERY  VERY   VERY    VERY
+                                                   HIGH  HIGH   HIGH    HIGH
+Databases                                   HIGH   VERY  VERY   VERY    VERY
+                                                   HIGH  HIGH   HIGH    HIGH
+Java Ecosystem                              MID   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Cloud Platforms                             LOW   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Containerization & Orchestration            LOW   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Version Control                             MID   HIGH  HIGH   VERY    VERY
+                                                                HIGH    HIGH
+Messaging & Event Streaming                 LOW    MID  HIGH   VERY    VERY
+                                                                HIGH    HIGH
+React Ecosystem                             LOW    MID   MID     MID     MID
+CI/CD                                    ABSENT    MID  HIGH   VERY    VERY
+                                                                HIGH    HIGH
+Monitoring & Observability               ABSENT ABSENT  MID    HIGH    VERY
+                                                                        HIGH
+.NET Ecosystem                           ABSENT    LOW   MID     MID     MID
+Infrastructure as Code                   ABSENT ABSENT  LOW     MID    HIGH
+Python Ecosystem                         ABSENT    LOW   LOW     LOW     LOW
+JavaScript & Node.js Ecosystem           ABSENT    LOW   LOW     LOW     LOW
+Authentication & Authorization           ABSENT    LOW   MID     MID     MID
+Security Tools & Practices               ABSENT ABSENT  LOW     MID     LOW
+Angular Ecosystem                        ABSENT    LOW   LOW     LOW  ABSENT
+API Development & Integration            ABSENT ABSENT   LOW     LOW     MID
+Frontend Frameworks & Libraries          ABSENT ABSENT   LOW     LOW     LOW
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.

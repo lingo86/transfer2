@@ -1,0 +1,102 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Domain-Specific Development",
+  "core_distribution": {
+    "aggregate": {
+      "ds_general_swe": "56.3%",
+      "ds_fintech": "20.0%",
+      "ds_cms_content": "9.7%",
+      "ds_cad_engineering": "8.6%",
+      "ds_healthcare": "3.6%",
+      "ds_game": "1.4%"
+    },
+    "ENTRY LEVEL": {
+      "ds_general_swe": "52.4%",
+      "ds_cad_engineering": "19.0%",
+      "ds_fintech": "9.5%",
+      "ds_healthcare": "9.5%",
+      "ds_game": "4.8%"
+    },
+    "JUNIOR LEVEL": {
+      "ds_general_swe": "63.0%",
+      "ds_cad_engineering": "13.4%",
+      "ds_fintech": "10.1%",
+      "ds_game": "5.9%",
+      "ds_healthcare": "4.2%",
+      "ds_cms_content": "3.4%"
+    },
+    "MID LEVEL": {
+      "ds_general_swe": "54.7%",
+      "ds_fintech": "17.6%",
+      "ds_cms_content": "13.3%",
+      "ds_cad_engineering": "9.7%",
+      "ds_healthcare": "3.0%",
+      "ds_game": "1.3%"
+    },
+    "SENIOR LEVEL": {
+      "ds_general_swe": "56.3%",
+      "ds_fintech": "25.6%",
+      "ds_cms_content": "7.2%",
+      "ds_cad_engineering": "5.9%",
+      "ds_healthcare": "3.9%",
+      "ds_game": "0.6%"
+    },
+    "STAFF LEVEL": {
+      "ds_general_swe": "62.5%",
+      "ds_fintech": "24.0%",
+      "ds_cad_engineering": "6.2%",
+      "ds_healthcare": "5.2%",
+      "ds_cms_content": "2.1%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_devops_cicd": "57.1%",
+      "aux_enterprise": "56.4%",
+      "aux_cloud_infra": "42.0%",
+      "aux_frontend": "27.1%",
+      "aux_messaging": "15.7%",
+      "aux_mobile": "7.2%"
+    },
+    "ENTRY LEVEL": {
+      "aux_enterprise": "47.6%",
+      "aux_frontend": "23.8%",
+      "aux_cloud_infra": "14.3%",
+      "aux_devops_cicd": "14.3%",
+      "aux_messaging": "9.5%",
+      "aux_mobile": "9.5%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_enterprise": "47.1%",
+      "aux_devops_cicd": "43.7%",
+      "aux_cloud_infra": "31.1%",
+      "aux_frontend": "20.2%",
+      "aux_messaging": "10.1%",
+      "aux_mobile": "4.2%"
+    },
+    "MID LEVEL": {
+      "aux_devops_cicd": "58.2%",
+      "aux_enterprise": "54.3%",
+      "aux_cloud_infra": "35.1%",
+      "aux_frontend": "28.6%",
+      "aux_messaging": "11.2%",
+      "aux_mobile": "8.4%"
+    },
+    "SENIOR LEVEL": {
+      "aux_enterprise": "61.6%",
+      "aux_devops_cicd": "56.8%",
+      "aux_cloud_infra": "50.2%",
+      "aux_frontend": "26.9%",
+      "aux_messaging": "21.4%",
+      "aux_mobile": "6.8%"
+    },
+    "STAFF LEVEL": {
+      "aux_cloud_infra": "76.0%",
+      "aux_devops_cicd": "75.0%",
+      "aux_enterprise": "59.4%",
+      "aux_messaging": "31.2%",
+      "aux_frontend": "25.0%",
+      "aux_mobile": "1.0%"
+    }
+  }
+}

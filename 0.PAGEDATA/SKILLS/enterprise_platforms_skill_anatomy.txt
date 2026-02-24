@@ -1,0 +1,283 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL) — ENTERPRISE PLATFORMS
+================================================================================
+
+Enterprise platform developers are custodians of business-critical systems that
+run organizations. Your role centers on configuring, extending, and integrating
+platforms like SAP, Salesforce, ServiceNow, or Power Platform—systems that
+manage everything from customer relationships to supply chains to IT services.
+
+Unlike building from scratch, you're working within established ecosystems with
+their own languages, patterns, and constraints. Success requires mastering both
+the platform's proprietary stack and the integration bridges that connect it to
+the wider enterprise landscape.
+
+
+CORE TECHNOLOGIES — PLATFORM ECOSYSTEMS (100% of postings)
+--------------------------------------------------------------------------------
+
+The enterprise platforms market divides into six major ecosystems, each with
+distinct tooling and specialization. SAP and "Other ERP/CRM" systems dominate
+at roughly 25% and 22% respectively, while integration specialists occupy 18%.
+Salesforce, Power Platform, and ServiceNow each claim 10-14% of demand.
+
+SAP Developer Ecosystem (24.7% of postings):
+  SAP Development Tools
+    • ABAP, SAP Fiori, SAPUI5, SAP BTP, CDS Views, OData, SAP CAP
+
+  SAP Functional Modules
+    • SAP S/4HANA, SAP MM, SAP SD, SAP FI/CO, SAP PP, SAP FICO, SAP HCM,
+      SAP WM, SAP PS, SAP QM
+
+  SAP Administration
+    • SAP Basis, SAP Solution Manager
+
+
+Salesforce Developer Ecosystem (13.8% of postings):
+  Salesforce CRM
+    • Salesforce, Sales Cloud, Service Cloud, Marketing Cloud, Commerce Cloud,
+      Experience Cloud, Salesforce Platform
+
+  Salesforce Development
+    • Apex, Lightning Web Components, Visualforce, SOQL, SOSL, Salesforce DX
+
+
+ServiceNow Developer Ecosystem (10.3% of postings):
+  ServiceNow Platform
+    • ServiceNow, ServiceNow Platform, GlideScript, Flow Designer
+
+  ServiceNow Modules
+    • ITSM, ITOM, CMDB, ServiceNow HRSD, ServiceNow CSM, ServiceNow SecOps,
+      ITAM
+
+  ServiceNow Development
+    • ServiceNow IntegrationHub, ServiceNow Scripting
+
+
+Power Platform / Low-Code Ecosystem (11.0% of postings):
+  Microsoft Power Platform
+    • Power Apps, Power Automate, Power BI, Dataverse, PowerApps
+
+  Enterprise LCNC
+    • SharePoint, Pega, OutSystems, Mendix, Appian
+
+
+Enterprise Integration Ecosystem (17.9% of postings):
+  Integration Platforms
+    • MuleSoft, Dell Boomi, Informatica, Tibco, IBM Integration Bus, SAP PI/PO
+
+  iPaaS & Automation
+    • Workato, Zapier, Microsoft Power Automate
+
+  RPA
+    • UiPath, Blue Prism, Automation Anywhere
+
+  API Infrastructure
+    • Apigee, Kong, MuleSoft Anypoint, WSO2, Swagger/OpenAPI, Postman, XML,
+      XSLT, XPath
+
+
+Other ERP/CRM Ecosystem (22.2% of postings):
+  ERP Platforms
+    • Oracle ERP Cloud, Oracle E-Business Suite, Microsoft Dynamics 365,
+      Workday, NetSuite, Infor, IFS
+
+  CRM Platforms
+    • Microsoft Dynamics CRM, Oracle CRM, Zoho CRM, HubSpot
+
+  Adobe Marketing & Experience
+    • Adobe Experience Manager, Adobe Analytics, Adobe Campaign
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (40% mention)
+--------------------------------------------------------------------------------
+
+Regardless of your platform specialty, you'll write code in general-purpose
+languages. JavaScript and TypeScript power most modern UIs and integration
+scripts (20% of postings), while Java remains the enterprise backbone for
+custom extensions and middleware (13%). Python appears in automation and data
+tasks (9%), and C# dominates the Microsoft ecosystem (6%). Version control
+through Git and issue tracking systems are baseline expectations (6%).
+
+Beyond coding syntax, enterprise platform work assumes foundational CS knowledge
+—data structures, algorithms, complexity analysis—mentioned in 46% of postings.
+You're expected to understand how enterprise systems are built: database design
+and operations (19%), REST APIs and integration patterns (34%), CI/CD practices
+(13%), and core architecture styles like microservices and event-driven systems
+(20%). Testing fundamentals, observability, and deployment strategies round out
+the technical baseline that lets you work confidently across any platform.
+
+Agile methodologies appear in 40% of job descriptions, reflecting how platform
+teams balance ongoing configuration work with sprint-based delivery. SRE
+practices (31%) and general development lifecycle knowledge (26%) signal that
+these aren't just development roles—you're also responsible for reliability,
+monitoring, and operational excellence in production systems.
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (44% mention)
+--------------------------------------------------------------------------------
+
+ETL & Data Integration (44.0% of postings):
+Nearly half of enterprise platform roles involve moving data between systems.
+You'll encounter ETL platforms like Talend, Informatica PowerCenter, and SSIS,
+alongside modern approaches using Apache Airflow or dbt. Low-code tools like
+Alteryx simplify transformations, while change data capture solutions keep
+systems synchronized. This layer is where platforms stop being islands.
+
+Database & SQL (40.2% of postings):
+Enterprise platforms sit atop relational databases, so SQL fluency is critical.
+You'll write queries, optimize indexes, and understand database-specific
+features across Oracle, SQL Server, PostgreSQL, and MySQL. Some roles extend
+into NoSQL for specific use cases like document storage (MongoDB) or caching
+(Redis), but the core remains relational.
+
+CI/CD & DevOps (32.3% of postings):
+Modern platform development means automated deployments. Git platforms like
+GitHub, GitLab, or Azure DevOps manage your code, while CI/CD tools like
+Jenkins, Azure Pipelines, or GitLab CI orchestrate testing and releases.
+Container knowledge (Docker, Kubernetes) appears in 16% of postings, mostly
+for integration layers and microservices surrounding the platform core.
+
+Cloud Infrastructure (30.4% of postings):
+Enterprise platforms increasingly live in the cloud. AWS, Azure, and GCP
+provide the hosting infrastructure, with Azure dominant in the Microsoft stack
+and AWS common for SAP. You'll provision services, configure networking, and
+manage identity—cloud fluency is no longer optional.
+
+Frontend Development (24.3% of postings):
+Platform customization often means building user interfaces. HTML, CSS, and
+JavaScript are baseline, with Angular (20%) and React (17%) leading framework
+demand. You're not building consumer apps, but you are creating the screens
+where business users interact with critical data.
+
+Java & .NET Development (24.0% of postings):
+When platform capabilities fall short, you extend them with custom code. Java
+appears in 37% of these roles via Spring Boot, Hibernate, and enterprise APIs,
+particularly around SAP and Oracle systems. .NET (24%) dominates Dynamics and
+SharePoint extensions through ASP.NET and Entity Framework.
+
+BI & Reporting (13.6% of postings):
+Platforms generate data; stakeholders need insights. Enterprise BI tools like
+Tableau, Power BI, and SAP BusinessObjects sit on top, turning transactional
+records into dashboards and reports. Oracle BI and Microsoft's stack serve
+their respective ecosystems.
+
+CAD & Engineering Software (2.1% of postings):
+A specialized niche exists at the intersection of enterprise platforms and
+engineering systems. PLM platforms like Siemens Teamcenter integrate with ERP
+for manufacturing workflows, requiring knowledge of both enterprise platforms
+and product lifecycle management.
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+CS Fundamentals (46.0%)
+Data structures, algorithms, and computational thinking remain foundational
+even when working within proprietary platforms. You'll optimize queries,
+design efficient data flows, and debug complex logic.
+
+Development Process - Agile Methodologies (39.7%)
+Platform teams work in sprints, with iterative delivery of features and
+configurations. Scrum, Kanban, and user story practices shape daily work.
+
+SRE Practices (31.1%)
+Reliability engineering matters deeply in enterprise contexts where downtime
+costs millions. Monitoring, incident response, SLOs, and post-mortems are
+part of platform ownership.
+
+Development Process - Lifecycle (25.7%)
+Understanding SDLC phases—from requirements through deployment to maintenance
+—helps you navigate enterprise governance and change control processes.
+
+Programming General Concepts (20.7%)
+Core programming principles like modularity, reusability, and clean code
+apply even when writing platform-specific scripts or configurations.
+
+API Design & Integration (19.7%)
+RESTful principles, API versioning, and integration patterns define how
+platforms communicate. This knowledge bridges proprietary systems.
+
+Development Process - Practices (18.4%)
+Code reviews, pair programming, refactoring, and technical debt management
+shape team dynamics and code quality.
+
+System Design Practices (14.3%)
+Scalability, fault tolerance, and distributed system patterns inform how
+you architect solutions that span multiple enterprise systems.
+
+REST API Practices (14.0%)
+HTTP methods, status codes, authentication flows, and REST conventions are
+the lingua franca of enterprise integration.
+
+CI/CD Practices (12.9%)
+Automated testing, continuous integration, and deployment pipelines reduce
+manual errors and accelerate delivery cycles.
+
+DevOps General Concepts (12.8%)
+Infrastructure as code, configuration management, and operational automation
+blur the line between development and operations.
+
+Non-REST API Protocols (10.9%)
+SOAP, GraphQL, gRPC, and message queues supplement REST for specific
+integration scenarios and legacy system compatibility.
+
+Architecture General Concepts (10.3%)
+Separation of concerns, layered architectures, and design patterns guide
+structural decisions in complex enterprise environments.
+
+Testing Levels (10.1%)
+Unit tests, integration tests, system tests, and UAT form the quality
+assurance scaffold for enterprise platform changes.
+
+Architecture Styles (9.8%)
+Microservices, event-driven architecture, and service-oriented design
+influence how modern enterprise systems are decomposed and integrated.
+
+Database Operations (9.7%)
+Backup, recovery, indexing, and query optimization keep enterprise data
+systems healthy and performant.
+
+Deployment Strategies (9.2%)
+Blue-green deployments, canary releases, and rollback procedures minimize
+risk when updating production enterprise platforms.
+
+Database Design (8.8%)
+Normalization, schema design, and relational modeling underpin the data
+structures that enterprise platforms rely upon.
+
+Testing Practices (8.3%)
+Test-driven development, test automation, and regression testing maintain
+confidence in platform customizations and integrations.
+
+Data Pipeline Concepts (7.9%)
+Batch processing, streaming, data validation, and orchestration patterns
+govern how data flows through enterprise architectures.
+
+AI & ML General Concepts (6.6%)
+Emerging use cases embed AI into enterprise workflows—predictive analytics,
+intelligent automation, and ML-driven recommendations.
+
+UI/UX Practices (6.3%)
+Usability principles and accessibility standards ensure enterprise platform
+interfaces serve diverse user populations effectively.
+
+Programming Paradigms (5.6%)
+Object-oriented, functional, and declarative approaches each find their
+place in platform development and scripting contexts.
+
+Observability Practices (5.4%)
+Logging, metrics, tracing, and dashboards provide visibility into platform
+health and user behavior in production environments.
+
+Testing General Concepts (5.2%)
+Test coverage, test pyramids, and quality metrics guide testing strategy
+across platform customization and integration work.
+
+Resilience Patterns (4.6%)
+Circuit breakers, retries, timeouts, and graceful degradation handle the
+inevitable failures in distributed enterprise systems.
+
+Infrastructure General Concepts (4.4%)
+Networking, security, compute, and storage fundamentals inform cloud and
+on-premise infrastructure decisions.

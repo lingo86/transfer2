@@ -1,0 +1,418 @@
+================================================================================
+                    /levels/staff — STAFF-LEVEL SOFTWARE ENGINEER
+                           (10+ Years Experience)
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  LEVEL CLASSIFICATION · 10+ YEARS EXPERIENCE
+
+  Staff-Level Software Engineer
+
+  Rare air. The market is small, the bar is high, and most paths here
+  don't run through job boards.
+
+  Staff-level accounts for roughly 6% of all software engineering
+  postings. That number understates how scarce the opportunity is —
+  most staff positions are filled through internal promotions, referral
+  networks, and executive recruiting. What you see in the open market
+  is the fraction that couldn't be filled internally. The roles that
+  do appear are deeply specialized: infrastructure, architecture, and
+  AI systems work. If you're here, you already know your domain. The
+  question is where the market values it most.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: ROLE LANDSCAPE AT STAFF LEVEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  The role distribution at staff level is the most infrastructure-heavy
+  of any level. Feature-building roles recede; platform, systems, and
+  architecture roles dominate.
+
+  Backend Development (~20%) remains the volume leader but is actually
+  at its lowest relative share. Backend at staff is system architecture
+  and technical strategy — not feature development.
+
+  Systems & Embedded (~13%) is dramatically over-indexed vs overall
+  (~10%). Staff is where this role peaks. Hardware/semiconductor
+  companies dedicate ~68% of their staff hiring to Systems & Embedded —
+  the most concentrated role×industry pairing in the entire dataset.
+
+  DevOps & Platform Engineering (~11%) hits its highest share at any
+  level (vs ~8% overall). At staff, this is infrastructure strategy:
+  designing deployment architectures, reliability frameworks, and
+  platform tooling for the entire organization. MAANG dedicates ~28%
+  of its staff hiring to DevOps. T1 Global (Uber, Stripe) matches at
+  ~27%.
+
+  AI & LLM Applications (~9%) peaks at staff level (vs ~6% overall).
+  This is the most over-indexed role at staff. Companies hiring staff
+  AI engineers want architects who can design production LLM systems,
+  inference infrastructure, and ML pipelines at organizational scale.
+  MNC Non-Tech dedicates ~16% and GCCs ~16% of their staff hiring to
+  AI — banks and global capability centers are the surprise employers.
+
+  Data Engineering (~7%) is at its highest share. Staff data engineers
+  own data platform strategy. Data analytics platforms dedicate ~22%
+  of their staff hiring here.
+
+  Enterprise Platforms (~7%) drops from mid-level's ~13%. The
+  implementer layer is gone; what remains are principal architects
+  setting platform strategy.
+
+  QA & Testing (~3%) has nearly vanished. Down from ~15% at junior to
+  ~3% at staff. The few staff QA roles that exist are test architecture
+  and quality platform leadership.
+
+  Security Engineering (~3%) doubles its share from senior (~1.5%).
+  Staff is where security expertise commands real organizational
+  authority. Unicorns dedicate ~17% of their staff hiring to security.
+
+  Frontend Development (~1%) and Mobile Development (~1%) are
+  effectively gone. At staff level, these have fully merged into
+  fullstack or platform-specific architectural roles.
+
+  Generalist Software Engineer (~3%) persists — these are principal
+  engineers at Indian Product (Large) companies (~50% of their staff
+  hiring) and consulting architects.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  The employer mix at staff is the most concentrated of any level.
+  Three company classes account for 70% of all staff postings.
+  Startups and small shops have nearly disappeared.
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC TECH (LEGACY)  ·  ~30% of staff market  (vs ~25% overall)      │
+  │  IBM, Cisco, Oracle, Qualcomm, VMware etc.                          │
+  │                                                                      │
+  │  ▲ PEAKS AT STAFF — the single largest employer at this level.      │
+  │                                                                      │
+  │  Systems & Embedded ~29%  |  Backend ~15%  |  DevOps ~9%            │
+  │  Enterprise Platforms ~9%  |  AI/LLM ~9%                            │
+  │                                                                      │
+  │  Nearly 1 in 3 staff hires are Systems & Embedded. This is the      │
+  │  structural home for principal embedded engineers — chip architects, │
+  │  firmware leads, kernel-level experts. AI/LLM at ~9% reflects       │
+  │  legacy MNCs investing in AI infrastructure leadership.              │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  ESTABLISHED SME  ·  ~20% of staff market                            │
+  │                                                                      │
+  │  Backend ~33%  |  Fullstack ~14%  |  DevOps ~10%                    │
+  │  Systems & Embedded ~10%  |  Data Engineering ~10%                  │
+  │                                                                      │
+  │  Backend at ~33% is the highest of any class at staff. SMEs hiring  │
+  │  staff engineers want someone who can own the entire backend        │
+  │  architecture. Data Engineering at ~10% is also the highest of any  │
+  │  class — SMEs with complex data needs hire staff-level data         │
+  │  platform architects.                                                │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC NON-TECH  ·  ~20% of staff market  (vs ~19% overall)           │
+  │  Goldman Sachs, JP Morgan, Deloitte etc.                            │
+  │                                                                      │
+  │  In line — but the hiring profile is radically different from mid.  │
+  │                                                                      │
+  │  Fullstack ~28%  |  AI/LLM ~16%  |  Backend ~14%                   │
+  │  DevOps ~10%  |  Enterprise Platforms ~9%                           │
+  │                                                                      │
+  │  AI/LLM at ~16% is the headline. Banks and financial institutions   │
+  │  are hiring staff-level AI architects — this is not experimental    │
+  │  work. These are leaders designing production AI systems for        │
+  │  trading, risk, and compliance. EP drops from ~28% at mid to ~9%   │
+  │  — the implementer army is gone, replaced by architects.            │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  GCC  ·  ~7% of staff market  (vs ~4% overall)                      │
+  │                                                                      │
+  │  ▲ OVER-INDEXED — GCCs invest heavily in staff-level talent.        │
+  │                                                                      │
+  │  Backend ~28%  |  AI/LLM ~16%  |  Data Engineering ~14%             │
+  │  DevOps ~14%                                                        │
+  │                                                                      │
+  │  GCC staff hiring is infrastructure-first: Data Engineering + DevOps│
+  │  = ~28% combined. AI/LLM at ~16% mirrors MNC Non-Tech — global     │
+  │  companies are building AI leadership in their India centers. GCC   │
+  │  share nearly doubles from senior (~4%) to staff (~7%). This is     │
+  │  one of the most realistic paths to a staff-level role with global  │
+  │  scope.                                                              │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  SOONICORN  ·  ~6% of staff market                                   │
+  │                                                                      │
+  │  Backend ~26%  |  Fullstack ~15%  |  DevOps ~15%                    │
+  │  Enterprise Platforms ~8%  |  QA ~7%                                │
+  │                                                                      │
+  │  DevOps at ~15% is strong. At staff, soonicorns need platform       │
+  │  leaders to scale their infrastructure. AI/LLM drops to ~4% from   │
+  │  ~14% at senior — soonicorns hire AI at mid/senior but want        │
+  │  infrastructure architects at staff.                                 │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  UNICORN  ·  ~4% of staff market  (vs ~2% overall)                   │
+  │                                                                      │
+  │  ▲ Over-indexed — unicorns value defined IC ladders.                │
+  │                                                                      │
+  │  Backend ~19%  |  Security ~17%  |  Data Engineering ~11%           │
+  │  Systems & Embedded ~11%  |  Fullstack ~11%  |  DevOps ~11%        │
+  │                                                                      │
+  │  Security at ~17% is the highest of ANY company class at staff.     │
+  │  Unicorns at scale invest in security leadership. The broadest      │
+  │  role distribution at staff — no single role above ~19%.             │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MAANG  ·  ~4% of staff market  (vs ~5% overall)                     │
+  │  Google, Meta, Apple, Amazon, Microsoft, Netflix                    │
+  │                                                                      │
+  │  In line — but almost nothing like MAANG hiring at other levels.    │
+  │                                                                      │
+  │  DevOps ~28%  |  AI/LLM ~21%  |  Fullstack ~9%                     │
+  │  Systems & Embedded ~7%  |  Backend ~7%                             │
+  │                                                                      │
+  │  DevOps + AI/LLM = nearly 50% of MAANG staff hiring. Backend is    │
+  │  only ~7% — MAANG promotes backend engineers internally to staff.   │
+  │  What they post externally is infrastructure and AI leadership      │
+  │  they can't fill from within.                                        │
+  │                                                                      │
+  │  MAANG's staff share (~4%) is higher than its senior share (~2%).   │
+  │  The window reopens slightly — but only for infrastructure and AI   │
+  │  specialists.                                                        │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  T1 GLOBAL  ·  ~3% of staff market  (vs <1% overall)                │
+  │  Uber, Stripe, Databricks etc.                                      │
+  │                                                                      │
+  │  ▲ MASSIVELY OVER-INDEXED — T1 Global barely hires at lower levels │
+  │  but opens up significantly at staff.                                │
+  │                                                                      │
+  │  DevOps ~27%  |  Backend ~27%  |  Data Engineering ~16%             │
+  │                                                                      │
+  │  Infrastructure-focused. DevOps + Backend + Data Engineering = 70%  │
+  │  of their staff hiring. If T1 Global is your target, the path runs │
+  │  through infrastructure and data platform expertise.                 │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  WITCH  ·  ~2% of staff market  (vs ~9% overall)                    │
+  │                                                                      │
+  │  ▼ Collapses from senior's ~13%. WITCH's rebound at senior does    │
+  │  not continue to staff.                                              │
+  │                                                                      │
+  │  Fullstack ~25%  |  Systems & Embedded ~21%  |  Backend ~18%        │
+  │                                                                      │
+  │  The few staff WITCH roles are delivery architects and principal    │
+  │  engineers on flagship client accounts. Not a volume path.           │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  INDIAN PRODUCT (LARGE)  ·  <1%                                      │
+  │  Flipkart, Razorpay, Swiggy, PhonePe, Zerodha etc.                 │
+  │                                                                      │
+  │  Generalist ~50%  |  Backend ~30%                                   │
+  │                                                                      │
+  │  Minimal staff-level posting volume. The Generalist ~50% reflects   │
+  │  principal/distinguished engineer roles that span the org. Most     │
+  │  staff roles at these companies are filled internally.               │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  SMALL SHOPS (LALA) · ~2%  |  FUNDED STARTUPS · ~1%                 │
+  │  EARLY STARTUPS · <1%                                                │
+  │                                                                      │
+  │  Nearly invisible at staff. Small shops hire staff for EP (~28%)    │
+  │  and Systems & Embedded (~17%) — niche specialist firms. Funded     │
+  │  startups hiring staff want Backend, Security, Data Engineering,    │
+  │  and DevOps in equal measure — they need a senior technical leader  │
+  │  who can do everything infrastructure-related.                       │
+  └──────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: INDUSTRY × ROLE MATCHMAKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  NOTE: Staff-level volumes are small across all industries. These
+  concentrations are directional and reflect structural demand patterns,
+  not week-to-week fluctuations.
+
+  IF YOU'RE A BACKEND DEVELOPER:
+    → Travel/hospitality (~63%) — the most extreme backend concentration
+      in the entire dataset at any level. Staff backend engineers at
+      travel companies own the booking/pricing/inventory backbone.
+    → Social media (~40%), SaaS (~27%), e-commerce (~27%),
+      fintech (~27%), retail (~27%).
+    → Backend at staff is system architecture. Every major industry
+      needs it; the differentiation is in domain depth.
+
+  IF YOU'RE IN SYSTEMS & EMBEDDED:
+    → Hardware/semiconductors (~68%). No other industry comes close.
+      This is the most concentrated role×industry pairing in the
+      entire dataset.
+    → Also: cloud infrastructure (~25%), network security (~27%),
+      logistics (~29%), industrial manufacturing (~34%).
+    → If you're staff-level Systems & Embedded, you are almost
+      certainly in one of these industries already.
+
+  IF YOU'RE IN DEVOPS & PLATFORM ENGINEERING:
+    → Social media (~28%), MAANG (~28%), T1 Global (~27%),
+      SaaS (~16%), ERP software (~19%), DevOps at staff is
+      infrastructure strategy at organizational scale.
+    → Insurance (~40%) and legaltech (~40%) are unexpected pockets
+      — small volume but high concentration.
+
+  IF YOU'RE IN AI & LLM APPLICATIONS:
+    → Banking/traditional finance (~15%), industrial manufacturing
+      (~26%), MNC Non-Tech (~16%), GCC (~16%).
+    → The surprise: industrial manufacturing at ~26% is the most
+      AI-concentrated industry at staff. Factories and industrial
+      firms are hiring staff AI architects for automation and
+      computer vision at scale.
+    → MAANG (~21%) and e-commerce (~14%) are the expected buyers.
+
+  IF YOU'RE IN DATA ENGINEERING:
+    → Data analytics platforms (~22%), sales/marketing tech (~25%),
+      T1 Global (~16%), GCC (~14%), retail (~14%).
+    → Staff data engineering is data platform architecture. The
+      companies hiring want someone who can design the entire data
+      infrastructure strategy.
+
+  IF YOU'RE IN FULLSTACK DEVELOPMENT:
+    → Travel/hospitality drops to ~5% (backend takes over at staff).
+    → Instead: media/publishing (~50%), ERP software (~38%),
+      wealth management (~29%), banking (~24%), SaaS (~18%).
+    → Staff fullstack is "owns the entire product surface" — tech
+      lead and principal engineer territory.
+
+  IF YOU'RE IN ENTERPRISE PLATFORMS:
+    → IT consulting (~18%), small shops/LALA (~28%).
+    → EP at staff is platform strategy — choosing and designing the
+      enterprise architecture. Thin but specialized.
+
+  IF YOU'RE IN SECURITY ENGINEERING:
+    → Network security infrastructure (~25%), cybersecurity (~17%),
+      unicorns (~17%).
+    → Staff security is CISO-adjacent: organizational security
+      architecture and strategy. The rarest and among the most
+      well-compensated staff specializations.
+
+  IF YOU'RE IN DOMAIN-SPECIFIC DEVELOPMENT:
+    → Wealth management (~21%), digital agencies (~50%),
+      food delivery (~33%), fintech (~13%).
+    → Staff domain engineers are the deepest subject matter experts
+      in industries with irreducible business complexity.
+
+  IF YOU'RE IN QA & TESTING:
+    → ~3% of staff market. Automotive (~16%) and cybersecurity (~11%)
+      are the primary pockets.
+    → At staff, QA is test platform architecture and quality strategy.
+      Extremely thin.
+
+  IF YOU'RE IN DATA SCIENCE & ML:
+    → Gaming (~20%), unicorns (~6%), MAANG (~5%).
+    → ~1.4% of staff market. The rarest of all staff roles. The few
+      that exist are research-adjacent or principal scientist positions.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: STAFF ARCHETYPES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Staff-level means different things at different companies. The data
+  reveals distinct archetypes:
+
+  THE INFRASTRUCTURE ARCHITECT
+    DevOps + Systems & Embedded + Data Engineering = ~31% of staff
+    postings combined. This is the largest cluster. MAANG, T1 Global,
+    and GCCs concentrate their staff hiring here. If you own
+    infrastructure strategy at organizational scale, this is the
+    highest-volume staff path.
+
+  THE AI SYSTEMS LEADER
+    AI/LLM at ~9% of staff — its highest share at any level. But the
+    work is radically different from mid-level AI. Staff AI is
+    production architecture: designing inference infrastructure, ML
+    pipelines, and AI platform strategy. Banks, MNC Non-Tech, and GCCs
+    are hiring here — not just AI-native companies.
+
+  THE DOMAIN AUTHORITY
+    Backend + Domain-Specific + Fullstack at companies with deep
+    business logic (fintech, banking, insurance, wealth management).
+    These staff engineers are valued because they understand both the
+    system and the business at expert level. Replacement cost is
+    enormous.
+
+  THE PLATFORM STRATEGIST
+    Enterprise Platforms at staff (~7%) in IT consulting and MNC Tech.
+    These are principal architects designing Salesforce/SAP/ServiceNow
+    implementations across entire organizations. Thin but extremely
+    well-compensated.
+
+  THE SECURITY AUTHORITY
+    Security at ~3% of staff, concentrated in unicorns (~17%) and
+    network security firms (~25%). CISO-adjacent roles with
+    organizational authority over security architecture. The rarest
+    archetype but among the most leveraged.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: BEYOND JOB POSTINGS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  THE REALITY OF STAFF HIRING
+
+    What you see in job postings is the tip of the iceberg. Most staff
+    roles are filled through:
+    → Internal promotion (the dominant path at MAANG and Indian Product
+      companies — their near-absence in open postings confirms this)
+    → Referral networks (especially at T1 Global and GCCs)
+    → Executive recruiting firms
+    → Direct outreach from hiring managers who know your work
+
+    The open-market postings that do appear tend to be roles companies
+    couldn't fill internally — which is why they skew toward niche
+    specializations (Systems & Embedded, AI architecture, Security)
+    rather than general backend or fullstack.
+
+  THE COMPANY CLASS SHIFT
+
+    The path to staff runs through different companies than the path
+    to senior:
+    → GCCs nearly double their share (from ~4% at senior to ~7%)
+    → T1 Global goes from <1% overall to ~3% — the open-market
+      door opens at staff
+    → Unicorns grow from ~2% to ~4%
+    → WITCH collapses from ~13% at senior to ~2%
+    → Startups and small shops effectively disappear
+
+    The structural message: companies with defined IC ladders and global
+    scope are where staff roles live. If your goal is staff, position
+    yourself at organizations that have the ladder.
+
+  THE SALARY STEP FUNCTION
+
+    Staff compensation is a step function, not a linear progression
+    from senior. Bangalore median jumps from ~50L at senior to ~75L
+    at staff. Hyderabad and Delhi NCR can exceed 1Cr+ at the top end.
+    Mumbai, interestingly, has a high floor (~45L) at staff — the
+    BFSI concentration ensures well-paying staff roles even in a city
+    with fewer tech companies.
+
+
+================================================================================
+                              END OF CONTENT PLAN
+================================================================================

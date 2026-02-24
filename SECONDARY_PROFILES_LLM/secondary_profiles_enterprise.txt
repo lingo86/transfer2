@@ -1,0 +1,30 @@
+================================================================================
+SECONDARY PROFILES: Enterprise Platforms
+================================================================================
+
+Differentiator: PLATFORM ECOSYSTEM
+
+Core variants:
+  SAP Developer            — ABAP, SAP Fiori, S/4HANA, BTP, CDS views
+  Salesforce Developer     — Apex, Lightning Web Components, SOQL, Sales/Service Cloud
+  ServiceNow Developer     — ITSM, GlideScript, Flow Designer, CMDB
+  Power Platform / Low-Code — Power Apps, Power Automate, SharePoint, Pega
+  Enterprise Integration   — MuleSoft, RPA, middleware, API-led integration
+  Other ERP/CRM            — Dynamics 365, Workday, Oracle NetSuite, Adobe Experience
+
+Auxiliary tags (layered on any variant):
+  Database & Data         — SQL, relational databases
+  ETL & Data Integration  — Data movement between enterprise systems
+  BI & Reporting          — Analytics layer on enterprise data
+  Cloud Infrastructure    — AWS, Azure, GCP
+  Frontend / UI           — Angular, React, HTML/CSS
+  Java / .NET Development — Backend alongside enterprise platforms
+  CI/CD & DevOps          — Git, CI/CD, containers
+  CAD / Engineering SW    — CAD, PLM
+
+Shared baseline (across all variants and tags):
+  Languages: Java, JavaScript/TypeScript, Python, C#
+  Tools: Git, issue tracking
+  Knowledge: CS Fundamentals, Agile, SDLC, System Design, CI/CD,
+    REST APIs, DB Design/Operations, Testing, Observability,
+    Architecture Styles, Deployment Strategies

@@ -1,0 +1,114 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Enterprise Platforms",
+  "core_distribution": {
+    "aggregate": {
+      "ep_sap": "24.6%",
+      "ep_other_erp_crm": "22.4%",
+      "ep_integration": "17.9%",
+      "ep_salesforce": "15.6%",
+      "ep_power_platform": "10.6%",
+      "ep_servicenow": "8.8%"
+    },
+    "ENTRY LEVEL": {
+      "ep_other_erp_crm": "43.5%",
+      "ep_salesforce": "26.1%",
+      "ep_integration": "21.7%",
+      "ep_power_platform": "8.7%"
+    },
+    "JUNIOR LEVEL": {
+      "ep_other_erp_crm": "23.2%",
+      "ep_sap": "19.5%",
+      "ep_integration": "19.1%",
+      "ep_power_platform": "15.4%",
+      "ep_salesforce": "13.0%",
+      "ep_servicenow": "9.3%"
+    },
+    "MID LEVEL": {
+      "ep_sap": "27.9%",
+      "ep_other_erp_crm": "19.3%",
+      "ep_integration": "16.9%",
+      "ep_salesforce": "16.2%",
+      "ep_power_platform": "10.7%",
+      "ep_servicenow": "8.8%"
+    },
+    "SENIOR LEVEL": {
+      "ep_other_erp_crm": "28.9%",
+      "ep_integration": "20.0%",
+      "ep_sap": "18.3%",
+      "ep_salesforce": "13.9%",
+      "ep_power_platform": "9.7%",
+      "ep_servicenow": "9.0%"
+    },
+    "STAFF LEVEL": {
+      "ep_sap": "29.5%",
+      "ep_salesforce": "20.5%",
+      "ep_other_erp_crm": "18.9%",
+      "ep_integration": "15.9%",
+      "ep_servicenow": "8.3%",
+      "ep_power_platform": "6.1%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_etl": "44.2%",
+      "aux_databases": "40.0%",
+      "aux_cicd_devops": "33.0%",
+      "aux_cloud": "29.4%",
+      "aux_frontend": "24.3%",
+      "aux_java_dotnet": "22.8%",
+      "aux_bi": "14.5%",
+      "aux_cad": "1.8%"
+    },
+    "ENTRY LEVEL": {
+      "aux_frontend": "39.1%",
+      "aux_etl": "30.4%",
+      "aux_databases": "26.1%",
+      "aux_java_dotnet": "21.7%",
+      "aux_bi": "13.0%",
+      "aux_cicd_devops": "13.0%",
+      "aux_cloud": "4.3%",
+      "aux_cad": "4.3%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_databases": "43.5%",
+      "aux_etl": "42.7%",
+      "aux_cicd_devops": "28.9%",
+      "aux_frontend": "21.5%",
+      "aux_bi": "19.9%",
+      "aux_java_dotnet": "19.9%",
+      "aux_cloud": "18.7%",
+      "aux_cad": "1.2%"
+    },
+    "MID LEVEL": {
+      "aux_etl": "42.6%",
+      "aux_databases": "39.0%",
+      "aux_cicd_devops": "30.0%",
+      "aux_cloud": "25.9%",
+      "aux_frontend": "24.8%",
+      "aux_java_dotnet": "18.9%",
+      "aux_bi": "12.4%",
+      "aux_cad": "1.7%"
+    },
+    "SENIOR LEVEL": {
+      "aux_etl": "47.8%",
+      "aux_databases": "41.4%",
+      "aux_cicd_devops": "39.2%",
+      "aux_cloud": "37.8%",
+      "aux_java_dotnet": "31.4%",
+      "aux_frontend": "24.4%",
+      "aux_bi": "17.5%",
+      "aux_cad": "2.0%"
+    },
+    "STAFF LEVEL": {
+      "aux_etl": "47.7%",
+      "aux_cloud": "47.7%",
+      "aux_cicd_devops": "46.2%",
+      "aux_databases": "43.2%",
+      "aux_java_dotnet": "29.5%",
+      "aux_frontend": "16.7%",
+      "aux_bi": "15.9%",
+      "aux_cad": "2.3%"
+    }
+  }
+}

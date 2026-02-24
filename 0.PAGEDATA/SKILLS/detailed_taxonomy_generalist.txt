@@ -1,0 +1,575 @@
+================================================================================
+DOCUMENT 2: DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN)
+================================================================================
+Primary Profile: Generalist Software Engineer
+
+Data Source: Multiple postings | 5 Seniority Levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          ENTRY LEVEL (0 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ JVM Languages [HIGH]: Java, Scala
+   └─ Systems Languages [HIGH]: C/C++
+   └─ Python [MID]: Python
+   └─ Microsoft Ecosystem Languages [MID]: C#
+   └─ Web Languages [MID]: JavaScript, TypeScript, PHP
+   └─ Shell & Scripting Languages [LOW]: Ruby, Perl
+   └─ Golang [VERY LOW]: Go
+
+II. Databases
+   └─ SQL Dialects [MID]: SQL
+   └─ Relational Databases [VERY LOW]: Microsoft SQL Server
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [VERY HIGH]
+   • programming_general [HIGH]
+   • Programming Paradigms [HIGH]
+   • Development Process - Practices [HIGH]
+   • Development Process - Agile Methodologies [MID]
+   • SRE Practices [MID]
+   • Memory & Systems Programming [MID]
+   • Concurrency Concepts [MID]
+   • Testing Practices [MID]
+   • devops_general [MID]
+   • ai_ml_general [MID]
+   • frontend_general [MID]
+   • Testing Levels [MID]
+   • Development Process - Lifecycle [MID]
+   • System Design Practices [MID]
+   • Data Analysis Practices [MID]
+   • architecture_general [LOW]
+   • Deployment Strategies [LOW]
+   • ML Paradigms [LOW]
+   • analytics_general [LOW]
+   • DB Design [LOW]
+   • infrastructure_general [LOW]
+   • api_general [LOW]
+   • testing_general [LOW]
+   • Analytics Types [VERY LOW]
+   • Observability Practices [VERY LOW]
+   • CI/CD Practices [VERY LOW]
+   • Cloud Deployment Models [VERY LOW]
+   • Architecture Styles [VERY LOW]
+   • Resilience Patterns [VERY LOW]
+   • security_general [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        JUNIOR LEVEL (0-2 years)                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ JVM Languages [HIGH]: Java, Scala
+   └─ Python [MID]: Python
+   └─ Systems Languages [MID]: C/C++
+   └─ Web Languages [MID]: JavaScript, TypeScript
+   └─ Golang [MID]: Go
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Mainframe & Enterprise Legacy Languages [VERY LOW]: COBOL
+
+II. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [LOW]: HTML/HTML5, CSS/CSS3
+   └─ Other Frontend Frameworks [LOW]: Ember.js
+   └─ 3D & Graphics [VERY LOW]: WebGL
+
+III. Databases
+   └─ SQL Dialects [LOW]: SQL
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+   └─ Relational Databases [VERY LOW]: PostgreSQL, MySQL
+
+IV. Mobile Development
+   └─ Android Development Platforms [LOW]: Android/AOSP
+
+V. Systems & Infrastructure
+   └─ Windows Internals [LOW]: Windows Internals, COM
+   └─ C++ Libraries [VERY LOW]: MFC, Boost
+
+KNOWLEDGE CATEGORIES:
+   • programming_general [VERY HIGH]
+   • System Design Practices [VERY HIGH]
+   • Development Process - Lifecycle [HIGH]
+   • CS Fundamentals [HIGH]
+   • Testing Practices [MID]
+   • Development Process - Practices [MID]
+   • ai_ml_general [MID]
+   • SRE Practices [MID]
+   • CI/CD Practices [MID]
+   • Development Process - Agile Methodologies [MID]
+   • infrastructure_general [MID]
+   • UI/UX Practices [MID]
+   • architecture_general [MID]
+   • Testing Levels [MID]
+   • Data Visualization Practices [MID]
+   • Specialized Testing [MID]
+   • NLP Techniques [MID]
+   • devops_general [MID]
+   • Observability Practices [MID]
+   • Quality Engineering [MID]
+   • security_general [LOW]
+   • Programming Paradigms [LOW]
+   • Resilience Patterns [LOW]
+   • Performance & Load Testing [LOW]
+   • Resilience & Availability [LOW]
+   • frontend_general [LOW]
+   • Deployment Strategies [LOW]
+   • Data Analysis Practices [LOW]
+   • Architecture Styles [LOW]
+   • Non-REST API Protocols [LOW]
+   • Mobile Architecture Patterns [LOW]
+   • Code Principles [LOW]
+   • Security Practices [LOW]
+   • Testing Types [LOW]
+   • DL Architectures [VERY LOW]
+   • api_general [VERY LOW]
+   • REST API Practices [VERY LOW]
+   • Mobile Development Practices [VERY LOW]
+   • Statistical & Mathematical Foundations [VERY LOW]
+   • testing_general [VERY LOW]
+   • Microservices Patterns [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          MID LEVEL (2-5 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ JVM Languages [MID]: Java, Kotlin, Scala, Groovy
+   └─ Python [MID]: Python
+   └─ Microsoft Ecosystem Languages [MID]: C#, Visual Basic
+   └─ Systems Languages [MID]: C/C++, Rust
+   └─ Web Languages [LOW]: JavaScript, TypeScript
+   └─ Golang [LOW]: Go
+   └─ Shell & Scripting Languages [VERY LOW]: Ruby, Perl, Bash, Unix Shell
+   └─ Mainframe & Enterprise Legacy Languages [VERY LOW]: COBOL
+   └─ Apple Ecosystem Languages [VERY LOW]: Objective-C, Swift
+   └─ Statistical & Scientific Languages [VERY LOW]: SAS
+
+II. Cloud Platforms
+   └─ aws_platform_services [VERY LOW]: Amazon Connect (Contact Center), AWS
+      Lambda (Serverless Compute)
+   └─ azure_platform_services [VERY LOW]: Azure App Service (PaaS)
+
+III. Systems & Infrastructure
+   └─ Windows Platforms [LOW]: Microsoft Windows, Microsoft Windows Server
+   └─ Unix Systems [VERY LOW]: Linux
+   └─ Windows Internals [VERY LOW]: Windows Services, Windows Internals
+   └─ Other Operating Systems [VERY LOW]: macOS
+   └─ C++ Libraries [VERY LOW]: MFC
+   └─ Virtualization [VERY LOW]: VMware Horizon
+   └─ Build Systems [VERY LOW]: Make
+
+IV. Databases
+   └─ SQL Dialects [LOW]: SQL, T-SQL, PL/SQL
+   └─ Relational Databases [LOW]: Microsoft SQL Server, Oracle Database,
+      PostgreSQL, MySQL, IBM Db2
+   └─ NoSQL Document Databases [VERY LOW]: Amazon DynamoDB, MongoDB/MongoDB
+      Atlas
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+
+V. Mobile Development
+   └─ iOS Development Platforms [VERY LOW]: iOS
+   └─ android_platform_libraries [VERY LOW]: Android Framework (Android Core
+      Framework)
+   └─ ios_platform_frameworks [VERY LOW]: Cocoa (iOS Application Framework)
+   └─ Android Development Platforms [VERY LOW]: Android/AOSP
+   └─ iOS UI Frameworks [VERY LOW]: SwiftUI
+   └─ Cross-Platform Mobile Frameworks [VERY LOW]: Xamarin, React Native
+   └─ Android Testing Frameworks [VERY LOW]: Espresso
+   └─ Android Dependency Injection [VERY LOW]: Dagger, Koin
+
+VI. Version Control
+   └─ Git Platforms & Tools [LOW]: Git, GitHub, Bitbucket, GitLab
+   └─ Legacy VCS [VERY LOW]: Apache Subversion
+
+VII. .NET Ecosystem
+   └─ .NET Desktop Frameworks [LOW]: WPF, WinForms
+   └─ .NET Testing Frameworks [LOW]: xUnit, NUnit
+   └─ .NET Web Frameworks [VERY LOW]: ASP.NET/ASP.NET Core
+   └─ .NET ORM [VERY LOW]: Entity Framework
+
+VIII. Java Ecosystem
+   └─ Java Build Tools [LOW]: Maven, Gradle
+   └─ Java Microservice Frameworks [LOW]: Spring Boot
+   └─ Java Core Libraries [VERY LOW]: Java Collections Framework
+   └─ Java Enterprise Specs & APIs [VERY LOW]: JEE/J2EE
+   └─ Spring Modules [VERY LOW]: Spring/Spring Core/Spring Framework
+   └─ Java Testing Frameworks [VERY LOW]: JUnit
+   └─ Java Web Frameworks [VERY LOW]: Spring MVC
+   └─ Java ORM & Persistence [VERY LOW]: JPA
+   └─ Java Mocking Libraries [VERY LOW]: Mockito
+
+IX. React Ecosystem
+   └─ React State Management [VERY LOW]: Redux/Redux Toolkit
+
+X. Frontend Frameworks & Libraries
+   └─ Other Frontend Frameworks [LOW]: Angular, Vue.js
+   └─ Web Fundamentals [VERY LOW]: HTML
+
+XI. Angular Ecosystem
+   └─ Angular State Management [VERY LOW]: RxJS
+
+XII. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [VERY LOW]: Node.js
+   └─ JavaScript Testing Frameworks [VERY LOW]: Jasmine
+
+XIII. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira
+   └─ Office & Productivity [VERY LOW]: Microsoft Excel
+   └─ IDEs & Code Editors [VERY LOW]: Eclipse, Visual Studio
+
+XIV. Testing Frameworks & Tools
+   └─ Web UI Automation - Open Source [VERY LOW]: Selenium
+   └─ Code Quality - SonarSource [VERY LOW]: SonarQube
+   └─ Code Quality - Static Analysis [VERY LOW]: HP Fortify
+
+KNOWLEDGE CATEGORIES:
+   • Development Process - Lifecycle [VERY HIGH]
+   • programming_general [VERY HIGH]
+   • System Design Practices [VERY HIGH]
+   • SRE Practices [HIGH]
+   • CI/CD Practices [HIGH]
+   • Testing Practices [HIGH]
+   • CS Fundamentals [HIGH]
+   • Data Visualization Practices [HIGH]
+   • Observability Practices [HIGH]
+   • infrastructure_general [HIGH]
+   • Quality Engineering [HIGH]
+   • Development Process - Agile Methodologies [MID]
+   • architecture_general [MID]
+   • Development Process - Practices [MID]
+   • ai_ml_general [MID]
+   • Resilience Patterns [MID]
+   • devops_general [MID]
+   • security_general [MID]
+   • UI/UX Practices [MID]
+   • Deployment Strategies [MID]
+   • Architecture Styles [LOW]
+   • Testing Levels [LOW]
+   • NLP Techniques [LOW]
+   • Performance & Load Testing [LOW]
+   • Resilience & Availability [LOW]
+   • Programming Paradigms [LOW]
+   • Specialized Testing [LOW]
+   • DB Operations [LOW]
+   • Data Analysis Practices [LOW]
+   • api_general [LOW]
+   • testing_general [LOW]
+   • Security Practices [LOW]
+   • Code Principles [LOW]
+   • DB Design [LOW]
+   • Testing Types [LOW]
+   • Mobile Architecture Patterns [LOW]
+   • Statistical & Mathematical Foundations [LOW]
+   • Cloud Deployment Models [LOW]
+   • frontend_general [VERY LOW]
+   • Non-REST API Protocols [VERY LOW]
+   • Mobile Development Practices [VERY LOW]
+   • ML Paradigms [VERY LOW]
+   • Compliance Standards [VERY LOW]
+   • REST API Practices [VERY LOW]
+   • Accessibility [VERY LOW]
+   • Scaling Strategies [VERY LOW]
+   • Concurrency Concepts [VERY LOW]
+   • analytics_general [VERY LOW]
+   • LLM Practices [VERY LOW]
+   • Microservices Patterns [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • Architecture Patterns [VERY LOW]
+   • Memory & Systems Programming [VERY LOW]
+   • Device Driver Development [VERY LOW]
+   • DB Programming [VERY LOW]
+   • Creational Design Patterns [VERY LOW]
+   • Structural Design Patterns [VERY LOW]
+   • Behavioral Design Patterns [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • etl_general [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • Frontend Performance & Rendering [VERY LOW]
+   • Encryption & Cryptography [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         SENIOR LEVEL (5-8 years)                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ JVM Languages [MID]: Java, Scala, Kotlin
+   └─ Python [MID]: Python
+   └─ Microsoft Ecosystem Languages [MID]: C#
+   └─ Systems Languages [MID]: C/C++, Rust
+   └─ Shell & Scripting Languages [LOW]: Perl, Ruby, Unix Shell
+   └─ Web Languages [LOW]: JavaScript, TypeScript
+   └─ Golang [LOW]: Go
+   └─ Statistical & Scientific Languages [VERY LOW]: SAS
+
+II. Systems & Infrastructure
+   └─ Unix Systems [LOW]: Linux, Unix
+   └─ Windows Platforms [LOW]: Microsoft Windows
+   └─ Web Servers [VERY LOW]: Apache HTTP Server
+
+III. Databases
+   └─ SQL Dialects [LOW]: SQL, PL/SQL
+   └─ Relational Databases [LOW]: PostgreSQL, Microsoft SQL Server, Oracle
+      Database, MySQL, MariaDB
+   └─ Analytical Databases [VERY LOW]: ClickHouse
+   └─ Cloud-Native Relational Databases [VERY LOW]: Supabase
+   └─ NoSQL Key-Value Stores [VERY LOW]: Redis, Memcached
+
+IV. Cloud Platforms
+   └─ gcp_platform_services [VERY LOW]: Google Compute Engine (Compute), Google
+      Cloud Run (Serverless Containers), Google Cloud Storage (Object Storage)
+   └─ Backend-as-a-Service [VERY LOW]: AWS Amplify, Google Firebase
+   └─ aws_platform_services [VERY LOW]: AWS Fargate (Serverless Containers),
+      Amazon S3 (Object Storage)
+
+V. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira
+
+VI. .NET Ecosystem
+   └─ .NET Desktop Frameworks [LOW]: WinForms
+   └─ .NET Testing Frameworks [LOW]: xUnit
+
+VII. Java Ecosystem
+   └─ Java Testing Frameworks [LOW]: JUnit
+   └─ Java Build Tools [LOW]: Maven
+   └─ Spring Modules [VERY LOW]: Spring/Spring Core/Spring Framework
+   └─ Java Microservice Frameworks [VERY LOW]: Spring Boot
+
+VIII. Testing Frameworks & Tools
+   └─ Web UI Automation - Open Source [VERY LOW]: Selenium
+   └─ Code Quality - SonarSource [VERY LOW]: SonarQube
+   └─ Web UI Automation - Commercial [VERY LOW]: Tricentis Tosca
+
+IX. Version Control
+   └─ Git Platforms & Tools [VERY LOW]: Git
+
+KNOWLEDGE CATEGORIES:
+   • Development Process - Lifecycle [VERY HIGH]
+   • programming_general [VERY HIGH]
+   • System Design Practices [VERY HIGH]
+   • CI/CD Practices [HIGH]
+   • CS Fundamentals [HIGH]
+   • Testing Practices [HIGH]
+   • SRE Practices [HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • Quality Engineering [HIGH]
+   • Observability Practices [HIGH]
+   • architecture_general [HIGH]
+   • Data Visualization Practices [HIGH]
+   • infrastructure_general [MID]
+   • ai_ml_general [MID]
+   • Development Process - Practices [MID]
+   • Architecture Styles [MID]
+   • Code Principles [MID]
+   • Deployment Strategies [MID]
+   • Resilience Patterns [MID]
+   • security_general [LOW]
+   • Programming Paradigms [LOW]
+   • UI/UX Practices [LOW]
+   • Testing Levels [LOW]
+   • Resilience & Availability [LOW]
+   • devops_general [LOW]
+   • api_general [LOW]
+   • DB Design [LOW]
+   • testing_general [LOW]
+   • NLP Techniques [LOW]
+   • Memory & Systems Programming [LOW]
+   • Performance & Load Testing [LOW]
+   • REST API Practices [LOW]
+   • DB Operations [LOW]
+   • Encryption & Cryptography [LOW]
+   • Concurrency Concepts [LOW]
+   • frontend_general [LOW]
+   • Testing Types [LOW]
+   • Security Practices [LOW]
+   • Data Analysis Practices [LOW]
+   • Analytics Types [VERY LOW]
+   • LLM Practices [VERY LOW]
+   • ML Techniques [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+   • Computer Vision Techniques [VERY LOW]
+   • ML Paradigms [VERY LOW]
+   • Microservices Patterns [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • Cloud Deployment Models [VERY LOW]
+   • Mobile Architecture Patterns [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • Scaling Strategies [VERY LOW]
+   • Behavioral Design Patterns [VERY LOW]
+   • Statistical & Mathematical Foundations [VERY LOW]
+   • MLOps Practices [VERY LOW]
+   • DL Architectures [VERY LOW]
+   • Specialized Testing [VERY LOW]
+   • Non-REST API Protocols [VERY LOW]
+   • Data Quality & Governance [VERY LOW]
+   • DB Programming [VERY LOW]
+   • Mobile Development Practices [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Architecture Patterns [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          STAFF LEVEL (8+ years)                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ JVM Languages [MID]: Java, Kotlin, Scala
+   └─ Systems Languages [LOW]: C/C++
+   └─ Web Languages [LOW]: PHP, TypeScript, JavaScript
+   └─ Python [LOW]: Python
+   └─ Golang [LOW]: Go
+
+II. Systems & Infrastructure
+   └─ Windows Platforms [LOW]: Microsoft Windows
+   └─ Windows Internals [LOW]: Windows Internals
+   └─ Linux Internals [LOW]: Linux Kernel
+   └─ Application Protocols [LOW]: HTTP/HTTPS
+   └─ Unix Systems [LOW]: Linux
+
+III. Databases
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+   └─ NoSQL Key-Value Stores [LOW]: Redis
+   └─ In-Memory Data Grids [LOW]: Apache Ignite
+   └─ Relational Databases [LOW]: MySQL, PostgreSQL
+
+IV. Mobile Development
+   └─ iOS Development Platforms [LOW]: iOS
+   └─ iOS UI Frameworks [LOW]: SwiftUI
+   └─ iOS Dependency Managers [LOW]: Swift Package Manager
+   └─ Cross-Platform Mobile Frameworks [LOW]: React Native
+   └─ Android Development Platforms [LOW]: Android/AOSP
+   └─ Android Dependency Injection [LOW]: Hilt
+   └─ Android UI & Layout [LOW]: Jetpack Compose
+
+V. Version Control
+   └─ Git Platforms & Tools [MID]: GitHub, Git
+
+VI. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [LOW]: Node.js
+   └─ JavaScript Package Managers [LOW]: npm
+   └─ JavaScript Testing Frameworks [LOW]: Jest
+
+VII. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira
+
+VIII. .NET Ecosystem
+   └─ .NET Desktop Frameworks [LOW]: WPF
+
+IX. Testing Frameworks & Tools
+   └─ Code Quality - SonarSource [LOW]: SonarQube
+   └─ Mobile Automation [LOW]: Appium
+
+KNOWLEDGE CATEGORIES:
+   • System Design Practices [VERY HIGH]
+   • Development Process - Lifecycle [VERY HIGH]
+   • programming_general [VERY HIGH]
+   • architecture_general [HIGH]
+   • Development Process - Practices [HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • CS Fundamentals [HIGH]
+   • Resilience Patterns [HIGH]
+   • Architecture Styles [MID]
+   • Testing Practices [MID]
+   • api_general [MID]
+   • ai_ml_general [MID]
+   • Resilience & Availability [MID]
+   • security_general [MID]
+   • devops_general [MID]
+   • CI/CD Practices [MID]
+   • SRE Practices [MID]
+   • Non-REST API Protocols [MID]
+   • testing_general [LOW]
+   • Deployment Strategies [LOW]
+   • Security Practices [LOW]
+   • REST API Practices [LOW]
+   • Programming Paradigms [LOW]
+   • frontend_general [LOW]
+   • Data Analysis Practices [LOW]
+   • Quality Engineering [LOW]
+   • Performance & Load Testing [LOW]
+   • Architecture Patterns [LOW]
+   • Observability Practices [LOW]
+   • DB Design [LOW]
+   • Compliance Standards [LOW]
+   • Code Principles [LOW]
+   • Testing Types [LOW]
+   • Analytics Types [LOW]
+   • Testing Levels [LOW]
+   • UI/UX Practices [LOW]
+   • LLM Practices [LOW]
+   • Mobile Architecture Patterns [LOW]
+   • Messaging & Integration Patterns [LOW]
+   • Concurrency Concepts [LOW]
+   • Cloud Deployment Models [LOW]
+   • analytics_general [LOW]
+   • Specialized Testing [LOW]
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core Variants:
+                          ENTRY    JUNIOR    MID    SENIOR    STAFF
+Process & Knowledge       39.2%    46.8%   42.8%    44.6%   45.7%
+App-Development-Leaning   31.4%    24.7%   18.1%    27.7%   22.9%
+Infrastructure-Leaning    13.7%    10.4%   23.3%    17.5%   11.4%
+Mobile-Leaning             3.9%    14.3%   12.9%     7.2%   17.1%
+
+Auxiliary Capabilities:
+                          ENTRY    JUNIOR    MID    SENIOR    STAFF
+Testing                   47.1%    51.9%   69.8%    56.0%   48.6%
+AI/ML Awareness           17.6%    22.1%   20.7%    18.7%   17.1%
+Project Management         2.0%    16.9%   17.0%    24.7%   25.7%
+Version Control            7.8%    10.4%   16.4%     6.6%   20.0%
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                              ENTRY    JUNIOR      MID    SENIOR    STAFF
+------------------------------------------------------------------------------------
+Programming Languages                 HIGH     HIGH        MID    MID       MID
+Databases                             MID      LOW         LOW    LOW       LOW
+Systems & Infrastructure              ABSENT   LOW         LOW    LOW       LOW
+Mobile Development                    ABSENT   LOW         VERY   ABSENT    LOW
+                                                           LOW
+Version Control                       ABSENT   ABSENT      LOW    VERY      MID
+                                                                  LOW
+Cloud Platforms                       ABSENT   ABSENT      VERY   VERY      ABSENT
+                                                           LOW    LOW
+Frontend Frameworks & Libraries       ABSENT   LOW         LOW    ABSENT    ABSENT
+.NET Ecosystem                        ABSENT   ABSENT      LOW    LOW       LOW
+Java Ecosystem                        ABSENT   ABSENT      VERY   LOW       ABSENT
+                                                           LOW
+React Ecosystem                       ABSENT   ABSENT      VERY   ABSENT    ABSENT
+                                                           LOW
+Angular Ecosystem                     ABSENT   ABSENT      VERY   ABSENT    ABSENT
+                                                           LOW
+JavaScript & Node.js Ecosystem        ABSENT   ABSENT      VERY   ABSENT    LOW
+                                                           LOW
+Project Mgmt & Collaboration          ABSENT   ABSENT      LOW    LOW       LOW
+Testing Frameworks & Tools            ABSENT   ABSENT      VERY   VERY      LOW
+                                                           LOW    LOW
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

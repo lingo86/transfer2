@@ -1,0 +1,31 @@
+================================================================================
+SECONDARY PROFILES: Fullstack Development
+================================================================================
+
+Differentiator: BACKEND ECOSYSTEM (frontend is auxiliary)
+
+Core variants:
+  Java / Spring Fullstack    — Spring Boot, Hibernate, Maven + React/Angular frontend
+  C# / .NET Fullstack        — ASP.NET Core, Entity Framework + Angular/React, Azure-heavy
+  JavaScript / Node Fullstack — Node.js, Express, NestJS + React (MERN) or Angular (MEAN)
+  Python Fullstack           — Django, Flask, FastAPI + frontend framework
+  Backend-Agnostic Fullstack — No single backend ecosystem; databases + cloud + frontend
+
+Auxiliary tags (layered on any variant):
+  React Frontend         — React as the frontend layer
+  Angular Frontend       — Angular as the frontend layer
+  Vue Frontend           — Vue as the frontend layer
+  Frontend General       — HTML/CSS/JS or multi-framework
+  Messaging & Events     — Kafka, RabbitMQ
+  Cloud & Containers     — AWS, Azure, GCP, Docker, Kubernetes
+  DevOps / CI/CD         — Git, CI/CD, monitoring
+  Mobile / Cross-Platform — React Native, Flutter
+  Testing & QA           — Testing frameworks beyond unit tests
+  AI / LLM Integration   — AI/LLM features in fullstack apps
+
+Shared baseline (across all variants and tags):
+  Languages: JavaScript/TypeScript, Python
+  Data: Relational DBs, SQL, NoSQL document DBs, Node.js
+  Knowledge: CS Fundamentals, Architecture Styles, Agile, CI/CD,
+    System Design, REST APIs, DevOps, Testing, Observability,
+    DB Design/Operations, Security, Frontend Rendering Concepts

@@ -1,0 +1,127 @@
+{
+  "primary_profile": "Mobile Development",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["CS Fundamentals", "programming_general", "CI/CD Practices", "Development Process - Practices", "Mobile Development Practices", "Testing Practices", "Development Process - Agile Methodologies", "Development Process - Lifecycle", "SRE Practices", "api_general", "Observability Practices", "architecture_general", "System Design Practices", "REST API Practices", "UI/UX Practices", "Testing Levels", "Mobile Architecture Patterns", "devops_general", "Programming Paradigms", "Resilience Patterns", "Concurrency Concepts", "Architecture Styles", "Non-REST API Protocols", "Specialized Testing", "Testing Types", "testing_general", "Security Practices", "Memory & Systems Programming", "Code Principles"],
+    "Programming Languages": ["JVM Languages"],
+    "Version Control": ["Git Platforms & Tools", "_general"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "mob_android",
+        "name": "Android Native",
+        "description": "Native Android development — Kotlin/Java, Android SDK, Jetpack Compose, Android Studio, Room, Dagger/Hilt",
+        "defining_categories": [
+          {
+            "category": "Mobile Development",
+            "subcategories": ["Android Development Platforms", "android_platform_libraries", "Android IDEs", "Android UI & Layout", "Android Lifecycle & Async", "Android Build & Tooling", "Android Dependency Injection", "Android Profiling Tools", "Android Networking Libraries", "Android Testing Frameworks"]
+          },
+          {
+            "category": "Java Ecosystem",
+            "subcategories": ["Kotlin Ecosystem"]
+          }
+        ],
+        "defining_skills_hint": ["Kotlin", "Android SDK", "Android Studio", "Jetpack Compose", "Room", "Hilt", "Dagger", "LiveData", "Retrofit", "Espresso", "Jetpack"]
+      },
+      {
+        "id": "mob_ios",
+        "name": "iOS Native",
+        "description": "Native iOS development — Swift/Objective-C, Xcode, SwiftUI, UIKit, Core Data, Combine",
+        "defining_categories": [
+          {
+            "category": "Mobile Development",
+            "subcategories": ["iOS Development Platforms", "iOS IDEs & Tooling", "iOS UI Frameworks", "ios_platform_frameworks", "iOS Graphics & Animation", "iOS Reactive Frameworks", "iOS Networking", "iOS Testing Frameworks", "iOS Dependency Managers"]
+          },
+          {
+            "category": "Programming Languages",
+            "subcategories": ["Apple Ecosystem Languages"]
+          }
+        ],
+        "defining_skills_hint": ["Swift", "Objective-C", "Xcode", "SwiftUI", "UIKit", "iOS SDK", "Core Data", "Instruments", "Combine", "iOS"]
+      },
+      {
+        "id": "mob_cross_platform",
+        "name": "Cross-Platform Mobile",
+        "description": "Cross-platform mobile development — React Native, Flutter, Kotlin Multiplatform, Xamarin/.NET MAUI. Also shows heavier process/reporting overhead typical of enterprise mobile roles.",
+        "defining_categories": [
+          {
+            "category": "Mobile Development",
+            "subcategories": ["Cross-Platform Mobile Frameworks", "Flutter State Management"]
+          }
+        ],
+        "defining_skills_hint": ["React Native", "Flutter", "Kotlin Multiplatform", "Expo", "Xamarin", ".NET MAUI"],
+        "additional_categories": {
+          "Knowledge": ["Quality Engineering", "Data Visualization Practices", "infrastructure_general", "Frontend Rendering Concepts"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_backend_api",
+        "name": "Backend & API Integration",
+        "description": "REST APIs, databases, cloud services — mobile devs who also work on the backend",
+        "defining_categories": [
+          { "category": "API Development & Integration", "subcategories": null },
+          { "category": "Databases", "subcategories": null },
+          { "category": "Cloud Platforms", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cicd_devops",
+        "name": "Mobile CI/CD & DevOps",
+        "description": "CI/CD pipelines, mobile-specific CI (Fastlane, Bitrise), app store deployment",
+        "defining_categories": [
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Version Control", "subcategories": null },
+          {
+            "category": "Mobile Development",
+            "subcategories": ["Mobile CI/CD"]
+          }
+        ]
+      },
+      {
+        "id": "aux_testing",
+        "name": "Mobile Testing & QA",
+        "description": "Mobile-specific testing — Espresso, XCTest, Appium, UI automation",
+        "defining_categories": [
+          { "category": "Testing Frameworks & Tools", "subcategories": ["Mobile Automation", "_general"] },
+          {
+            "category": "Mobile Development",
+            "subcategories": ["Mobile Testing & Debugging Tools", "Android Testing Frameworks"]
+          }
+        ]
+      },
+      {
+        "id": "aux_web_frontend",
+        "name": "Web Frontend Overlap",
+        "description": "React, Angular, web technologies — mobile devs with web frontend skills",
+        "defining_categories": [
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "Angular Ecosystem", "subcategories": null },
+          { "category": "Frontend Frameworks & Libraries", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_fintech",
+        "name": "Fintech / Banking Domain",
+        "description": "Payment systems, banking app domain expertise",
+        "defining_categories": [
+          { "category": "Fintech & Banking", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If Android-specific subcategories (Android Development Platforms, Android IDEs, Android UI & Layout, etc.) dominate -> mob_android.",
+    "step_2": "If iOS-specific subcategories (iOS Development Platforms, iOS IDEs & Tooling, iOS UI Frameworks, etc.) dominate -> mob_ios.",
+    "step_3": "If Cross-Platform Mobile Frameworks present (React Native, Flutter, KMP, Xamarin) -> mob_cross_platform.",
+    "step_4": "If BOTH Android and iOS subcategories are strongly present, classify by which has more skill terms. If roughly equal, prefer mob_cross_platform only if cross-platform frameworks are also present; otherwise classify as the one with more platform-specific depth.",
+    "step_5": "Tag auxiliary profiles independently.",
+    "note": "Android and iOS are completely non-interchangeable — different languages (Kotlin vs Swift), different IDEs (Android Studio vs Xcode), different UI frameworks (Jetpack Compose vs SwiftUI), different platform APIs. Cross-platform is a third distinct profile — a React Native dev thinks in JavaScript/React, not native platform APIs."
+  },
+  "ignored": {
+    "Knowledge": ["security_general", "ai_ml_general", "Deployment Strategies", "Scaling Strategies", "Authentication & Authorization Concepts", "Encryption & Cryptography", "ML Paradigms", "DB Operations", "Performance & Load Testing", "Resilience & Availability", "Internationalization & Localization", "Accessibility", "Microservices Patterns", "Data Analysis Practices", "Frontend Architecture Patterns"],
+    "note": "Mobile profiles share a wide Knowledge baseline (29 subcategories) including mobile-specific patterns (Mobile Architecture Patterns, Mobile Development Practices, Concurrency Concepts, Memory & Systems Programming). Cross-platform is distinctively enterprise-flavored with heavy process/reporting signals (Quality Engineering at 20%, Data Visualization at 26%, infrastructure_general at 20%). Native profiles (Android/iOS) have no additional enrichments — their distinctiveness comes entirely from defining platform categories. JVM Languages makes PRIMARY because Kotlin/Java are used across all three profiles (android=74%, ios=13% for Android interop, cross=22% for KMP/React Native bridging)."
+  }
+}

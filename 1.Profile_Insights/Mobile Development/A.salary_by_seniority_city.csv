@@ -1,0 +1,29 @@
+# Salary statistics (min, max, median, avg estimated) grouped by seniority level and city. Derived from job postings with disclosed or estimated compensation. Higher posting_count indicates more reliable aggregates.
+seniority,city,posting_count,min_salary,max_salary,median_estimated_salary,avg_estimated_salary
+ENTRY LEVEL,Bangalore,29,3,40,8,9.8
+ENTRY LEVEL,Delhi NCR,1,10,19,14,14
+ENTRY LEVEL,Pune,1,3,4,4,4
+JUNIOR LEVEL,Bangalore,85,5,50,15,16.6
+JUNIOR LEVEL,Mumbai Region,4,9,32,22.0,20.8
+JUNIOR LEVEL,Delhi NCR,3,14,33,26,23.7
+JUNIOR LEVEL,Pune,3,14,22,18,18
+JUNIOR LEVEL,Hyderabad,1,9,18,14,14
+MID LEVEL,Bangalore,375,10,80,32,29.3
+MID LEVEL,Pune,42,9,54,29.0,29.0
+MID LEVEL,Hyderabad,37,9,72,29,32.1
+MID LEVEL,Chennai,34,8,68,28.0,35.2
+MID LEVEL,Delhi NCR,31,10,76,31,32.3
+MID LEVEL,Mumbai Region,17,9,54,29,27.8
+MID LEVEL,Kolkata,2,8,30,16.5,16.5
+SENIOR LEVEL,Bangalore,170,15,130,55.0,46.9
+SENIOR LEVEL,Pune,23,18,81,52,45.4
+SENIOR LEVEL,Delhi NCR,10,38,124,55.0,59.9
+SENIOR LEVEL,Chennai,9,13,60,26,32.7
+SENIOR LEVEL,Hyderabad,8,18,117,52.0,57
+SENIOR LEVEL,Mumbai Region,7,18,63,52,44.6
+STAFF LEVEL,Bangalore,21,40,150,80,84.3
+STAFF LEVEL,Delhi NCR,2,71,238,139.0,139
+STAFF LEVEL,Chennai,1,68,128,98,98
+STAFF LEVEL,Hyderabad,1,126,225,176,176
+STAFF LEVEL,Mumbai Region,1,45,90,68,68
+STAFF LEVEL,Pune,1,45,90,68,68

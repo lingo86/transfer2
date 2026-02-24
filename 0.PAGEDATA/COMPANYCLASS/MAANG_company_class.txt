@@ -1,0 +1,300 @@
+================================================================================
+                        /companies/maang — MAANG
+          Google, Meta, Apple, Amazon, Microsoft, Netflix
+================================================================================
+
+
+I. COMPANY CLASS POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MAANG is infrastructure engineering at scale. The role mix here looks nothing
+like the broader Indian tech market — backend, systems & embedded, AI/LLM,
+and DevOps together account for roughly six in ten roles. Fullstack, QA,
+enterprise platforms, and frontend — the profiles that dominate hiring
+nationally — are marginal here. If the rest of the market builds products,
+MAANG builds the platforms those products run on.
+
+This is a mid-level-heavy hiring machine. Roughly seven in ten MAANG postings
+target engineers with 3-5 years of experience. Entry-level roles exist but
+are a sliver — around 3% of postings. Junior roles are slightly more
+accessible at ~10%, but the competition for those slots is intense. The
+realistic path into MAANG for most engineers is not through campus placement
+or as a fresher — it's after building 2-4 years of depth elsewhere and
+entering at mid-level, where the vast majority of hiring happens.
+
+Hiring volume is steady and has been robust in recent weeks, with no signs
+of contraction. The weekly role mix is remarkably stable: backend and
+systems & embedded consistently lead, AI/LLM maintains a steady ~10-18%
+share, and DevOps remains a consistent presence. This is not a company class
+that hires in bursts — it's a sustained pipeline.
+
+Geographically, MAANG is a two-city story: Bangalore and Hyderabad together
+account for roughly 85% of all postings. Everything else is a rounding error.
+
+
+II. WHAT THEY HIRE FOR — ROLE PROFILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Backend Development (~20%) leads, but by a thinner margin than in most
+company classes. MAANG backend is not CRUD APIs and admin dashboards — it's
+distributed systems, storage engines, search infrastructure, and
+high-throughput data pipelines. The bar is systems-level thinking, not
+framework proficiency.
+
+Systems & Embedded Engineering (~14%) is MAANG's first differentiator.
+Nationally, this profile sits around ~10%. At MAANG, it's the second-
+largest role and grows to ~21% at senior level — the single largest senior
+role. This is chip design (Apple, Qualcomm partnerships), cloud hardware
+(Google, Amazon), operating systems, firmware, and networking infrastructure.
+If you have an ECE or EEE background, MAANG has a genuine, deep career track
+for you that most other company classes don't.
+
+AI & LLM Applications (~13%) is MAANG's second differentiator. Roughly one
+in eight roles, rising to over one in five at staff level. This is not
+research-lab ML — it's production AI: recommendation systems, large language
+model infrastructure, search ranking, computer vision at scale. AI demand
+has been consistent week over week, not spiking or fading — it's embedded
+in how these companies operate, not a trend they're chasing.
+
+DevOps & Platform Engineering (~12%) is the fourth pillar — and the most
+interesting entry vector. At junior level, DevOps is the single largest
+role at ~21%, overtaking backend. At staff level, it's ~28% — the dominant
+profile. MAANG's DevOps is really platform engineering and SRE: building
+the infrastructure that runs everything else. It's one of the few MAANG
+profiles that's accessible at junior level and has a clear trajectory to
+staff.
+
+Domain-Specific Development (~9%) reflects the breadth of MAANG's product
+surface — ads systems, payments, commerce, media streaming. These roles
+require understanding both the technology and the business domain.
+
+Fullstack Development (~6%) is surprisingly thin. MAANG doesn't hire many
+generalist product engineers — the frontend and backend are separate
+specializations at this scale. If you're a fullstack developer, MAANG is
+not optimized for your profile.
+
+Generalist Software Engineer (~6%) exists but is concentrated at junior
+and mid levels. MAANG tolerates generalists early in your career; by senior
+level, specialization is expected.
+
+Data Engineering (~5%) has steady demand, with concentration in e-commerce
+(Amazon) and cloud infrastructure divisions. GCC-style data pipeline work,
+but at MAANG scale.
+
+NOTABLE ABSENCES:
+
+QA & Testing (<2%) is nearly invisible. MAANG expects engineers to own
+quality — testing is embedded in the development process, not a separate
+function. If QA is your profile, MAANG is not your market.
+
+Enterprise Platforms (~3%) is minimal. No SAP, no Salesforce, no
+ServiceNow — MAANG builds its own internal tools.
+
+Frontend Development (~1%) is almost nonexistent as a standalone role. At
+MAANG's scale, frontend specialists exist but they're folded into larger
+engineering teams, not hired as dedicated frontend developers.
+
+Data Analytics & BI (<1%) is effectively zero. Analytics at MAANG is done
+by data scientists and data engineers, not dedicated BI analysts.
+
+
+III. SENIORITY STRUCTURE — THE HIRING SHAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MAANG's hiring funnel is shaped like a diamond — wide in the middle, narrow
+everywhere else.
+
+  Mid-Level:     ~70%  — Seven in ten roles. This is the MAANG hiring
+                         machine. If you're going to get in, this is
+                         statistically when it happens.
+  Senior-Level:  ~13%  — Selective. Systems & Embedded becomes the dominant
+                         role (~21%), overtaking Backend. DevOps also surges
+                         to ~17%. Senior MAANG hiring is specialist hiring.
+  Junior-Level:  ~10%  — The realistic entry window. DevOps (~21%) and
+                         Systems & Embedded (~17%) are the top two roles —
+                         not Backend. AI/LLM and Backend tie at ~12%.
+  Staff-Level:   ~5%   — Rare. DevOps (~28%) and AI/LLM (~21%) dominate.
+                         Staff at MAANG is deep infrastructure and AI
+                         leadership. Backend drops to under 9%.
+  Entry-Level:   ~3%   — A sliver. Mostly Backend (~63%) with some AI/LLM
+                         (~19%). Extremely competitive. Campus hires from
+                         IITs and NITs fill most of these slots.
+
+SENIORITY × ROLE SHIFTS:
+
+The role landscape changes dramatically as you move up:
+
+  Backend starts as the dominant entry-level role (~63%) but steadily
+  declines to ~9% at staff. The work doesn't disappear — it gets absorbed
+  into systems engineering and domain-specific roles.
+
+  Systems & Embedded grows from ~3% at entry to ~21% at senior — the
+  single largest senior role. This is a career track that compounds.
+
+  DevOps moves from ~3% at entry to ~21% at junior to ~28% at staff.
+  The steepest growth curve of any role. MAANG's platform engineering
+  leadership is overwhelmingly promoted through this track.
+
+  AI/LLM holds steady at 10-20% across all levels, then spikes to ~21%
+  at staff. AI at MAANG is not a junior playground — it's a career-long
+  investment that pays off at the top.
+
+The weekly seniority mix is stable: mid-level consistently accounts for
+65-75% of postings, with no recent trend toward more senior or more junior
+hiring. The funnel shape is structural, not seasonal.
+
+
+IV. INDUSTRY FOOTPRINT — WHERE THEY OPERATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MAANG's industry tags tell you what kind of engineering problems you'll
+actually work on.
+
+  Cloud Infrastructure:  ~94% of postings
+  This is the baseline. Nearly every MAANG role touches cloud infrastructure
+  in some way — AWS, Google Cloud, Azure are not just products, they're
+  the substrate. Even if your role is in e-commerce or ads, you're building
+  on and for cloud platforms.
+
+  E-Commerce & Marketplaces:  ~55%
+  Amazon's weight pulls this number up, but Google Shopping, Meta
+  Marketplace, and Apple's commerce infrastructure contribute. Backend and
+  domain-specific development are the top profiles here.
+
+  SaaS:  ~38%
+  Enterprise and developer-facing products — Google Workspace, Microsoft
+  365, Azure services, AWS tools. DevOps, systems engineering, and
+  generalist roles concentrate here.
+
+  AI/ML Platforms:  ~12%
+  The dedicated AI infrastructure layer — not application-level AI but the
+  platforms and tooling that power it. Generalist engineers (~29%) and
+  systems engineers (~20%) are the top profiles, not ML researchers.
+
+  Hardware & Semiconductors:  ~8%
+  Apple's chip design, Google's TPUs, Amazon's Graviton processors,
+  Microsoft's custom silicon. Systems & embedded engineering accounts for
+  nearly half of these roles. Small but growing — recent weeks show
+  occasional spikes as hardware investment cycles hit.
+
+  Social Media & Content:  ~4%
+  Meta and YouTube/Google's content platforms. Backend and DevOps heavy.
+
+  Gaming & Entertainment:  ~3%
+  Smaller but present — cloud gaming, streaming infrastructure.
+
+  WHAT'S ABSENT:
+  Fintech, healthtech, edtech, IT consulting — each under 1%. MAANG is not
+  an industry-vertical employer. It's a horizontal technology infrastructure
+  employer that happens to serve multiple industries.
+
+
+V. SALARY LANDSCAPE — CITY × COMPENSATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Salaries are expressed in lakhs per annum (₹LPA), estimated. These are
+blended across seniority levels — the high mid-level concentration (~70%)
+pulls the overall median.
+
+  Bangalore:     ~52% of MAANG postings
+                 Median salary ~₹65L. Range ₹32L–195L.
+                 The primary hub. Highest volume, broadest role mix, and
+                 a salary floor that starts where many other company classes
+                 peak. The ₹65L median reflects the mid-level bulk — senior
+                 and staff roles push well above ₹100L.
+
+  Hyderabad:     ~32% of MAANG postings
+                 Median salary ~₹58L. Range ₹29L–176L.
+                 MAANG's second city, and a larger share than most people
+                 assume. Microsoft, Google, Amazon, and Meta all have
+                 significant Hyderabad offices. The median trails Bangalore
+                 by ~₹7L, but the ceiling is comparable. Strong in
+                 backend, systems & embedded, and DevOps.
+
+  Delhi NCR:     ~7% of MAANG postings
+                 Median salary ~₹62L. Range ₹31L–185L.
+                 Small volume but competitive compensation — the median is
+                 close to Bangalore's. Mostly Google and Meta offices.
+
+  Chennai:       ~5% of MAANG postings
+                 Median salary ~₹55L. Range ₹28L–89L.
+                 Noticeably lower ceiling than other cities — the max
+                 salary is roughly half of Bangalore's. This suggests
+                 Chennai MAANG offices concentrate in mid-level roles
+                 without the senior and staff positions that drive the
+                 top-end compensation elsewhere.
+
+  Pune:          ~3% of MAANG postings
+                 Median salary ~₹58L. Range ₹38L–94L.
+                 Tiny presence. The salary floor is the highest of any
+                 city (₹38L) — suggesting these are exclusively mid-to-
+                 senior roles. No entry or junior MAANG hiring pipeline
+                 in Pune to speak of.
+
+  Mumbai Region: <1% of MAANG postings
+                 Negligible. Do not move to Mumbai for a MAANG career.
+
+  COMPARISON NOTE: The MAANG median in Bangalore (~₹65L) is more than
+  double the overall market median at mid-level (~₹29L). Even Hyderabad
+  MAANG (~₹58L) outpaces most company classes' senior medians. The
+  compensation premium is real and substantial — but remember it's
+  concentrated in mid-level roles. A junior getting into MAANG should
+  expect significantly less than these blended medians.
+
+
+VI. BREAKING IN — FRESHER & EARLY-CAREER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. MAANG is a mid-level play, not a fresher play. ~70% of all hiring is at
+   mid-level. Entry-level is ~3%, and those slots are dominated by campus
+   hires from top-tier institutions. If you're from a tier 2/3 college, the
+   realistic strategy is: build 2-4 years of strong experience elsewhere,
+   then target MAANG at mid-level where the volume actually is. This is not
+   a consolation path — it's literally how most MAANG engineers got in.
+
+2. DevOps is the most underrated entry vector. At junior level, DevOps is
+   the single largest MAANG role at ~21% — bigger than backend. It's also
+   the role with the steepest growth to staff level (~28%). If you build
+   strong Linux, cloud (AWS/GCP), Kubernetes, and CI/CD skills in your
+   first 2-3 years at another company, you'll be targeting the fattest
+   part of MAANG's junior and mid-level hiring.
+
+3. Systems & Embedded is MAANG's deep career track. It grows from ~3% at
+   entry to ~21% at senior — the single largest senior role. If you have
+   an ECE, EEE, or instrumentation background, this is the one company
+   class where that background converts directly into a long, well-
+   compensated career. The work is chip design, firmware, networking
+   infrastructure, and OS-level engineering. Most other company classes
+   have limited demand for this; MAANG has structural, growing demand.
+
+4. Don't come to MAANG for fullstack, QA, enterprise platforms, or
+   frontend. Combined, these four profiles account for under 12% of MAANG
+   roles. The market inside MAANG is backend, systems, AI, and DevOps. If
+   your strength is fullstack or QA, you'll find far more opportunities
+   and a better fit at soonicorns, established SMEs, or Indian product
+   companies.
+
+5. AI/LLM is real but not an entry path. At ~13% of all roles and ~21%
+   at staff, AI is deeply embedded in MAANG — but it requires maturity.
+   At junior level, AI/LLM is only ~12% of postings and demands strong
+   fundamentals in systems programming and distributed computing alongside
+   ML knowledge. Build your backend and systems foundation first. The AI
+   roles will be waiting at mid and staff level.
+
+6. Target Bangalore or Hyderabad. Together they hold ~85% of all MAANG
+   postings. Bangalore has the volume edge and the highest median; Hyderabad
+   has a larger-than-expected share (~32%) with comparable compensation.
+   Chennai, Pune, and Delhi NCR have MAANG offices but the hiring volume
+   is too thin to build a strategy around, especially at junior level.
+
+7. The compensation premium is real — but calibrate expectations. MAANG
+   Bangalore median (~₹65L) is blended across 70% mid-level roles. A
+   junior hire should expect ₹25-40L, which is still excellent but not
+   the ₹65L headline number. The premium compounds at mid and senior
+   levels — which is another reason to focus on getting in at mid rather
+   than obsessing over the entry-level door.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

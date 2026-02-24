@@ -1,0 +1,29 @@
+================================================================================
+SECONDARY PROFILES: Domain-Specific Development
+================================================================================
+
+Differentiator: INDUSTRY DOMAIN EXPERTISE
+
+Core variants:
+  Fintech / Payments       — Payments, banking systems, trading, regulatory compliance
+  CMS / Content Platform   — AEM, Apache Sling, headless CMS
+  CAD / Engineering SW      — CAD, CAE, simulation, computational geometry
+  Healthcare / Life Sciences — HL7/FHIR, clinical systems, HIPAA, medical devices
+  Game Developer           — Game engines, graphics programming, game design
+  General SWE (Domain Co.) — Standard backend/fullstack at domain companies;
+                             no domain-specific skills, just industry context
+
+Auxiliary tags (layered on any variant):
+  Frontend / UI           — React, Angular, Vue
+  Messaging & Events      — Kafka, event streaming (esp. fintech real-time)
+  Cloud & Containers      — AWS, Azure, GCP, Docker, Kubernetes
+  CI/CD & DevOps          — Git, CI/CD, monitoring
+  Mobile Development      — Mobile apps (esp. fintech/banking)
+  Enterprise Systems      — ERP/CRM integration
+
+Shared baseline (across all variants and tags):
+  Languages: Java, Python, JavaScript/TypeScript, C#, C/C++
+  Data: SQL, relational databases
+  Tools: Git, issue tracking, Unix systems
+  Knowledge: CS Fundamentals, Agile, System Design, CI/CD, DevOps,
+    Architecture Styles, Testing, Observability, Deployment Strategies

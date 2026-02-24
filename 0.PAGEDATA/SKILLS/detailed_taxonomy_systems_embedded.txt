@@ -1,0 +1,928 @@
+================================================================================
+DOCUMENT 2: DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN)
+================================================================================
+Primary Profile: Systems & Embedded Engineering
+
+Data Source: Multiple postings | 5 Seniority Levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          ENTRY LEVEL (0 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Systems Languages [HIGH]: C/C++
+   └─ Python [HIGH]: Python
+   └─ JVM Languages [MID]: Java
+   └─ Shell & Scripting Languages [MID]: Perl, Bash, Ruby
+   └─ Low-Level Languages [MID]: Assembler, Embedded C
+   └─ Web Languages [LOW]: JavaScript
+
+II. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub
+
+III. Embedded & IoT
+   └─ Test Equipment [MID]: Oscilloscope, Logic Analyzer
+   └─ HDL & Chip Design [LOW]: ASIC, Verilog, SystemVerilog, VHDL, FPGA,
+      Electronic Design Automation (EDA)
+   └─ Processor Architectures [LOW]: ARM
+   └─ Serial Communication Protocols [LOW]: USB, I2C, SPI
+   └─ Hardware Platforms [LOW]: EEPROM, STM32
+   └─ HDL Verification Tools [LOW]: Universal Verification Methodology
+   └─ Wireless Communication Protocols [LOW]: Bluetooth Low Energy
+   └─ Industrial Automation [LOW]: SCADA
+   └─ Robotics [LOW]: ROS
+
+IV. Systems & Infrastructure
+   └─ Windows Platforms [LOW]: Microsoft Windows
+   └─ Unix Systems [LOW]: Linux
+   └─ Application Protocols [LOW]: iSCSI, NFS, SSH
+   └─ Windows Internals [LOW]: Windows Internals
+
+V. Networking & Telecom
+   └─ Network Overlay & Segmentation [LOW]: Layer 2, Switching
+   └─ Transport Protocols [LOW]: Ethernet, IP, Fibre Channel
+   └─ Network Hardware [LOW]: SONiC
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [VERY HIGH]
+   • programming_general [VERY HIGH]
+   • Development Process - Practices [HIGH]
+   • Programming Paradigms [HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • Memory & Systems Programming [HIGH]
+   • ai_ml_general [MID]
+   • Concurrency Concepts [MID]
+   • Testing Practices [MID]
+   • architecture_general [MID]
+   • SRE Practices [MID]
+   • System Design Practices [MID]
+   • frontend_general [LOW]
+   • Development Process - Lifecycle [LOW]
+   • testing_general [LOW]
+   • DL Architectures [LOW]
+   • Testing Levels [LOW]
+   • Observability Practices [LOW]
+   • infrastructure_general [LOW]
+   • Computer Vision Techniques [LOW]
+   • Speech & Audio Processing [LOW]
+   • Quality Engineering [LOW]
+   • Data Analysis Practices [LOW]
+   • Storage & Network Concepts [LOW]
+   • Mobile Development Practices [LOW]
+   • Statistical & Mathematical Foundations [LOW]
+   • Deployment Strategies [LOW]
+   • Device Driver Development [LOW]
+   • devops_general [LOW]
+   • CI/CD Practices [LOW]
+   • Data Visualization Practices [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        JUNIOR LEVEL (0-2 years)                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Systems Languages [VERY HIGH]: C/C++
+   └─ Python [HIGH]: Python
+   └─ Shell & Scripting Languages [MID]: Bash, Unix Shell, Perl, Tcl, Lua, Ruby
+   └─ Microsoft Ecosystem Languages [MID]: C#, Visual Basic
+   └─ JVM Languages [LOW]: Java, Kotlin, Scala
+   └─ Low-Level Languages [LOW]: Assembler, Embedded C
+   └─ Statistical & Scientific Languages [LOW]: MATLAB, Wolfram Mathematica
+   └─ Golang [LOW]: Go
+   └─ Web Languages [LOW]: JavaScript, TypeScript
+   └─ Mainframe & Enterprise Legacy Languages [LOW]: Delphi, COBOL, RPG
+   └─ Domain-Specific Languages [LOW]: CAPL, LabVIEW
+   └─ Apple Ecosystem Languages [VERY LOW]: Objective-C, Swift
+
+II. Systems & Infrastructure
+   └─ Unix Systems [HIGH]: Linux, Unix
+   └─ Linux Internals [MID]: Linux Kernel, File Systems, D-Bus, ALSA, eBPF,
+      systemd
+   └─ Build Systems [LOW]: Make, CMake, Bazel
+   └─ Windows Platforms [LOW]: Microsoft Windows
+   └─ Graphics APIs [LOW]: Vulkan, Direct3D, DirectX
+   └─ Compilers [VERY LOW]: GCC, LLVM
+   └─ C++ Libraries [VERY LOW]: MFC
+   └─ Application Protocols [VERY LOW]: DHCP, DNS, SSH
+   └─ Linux Distributions [VERY LOW]: Red Hat Enterprise Linux, Ubuntu, Debian
+   └─ Windows Internals [VERY LOW]: Windows Internals, ACPI
+   └─ Virtualization [VERY LOW]: QEMU
+   └─ Other Operating Systems [VERY LOW]: macOS
+   └─ Storage Systems [VERY LOW]: SAN, NAS, NVMe
+   └─ Network Analysis [VERY LOW]: Wireshark
+
+III. Embedded & IoT
+   └─ Automotive Standards [MID]: ISO 26262, ASPICE, AUTOSAR
+   └─ RTOS [MID]: QNX, VxWorks, FreeRTOS
+   └─ Processor Architectures [LOW]: ARM, x86, RISC-V
+   └─ Embedded Linux [LOW]: Embedded Linux, Yocto Project, V4L2, Linux BSP,
+      Das U-Boot
+   └─ Serial Communication Protocols [LOW]: I2C, UART, CAN Bus, SPI, USB, LIN
+   └─ Automotive Tools [LOW]: PREEvision, Unified Diagnostic Services,
+      TraceTronic ECU-TEST, Vector VTest Studio, Vector VTSystem, Vector CANoe,
+      CANalyzer, MCAL, ETAS HIL
+   └─ HDL & Chip Design [LOW]: Verilog, ASIC, Electronic Design Automation
+      (EDA), SystemVerilog, VHDL, FPGA
+   └─ Test Equipment [LOW]: Logic Analyzer, Oscilloscope
+   └─ Control Systems Simulation [LOW]: MathWorks Simulink, Gazebo, Stateflow
+   └─ Wireless Communication Protocols [LOW]: Bluetooth
+   └─ Robotics [LOW]: ROS, ROS 2, ArduPilot
+   └─ Industrial Automation [LOW]: SCADA, InTouch SCADA, SDI Material Sorter
+      HMI, AVEVA MES, Siemens TIA Portal, Beckhoff TwinCAT
+   └─ Hardware Platforms [VERY LOW]: STM32, Universal Flash Storage, ESP32
+   └─ Embedded Frameworks [VERY LOW]: Qt, QML
+   └─ Industrial Communication Protocols [VERY LOW]: Modbus, OPC UA, OPC, ABTCP
+   └─ HDL Verification Tools [VERY LOW]: Universal Verification Methodology,
+      Cadence Tools
+
+IV. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, Gerrit, GitLab
+   └─ Legacy VCS [LOW]: Apache Subversion, Perforce Helix Core, ClearCase
+
+V. Networking & Telecom
+   └─ Transport Protocols [LOW]: TCP/IP, Ethernet, UDP, IP, Fibre Channel
+   └─ Network Overlay & Segmentation [LOW]: Layer 2, Layer 3, Switching, VXLAN,
+      VLAN, SD-WAN
+   └─ Telecom Standards [LOW]: 5G, SIP, LTE, RTCP, 5G User Plane Function, PGW
+   └─ Routing Protocols [LOW]: Routing, BGP, OSPF, MPLS, IS-IS
+   └─ Network Security & Tunneling [LOW]: Wi-Fi, QoS, NAT, VPN, IPSec
+   └─ Network Hardware [LOW]: Cisco, SONiC
+   └─ Voice & Contact Center [VERY LOW]: VoIP, IVR, CCaaS
+   └─ Network Management Protocols [VERY LOW]: NETCONF, YANG, SNMP
+
+VI. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira, Broadcom Rally, Bugzilla
+   └─ Requirements Management [LOW]: IBM DOORS
+   └─ IDEs & Code Editors [LOW]: Visual Studio, Visual Studio Code
+   └─ Office & Productivity [LOW]: Microsoft 365/Office 365, Microsoft Excel,
+      Microsoft Word, Microsoft PowerPoint, Google Workspace
+
+VII. Mobile Development
+   └─ Android Development Platforms [LOW]: Android/AOSP, Android Auto/Android
+      Automotive OS
+   └─ Android Hardware & System Interfaces [VERY LOW]: HAL
+   └─ Android Graphics & Media [VERY LOW]: Android Graphics
+   └─ iOS Development Platforms [VERY LOW]: iOS
+   └─ Android Profiling Tools [VERY LOW]: Android Profiler, Systrace, Perfetto
+
+VIII. Testing Frameworks & Tools
+   └─ Embedded/Safety-Critical Testing [LOW]: Razorcat Tessy, Vector VectorCAST
+   └─ C++ Testing [LOW]: Google Test
+   └─ BDD Frameworks [LOW]: Robot Framework
+   └─ Network & Protocol Performance Testing [VERY LOW]: Keysight Ixia,
+      Spirent/Spirent Landslide
+   └─ Web UI Automation - Open Source [VERY LOW]: Cypress
+   └─ API Testing Tools [VERY LOW]: SoapUI
+   └─ Test Management Platforms [VERY LOW]: TestRail, Xray
+
+IX. Cloud Platforms
+   └─ azure_platform_services [LOW]: Azure Storage (General Storage), Azure
+      Database for PostgreSQL (Managed PostgreSQL)
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [HIGH]
+   • programming_general [HIGH]
+   • System Design Practices [MID]
+   • Development Process - Practices [MID]
+   • Device Driver Development [MID]
+   • SRE Practices [MID]
+   • Testing Levels [MID]
+   • Testing Practices [MID]
+   • ai_ml_general [MID]
+   • architecture_general [MID]
+   • Development Process - Agile Methodologies [MID]
+   • CI/CD Practices [MID]
+   • Concurrency Concepts [MID]
+   • Memory & Systems Programming [MID]
+   • Observability Practices [MID]
+   • Development Process - Lifecycle [MID]
+   • infrastructure_general [LOW]
+   • Programming Paradigms [LOW]
+   • devops_general [LOW]
+   • Computer Vision Techniques [LOW]
+   • Architecture Styles [LOW]
+   • Quality Engineering [LOW]
+   • security_general [LOW]
+   • testing_general [LOW]
+   • Data Analysis Practices [LOW]
+   • Security Practices [LOW]
+   • Performance & Load Testing [LOW]
+   • Non-REST API Protocols [LOW]
+   • Resilience Patterns [LOW]
+   • api_general [LOW]
+   • Resilience & Availability [LOW]
+   • Deployment Strategies [LOW]
+   • NLP Techniques [LOW]
+   • UI/UX Practices [LOW]
+   • REST API Practices [LOW]
+   • Specialized Testing [LOW]
+   • Microservices Patterns [LOW]
+   • Testing Types [LOW]
+   • DB Programming [LOW]
+   • Scaling Strategies [LOW]
+   • Data Visualization Practices [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+   • Speech & Audio Processing [VERY LOW]
+   • Authentication & Authorization Concepts [VERY LOW]
+   • frontend_general [VERY LOW]
+   • Statistical & Mathematical Foundations [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • Encryption & Cryptography [VERY LOW]
+   • DB Operations [VERY LOW]
+   • Compliance Standards [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Cloud Deployment Models [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          MID LEVEL (2-5 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Systems Languages [VERY HIGH]: C/C++
+   └─ Python [HIGH]: Python
+   └─ Golang [MID]: Go
+   └─ Shell & Scripting Languages [MID]: Bash, Unix Shell, Perl, Tcl, Lua, Ruby
+   └─ Microsoft Ecosystem Languages [MID]: C#
+   └─ Low-Level Languages [MID]: Assembler, Embedded C
+   └─ JVM Languages [LOW]: Java, Kotlin
+   └─ Mainframe & Enterprise Legacy Languages [LOW]: COBOL, Delphi, JCL
+   └─ Web Languages [LOW]: JavaScript, TypeScript
+   └─ Domain-Specific Languages [LOW]: LabVIEW
+   └─ Statistical & Scientific Languages [VERY LOW]: MATLAB
+   └─ Apple Ecosystem Languages [VERY LOW]: Objective-C, Swift
+
+II. Systems & Infrastructure
+   └─ Unix Systems [HIGH]: Linux, Unix
+   └─ Linux Internals [MID]: Linux Kernel, File Systems, eBPF, systemd, D-Bus
+   └─ Windows Platforms [LOW]: Microsoft Windows, Microsoft Windows Server
+   └─ Build Systems [LOW]: Make, CMake, Bazel
+   └─ Virtualization [LOW]: VMware ESXi, KVM, Microsoft Hyper-V, VMware, Xen,
+      QEMU
+   └─ Windows Internals [LOW]: Win32/Win32 API, ACPI, Windows Internals
+   └─ Storage Systems [LOW]: NVMe, SAN, NAS
+   └─ Linux Distributions [LOW]: Red Hat Enterprise Linux, SUSE Linux, Ubuntu,
+      Debian
+   └─ Network Analysis [LOW]: Wireshark, tcpdump
+   └─ Application Protocols [LOW]: DNS, HTTP/HTTPS, NFS, DHCP, SSH
+   └─ Graphics APIs [VERY LOW]: Vulkan, Direct3D
+   └─ Compilers [VERY LOW]: GCC, LLVM
+   └─ C++ Libraries [VERY LOW]: MFC
+
+III. Embedded & IoT
+   └─ Processor Architectures [MID]: ARM, x86, RISC-V
+   └─ Serial Communication Protocols [LOW]: I2C, SPI, CAN Bus, USB, UART, LIN,
+      SOME/IP
+   └─ Embedded Linux [LOW]: Embedded Linux, Yocto Project, Das U-Boot, Linux
+      BSP, V4L2
+   └─ HDL & Chip Design [LOW]: Verilog, ASIC, FPGA, SystemVerilog, Electronic
+      Design Automation (EDA), VHDL, SystemC
+   └─ RTOS [LOW]: QNX, VxWorks, FreeRTOS, ThreadX
+   └─ Test Equipment [LOW]: Logic Analyzer, Oscilloscope
+   └─ Automotive Standards [LOW]: ISO 26262, AUTOSAR, ASPICE
+   └─ Hardware Platforms [LOW]: STM32, EEPROM, SSD, Universal Flash Storage
+   └─ HDL Verification Tools [LOW]: Universal Verification Methodology, Cadence
+      Tools, Siemens Questa, Synopsys Verdi
+   └─ Wireless Communication Protocols [LOW]: Bluetooth, BLE
+   └─ Industrial Communication Protocols [LOW]: Modbus, OPC UA, OPC
+   └─ Automotive Tools [LOW]: PREEvision, Unified Diagnostic Services, Vector
+      CANoe, CANalyzer, TraceTronic ECU-TEST, MCAL, Vector VTest Studio, Vector
+      VTSystem, ETAS HIL
+   └─ Control Systems Simulation [VERY LOW]: MathWorks Simulink, Gazebo
+   └─ Robotics [VERY LOW]: ROS, ROS 2
+   └─ Industrial Automation [VERY LOW]: SCADA
+   └─ Embedded Frameworks [VERY LOW]: Qt, QML
+
+IV. Networking & Telecom
+   └─ Transport Protocols [MID]: TCP/IP, Ethernet, UDP, IP, IPv6, Fibre Channel
+   └─ Routing Protocols [LOW]: Routing, BGP, OSPF, MPLS, IS-IS
+   └─ Network Overlay & Segmentation [LOW]: Layer 2, Layer 3, Switching, VLAN,
+      VXLAN, SD-WAN
+   └─ Telecom Standards [LOW]: 5G, LTE, SIP, Diameter, RTCP, 5G User Plane
+      Function
+   └─ Network Security & Tunneling [LOW]: VPN, QoS, Wi-Fi, IPSec, NAT, IGMP,
+      Multicast, Subnets
+   └─ Network Hardware [LOW]: Cisco, SONiC, Cisco NCS, Juniper Networks
+   └─ Network Management Protocols [LOW]: SNMP, NETCONF, YANG, RESTCONF, gNMI
+   └─ Voice & Contact Center [LOW]: VoIP, CCaaS, IVR
+   └─ Telecom Platforms [VERY LOW]: WinFIOL, Amdocs, NetCracker
+   └─ Network Testing [VERY LOW]: TRex, InfoVista
+
+V. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, Gerrit, Bitbucket, GitLab,
+      GitBucket
+   └─ Legacy VCS [LOW]: Apache Subversion, ClearCase, Mercurial, Perforce Helix
+      Core
+
+VI. Databases
+   └─ Relational Databases [LOW]: IBM Db2, PostgreSQL, MySQL, Oracle Database,
+      Microsoft SQL Server, MariaDB, SQLite
+   └─ SQL Dialects [LOW]: SQL, PL/SQL
+   └─ NoSQL Document Databases [VERY LOW]: MongoDB/MongoDB Atlas, Couchbase,
+      Azure Cosmos DB
+   └─ Search Engines [VERY LOW]: Elasticsearch, Apache Solr, Amazon OpenSearch
+      Service
+   └─ Analytical Databases [VERY LOW]: Teradata, Presto/Trino, ClickHouse,
+      Apache Impala
+   └─ NoSQL Key-Value Stores [VERY LOW]: Redis
+   └─ NoSQL Wide-Column Stores [VERY LOW]: ScyllaDB, Apache Cassandra, Apache
+      HBase
+   └─ Cloud-Native NoSQL Databases [VERY LOW]: Amazon ElastiCache
+   └─ NewSQL Databases [VERY LOW]: YugabyteDB, CockroachDB
+   └─ Time Series Databases [VERY LOW]: AVEVA Historian
+
+VII. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Red Hat
+      OpenShift
+   └─ Container Runtimes [LOW]: Docker, Podman
+   └─ Kubernetes Tooling [VERY LOW]: Kubernetes Operators, Helm
+   └─ Service Mesh [VERY LOW]: Envoy Proxy
+   └─ Container Orchestration - Non-K8s [VERY LOW]: HashiCorp Nomad, Apache
+      Mesos
+
+VIII. Cloud Platforms
+   └─ aws_platform_services [VERY LOW]: Amazon S3 (Object Storage), AWS IoT
+      Core (IoT Platform), Amazon VPC (Virtual Network), AWS Transit Gateway
+      (Network Hub)
+   └─ gcp_platform_services [VERY LOW]: Google Compute Engine (Compute), Google
+      Cloud Storage (Object Storage)
+   └─ azure_platform_services [VERY LOW]: Azure Virtual Network (Virtual
+      Network), Azure Storage (General Storage), Azure Functions (Serverless
+      Compute), Azure Virtual Machines (Compute)
+
+IX. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira, Broadcom Rally, Bugzilla
+   └─ Requirements Management [VERY LOW]: IBM DOORS, Polarion
+   └─ IDEs & Code Editors [VERY LOW]: Visual Studio, Visual Studio Code, Eclipse
+   └─ Office & Productivity [VERY LOW]: Microsoft 365/Office 365, Microsoft
+      Word, Microsoft Excel, Microsoft PowerPoint, Outlook
+   └─ Design Tools [VERY LOW]: Figma
+
+X. Mainframe Systems
+   └─ Mainframe Languages [HIGH]: COBOL, JCL
+   └─ Mainframe Tools [MID]: CA7, IBM Control-M, CA-Easytrieve Plus, REXX,
+      IBM Utilities (SORT/MERGE), Compuware Xpediter, TSO/ISPF
+   └─ Mainframe Databases [LOW]: IBM Db2, VSAM, IMS DB
+
+XI. Testing Frameworks & Tools
+   └─ C++ Testing [LOW]: Google Test, CppUnit
+   └─ Embedded/Safety-Critical Testing [LOW]: Razorcat Tessy, Vector VectorCAST
+   └─ Network & Protocol Performance Testing [LOW]: Keysight Ixia,
+      Spirent/Spirent Landslide
+   └─ BDD Frameworks [LOW]: Robot Framework
+   └─ Test Management Platforms [VERY LOW]: TestRail
+   └─ Web UI Automation - Open Source [VERY LOW]: Selenium WebDriver, Cypress
+   └─ Performance Testing - Open Source [VERY LOW]: JMeter
+
+XII. Deep Learning & ML Frameworks
+   └─ ML Model Optimization & Inference [MID]: TensorFlow Lite, ONNX/ONNX
+      Runtime, TensorRT, OpenVINO, Model Quantization, Neural Network
+      Compression, Model Deployment
+   └─ GPU & Accelerator Computing [LOW]: CUDA, NVIDIA GPUs, NPUs (Neural
+      Processing Units)
+   └─ Deep Learning Frameworks [LOW]: TensorFlow, PyTorch
+   └─ Computer Vision Libraries [VERY LOW]: OpenCV
+
+XIII. Security Tools & Practices
+   └─ Network Security [MID]: Firewalls, Network Monitoring, IDS/IPS
+   └─ Encryption & PKI [LOW]: PKI, SSL/TLS, mTLS, Cryptography
+   └─ SAST/DAST [VERY LOW]: SonarQube, Veracode
+
+XIV. CAD & Engineering Software
+   └─ Engineering Analysis & Simulation [MID]: FEA, CFD, MathWorks Simulink
+   └─ CAD Tools [LOW]: Siemens NX, CATIA, SolidWorks, PTC Creo, Autodesk AutoCAD
+   └─ PLM [LOW]: Siemens Teamcenter, Dassault Systèmes ENOVIA, PTC Windchill
+   └─ BIM [VERY LOW]: Autodesk Revit
+
+XV. CI/CD
+   └─ CI/CD Platforms [MID]: Jenkins, GitLab CI/CD, GitHub Actions, Azure
+      DevOps, AWS CodePipeline
+   └─ Deployment Tools [VERY LOW]: Ansible
+   └─ GitOps Tools [VERY LOW]: Argo CD
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [HIGH]
+   • programming_general [HIGH]
+   • System Design Practices [MID]
+   • SRE Practices [MID]
+   • Testing Practices [MID]
+   • Development Process - Agile Methodologies [MID]
+   • Development Process - Lifecycle [MID]
+   • Development Process - Practices [MID]
+   • architecture_general [MID]
+   • AI/ML General [MID]
+   • ai_ml_general [MID]
+   • CI/CD Practices [MID]
+   • Device Driver Development [MID]
+   • Concurrency Concepts [MID]
+   • Observability Practices [MID]
+   • Memory & Systems Programming [MID]
+   • Programming Paradigms [MID]
+   • infrastructure_general [LOW]
+   • Testing Levels [LOW]
+   • devops_general [LOW]
+   • Resilience & Availability [LOW]
+   • Architecture Styles [LOW]
+   • Resilience Patterns [LOW]
+   • Quality Engineering [LOW]
+   • Cloud Deployment Models [LOW]
+   • Deployment Strategies [LOW]
+   • REST API Practices [LOW]
+   • Performance & Load Testing [LOW]
+   • Encryption & Cryptography [LOW]
+   • Security Practices [LOW]
+   • Scaling Strategies [LOW]
+   • Non-REST API Protocols [LOW]
+   • Computer Vision Techniques [LOW]
+   • Microservices Patterns [LOW]
+   • Data Visualization Practices [LOW]
+   • api_general [LOW]
+   • security_general [LOW]
+   • testing_general [VERY LOW]
+   • Data Analysis Practices [VERY LOW]
+   • Authentication & Authorization Concepts [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • DB Operations [VERY LOW]
+   • Testing Types [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+   • UI/UX Practices [VERY LOW]
+   • Code Principles [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • Specialized Testing [VERY LOW]
+   • DB Design [VERY LOW]
+   • Compliance Standards [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Mobile Development Practices [VERY LOW]
+   • etl_general [VERY LOW]
+   • Speech & Audio Processing [VERY LOW]
+   • Architecture Patterns [VERY LOW]
+   • Accessibility [VERY LOW]
+   • Data Quality & Governance [VERY LOW]
+   • DL Architectures [VERY LOW]
+   • frontend_general [VERY LOW]
+   • DB Programming [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         SENIOR LEVEL (5-8 years)                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Systems Languages [VERY HIGH]: C/C++, Rust
+   └─ Python [HIGH]: Python
+   └─ Golang [MID]: Go
+   └─ Shell & Scripting Languages [MID]: Bash, Unix Shell, Perl, Tcl, Lua
+   └─ Low-Level Languages [MID]: Assembler, Embedded C
+   └─ JVM Languages [MID]: Java, Kotlin, Scala
+   └─ Mainframe & Enterprise Legacy Languages [LOW]: COBOL, Delphi, REXX, JCL
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Web Languages [LOW]: JavaScript, TypeScript
+   └─ Statistical & Scientific Languages [VERY LOW]: MATLAB
+   └─ Domain-Specific Languages [VERY LOW]: LabVIEW
+   └─ Apple Ecosystem Languages [VERY LOW]: Objective-C, Swift
+
+II. Systems & Infrastructure
+   └─ Unix Systems [HIGH]: Linux, Unix
+   └─ Linux Internals [MID]: Linux Kernel, File Systems, eBPF, Wayland, systemd,
+      ALSA, D-Bus
+   └─ Storage Systems [MID]: NVMe, SAN, NAS, RAID, Virtual Tape Libraries,
+      Persistent Memory
+   └─ Virtualization [MID]: VMware ESXi, KVM, Microsoft Hyper-V, VMware, QEMU,
+      Xen, Citrix
+   └─ Application Protocols [MID]: DNS, HTTP/HTTPS, NFS, DHCP, SMB, SFTP
+   └─ Windows Platforms [LOW]: Microsoft Windows, Microsoft Windows Server
+   └─ Windows Internals [LOW]: Win32/Win32 API, ACPI, Windows Internals
+   └─ Network Analysis [LOW]: Wireshark, tcpdump
+   └─ Linux Distributions [LOW]: FreeBSD, Red Hat Enterprise Linux, SUSE Linux
+   └─ Build Systems [VERY LOW]: CMake
+   └─ Graphics APIs [VERY LOW]: Vulkan
+   └─ C++ Libraries [VERY LOW]: MFC
+   └─ Load Balancers [VERY LOW]: HAProxy
+   └─ Compilers [VERY LOW]: LLVM
+
+III. Networking & Telecom
+   └─ Transport Protocols [MID]: TCP/IP, Ethernet, UDP, Fibre Channel, IP, IPv6
+   └─ Routing Protocols [LOW]: OSPF, BGP, Routing, MPLS, IS-IS
+   └─ Network Security & Tunneling [LOW]: Multicast, IPSec, QoS, VPN, Wi-Fi,
+      NAT, IGMP, Subnets
+   └─ Network Overlay & Segmentation [LOW]: Layer 2, Switching, Layer 3, VLAN,
+      SD-WAN, VXLAN
+   └─ Telecom Standards [LOW]: 5G, Diameter, SIP, LTE
+   └─ Network Hardware [VERY LOW]: Cisco, Juniper Networks
+   └─ Network Management Protocols [VERY LOW]: SNMP, gNMI, NETCONF, YANG
+
+IV. Embedded & IoT
+   └─ HDL & Chip Design [MID]: ASIC, FPGA, SystemVerilog, Verilog, VHDL,
+      Electronic Design Automation (EDA), SystemC
+   └─ Processor Architectures [MID]: ARM, x86, RISC-V
+   └─ Serial Communication Protocols [LOW]: I2C, SPI, USB, CAN Bus, UART,
+      SOME/IP, LIN
+   └─ Hardware Platforms [LOW]: SSD, Universal Flash Storage, EEPROM
+   └─ Embedded Linux [LOW]: Embedded Linux, OpenBMC, Das U-Boot, Linux BSP
+   └─ Test Equipment [LOW]: Logic Analyzer, Oscilloscope
+   └─ RTOS [LOW]: QNX, ThreadX, RTLinux
+   └─ HDL Verification Tools [LOW]: Cadence Tools, Siemens Questa, Synopsys
+      Verdi, Universal Verification Methodology
+   └─ Industrial Communication Protocols [LOW]: OPC, Modbus, OPC UA
+   └─ Wireless Communication Protocols [LOW]: Bluetooth
+   └─ Automotive Standards [VERY LOW]: ISO 26262, AUTOSAR, ASPICE
+   └─ Industrial Automation [VERY LOW]: Honeywell Forge, SCADA
+   └─ Automotive Tools [VERY LOW]: Unified Diagnostic Services, PREEvision,
+      CANalyzer
+   └─ Control Systems Simulation [VERY LOW]: MathWorks Simulink
+   └─ Embedded Frameworks [VERY LOW]: Qt
+
+V. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, Bitbucket, GitLab
+   └─ Legacy VCS [VERY LOW]: Apache Subversion
+
+VI. Databases
+   └─ Relational Databases [MID]: IBM Db2, PostgreSQL, MySQL, Oracle Database
+   └─ SQL Dialects [LOW]: SQL
+   └─ NewSQL Databases [VERY LOW]: YugabyteDB, CockroachDB
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+   └─ NoSQL Document Databases [VERY LOW]: MongoDB/MongoDB Atlas
+   └─ Cloud-Native Relational Databases [VERY LOW]: Google Cloud Spanner
+
+VII. Cloud Platforms
+   └─ aws_platform_services [VERY LOW]: Amazon S3 (Object Storage)
+
+VIII. Project Management & Collaboration
+   └─ Issue Tracking [MID]: Jira
+   └─ Office & Productivity [VERY LOW]: Microsoft Excel
+   └─ IDEs & Code Editors [VERY LOW]: Visual Studio Code
+   └─ Requirements Management [VERY LOW]: IBM DOORS
+
+IX. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Red Hat
+      OpenShift
+   └─ Container Runtimes [LOW]: Docker
+   └─ Service Mesh [LOW]: Envoy Proxy, HashiCorp Consul
+   └─ Container Orchestration - Non-K8s [VERY LOW]: HashiCorp Nomad
+
+X. Mainframe Systems
+   └─ Mainframe Languages [HIGH]: COBOL, JCL, REXX
+   └─ Mainframe Tools [MID]: CA7, IBM Control-M, CA-Easytrieve Plus, REXX,
+      Compuware Xpediter, IBM Utilities (SORT/MERGE), Compuware File-AID,
+      TSO/ISPF
+   └─ Mainframe Databases [MID]: IBM Db2, VSAM, IMS DB
+
+XI. Testing Frameworks & Tools
+   └─ C++ Testing [LOW]: Google Test, CppUnit
+   └─ Embedded/Safety-Critical Testing [LOW]: Razorcat Tessy, Vector VectorCAST
+   └─ Network & Protocol Performance Testing [LOW]: Keysight Ixia,
+      Spirent/Spirent Landslide
+   └─ BDD Frameworks [VERY LOW]: Robot Framework
+   └─ Test Management Platforms [VERY LOW]: TestRail
+   └─ Performance Testing - Open Source [VERY LOW]: JMeter
+
+XII. Deep Learning & ML Frameworks
+   └─ ML Model Optimization & Inference [MID]: TensorFlow Lite, ONNX/ONNX
+      Runtime, Model Quantization, OpenVINO, TensorRT, Model Deployment
+   └─ GPU & Accelerator Computing [MID]: CUDA, NVIDIA GPUs, NPUs (Neural
+      Processing Units)
+   └─ Deep Learning Frameworks [LOW]: TensorFlow, PyTorch
+   └─ Computer Vision Libraries [LOW]: OpenCV
+
+XIII. Security Tools & Practices
+   └─ Network Security [MID]: Firewalls, Network Monitoring, IDS/IPS
+   └─ Encryption & PKI [LOW]: PKI, Encryption, Cryptography, SSL/TLS, mTLS
+   └─ SAST/DAST [VERY LOW]: SonarQube
+
+XIV. CAD & Engineering Software
+   └─ Engineering Analysis & Simulation [MID]: FEA, CFD, MathWorks Simulink
+   └─ CAD Tools [LOW]: Siemens NX, CATIA, SolidWorks, PTC Creo, Autodesk AutoCAD
+   └─ PLM [LOW]: Siemens Teamcenter, Dassault Systèmes ENOVIA, PTC Windchill
+   └─ EDA Tools [VERY LOW]: Cadence Allegro PCB Designer
+
+XV. CI/CD
+   └─ CI/CD Platforms [MID]: Jenkins, GitLab CI/CD, GitHub Actions, Azure
+      DevOps, AWS CodePipeline
+   └─ Deployment Tools [VERY LOW]: Ansible
+   └─ GitOps Tools [VERY LOW]: Argo CD
+
+XVI. LLM & AI Application Development
+   └─ LLM Serving & Inference [VERY LOW]: vLLM
+
+KNOWLEDGE CATEGORIES:
+   • programming_general [HIGH]
+   • CS Fundamentals [HIGH]
+   • System Design Practices [MID]
+   • Testing Practices [MID]
+   • Development Process - Agile Methodologies [MID]
+   • SRE Practices [MID]
+   • CI/CD Practices [MID]
+   • Concurrency Concepts [MID]
+   • Development Process - Lifecycle [MID]
+   • Development Process - Practices [MID]
+   • infrastructure_general [MID]
+   • ai_ml_general [MID]
+   • architecture_general [MID]
+   • Memory & Systems Programming [MID]
+   • Programming Paradigms [MID]
+   • Observability Practices [MID]
+   • Device Driver Development [MID]
+   • devops_general [LOW]
+   • Resilience & Availability [LOW]
+   • Architecture Styles [LOW]
+   • Resilience Patterns [LOW]
+   • Testing Levels [LOW]
+   • testing_general [LOW]
+   • Quality Engineering [LOW]
+   • Cloud Deployment Models [LOW]
+   • Deployment Strategies [LOW]
+   • REST API Practices [LOW]
+   • Performance & Load Testing [LOW]
+   • Encryption & Cryptography [LOW]
+   • Security Practices [LOW]
+   • Scaling Strategies [LOW]
+   • Non-REST API Protocols [LOW]
+   • Computer Vision Techniques [LOW]
+   • Microservices Patterns [LOW]
+   • Data Visualization Practices [LOW]
+   • api_general [LOW]
+   • security_general [LOW]
+   • Data Analysis Practices [VERY LOW]
+   • Authentication & Authorization Concepts [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • DB Operations [VERY LOW]
+   • Testing Types [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+   • UI/UX Practices [VERY LOW]
+   • Code Principles [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • Specialized Testing [VERY LOW]
+   • DB Design [VERY LOW]
+   • Compliance Standards [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Mobile Development Practices [VERY LOW]
+   • etl_general [VERY LOW]
+   • Speech & Audio Processing [VERY LOW]
+   • Architecture Patterns [VERY LOW]
+   • Accessibility [VERY LOW]
+   • Data Quality & Governance [VERY LOW]
+   • DL Architectures [VERY LOW]
+   • frontend_general [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          STAFF LEVEL (8+ years)                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Systems Languages [VERY HIGH]: C/C++, Rust
+   └─ Python [HIGH]: Python
+   └─ Golang [MID]: Go
+   └─ Shell & Scripting Languages [MID]: Unix Shell, Perl, Tcl, Bash, Lua
+   └─ Low-Level Languages [MID]: Assembler, Embedded C
+   └─ JVM Languages [MID]: Java, Kotlin
+   └─ Mainframe & Enterprise Legacy Languages [LOW]: COBOL, Delphi, REXX
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Web Languages [LOW]: JavaScript, TypeScript
+   └─ Statistical & Scientific Languages [VERY LOW]: MATLAB
+   └─ Domain-Specific Languages [VERY LOW]: LabVIEW
+   └─ Apple Ecosystem Languages [VERY LOW]: Objective-C, Swift
+
+II. Systems & Infrastructure
+   └─ Linux Internals [MID]: Linux Kernel, File Systems, eBPF, Wayland, ALSA
+   └─ Unix Systems [MID]: Linux, Unix, AIX
+   └─ Storage Systems [MID]: NVMe, Virtual Tape Libraries, Persistent Memory,
+      SAN, NAS, RAID
+   └─ Application Protocols [MID]: DNS, HTTP/HTTPS, NFS, DHCP, SMB, SFTP
+   └─ Virtualization [LOW]: VMware ESXi, Microsoft Hyper-V, KVM, VMware, QEMU,
+      Xen, Citrix
+   └─ Windows Internals [LOW]: Win32/Win32 API, ACPI, Windows Internals
+   └─ Windows Platforms [LOW]: Microsoft Windows, Microsoft Windows Server
+   └─ Network Analysis [LOW]: Wireshark, tcpdump
+   └─ Linux Distributions [LOW]: FreeBSD, Red Hat Enterprise Linux, SUSE Linux
+   └─ Build Systems [VERY LOW]: CMake
+   └─ Graphics APIs [VERY LOW]: Vulkan
+   └─ C++ Libraries [VERY LOW]: MFC
+   └─ Load Balancers [VERY LOW]: HAProxy
+   └─ Compilers [VERY LOW]: LLVM
+
+III. Networking & Telecom
+   └─ Transport Protocols [MID]: TCP/IP, Ethernet, UDP, Fibre Channel, IP, IPv6
+   └─ Routing Protocols [LOW]: OSPF, BGP, Routing, MPLS, IS-IS
+   └─ Network Security & Tunneling [LOW]: Multicast, IPSec, QoS, VPN, Wi-Fi,
+      NAT, IGMP, Subnets
+   └─ Network Overlay & Segmentation [LOW]: Layer 2, Switching, Layer 3, VLAN,
+      SD-WAN, VXLAN
+   └─ Telecom Standards [LOW]: 5G, Diameter, SIP, LTE
+   └─ Network Hardware [VERY LOW]: Cisco, Juniper Networks
+   └─ Network Management Protocols [VERY LOW]: SNMP, gNMI, NETCONF, YANG
+
+IV. Embedded & IoT
+   └─ HDL & Chip Design [MID]: ASIC, FPGA, SystemVerilog, Verilog, VHDL,
+      Electronic Design Automation (EDA), SystemC
+   └─ Processor Architectures [MID]: ARM, x86, RISC-V
+   └─ Serial Communication Protocols [LOW]: I2C, SPI, USB, CAN Bus, UART,
+      SOME/IP, LIN
+   └─ Hardware Platforms [LOW]: SSD, Universal Flash Storage, EEPROM
+   └─ Embedded Linux [LOW]: Embedded Linux, OpenBMC, Das U-Boot, Linux BSP
+   └─ Test Equipment [LOW]: Logic Analyzer, Oscilloscope
+   └─ RTOS [LOW]: QNX, ThreadX, RTLinux
+   └─ HDL Verification Tools [LOW]: Cadence Tools, Siemens Questa, Synopsys
+      Verdi, Universal Verification Methodology
+   └─ Industrial Communication Protocols [LOW]: OPC, Modbus, OPC UA
+   └─ Wireless Communication Protocols [LOW]: Bluetooth
+   └─ Automotive Standards [VERY LOW]: ISO 26262, AUTOSAR, ASPICE
+   └─ Industrial Automation [VERY LOW]: Honeywell Forge, SCADA
+   └─ Automotive Tools [VERY LOW]: Unified Diagnostic Services, PREEvision,
+      CANalyzer
+   └─ Control Systems Simulation [VERY LOW]: MathWorks Simulink
+   └─ Embedded Frameworks [VERY LOW]: Qt
+
+V. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, Bitbucket, GitLab
+   └─ Legacy VCS [VERY LOW]: Apache Subversion
+
+VI. Databases
+   └─ Relational Databases [MID]: IBM Db2, PostgreSQL, MySQL, Oracle Database
+   └─ SQL Dialects [LOW]: SQL
+   └─ NewSQL Databases [VERY LOW]: YugabyteDB, CockroachDB
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+   └─ NoSQL Document Databases [VERY LOW]: MongoDB/MongoDB Atlas
+   └─ Cloud-Native Relational Databases [VERY LOW]: Google Cloud Spanner
+
+VII. Cloud Platforms
+   └─ aws_platform_services [VERY LOW]: Amazon S3 (Object Storage)
+
+VIII. Project Management & Collaboration
+   └─ Issue Tracking [MID]: Jira
+   └─ Office & Productivity [VERY LOW]: Microsoft Excel
+   └─ IDEs & Code Editors [VERY LOW]: Visual Studio Code
+   └─ Requirements Management [VERY LOW]: IBM DOORS
+
+IX. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Red Hat
+      OpenShift
+   └─ Container Runtimes [LOW]: Docker
+   └─ Service Mesh [LOW]: Envoy Proxy, HashiCorp Consul
+   └─ Container Orchestration - Non-K8s [VERY LOW]: HashiCorp Nomad
+
+X. Testing Frameworks & Tools
+   └─ C++ Testing [LOW]: Google Test
+   └─ Embedded/Safety-Critical Testing [LOW]: Razorcat Tessy, Vector VectorCAST
+   └─ Network & Protocol Performance Testing [LOW]: Keysight Ixia,
+      Spirent/Spirent Landslide
+   └─ BDD Frameworks [VERY LOW]: Robot Framework
+   └─ Test Management Platforms [VERY LOW]: TestRail
+
+XI. Deep Learning & ML Frameworks
+   └─ ML Model Optimization & Inference [MID]: TensorFlow Lite, ONNX/ONNX
+      Runtime, Model Quantization, OpenVINO, Model Deployment
+   └─ GPU & Accelerator Computing [MID]: CUDA, NVIDIA GPUs, NPUs (Neural
+      Processing Units)
+   └─ Deep Learning Frameworks [LOW]: TensorFlow, PyTorch
+   └─ Computer Vision Libraries [LOW]: OpenCV
+
+XII. Security Tools & Practices
+   └─ Network Security [MID]: Firewalls, Network Monitoring, IDS/IPS
+   └─ Encryption & PKI [LOW]: PKI, Encryption, Cryptography, SSL/TLS, mTLS
+
+XIII. CAD & Engineering Software
+   └─ Engineering Analysis & Simulation [MID]: FEA, CFD, MathWorks Simulink
+   └─ CAD Tools [LOW]: Siemens NX, CATIA, SolidWorks, PTC Creo, Autodesk AutoCAD
+   └─ PLM [LOW]: Siemens Teamcenter, Dassault Systèmes ENOVIA, PTC Windchill
+
+XIV. CI/CD
+   └─ CI/CD Platforms [MID]: Jenkins, GitLab CI/CD, GitHub Actions, Azure
+      DevOps, AWS CodePipeline
+   └─ Deployment Tools [VERY LOW]: Ansible
+   └─ GitOps Tools [VERY LOW]: Argo CD
+
+KNOWLEDGE CATEGORIES:
+   • programming_general [HIGH]
+   • CS Fundamentals [HIGH]
+   • Device Driver Development [HIGH]
+   • System Design Practices [MID]
+   • Testing Practices [MID]
+   • Development Process - Agile Methodologies [MID]
+   • SRE Practices [MID]
+   • CI/CD Practices [MID]
+   • Concurrency Concepts [MID]
+   • Development Process - Lifecycle [MID]
+   • Development Process - Practices [MID]
+   • infrastructure_general [MID]
+   • ai_ml_general [MID]
+   • architecture_general [MID]
+   • Memory & Systems Programming [MID]
+   • Programming Paradigms [MID]
+   • Observability Practices [MID]
+   • devops_general [LOW]
+   • Resilience & Availability [LOW]
+   • Architecture Styles [LOW]
+   • Resilience Patterns [LOW]
+   • Testing Levels [LOW]
+   • testing_general [LOW]
+   • Quality Engineering [LOW]
+   • Cloud Deployment Models [LOW]
+   • Deployment Strategies [LOW]
+   • REST API Practices [LOW]
+   • Performance & Load Testing [LOW]
+   • Encryption & Cryptography [LOW]
+   • Security Practices [LOW]
+   • Scaling Strategies [LOW]
+   • Non-REST API Protocols [LOW]
+   • Computer Vision Techniques [LOW]
+   • Microservices Patterns [LOW]
+   • Data Visualization Practices [LOW]
+   • api_general [LOW]
+   • security_general [LOW]
+   • Data Analysis Practices [VERY LOW]
+   • Authentication & Authorization Concepts [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • DB Operations [VERY LOW]
+   • Testing Types [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+   • UI/UX Practices [VERY LOW]
+   • Code Principles [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • Specialized Testing [VERY LOW]
+   • DB Design [VERY LOW]
+   • Compliance Standards [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Mobile Development Practices [VERY LOW]
+   • etl_general [VERY LOW]
+   • Speech & Audio Processing [VERY LOW]
+   • Architecture Patterns [VERY LOW]
+   • Accessibility [VERY LOW]
+   • Data Quality & Governance [VERY LOW]
+   • DL Architectures [VERY LOW]
+   • frontend_general [VERY LOW]
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core Hardware/Systems Specializations:
+                          ENTRY    JUNIOR    MID    SENIOR    STAFF
+Embedded/Firmware          43.8%    36.2%   33.2%    28.3%   31.8%
+Systems/Kernel             46.9%    27.0%   31.9%    28.7%   27.4%
+Network/Telecom             0.0%     8.6%   10.9%    16.4%   10.6%
+Mainframe                   3.1%     5.7%    6.3%     9.2%    7.8%
+HDL/Chip Design             6.2%     4.6%    5.4%     8.2%   15.1%
+Automotive                  0.0%    16.1%    6.9%     6.5%    2.8%
+Android Platform            0.0%     1.7%    5.1%     2.7%    3.9%
+
+Auxiliary Capability Clusters:
+                          ENTRY    JUNIOR    MID    SENIOR    STAFF
+Testing & Validation       53.1%    48.9%   51.7%    45.8%   44.1%
+CI/CD & DevOps             25.0%    33.9%   44.5%    41.5%   40.2%
+Cloud & Containers         12.5%    22.4%   19.3%    23.9%   26.8%
+CAD & Engineering           3.1%    12.6%   13.4%    12.5%   16.2%
+Security & Cryptography      N/A    14.9%   11.9%    14.0%   10.6%
+ML & Edge AI               15.6%     6.9%    4.3%     5.4%    6.7%
+Wireless & IoT              6.2%     6.9%    4.3%     5.3%    4.5%
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                              ENTRY    JUNIOR      MID    SENIOR    STAFF
+------------------------------------------------------------------------------------
+Programming Languages                 HIGH     VERY HIGH   VERY   VERY      VERY
+                                                           HIGH   HIGH      HIGH
+Version Control                       HIGH     MID         MID    MID       MID
+Embedded & IoT                        MID      MID         MID    MID       MID
+Systems & Infrastructure              LOW      HIGH        HIGH   HIGH      MID
+Networking & Telecom                  LOW      LOW         MID    MID       MID
+Project Mgmt & Collaboration          ABSENT   LOW         VERY   MID       MID
+                                                           LOW
+Mobile Development                    ABSENT   LOW         ABSENT ABSENT    ABSENT
+Testing Frameworks & Tools            ABSENT   LOW         LOW    LOW       LOW
+Cloud Platforms                       ABSENT   LOW         VERY   VERY      VERY
+                                                           LOW    LOW       LOW
+Databases                             ABSENT   ABSENT      LOW    MID       MID
+Containerization & Orchestration      ABSENT   ABSENT      MID    MID       MID
+Mainframe Systems                     ABSENT   ABSENT      HIGH   HIGH      ABSENT
+Deep Learning & ML Frameworks         ABSENT   ABSENT      MID    MID       MID
+Security Tools & Practices            ABSENT   ABSENT      MID    MID       MID
+CAD & Engineering Software            ABSENT   ABSENT      MID    MID       MID
+CI/CD                                 ABSENT   ABSENT      MID    MID       MID
+LLM & AI Application Dev              ABSENT   ABSENT      ABSENT VERY      ABSENT
+                                                                  LOW
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

@@ -1,0 +1,30 @@
+================================================================================
+SECONDARY PROFILES: Data Science & ML
+================================================================================
+
+Differentiator: ML DOMAIN SPECIALIZATION
+
+Core variants:
+  NLP / NLU               — Text analytics, NER, semantic search, HuggingFace
+  Computer Vision          — Image/video processing, OpenCV, CNN
+  GenAI / LLM Applications — RAG, agents, prompt engineering, LangChain, fine-tuning
+  Classical ML / Stats     — Scikit-learn, feature engineering, classification,
+                             regression, recommendation systems
+  Speech & Audio           — Speech recognition, signal processing
+  Edge / Embedded ML       — Edge devices, RTOS, IoT, model optimization (ONNX, CUDA)
+
+Auxiliary tags (layered on any variant):
+  Deep Learning Frameworks  — PyTorch, TensorFlow, Keras, JAX
+  MLOps & ML Infra          — MLflow, Kubeflow, SageMaker, experiment tracking
+  Big Data Processing       — Spark, Hadoop, PySpark
+  Cloud & Containers        — AWS, Azure, GCP, Docker, Kubernetes
+  Data Engineering Overlap  — Databases, ETL, data warehouses
+  App Development           — Python web frameworks, React, Node.js
+
+Shared baseline (across all variants and tags):
+  Languages: Python, Java, C/C++, R
+  Libraries: Python ML libs, Python data science libs
+  Tools: Git
+  Knowledge: AI/ML fundamentals, MLOps, CS Fundamentals, NLP,
+    DL Architectures, Data Pipelines, System Design, ML Paradigms,
+    Statistical Foundations, Computer Vision, Speech Processing

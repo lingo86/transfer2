@@ -1,0 +1,423 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Systems & Embedded Engineering",
+  "core_distribution": {
+    "aggregate": {
+      "se_embedded_firmware": "31.9%",
+      "se_systems_kernel": "30.2%",
+      "se_network_telecom": "12.4%",
+      "se_mainframe": "8.1%",
+      "se_hdl_chip": "7.1%",
+      "se_automotive": "6.8%",
+      "se_android_platform": "3.4%"
+    },
+    "ENTRY LEVEL": {
+      "se_embedded_firmware": "46.5%",
+      "se_systems_kernel": "39.5%",
+      "se_hdl_chip": "4.7%",
+      "se_network_telecom": "4.7%",
+      "se_mainframe": "2.3%",
+      "se_android_platform": "2.3%"
+    },
+    "JUNIOR LEVEL": {
+      "se_embedded_firmware": "36.0%",
+      "se_systems_kernel": "26.7%",
+      "se_automotive": "14.8%",
+      "se_network_telecom": "9.3%",
+      "se_hdl_chip": "5.5%",
+      "se_mainframe": "5.1%",
+      "se_android_platform": "1.7%"
+    },
+    "MID LEVEL": {
+      "se_embedded_firmware": "33.4%",
+      "se_systems_kernel": "30.7%",
+      "se_network_telecom": "10.9%",
+      "se_mainframe": "8.3%",
+      "se_automotive": "6.5%",
+      "se_hdl_chip": "5.5%",
+      "se_android_platform": "4.5%"
+    },
+    "SENIOR LEVEL": {
+      "se_systems_kernel": "30.6%",
+      "se_embedded_firmware": "28.8%",
+      "se_network_telecom": "15.4%",
+      "se_mainframe": "9.1%",
+      "se_hdl_chip": "7.5%",
+      "se_automotive": "6.4%",
+      "se_android_platform": "2.3%"
+    },
+    "STAFF LEVEL": {
+      "se_embedded_firmware": "31.1%",
+      "se_systems_kernel": "27.8%",
+      "se_hdl_chip": "16.2%",
+      "se_network_telecom": "11.2%",
+      "se_mainframe": "5.8%",
+      "se_automotive": "3.7%",
+      "se_android_platform": "3.7%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_testing": "48.7%",
+      "aux_cicd_devops": "41.5%",
+      "aux_cloud_containers": "21.6%",
+      "aux_cad_engineering": "13.2%",
+      "aux_security": "12.7%",
+      "aux_ml_edge": "5.2%",
+      "aux_wireless_iot": "4.8%"
+    },
+    "ENTRY LEVEL": {
+      "aux_testing": "51.2%",
+      "aux_cicd_devops": "27.9%",
+      "aux_ml_edge": "16.3%",
+      "aux_cloud_containers": "11.6%",
+      "aux_wireless_iot": "4.7%",
+      "aux_cad_engineering": "4.7%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_testing": "49.2%",
+      "aux_cicd_devops": "35.2%",
+      "aux_cloud_containers": "22.0%",
+      "aux_security": "14.4%",
+      "aux_cad_engineering": "12.7%",
+      "aux_wireless_iot": "6.8%",
+      "aux_ml_edge": "6.4%"
+    },
+    "MID LEVEL": {
+      "aux_testing": "51.7%",
+      "aux_cicd_devops": "43.1%",
+      "aux_cloud_containers": "18.8%",
+      "aux_cad_engineering": "13.3%",
+      "aux_security": "11.4%",
+      "aux_ml_edge": "4.4%",
+      "aux_wireless_iot": "4.1%"
+    },
+    "SENIOR LEVEL": {
+      "aux_testing": "46.0%",
+      "aux_cicd_devops": "41.9%",
+      "aux_cloud_containers": "23.8%",
+      "aux_security": "14.5%",
+      "aux_cad_engineering": "12.4%",
+      "aux_wireless_iot": "5.3%",
+      "aux_ml_edge": "5.1%"
+    },
+    "STAFF LEVEL": {
+      "aux_testing": "44.0%",
+      "aux_cicd_devops": "39.4%",
+      "aux_cloud_containers": "27.8%",
+      "aux_cad_engineering": "18.3%",
+      "aux_security": "12.0%",
+      "aux_ml_edge": "7.1%",
+      "aux_wireless_iot": "5.0%"
+    }
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "69.6%",
+        "Systems Languages": "56.0%",
+        "Python": "35.3%",
+        "Shell & Scripting Languages": "14.0%",
+        "Low-Level Languages": "8.5%"
+      }
+    },
+    "knowledge": {
+      "programming_general": "45.4%",
+      "CS Fundamentals": "44.7%",
+      "System Design Practices": "24.9%",
+      "SRE Practices": "23.1%",
+      "Testing Practices": "21.4%",
+      "Development Process - Agile Methodologies": "20.4%",
+      "Development Process - Lifecycle": "20.2%",
+      "Development Process - Practices": "17.5%",
+      "Concurrency Concepts": "16.9%",
+      "CI/CD Practices": "14.8%",
+      "Testing Levels": "13.6%",
+      "architecture_general": "13.0%",
+      "devops_general": "11.3%",
+      "Memory & Systems Programming": "11.0%",
+      "Programming Paradigms": "10.3%",
+      "ai_ml_general": "10.1%"
+    }
+  },
+  "core": [
+    {
+      "id": "se_embedded_firmware",
+      "defining_categories": {
+        "Embedded & IoT": {
+          "_count": "81.1%",
+          "_general": "75.5%",
+          "Embedded Linux": "21.2%",
+          "Serial Communication Protocols": "20.0%",
+          "Processor Architectures": "17.0%",
+          "RTOS": "8.0%",
+          "Embedded Frameworks": "5.2%"
+        }
+      },
+      "defining_knowledge": {
+        "Device Driver Development": "27.6%",
+        "Concurrency Concepts": "12.2%",
+        "Memory & Systems Programming": "10.5%",
+        "Quality Engineering": "10.1%",
+        "infrastructure_general": "9.6%"
+      }
+    },
+    {
+      "id": "se_automotive",
+      "defining_categories": {
+        "Embedded & IoT": {
+          "_count": "87.2%",
+          "Automotive Standards": "70.4%",
+          "Automotive Tools": "47.3%"
+        }
+      },
+      "defining_knowledge": {
+        "Device Driver Development": "23.2%"
+      }
+    },
+    {
+      "id": "se_hdl_chip",
+      "defining_categories": {
+        "Embedded & IoT": {
+          "_count": "93.4%",
+          "HDL & Chip Design": "93.4%"
+        }
+      }
+    },
+    {
+      "id": "se_systems_kernel",
+      "defining_categories": {
+        "Systems & Infrastructure": {
+          "_count": "65.9%",
+          "_general": "44.3%",
+          "Unix Systems": "26.0%",
+          "Linux Internals": "22.3%",
+          "Windows Internals": "6.3%",
+          "Storage Systems": "6.0%",
+          "Build Systems": "4.4%",
+          "C++ Libraries": "2.7%"
+        }
+      },
+      "defining_knowledge": {
+        "Observability Practices": "20.4%",
+        "infrastructure_general": "15.1%",
+        "Resilience Patterns": "10.7%",
+        "Device Driver Development": "10.5%"
+      }
+    },
+    {
+      "id": "se_network_telecom",
+      "defining_categories": {
+        "Networking & Telecom": {
+          "_count": "97.8%",
+          "Transport Protocols": "54.2%",
+          "_general": "53.1%",
+          "Network Overlay & Segmentation": "42.9%",
+          "Routing Protocols": "41.0%",
+          "Network Security & Tunneling": "34.5%",
+          "Telecom Standards": "29.9%",
+          "Network Hardware": "16.2%"
+        }
+      },
+      "defining_knowledge": {
+        "Observability Practices": "11.9%",
+        "Device Driver Development": "5.4%"
+      }
+    },
+    {
+      "id": "se_mainframe",
+      "defining_categories": {
+        "Mainframe Systems": {
+          "_count": "96.7%",
+          "_general": "63.6%",
+          "Mainframe Languages": "49.2%",
+          "Mainframe Tools": "46.3%",
+          "Mainframe Databases": "21.5%"
+        }
+      },
+      "defining_knowledge": {
+        "Quality Engineering": "10.7%",
+        "Code Principles": "9.9%",
+        "DB Operations": "9.1%",
+        "Messaging & Integration Patterns": "8.7%",
+        "DB Design": "7.9%"
+      }
+    },
+    {
+      "id": "se_android_platform",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "86.1%",
+          "Android Development Platforms": "72.3%",
+          "Android Hardware & System Interfaces": "40.6%"
+        },
+        "Embedded & IoT": {
+          "_count": "80.2%",
+          "_general": "70.3%",
+          "Processor Architectures": "28.7%",
+          "Embedded Linux": "20.8%",
+          "RTOS": "17.8%",
+          "Wireless Communication Protocols": "11.9%",
+          "Serial Communication Protocols": "9.9%",
+          "Automotive Tools": "4.0%",
+          "Test Equipment": "3.0%",
+          "Hardware Platforms": "2.0%",
+          "Embedded Frameworks": "1.0%",
+          "HDL & Chip Design": "1.0%",
+          "HDL Verification Tools": "1.0%"
+        },
+        "Systems & Infrastructure": {
+          "_count": "78.2%",
+          "_general": "42.6%",
+          "Unix Systems": "39.6%",
+          "Linux Internals": "38.6%",
+          "Windows Platforms": "9.9%",
+          "Other Operating Systems": "4.0%",
+          "Network Analysis": "4.0%",
+          "Build Systems": "3.0%",
+          "Application Protocols": "3.0%",
+          "Graphics APIs": "3.0%",
+          "Windows Internals": "2.0%",
+          "Linux Distributions": "1.0%",
+          "Virtualization": "1.0%",
+          "Compilers": "1.0%",
+          "Storage Systems": "1.0%"
+        }
+      },
+      "defining_knowledge": {
+        "Device Driver Development": "31.7%",
+        "Observability Practices": "16.8%",
+        "Computer Vision Techniques": "6.9%",
+        "UI/UX Practices": "5.9%"
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_testing",
+      "defining_categories": {
+        "Testing Frameworks & Tools": {
+          "_count": "13.3%",
+          "C++ Testing": "4.6%",
+          "Network & Protocol Performance Testing": "3.0%",
+          "BDD Frameworks": "2.1%",
+          "Embedded/Safety-Critical Testing": "2.0%",
+          "Test Management Platforms": "1.4%",
+          "Web UI Automation - Open Source": "1.3%",
+          "_general": "0.9%",
+          "Web UI Automation - Commercial": "0.4%",
+          "Performance Testing - Open Source": "0.4%",
+          "Code Quality - SonarSource": "0.3%",
+          "API Testing Tools": "0.3%",
+          "Mobile Automation": "0.1%"
+        },
+        "Embedded & IoT": {
+          "_count": "9.5%",
+          "Test Equipment": "9.5%"
+        }
+      }
+    },
+    {
+      "id": "aux_wireless_iot",
+      "defining_categories": {
+        "Embedded & IoT": {
+          "_count": "64.8%",
+          "Wireless Communication Protocols": "57.9%",
+          "Industrial Communication Protocols": "11.0%"
+        }
+      }
+    },
+    {
+      "id": "aux_cad_engineering",
+      "defining_categories": {
+        "CAD & Engineering Software": {
+          "_count": "27.6%",
+          "_general": "22.5%",
+          "Engineering Analysis & Simulation": "11.1%",
+          "CAD Tools": "5.6%",
+          "PLM": "3.3%",
+          "EDA Tools": "1.0%",
+          "BIM": "1.0%",
+          "Aerospace Simulation": "0.5%"
+        }
+      }
+    },
+    {
+      "id": "aux_security",
+      "defining_categories": {
+        "Security Tools & Practices": {
+          "_count": "34.8%",
+          "_general": "19.5%",
+          "Network Security": "12.9%",
+          "Encryption & PKI": "2.9%",
+          "SAST/DAST": "2.6%",
+          "Penetration Testing": "0.3%"
+        }
+      },
+      "defining_knowledge": {
+        "Encryption & Cryptography": "22.4%",
+        "Security Practices": "20.8%"
+      }
+    },
+    {
+      "id": "aux_ml_edge",
+      "defining_categories": {
+        "Deep Learning & ML Frameworks": {
+          "_count": "59.4%",
+          "_general": "33.5%",
+          "ML Model Optimization & Inference": "24.5%",
+          "GPU & Accelerator Computing": "23.9%",
+          "Deep Learning Frameworks": "15.5%",
+          "Computer Vision Libraries": "9.7%",
+          "TPU Platforms": "0.6%"
+        },
+        "LLM & AI Application Development": {
+          "_count": "11.6%",
+          "_general": "9.0%",
+          "LLM Serving & Inference": "1.3%",
+          "LLM Application Frameworks": "0.6%",
+          "AI Coding Assistants": "0.6%"
+        }
+      }
+    },
+    {
+      "id": "aux_cloud_containers",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "53.4%",
+          "_general": "50.6%",
+          "aws_platform_services": "5.1%",
+          "azure_platform_services": "2.3%",
+          "gcp_platform_services": "0.9%",
+          "Backend-as-a-Service": "0.3%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "53.3%",
+          "Kubernetes Distribution & Managed Services": "36.4%",
+          "_general": "29.3%",
+          "Container Runtimes": "23.8%",
+          "Kubernetes Tooling": "1.9%",
+          "Container Orchestration - Non-K8s": "1.7%",
+          "Service Mesh": "1.2%",
+          "PaaS Platforms": "0.6%"
+        }
+      }
+    },
+    {
+      "id": "aux_cicd_devops",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "46.0%",
+          "Git Platforms & Tools": "41.1%",
+          "_general": "14.3%",
+          "Legacy VCS": "5.8%"
+        },
+        "CI/CD": {
+          "_count": "15.4%",
+          "CI/CD Platforms": "15.3%",
+          "Deployment Tools": "0.3%"
+        }
+      }
+    }
+  ]
+}

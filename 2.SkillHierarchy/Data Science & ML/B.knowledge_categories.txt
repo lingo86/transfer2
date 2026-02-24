@@ -1,0 +1,272 @@
+# This file lists knowledge-domain subcategories and their constituent skills per seniority level for a job profile. Each line shows a subcategory with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+ai_ml_general: [VERY HIGH] Machine Learning (Generic ML Term), Deep Learning (Generic DL Term), Artificial Intelligence/AI (Generic AI Term), LLMs/Large Language Models (Generic LLM Term), Generative AI/GenAI (Generic GenAI Term), AI/ML (Generic AI/ML Term)
+CS Fundamentals: [VERY HIGH] Problem Solving, Algorithms, Data Structures, Complexity Analysis
+Computer Vision Techniques: [HIGH] Computer Vision, Image Processing, Video Analytics, CV Algorithms, Medical Image Processing
+Statistical & Mathematical Foundations: [HIGH] Statistics, Probability, Numerical Optimization, Statistical Modeling, Linear Algebra, Time Series Analysis
+DL Architectures: [HIGH] Transformers, Neural Networks, CNN, LSTM
+NLP Techniques: [HIGH] NLP, NER, Text Analytics
+MLOps Practices: [HIGH] Model Deployment, Model Evaluation, MLOps, Distributed Training
+ML Paradigms: [HIGH] Transfer Learning, Supervised Learning, Unsupervised Learning, Zero-Shot Learning, Few-Shot Learning, Reinforcement Learning, Semi-Supervised Learning
+Data Pipeline Concepts: [MID] Data Pipelines, Data Processing, Data Cleansing, Data Wrangling, Data Transformation, ETL Processes
+ML Techniques: [MID] Feature Engineering, Regression, Classification, Feature Extraction, Gradient Boosting, Decision Trees, Random Forest, Anomaly Detection
+Speech & Audio Processing: [MID] Signal Processing, Speech Processing, Speech LLMs
+Data Analysis Practices: [MID] Data Analysis, Pattern Recognition, Data Mining
+Data Visualization Practices: [MID] Data Visualization
+analytics_general: [MID] Data Science (Generic Data Science Term), Analytics (Generic Analytics Term)
+Analytics Types: [MID] Predictive Analytics, Real-Time Analytics
+infrastructure_general: [MID] Networking (Generic Networking Term), Simulations (Generic Simulation Term)
+Development Process - Practices: [LOW] POC Development, Rapid Prototyping, TDD
+LLM Practices: [LOW] Prompt Engineering, LLM Fine-Tuning, Agentic AI, Chatbot Development, LLM APIs, RAG
+api_general: [LOW] APIs (Generic API Term)
+AI Governance: [LOW] Responsible AI, AI Governance, GenAI Ethics
+Programming Paradigms: [LOW] OOP
+LLM Training Techniques: [LOW] Quantization, RLHF
+security_general: [LOW] IAM/Identity and Access Management (Generic IAM Term), Security (Generic Security Term)
+programming_general: [LOW] Debugging (General Debugging Skill), Performance Optimization (Generic Optimization Term)
+Architecture Styles: [LOW] Microservices
+CI/CD Practices: [LOW] Continuous Integration, Continuous Deployment, IaC, GitOps
+Authentication & Authorization Concepts: [LOW] RBAC
+Encryption & Cryptography: [LOW] Encryption
+Operational Frameworks: [LOW] Secret Management
+Observability Practices: [LOW] Monitoring, Logging
+DB Operations: [LOW] DB Administration
+Development Process - Lifecycle: [LOW] SDLC
+System Design Practices: [LOW] Distributed Systems
+Storage & Network Concepts: [LOW] Edge Network
+
+## JUNIOR LEVEL
+
+ai_ml_general: [VERY HIGH] Machine Learning (Generic ML Term), Deep Learning (Generic DL Term), Artificial Intelligence/AI (Generic AI Term), LLMs/Large Language Models (Generic LLM Term), Generative AI/GenAI (Generic GenAI Term), AI/ML (Generic AI/ML Term), AI tools (Generic AI Tooling Term), CLI (Generic Command Line Term)
+MLOps Practices: [VERY HIGH] Model Deployment, MLOps, Model Evaluation, Model Monitoring, Model Versioning, Distributed Training
+CS Fundamentals: [VERY HIGH] Problem Solving, Algorithms, Data Structures
+Statistical & Mathematical Foundations: [HIGH] Statistics, Numerical Optimization, Statistical Modeling, Linear Programming, Nonlinear Optimization, Time Series Analysis, Probability, Time Series Forecasting, Linear Algebra
+ML Techniques: [HIGH] Classification, Feature Engineering, Regression, Clustering, Personalization Engines, Decision Trees, Anomaly Detection, Recommendation Systems
+NLP Techniques: [HIGH] NLP, Information Retrieval, NER, NLU, Tokenization, Knowledge Graphs
+Computer Vision Techniques: [HIGH] Computer Vision, Image Processing, CV Algorithms, Video Analytics, Medical Image Processing
+programming_general: [MID] Debugging (General Debugging Skill), Performance Optimization (Generic Optimization Term), Design Patterns (Generic Design Pattern Term)
+Development Process - Practices: [MID] Code Reviews, POC Development, Rapid Prototyping
+Data Analysis Practices: [MID] Data Analysis, Data Mining, Exploratory Data Analysis
+Data Pipeline Concepts: [MID] Data Pipelines, Data Processing, Data Cleansing, ETL Processes, Data Transformation, Data Wrangling
+architecture_general: [MID] Full-Stack Development (Generic Full-Stack Term), Software Architecture (Generic Architecture Term), Reliability (Generic Reliability Term)
+LLM Practices: [MID] Prompt Engineering, Embeddings, RAG, Agentic AI, LLM Fine-Tuning, LLMOps, AI evaluation frameworks, Function Calling, LLM APIs, Agent Orchestration, Multi-Agent Architectures, Context Engineering
+System Design Practices: [MID] Distributed Systems, System Design, Distributed System Design, High-Level Design (HLD)
+infrastructure_general: [MID] Networking (Generic Networking Term), Data Storage (Generic Data Storage Term), Storage (Generic Storage Term), Simulations (Generic Simulation Term)
+DL Architectures: [MID] Transformers, Neural Networks, CNN, Diffusion Models, GANs
+Observability Practices: [MID] Monitoring, Logging, Log Analytics, Performance Analysis, Distributed Tracing
+CI/CD Practices: [MID] Continuous Integration, Continuous Deployment, IaC, Git Flow
+ML Paradigms: [MID] Reinforcement Learning, Transfer Learning, Supervised Learning, Unsupervised Learning, Self-Supervised Learning, Semi-Supervised Learning, Few-Shot Learning
+Architecture Styles: [MID] Microservices, Serverless, Cloud-Native Design
+api_general: [MID] APIs (Generic API Term), API Development (Generic API Development Term), Web API/Web APIs (Generic Web API Term), Web Services (Generic Web Services Term)
+devops_general: [MID] CI/CD (Generic CI/CD Term), Observability (Generic Observability Term), DevOps (Generic DevOps Term), Metrics (Generic Metrics Term)
+UI/UX Practices: [MID] UI Design
+Testing Practices: [LOW] Benchmarking, Test Data Management, Test Case Design, Defect Tracking
+Specialized Testing: [LOW] Accessibility Testing, Security Testing
+REST API Practices: [LOW] API Integration, REST, Rate Limiting
+Data Visualization Practices: [LOW] Data Visualization, Dashboarding, Data Storytelling, Report Generation
+SRE Practices: [LOW] Troubleshooting, FinOps
+security_general: [LOW] Security (Generic Security Term)
+Analytics Types: [LOW] Predictive Analytics, Product Analytics
+Programming Paradigms: [LOW] OOP, Functional Programming
+DB Design: [LOW] Data Modeling, Schema Design
+Messaging & Integration Patterns: [LOW] Batch Processing, Pub/Sub, Stream Processing, Message Queuing
+Resilience Patterns: [LOW] Scalability
+LLM Training Techniques: [LOW] Quantization, Pruning, Distillation
+Concurrency Concepts: [LOW] Parallel Processing, Multi-Threading
+Development Process - Lifecycle: [LOW] SDLC, STLC
+etl_general: [LOW] Data Engineering (Generic Data Engineering Term)
+Development Process - Agile Methodologies: [LOW] Agile, Scrum
+Data Quality & Governance: [LOW] Data Governance, Data Warehousing, Data Quality
+Testing Levels: [LOW] Integration Testing, Unit Testing
+Mobile Development Practices: [LOW] Mobile App Development
+analytics_general: [LOW] Data Science (Generic Data Science Term), Analytics (Generic Analytics Term)
+Speech & Audio Processing: [LOW] Speech Processing, Spoken Conversational AI, Speech LLMs, Signal Processing
+Deployment Strategies: [LOW] Deployment Strategies
+Testing Types: [VERY LOW] A/B Testing
+Performance & Load Testing: [VERY LOW] Performance Engineering
+Scaling Strategies: [VERY LOW] Caching
+testing_general: [VERY LOW] Testing (Generic Testing Term)
+AI Governance: [VERY LOW] AI Governance
+frontend_general: [VERY LOW] Web Applications (Generic Web App Term), Web Development (Generic Web Dev Term)
+Cloud Deployment Models: [VERY LOW] Hybrid Cloud
+
+## MID LEVEL
+
+ai_ml_general: [VERY HIGH] Machine Learning (Generic ML Term), LLMs/Large Language Models (Generic LLM Term), Artificial Intelligence/AI (Generic AI Term), Deep Learning (Generic DL Term), Generative AI/GenAI (Generic GenAI Term), AI/ML (Generic AI/ML Term), AI tools (Generic AI Tooling Term)
+MLOps Practices: [VERY HIGH] Model Deployment, MLOps, Model Evaluation, Model Monitoring, Model Versioning, Distributed Training
+NLP Techniques: [HIGH] NLP, Information Retrieval, Semantic Search, Vector Search, Tokenization, NER, Text Analytics, Sentiment Analysis, Knowledge Graphs, NLU, Enterprise Search
+CS Fundamentals: [HIGH] Problem Solving, Algorithms, Data Structures, Complexity Analysis
+programming_general: [HIGH] Debugging (General Debugging Skill), Performance Optimization (Generic Optimization Term), Design Patterns (Generic Design Pattern Term)
+ML Paradigms: [HIGH] Reinforcement Learning, Supervised Learning, Unsupervised Learning, Transfer Learning, Few-Shot Learning, Semi-Supervised Learning, Self-Supervised Learning, Active Learning, Zero-Shot Learning, Ensemble Learning
+ML Techniques: [HIGH] Feature Engineering, Recommendation Systems, Classification, Anomaly Detection, Regression, Clustering, Feature Extraction, Decision Trees, PCA, Personalization Engines, Gradient Boosting, Fraud Detection, SVM, k-NN, Random Forest
+Data Pipeline Concepts: [MID] Data Pipelines, Data Processing, Data Cleansing, ETL Processes, Data Transformation, Data Wrangling, ELT
+System Design Practices: [MID] Distributed Systems, System Design, Distributed System Design, Cloud Architecture, High-Level Design (HLD), Low-Level Design (LLD), OOAD, Data Architecture
+LLM Practices: [MID] Prompt Engineering, LLM Fine-Tuning, Agentic AI, RAG, AI evaluation frameworks, Embeddings, Agent Orchestration, LLMOps, Multi-Agent Architectures, Chatbot Development, LLM APIs, Context Engineering
+DL Architectures: [MID] Transformers, Neural Networks, CNN, GANs, RNN, Diffusion Models, VAEs, Attention Mechanism, LSTM
+Computer Vision Techniques: [MID] Computer Vision, Image Processing, CV Algorithms, Video Analytics
+CI/CD Practices: [MID] Continuous Integration, Continuous Deployment, IaC, Release Management, GitOps
+Statistical & Mathematical Foundations: [MID] Statistics, Time Series Analysis, Statistical Modeling, Numerical Optimization, Probability, Time Series Forecasting, Linear Algebra, Bayesian Inference
+devops_general: [MID] CI/CD (Generic CI/CD Term), DevOps (Generic DevOps Term), Build Processes (Generic Build Term), Operations (Generic Ops Term), Observability (Generic Observability Term), Source Control Management (Generic VCS Term), Metrics (Generic Metrics Term), Workflows (Generic Workflow Term)
+Development Process - Practices: [MID] Code Reviews, POC Development, TDD, Rapid Prototyping, Design Thinking
+Data Analysis Practices: [MID] Data Analysis, Exploratory Data Analysis, Data Mining, Pattern Recognition, Data Interpretation
+architecture_general: [MID] Software Architecture (Generic Architecture Term), Reliability (Generic Reliability Term), Full-Stack Development (Generic Full-Stack Term), Architectural Design Patterns (Generic Pattern Term)
+Programming Paradigms: [MID] Asynchronous Programming/async/await, OOP, Functional Programming, Event-Driven Programming
+Observability Practices: [MID] Monitoring, Performance Analysis, Logging, Profiling, Telemetry, Alerting, Distributed Tracing, Log Analytics, Instrumentation
+Resilience Patterns: [MID] Scalability, Application Resiliency
+Testing Practices: [LOW] Test Automation, Benchmarking, Defect Tracking, Test Case Design, Continuous Testing
+Architecture Styles: [LOW] Microservices, SOA, Modular, Cloud-Native Design, Layered (N-Tier), Serverless, API-First Design
+Development Process - Agile Methodologies: [LOW] Agile, Scrum, Kanban
+security_general: [LOW] Security (Generic Security Term), Cybersecurity (Generic Cybersecurity Term), Application Security (Generic AppSec Term), IAM/Identity and Access Management (Generic IAM Term)
+REST API Practices: [LOW] REST, REST API Design, API Lifecycle Management, API Integration, Rate Limiting
+infrastructure_general: [LOW] Networking (Generic Networking Term), Data Storage (Generic Data Storage Term), Simulations (Generic Simulation Term), PaaS/Platform as a Service (Service Delivery Model), Storage (Generic Storage Term)
+Speech & Audio Processing: [LOW] Speech Processing, Spoken Conversational AI, Conversational Analytics, Signal Processing
+Development Process - Lifecycle: [LOW] SDLC, Requirements Analysis, STLC, Change Management, ALM
+SRE Practices: [LOW] Troubleshooting, Root Cause Analysis, Site Reliability Engineering (SRE), Incident Management, Live Ops, Problem Management
+testing_general: [LOW] Testing (Generic Testing Term)
+api_general: [LOW] APIs (Generic API Term), API Development (Generic API Development Term), Web API/Web APIs (Generic Web API Term), Web Services (Generic Web Services Term)
+Testing Types: [LOW] A/B Testing
+UI/UX Practices: [LOW] UI Design, UX Design, Usability
+DB Design: [LOW] Data Modeling, Schema Design, ORM
+Security Practices: [LOW] Data Privacy, Secure Coding, Secure API Design, Threat Modeling, DB Security
+analytics_general: [LOW] Data Science (Generic Data Science Term), Analytics (Generic Analytics Term)
+Data Quality & Governance: [LOW] Data Governance, Data Quality, Data Warehousing
+Data Visualization Practices: [LOW] Data Visualization, Dashboarding, Data Storytelling, Report Generation
+Resilience & Availability: [LOW] High Availability (HA), Fault Tolerance, Failover, Disaster Recovery, Backup & Recovery
+Deployment Strategies: [LOW] Deployment Strategies, Configuration Management
+LLM Training Techniques: [LOW] Quantization, Distillation, Pruning, PEFT, RLHF
+AI Governance: [LOW] Responsible AI, AI Governance, GenAI Ethics
+Scaling Strategies: [LOW] Caching, Autoscaling, Horizontal Scaling, Capacity Planning, Load Balancing
+etl_general: [LOW] Data Engineering (Generic Data Engineering Term)
+Concurrency Concepts: [LOW] Multi-Threading, Parallel Processing, Concurrency
+Specialized Testing: [LOW] Accessibility Testing, API Testing
+Testing Levels: [LOW] Unit Testing, Integration Testing, System Testing, End-to-End Testing
+DB Operations: [LOW] Query Optimization, Database Performance Tuning, DB Migration
+Non-REST API Protocols: [LOW] gRPC, GraphQL, WebSockets, SOAP
+Messaging & Integration Patterns: [VERY LOW] Batch Processing, Stream Processing, Message Queuing
+Analytics Types: [VERY LOW] Predictive Analytics
+Mobile Development Practices: [VERY LOW] Mobile App Development, Cross-Platform Development, Native Development
+Performance & Load Testing: [VERY LOW] Performance Engineering
+frontend_general: [VERY LOW] Web Applications (Generic Web App Term), Web Development (Generic Web Dev Term)
+Compliance Standards: [VERY LOW] HIPAA, GDPR, SOC 2
+Operational Frameworks: [VERY LOW] DevSecOps, Secret Management, ITIL
+Authentication & Authorization Concepts: [VERY LOW] Authorization, Authentication, SSO, RBAC, ACLs
+Storage & Network Concepts: [VERY LOW] Distributed Storage
+Microservices Patterns: [VERY LOW] System Integration
+DB Programming: [VERY LOW] Indexing
+Accessibility: [VERY LOW] A11y Best Practices, WCAG
+Architecture Patterns: [VERY LOW] Event-Driven (EDA)
+Cloud Deployment Models: [VERY LOW] Hybrid Cloud
+
+## SENIOR LEVEL
+
+ai_ml_general: [VERY HIGH] Machine Learning (Generic ML Term), LLMs/Large Language Models (Generic LLM Term), Generative AI/GenAI (Generic GenAI Term), Deep Learning (Generic DL Term), Artificial Intelligence/AI (Generic AI Term), AI/ML (Generic AI/ML Term), AI tools (Generic AI Tooling Term)
+MLOps Practices: [VERY HIGH] Model Deployment, MLOps, Model Evaluation, Model Monitoring, Model Versioning, Distributed Training
+CS Fundamentals: [HIGH] Problem Solving, Algorithms, Data Structures, Complexity Analysis
+NLP Techniques: [HIGH] NLP, Information Retrieval, Semantic Search, Text Analytics, NLU, Vector Search, NER, Tokenization, Enterprise Search, Knowledge Graphs, Sentiment Analysis
+ML Techniques: [HIGH] Feature Engineering, Recommendation Systems, Classification, Regression, Clustering, Anomaly Detection, Feature Extraction, Personalization Engines, Decision Trees, SVM, Random Forest, PCA, Gradient Boosting
+Data Pipeline Concepts: [HIGH] Data Pipelines, Data Processing, ETL Processes, Data Transformation, Data Wrangling, Data Cleansing
+programming_general: [MID] Performance Optimization (Generic Optimization Term), Design Patterns (Generic Design Pattern Term), Debugging (General Debugging Skill)
+ML Paradigms: [MID] Reinforcement Learning, Supervised Learning, Unsupervised Learning, Ensemble Learning, Transfer Learning, Active Learning, Self-Supervised Learning, Few-Shot Learning
+DL Architectures: [MID] Neural Networks, Transformers, Diffusion Models, CNN, RNN, GANs, VAEs, Attention Mechanism, LSTM
+Development Process - Practices: [MID] Code Reviews, POC Development, Rapid Prototyping, TDD
+Statistical & Mathematical Foundations: [MID] Time Series Forecasting, Statistics, Numerical Optimization, Statistical Modeling, Time Series Analysis, Probability, Linear Programming, Linear Algebra, Bayesian Inference
+Development Process - Agile Methodologies: [MID] Agile, Scrum, Kanban, Lean
+CI/CD Practices: [MID] Continuous Deployment, Continuous Integration, GitOps, Release Management
+System Design Practices: [MID] System Design, Distributed Systems, Distributed System Design, OOAD, High-Level Design (HLD), Low-Level Design (LLD), Cloud Architecture, Data Architecture
+Computer Vision Techniques: [MID] Computer Vision, Image Processing, Video Analytics, CV Algorithms, Medical Image Processing
+Data Analysis Practices: [MID] Data Analysis, Data Mining, Exploratory Data Analysis
+LLM Practices: [MID] Prompt Engineering, Agentic AI, LLM Fine-Tuning, RAG, Agent Orchestration, LLM APIs, Embeddings, Chatbot Development, Multi-Agent Architectures, LLMOps, AI evaluation frameworks
+Testing Practices: [MID] Test Automation, Benchmarking, Test Case Design, Defect Tracking, Code Coverage, Test Data Management, Continuous Testing
+Development Process - Lifecycle: [MID] SDLC, Requirements Analysis, STLC, Change Management, ALM
+devops_general: [MID] CI/CD (Generic CI/CD Term), DevOps (Generic DevOps Term), Source Control Management (Generic VCS Term), Operations (Generic Ops Term), Metrics (Generic Metrics Term), Build Processes (Generic Build Term), Workflows (Generic Workflow Term), Observability (Generic Observability Term)
+Architecture Styles: [LOW] Microservices, Cloud-Native Design, Modular, API-First Design
+architecture_general: [LOW] Software Architecture (Generic Architecture Term), Architectural Design Patterns (Generic Pattern Term), Reliability (Generic Reliability Term), UML (Modeling Notation), Full-Stack Development (Generic Full-Stack Term)
+Testing Types: [LOW] A/B Testing
+Speech & Audio Processing: [LOW] Speech Processing, Spoken Conversational AI, Conversational Analytics, Signal Processing, Speech LLMs
+etl_general: [LOW] Data Engineering (Generic Data Engineering Term)
+SRE Practices: [LOW] Troubleshooting, Root Cause Analysis, Incident Management
+DB Design: [LOW] Data Modeling, Schema Design
+api_general: [LOW] APIs (Generic API Term), Web API/Web APIs (Generic Web API Term), API Development (Generic API Development Term), Web Services (Generic Web Services Term)
+AI Governance: [LOW] Responsible AI, AI Governance, GenAI Ethics
+Observability Practices: [LOW] Monitoring, Profiling, Performance Analysis, Logging, Log Analytics, Telemetry, Instrumentation
+Data Visualization Practices: [LOW] Data Visualization, Data Storytelling, Dashboarding
+Testing Levels: [LOW] Unit Testing, Integration Testing
+Deployment Strategies: [LOW] Deployment Strategies, Configuration Management, Canary Releases
+Security Practices: [LOW] Data Privacy, Secure Coding, Secure API Design
+Programming Paradigms: [LOW] OOP, Asynchronous Programming/async/await
+analytics_general: [LOW] Data Science (Generic Data Science Term)
+Resilience Patterns: [LOW] Scalability, Application Resiliency
+testing_general: [LOW] Testing (Generic Testing Term), Automation Frameworks (Generic Test Framework Term)
+REST API Practices: [LOW] REST, REST API Design, API Integration
+Analytics Types: [LOW] Predictive Analytics, Real-Time Analytics
+security_general: [LOW] Security (Generic Security Term)
+Code Principles: [LOW] SOLID
+Data Quality & Governance: [LOW] Data Warehousing, Data Governance, Data Quality
+Quality Engineering: [LOW] Software Validation
+infrastructure_general: [LOW] SaaS (Service Delivery Model), Simulations (Generic Simulation Term), Data Storage (Generic Data Storage Term)
+Operational Frameworks: [LOW] DevSecOps, AIOps
+Mobile Development Practices: [VERY LOW] Cross-Platform Development, Mobile App Development
+UI/UX Practices: [VERY LOW] Component Architecture, UI Design, UX Design, Usability, Wireframes, Design Systems
+Frontend Rendering Concepts: [VERY LOW] Responsive Design, State Management
+Non-REST API Protocols: [VERY LOW] GraphQL, WebSockets
+Scaling Strategies: [VERY LOW] Capacity Planning, Autoscaling
+Resilience & Availability: [VERY LOW] High Availability (HA)
+LLM Training Techniques: [VERY LOW] Quantization, Pruning, Distillation
+Compliance Standards: [VERY LOW] GDPR, HIPAA
+Messaging & Integration Patterns: [VERY LOW] Stream Processing
+Memory & Systems Programming: [VERY LOW] Memory Management
+Behavioral Design Patterns: [VERY LOW] Strategy
+
+## STAFF LEVEL
+
+ai_ml_general: [VERY HIGH] Machine Learning (Generic ML Term), LLMs/Large Language Models (Generic LLM Term), Deep Learning (Generic DL Term), Generative AI/GenAI (Generic GenAI Term), Artificial Intelligence/AI (Generic AI Term), AI/ML (Generic AI/ML Term)
+MLOps Practices: [HIGH] Model Deployment, MLOps, Model Monitoring, Model Evaluation, Distributed Training, Model Versioning
+CS Fundamentals: [HIGH] Problem Solving, Algorithms, Data Structures, Complexity Analysis
+ML Techniques: [HIGH] Decision Trees, Recommendation Systems, Feature Engineering, Regression, Classification, Random Forest, Gradient Boosting, Anomaly Detection, Feature Extraction
+Data Pipeline Concepts: [HIGH] Data Pipelines, Data Processing, Data Transformation, Data Wrangling, ETL Processes
+programming_general: [HIGH] Performance Optimization (Generic Optimization Term), Debugging (General Debugging Skill), Design Patterns (Generic Design Pattern Term)
+Development Process - Practices: [MID] Rapid Prototyping, Code Reviews, POC Development, TDD
+CI/CD Practices: [MID] Continuous Integration, Continuous Deployment, IaC, GitOps, Release Management
+Computer Vision Techniques: [MID] Computer Vision, Image Processing, Video Analytics, CV Algorithms
+NLP Techniques: [MID] NLP, NLU
+Data Analysis Practices: [MID] Data Analysis
+api_general: [MID] APIs (Generic API Term), Web API/Web APIs (Generic Web API Term), SDKs (Generic SDK Term), API Development (Generic API Development Term)
+Development Process - Agile Methodologies: [MID] Agile
+Architecture Styles: [MID] Microservices, Layered (N-Tier), Serverless
+analytics_general: [MID] Data Science (Generic Data Science Term)
+DL Architectures: [MID] Neural Networks, RNN, LSTM, Transformers
+LLM Practices: [MID] LLM Fine-Tuning, Agentic AI, Prompt Engineering, AI evaluation frameworks, RAG, LLMOps, Agent Orchestration, Multi-Agent Architectures
+Statistical & Mathematical Foundations: [MID] Statistics, Probability, Numerical Optimization, Bayesian Inference, Statistical Modeling, Linear Algebra
+System Design Practices: [MID] Distributed Systems, Distributed System Design, System Design, OOAD
+etl_general: [MID] Data Engineering (Generic Data Engineering Term)
+devops_general: [MID] Build Processes (Generic Build Term), CI/CD (Generic CI/CD Term), DevOps (Generic DevOps Term), Workflows (Generic Workflow Term), Source Control Management (Generic VCS Term)
+Resilience Patterns: [MID] Scalability, Application Resiliency
+architecture_general: [MID] Reliability (Generic Reliability Term), Full-Stack Development (Generic Full-Stack Term), Software Architecture (Generic Architecture Term)
+ML Paradigms: [LOW] Reinforcement Learning, Transfer Learning
+Speech & Audio Processing: [LOW] Speech Processing, Signal Processing
+Analytics Types: [LOW] Predictive Analytics, Real-Time Analytics
+Programming Paradigms: [LOW] Asynchronous Programming/async/await, Event-Driven Programming
+Concurrency Concepts: [LOW] Multi-Threading
+Performance & Load Testing: [LOW] Performance Engineering
+Scaling Strategies: [LOW] Caching
+Messaging & Integration Patterns: [LOW] Message Queuing
+testing_general: [LOW] Testing (Generic Testing Term), Automation Frameworks (Generic Test Framework Term)
+AI Governance: [LOW] GenAI Ethics, Responsible AI, AI Governance
+Testing Practices: [LOW] Benchmarking, Test Data Management, Test Case Design, Test Automation
+Testing Levels: [LOW] Unit Testing, Integration Testing
+Data Visualization Practices: [LOW] Data Visualization, Dashboarding
+frontend_general: [LOW] Web Applications (Generic Web App Term)
+infrastructure_general: [LOW] Data Storage (Generic Data Storage Term), Storage (Generic Storage Term)
+Testing Types: [LOW] A/B Testing
+Storage & Network Concepts: [LOW] Edge Network
+SRE Practices: [LOW] Troubleshooting
+Observability Practices: [LOW] Performance Analysis, Profiling
+LLM Training Techniques: [LOW] Quantization
+Architecture Patterns: [LOW] Event-Driven (EDA)
+Security Practices: [LOW] Secure Coding
+security_general: [LOW] Application Security (Generic AppSec Term), Security (Generic Security Term)
+REST API Practices: [LOW] REST
+Resilience & Availability: [LOW] High Availability (HA), Fault Tolerance
+Development Process - Lifecycle: [LOW] Requirements Analysis

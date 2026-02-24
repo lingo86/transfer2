@@ -1,0 +1,434 @@
+================================================================================
+                    /levels/junior — JUNIOR-LEVEL SOFTWARE ENGINEER
+                          (Less Than 2 Years Experience)
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  LEVEL CLASSIFICATION · LESS THAN 2 YEARS EXPERIENCE
+
+  Junior-Level Software Engineer
+
+  You've proven you can ship. Now the market starts paying attention.
+
+  Junior-level accounts for roughly 7-8% of all software engineering
+  postings — a meaningful step up from entry level's <2%, but still a
+  fraction of the mid-level market that awaits you. The difference is
+  real: you have production experience, which separates you from every
+  fresher in the country. But you're still early. The choices you make
+  now — what to specialize in, where to work, which industry to land
+  in — set the trajectory for your mid-level jump. This is the
+  foundation-laying stage.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: ROLE LANDSCAPE AT JUNIOR LEVEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Backend Development (~15%) leads but by a thinner margin than at mid
+  or senior. At junior, the market hasn't fully sorted you into a
+  specialization yet.
+
+  QA & Testing (~15%) is the co-leader — significantly over-indexed vs
+  the overall market (~9%). Junior is where QA demand peaks. Companies
+  hire junior engineers into testing roles in volume, especially in IT
+  consulting, SMEs, and digital agencies. If you're in QA and want out,
+  the clock is ticking — this share drops as you gain experience.
+
+  AI & LLM Applications (~8%) is notably over-indexed vs overall (~6%).
+  Companies are placing early-career engineers on applied AI work —
+  LLM integration, chatbot development, prompt engineering. This is
+  concentrated in soonicorns, early startups, and banking. A genuine
+  on-ramp if you have the right skills.
+
+  Systems & Embedded (~10%) is in line with the overall market, but the
+  composition is different — heavily driven by MNC Tech and hardware/
+  semiconductor companies running structured junior programs.
+
+  Generalist Software Engineer (~4%) has already halved from entry
+  level's ~13%. The market is pushing you to specialize. By mid-level,
+  generalist drops to ~3%. The transition is happening now.
+
+  Data Science & ML (~2%) is thin and shrinking from entry level's ~7%.
+  The trainee/research programs are over. Real DS/ML hiring happens at
+  senior level. If you're on this path, expect a narrow market until
+  you hit 6+ years.
+
+  Security Engineering (~1.5%) holds steady. A small but consistent
+  pocket of demand, mostly in cybersecurity firms and conglomerates.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  The employer mix at junior shifts meaningfully from entry level. Small
+  shops recede, MNCs and product companies step in.
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC TECH (LEGACY)  ·  ~26% of junior market  (vs ~25% overall)     │
+  │  IBM, Cisco, Oracle, Qualcomm, VMware etc.                          │
+  │                                                                      │
+  │  In line — and the single largest employer class at junior.          │
+  │                                                                      │
+  │  Systems & Embedded ~20%  |  Backend ~14%  |  Fullstack ~13%        │
+  │  Enterprise Platforms ~12%  |  QA ~9%  |  DevOps ~9%                │
+  │                                                                      │
+  │  Broadest role distribution at junior. Systems & Embedded is the    │
+  │  standout — Qualcomm, Intel, VMware etc. run structured junior      │
+  │  programs for chip and firmware work. If you're from an ECE/EE      │
+  │  background, this is your natural employer class.                    │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  ESTABLISHED SME  ·  ~24% of junior market  (vs ~21% overall)       │
+  │                                                                      │
+  │  ▲ Slightly over-indexed — SMEs are the junior workhorse.           │
+  │                                                                      │
+  │  QA ~23%  |  Fullstack ~15%  |  Backend ~12%  |  Systems ~9%       │
+  │  Enterprise Platforms ~9%                                            │
+  │                                                                      │
+  │  QA-heavy. Nearly 1 in 4 junior hires at SMEs go into testing.     │
+  │  But they also offer the widest range of roles after MNC Tech.      │
+  │  Good exposure, real code, and less red tape than MNCs. If you're   │
+  │  looking for your second job and want breadth, SMEs deliver.        │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC NON-TECH  ·  ~15% of junior market  (vs ~19% overall)          │
+  │  Goldman Sachs, JP Morgan, Deloitte etc.                            │
+  │                                                                      │
+  │  ▼ Under-indexed — they prefer mid-level and above.                 │
+  │                                                                      │
+  │  Enterprise Platforms ~17%  |  AI/LLM ~15%  |  Backend ~15%         │
+  │  QA ~12%  |  Fullstack ~12%                                         │
+  │                                                                      │
+  │  A notable shift from entry level (where MNC Non-Tech was ~55%      │
+  │  Fullstack, ~32% QA). At junior, their hiring diversifies —         │
+  │  AI/LLM at ~15% is striking. Banks and consulting firms are         │
+  │  placing junior engineers on applied AI projects.                    │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  SMALL SHOPS (LALA)  ·  ~6% of junior market  (vs ~4% overall)      │
+  │                                                                      │
+  │  ▲ Over-indexed but dropping fast from entry's ~19%.                │
+  │                                                                      │
+  │  QA ~21%  |  Backend ~19%  |  Systems ~14%                          │
+  │                                                                      │
+  │  Still QA-heavy, still a real employer for early-career engineers.  │
+  │  But the share has collapsed from entry level — the natural arc is  │
+  │  to start at a small shop and move to an SME or funded startup by   │
+  │  the time you're junior.                                             │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  SOONICORN  ·  ~6% of junior market  (vs ~8% overall)               │
+  │                                                                      │
+  │  AI/LLM ~19%  |  Backend ~18%  |  QA ~16%                          │
+  │                                                                      │
+  │  Highest AI/LLM concentration at junior level, same as at mid.      │
+  │  Soonicorns consistently bet on early-career AI talent. If you      │
+  │  want applied AI work and have <2 years experience, this is your    │
+  │  best shot.                                                          │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MAANG  ·  ~6% of junior market  (vs ~5% overall)                   │
+  │  Google, Meta, Apple, Amazon, Microsoft, Netflix                    │
+  │                                                                      │
+  │  ▲ Slightly over-indexed — MAANG hires juniors.                     │
+  │                                                                      │
+  │  DevOps ~21%  |  Systems & Embedded ~17%  |  AI/LLM ~12%           │
+  │  Generalist ~11%  |  Backend ~11%                                   │
+  │                                                                      │
+  │  Radically different from MAANG's entry-level profile (which was    │
+  │  ~62% Backend). At junior, MAANG diversifies — DevOps and Systems   │
+  │  & Embedded dominate. Backend drops to ~11%. If you're targeting    │
+  │  MAANG at junior, infrastructure and platform roles are actually    │
+  │  more accessible than backend.                                       │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  FUNDED STARTUPS  ·  ~5% of junior market  (vs ~3% overall)         │
+  │                                                                      │
+  │  ▲ Over-indexed — startups value junior engineers.                  │
+  │                                                                      │
+  │  Backend ~26%  |  DevOps ~10%  |  Fullstack ~10%  |  Frontend ~10% │
+  │                                                                      │
+  │  Backend-led but broadly spread. Funded startups at junior want     │
+  │  versatile builders who can work across the stack. The interview    │
+  │  bar is often project-portfolio-driven rather than DSA-heavy.       │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  EARLY STARTUPS  ·  ~2% of junior market                            │
+  │                                                                      │
+  │  AI/LLM ~39%  |  Backend ~17%                                       │
+  │                                                                      │
+  │  The most AI-concentrated employer class at any level. Nearly 2 in  │
+  │  5 junior hires at early startups are AI/LLM roles. These are tiny │
+  │  teams building AI-first products who need people comfortable with  │
+  │  LLM APIs and rapid experimentation. High risk, high exposure.      │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  WITCH  ·  ~3% of junior market  (vs ~9% overall)                   │
+  │  TCS, Infosys, Wipro, HCL, Cognizant etc.                          │
+  │                                                                      │
+  │  ▼ Dramatically under-indexed. WITCH's bulk hiring is at entry      │
+  │  level through campus drives (which don't appear as individual      │
+  │  postings). By junior, their share in the open job market is thin.  │
+  │                                                                      │
+  │  QA ~38%  |  Enterprise Platforms ~15%  |  Generalist ~13%          │
+  │                                                                      │
+  │  When WITCH does post junior roles, they're overwhelmingly QA and   │
+  │  EP. If you're at a WITCH company at junior level and your role is  │
+  │  QA or Generalist, this is the optimal time to plan your move out.  │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  INDIAN PRODUCT (LARGE)  ·  ~3% of junior market                    │
+  │  Flipkart, Razorpay, Swiggy, PhonePe, Zerodha etc.                 │
+  │                                                                      │
+  │  Backend ~36%  |  Mobile ~23%  |  QA ~19%                           │
+  │                                                                      │
+  │  Backend + Mobile = nearly 60% of junior hiring. These companies    │
+  │  want engineers who can build product features. QA exists but is    │
+  │  likely SDET-oriented. A strong path if you have backend or mobile  │
+  │  skills and can clear the interview bar.                             │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  GCC  ·  ~3% of junior market                                       │
+  │  Walmart Labs, Target India, Goldman GCC etc.                       │
+  │                                                                      │
+  │  Fullstack ~28%  |  Backend ~21%  |  Domain-Specific ~12%           │
+  │                                                                      │
+  │  GCCs at junior are Fullstack-first — building features for global  │
+  │  products. AI/LLM also at ~9%. Smaller share than at mid, but a    │
+  │  strong stepping stone toward GCC careers.                           │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  UNICORN · ~2%  |  T1 GLOBAL · <1%                                  │
+  │                                                                      │
+  │  Unicorns at junior have the broadest role spread — no single role  │
+  │  above ~14%. EP, DevOps, Fullstack, QA all roughly even. T1 Global │
+  │  (Uber, Stripe etc.) is essentially closed at junior.               │
+  │                                                                      │
+  │  Treat both as opportunistic, not strategic.                         │
+  └──────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: INDUSTRY × ROLE MATCHMAKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Which industries want your profile at junior level. Junior-level
+  volumes are moderate, so concentrations below are directional but
+  grounded in real hiring patterns.
+
+  IF YOU'RE A BACKEND DEVELOPER:
+    → Travel/hospitality (~43%) hires backend juniors at the highest
+      rate of any industry. Also strong: e-commerce (~24%), food
+      delivery (~27%), wealth management (~23%), HR tech (~15%).
+    → At junior, backend is broadly in demand but not yet dominant
+      the way it becomes at mid-level. You have flexibility.
+
+  IF YOU'RE IN QA & TESTING:
+    → Digital agencies (~35%), logistics (~27%), HR tech (~23%),
+      healthtech (~24%), pharma (~29%), media (~50%).
+    → QA is the entry funnel for many industries. The highest-volume
+      QA hiring at junior is in IT consulting (~14% of a large base)
+      and SaaS (~15%).
+    → If you want to escape QA, move within your first 2 years.
+
+  IF YOU'RE A FULLSTACK DEVELOPER:
+    → Fintech (~21%), SaaS (~16%), insurance (~39%), edtech (~20%),
+      retail (~29%), cleantech (~28%).
+    → Fullstack is the balanced generalist's path — in demand across
+      sectors without extreme concentration anywhere.
+
+  IF YOU'RE IN AI & LLM APPLICATIONS:
+    → Banking/traditional finance (~28%) is the surprise leader — banks
+      are placing junior engineers on AI projects at nearly 3x the
+      market rate.
+    → Also: AI/ML platforms (~19%), soonicorns (~19%),
+      early startups (~39%).
+    → This is the fastest-growing junior role. If you have LLM/API
+      skills, banking and growth-stage companies are hiring.
+
+  IF YOU'RE IN SYSTEMS & EMBEDDED:
+    → Hardware/semiconductors (~56%) — the concentration is even
+      stronger than at mid-level. Also: network security infra (~48%),
+      automotive (~24%), industrial manufacturing (~24%).
+    → If you're Systems & Embedded at junior, your industry is
+      essentially chosen for you.
+
+  IF YOU'RE IN DEVOPS & PLATFORM ENGINEERING:
+    → Cloud infrastructure (~20%), developer tools (~22%),
+      SaaS (~12%), sales/marketing tech (~13%).
+    → DevOps at junior is meaningful (~8% of market) and concentrated
+      in infrastructure-focused industries. Strong foundation for
+      a platform engineering career.
+
+  IF YOU'RE IN ENTERPRISE PLATFORMS:
+    → IT consulting (~20%) is your dominant channel, same as at
+      mid-level. Also: ERP software (~23%), industrial manufacturing
+      (~11%), telecom (~15%).
+    → EP at junior is about learning the platform (SAP, Salesforce,
+      ServiceNow). The payoff comes at mid-level where EP demand peaks.
+
+  IF YOU'RE IN MOBILE DEVELOPMENT:
+    → Food delivery (~33%) and e-commerce (~14%) are the standout
+      industries. Indian Product (Large) companies hire ~23% mobile
+      at junior.
+    → ~3% of overall junior market. Niche but with very specific
+      demand pockets.
+
+  IF YOU'RE IN FRONTEND DEVELOPMENT:
+    → Edtech (~15%), logistics (~12%), AI/ML platforms (~7%).
+    → ~5% of junior market. Thinner than you'd expect — at junior,
+      many companies merge frontend into fullstack roles.
+
+  IF YOU'RE IN DOMAIN-SPECIFIC DEVELOPMENT:
+    → Gaming/entertainment (~39%) is the outlier — game dev and
+      domain-specific logic. Also: insurance (~8%), banking (~7%),
+      wealth management (~13%).
+    → Industries with complex business rules that need engineers who
+      understand the domain.
+
+  IF YOU'RE IN DATA ENGINEERING:
+    → Food delivery (~6%), e-commerce (~9%), agritech (~33%),
+      social media (~14%).
+    → ~4% of junior market. GCCs and T1 Global companies value
+      junior data engineers more than most. Data engineering
+      demand grows significantly at mid-level — this is the
+      ramp-up phase.
+
+  IF YOU'RE IN SECURITY ENGINEERING:
+    → Cybersecurity (~14%), conglomerates (~14%).
+    → ~1.5% of junior market. Consistent but small. Funded startups
+      are also a pocket — they hired ~15% security at entry level
+      and continue at junior.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: ESCAPING THE PIGEONHOLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  (Bonus editorial section — junior-level specific)
+
+  THE QA QUESTION
+
+    QA is ~15% of junior hiring — co-leading with Backend. That's a
+    lot of engineers entering through the testing door. The data is
+    clear about what happens next: QA share drops to ~10% at mid-level
+    and continues declining at senior.
+
+    This doesn't mean QA is a dead end. It means manual QA is. The
+    engineers who thrive are the ones who move toward automation
+    (Selenium, Cypress, Playwright), SDET roles, or test infrastructure.
+    The ones who stay in manual testing at services companies find
+    themselves competing for a shrinking share of the market.
+
+    If you're in QA at junior: learn automation. Build a testing
+    framework. Contribute to CI/CD pipelines. Make yourself an SDET
+    in practice, even if your title doesn't change yet.
+
+
+  THE GENERALIST FADE
+
+    Generalist Software Engineer has already halved from ~13% at entry
+    to ~4% at junior. By mid, it's ~3%. The market is sending a signal:
+    pick a direction.
+
+    You don't need to have it figured out perfectly. But by the end of
+    your junior phase, you should be able to answer "I'm a [Backend/
+    Fullstack/DevOps/etc.] engineer" — not "I do a bit of everything."
+    Job postings at mid-level are role-specific. If you can't match one,
+    you'll be filtered out before a human sees your resume.
+
+
+  THE AI ON-RAMP
+
+    AI/LLM at ~8% of junior hiring is a real signal — not hype. The
+    demand is concentrated (banking ~28%, soonicorns ~19%, early
+    startups ~39%) and the hiring bar is different from traditional
+    SWE roles: less DSA, more practical LLM experience, API integration,
+    and prompt engineering.
+
+    If you're a junior engineer and AI interests you, this is the
+    cheapest time to pivot. The roles exist, the bar is learnable,
+    and early-career AI experience compounds fast.
+
+
+  FIRST JOB vs SECOND JOB
+
+    Your first job got you in the door. Your second job positions you.
+
+    The data shows clear migration patterns: small shops (~19% at
+    entry → ~6% at junior), WITCH bulk hiring disappearing from the
+    open market, and funded startups/product companies stepping in.
+
+    What to optimize for in your second job:
+    → A role title that matches your target specialization
+    → A company class one tier above where you are now
+    → Exposure to production systems at scale (CI/CD, monitoring,
+      real users)
+    → A 30-50% salary jump is common and expected
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: TRANSITION GUIDE — JUNIOR → MID (3-5 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  WHAT CHANGES
+
+    → The market roughly doubles in size. Mid-level is ~50% of all
+      postings vs junior's ~8%. Your options expand dramatically.
+    → Specialization becomes mandatory. Generalist roles drop to ~3%.
+    → MNC Non-Tech share jumps from ~15% to ~22%. Enterprise tech
+      teams hire heavily at mid.
+    → MAANG's share grows from ~6% to ~7% and shifts from DevOps/
+      Systems toward Backend and AI. The window opens wider.
+    → QA share drops from ~15% to ~10%. If you haven't moved toward
+      automation, the squeeze starts.
+
+
+  SKILLS TO BUILD NOW
+
+    → Own a feature end-to-end: design → implement → test → deploy →
+      monitor. This is the mid-level baseline.
+    → Learn system design basics — not for interviews, but because
+      mid-level engineers are expected to think about how components
+      fit together.
+    → Write design documents. Even short ones. The ability to
+      articulate technical decisions in writing is a mid-level signal.
+    → Build depth in your chosen specialization. "I know React" is
+      junior. "I've built and maintained a React design system serving
+      20 internal teams" is mid.
+
+
+  COMPANY CLASS DYNAMICS AT MID (preview)
+
+    → MNC Non-Tech becomes the largest employer (~22%). Enterprise
+      Platforms demand peaks.
+    → MAANG over-indexes at mid. If you're planning the jump, start
+      preparing at junior.
+    → Established SMEs hold steady at ~20%. The reliable employer
+      class across levels.
+    → Soonicorns maintain ~8% but with the highest AI/LLM
+      concentration of any class. If AI is your direction, position
+      yourself for soonicorn interviews.
+    → WITCH drops to ~9% in the open market. Engineers who entered
+      through campus drives have largely moved on by mid.
+
+
+================================================================================
+                              END OF CONTENT PLAN
+================================================================================

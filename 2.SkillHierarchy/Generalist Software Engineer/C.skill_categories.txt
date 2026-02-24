@@ -1,0 +1,130 @@
+# This file lists skill categories, subcategories, and their constituent skills per seniority level for a job profile. Each line shows a category>subcategory pair with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+Programming Languages > JVM Languages: [HIGH] Java, Scala
+Programming Languages > Systems Languages: [HIGH] C/C++
+Programming Languages > Python: [MID] Python
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, PHP
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#
+Programming Languages > Shell & Scripting Languages: [LOW] Perl, Ruby, Unix Shell
+Programming Languages > Golang: [LOW] Go
+Databases > SQL Dialects: [LOW] SQL
+Databases > NoSQL Wide-Column Stores: [LOW] Apache Cassandra
+Databases > Relational Databases: [VERY LOW] Microsoft SQL Server
+
+## JUNIOR LEVEL
+
+Programming Languages > JVM Languages: [HIGH] Java, Scala
+Programming Languages > Python: [MID] Python
+Programming Languages > Systems Languages: [MID] C/C++
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] COBOL
+Databases > SQL Dialects: [LOW] SQL
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas
+Databases > Relational Databases: [LOW] MySQL, PostgreSQL
+Mobile Development > Android Development Platforms: [LOW] Android/AOSP
+Frontend Frameworks & Libraries > Web Fundamentals: [LOW] HTML/HTML5, CSS/CSS3
+Frontend Frameworks & Libraries > Other Frontend Frameworks: [LOW] Ember.js
+Frontend Frameworks & Libraries > 3D & Graphics: [VERY LOW] WebGL
+
+## MID LEVEL
+
+Programming Languages > JVM Languages: [MID] Java, Scala, Kotlin, Groovy
+Programming Languages > Python: [MID] Python
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#, Visual Basic
+Programming Languages > Systems Languages: [LOW] C/C++, Rust
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Shell & Scripting Languages: [VERY LOW] Ruby, Perl, Unix Shell, Bash
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] COBOL
+Programming Languages > Apple Ecosystem Languages: [VERY LOW] Objective-C, Swift
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] SAS
+Cloud Platforms > aws_platform_services: [VERY LOW] Amazon Connect (Contact Center), AWS Lambda (Serverless Compute)
+Cloud Platforms > azure_platform_services: [VERY LOW] Azure App Service (PaaS)
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows, Microsoft Windows Server
+Systems & Infrastructure > Unix Systems: [VERY LOW] Linux
+Systems & Infrastructure > Windows Internals: [VERY LOW] Windows Services, Windows Internals
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > C++ Libraries: [VERY LOW] MFC
+Systems & Infrastructure > Virtualization: [VERY LOW] VMware Horizon
+Systems & Infrastructure > Build Systems: [VERY LOW] Make
+Databases > SQL Dialects: [LOW] SQL, T-SQL, PL/SQL
+Databases > Relational Databases: [LOW] Microsoft SQL Server, Oracle Database, PostgreSQL, MySQL, IBM Db2, SQLite
+Databases > NoSQL Document Databases: [VERY LOW] MongoDB/MongoDB Atlas, Amazon DynamoDB
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, Bitbucket, GitLab
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion
+Mobile Development > iOS Development Platforms: [VERY LOW] iOS
+Mobile Development > android_platform_libraries: [VERY LOW] Android Framework (Android Core Framework)
+Mobile Development > ios_platform_frameworks: [VERY LOW] Cocoa (iOS Application Framework)
+Mobile Development > Android Development Platforms: [VERY LOW] Android/AOSP
+Mobile Development > iOS UI Frameworks: [VERY LOW] SwiftUI
+Mobile Development > Cross-Platform Mobile Frameworks: [VERY LOW] Xamarin, React Native
+Mobile Development > Android Testing Frameworks: [VERY LOW] Espresso
+Mobile Development > Android Dependency Injection: [VERY LOW] Dagger, Koin
+
+## SENIOR LEVEL
+
+Programming Languages > JVM Languages: [MID] Java, Kotlin, Scala
+Programming Languages > Python: [MID] Python
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#
+Programming Languages > Systems Languages: [MID] C/C++, Rust
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript
+Programming Languages > Shell & Scripting Languages: [LOW] Perl, Ruby, Unix Shell
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] SAS
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] COBOL
+Programming Languages > Low-Level Languages: [VERY LOW] Assembler
+Programming Languages > Domain-Specific Languages: [VERY LOW] LabVIEW
+Systems & Infrastructure > Unix Systems: [LOW] Linux, Unix
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows
+Systems & Infrastructure > Web Servers: [VERY LOW] Apache HTTP Server
+Systems & Infrastructure > C++ Libraries: [VERY LOW] MFC
+Databases > Relational Databases: [LOW] Microsoft SQL Server, PostgreSQL, Oracle Database, MySQL, MariaDB
+Databases > SQL Dialects: [LOW] SQL, PL/SQL, T-SQL
+Databases > Cloud-Native Relational Databases: [VERY LOW] Supabase, Amazon RDS, Azure SQL Database
+Databases > NoSQL Document Databases: [VERY LOW] MongoDB/MongoDB Atlas
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis, Memcached
+Databases > Analytical Databases: [VERY LOW] ClickHouse
+Databases > Cloud-Native NoSQL Databases: [VERY LOW] Google Cloud Firestore
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra
+Cloud Platforms > aws_platform_services: [VERY LOW] Amazon S3 (Object Storage), AWS Fargate (Serverless Containers), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), AWS Lambda (Serverless Compute)
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Compute Engine (Compute), Google Cloud Run (Serverless Containers), Google Cloud Storage (Object Storage)
+Cloud Platforms > Backend-as-a-Service: [VERY LOW] AWS Amplify, Google Firebase
+.NET Ecosystem > .NET Desktop Frameworks: [LOW] WinForms, WPF
+.NET Ecosystem > .NET ORM: [VERY LOW] Entity Framework/EF Core
+.NET Ecosystem > .NET Testing Frameworks: [VERY LOW] xUnit, MSTest
+
+## STAFF LEVEL
+
+Programming Languages > JVM Languages: [MID] Java, Kotlin, Scala
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, PHP
+Programming Languages > Python: [MID] Python
+Programming Languages > Systems Languages: [LOW] C/C++, Rust
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows
+Systems & Infrastructure > Windows Internals: [LOW] Windows Internals
+Systems & Infrastructure > Linux Internals: [LOW] Linux Kernel
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS
+Systems & Infrastructure > Unix Systems: [LOW] Linux
+Databases > SQL Dialects: [LOW] SQL
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas, Amazon DynamoDB
+Databases > NoSQL Key-Value Stores: [LOW] Redis, Memcached
+Databases > Relational Databases: [LOW] MySQL, PostgreSQL
+Databases > In-Memory Data Grids: [LOW] Apache Ignite
+Databases > Search Engines: [LOW] Elasticsearch
+Mobile Development > iOS Development Platforms: [LOW] iOS
+Mobile Development > iOS UI Frameworks: [LOW] SwiftUI
+Mobile Development > iOS Dependency Managers: [LOW] Swift Package Manager
+Mobile Development > Cross-Platform Mobile Frameworks: [LOW] React Native
+Mobile Development > Android Development Platforms: [LOW] Android/AOSP
+Mobile Development > Android Dependency Injection: [LOW] Hilt
+Mobile Development > Android UI & Layout: [LOW] Jetpack Compose
+Mobile Development > Android IDEs: [LOW] Android Studio
+.NET Ecosystem > .NET Web Frameworks: [LOW] ASP.NET Web API
+.NET Ecosystem > .NET Desktop Frameworks: [LOW] WPF
+Version Control > Git Platforms & Tools: [MID] GitHub, Git

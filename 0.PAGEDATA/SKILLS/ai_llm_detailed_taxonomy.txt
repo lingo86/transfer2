@@ -1,0 +1,184 @@
+================================================================================
+DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN) — AI & LLM APPLICATIONS
+================================================================================
+
+Data Source: Analysis across multiple seniority levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         ENTRY LEVEL (0 years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES:
+- Programming Languages (VERY HIGH): Python, JavaScript, Java
+- Python Ecosystem (HIGH): pandas, NumPy, ML libraries
+- LLM & AI Application Development (MID): LangChain, OpenAI APIs
+- Deep Learning Frameworks (MID): PyTorch, TensorFlow
+- Cloud Platforms (LOW): AWS, Azure services
+
+TOP KNOWLEDGE:
+- ai_ml_general [VERY HIGH]
+- MLOps Practices [HIGH]
+- CS Fundamentals [HIGH]
+- NLP Techniques [MID]
+- LLM Practices [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       JUNIOR LEVEL (0-2 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES:
+- Programming Languages (VERY HIGH): Python, JavaScript, Java, C/C++
+- Python Ecosystem (VERY HIGH): ML libraries, data science libraries
+- Deep Learning Frameworks (HIGH): PyTorch, TensorFlow, Keras
+- LLM & AI Application Development (HIGH): LangChain, LlamaIndex, OpenAI,
+  Claude, vector databases
+- Cloud Platforms (LOW): AWS, Azure, GCP
+- Databases (MID): SQL, PostgreSQL, MongoDB
+- Containerization (LOW): Docker, Kubernetes
+
+TOP KNOWLEDGE:
+- ai_ml_general [VERY HIGH]
+- MLOps Practices [VERY HIGH]
+- NLP Techniques [HIGH]
+- CS Fundamentals [HIGH]
+- ML Techniques [HIGH]
+- DL Architectures [MID]
+- LLM Practices [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        MID LEVEL (2-5 years)                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES:
+- Programming Languages (VERY HIGH): Python, JavaScript, Java, C/C++, Go
+- Python Ecosystem (VERY HIGH): Comprehensive ML & data science libraries
+- Deep Learning Frameworks (VERY HIGH): PyTorch, TensorFlow, Keras, JAX
+- LLM & AI Application Development (VERY HIGH): LangChain, LlamaIndex, Haystack,
+  CrewAI, vector databases (Pinecone, ChromaDB, Weaviate), LLM providers
+  (OpenAI, Claude, Gemini, Bedrock), observability (LangSmith, Langfuse)
+- Cloud Platforms (MID): AWS, Azure, GCP services
+- Databases (HIGH): SQL, PostgreSQL, MongoDB, Elasticsearch, Redis
+- Containerization (HIGH): Docker, Kubernetes
+- MLOps Infrastructure (HIGH): MLflow, Weights & Biases, SageMaker
+
+TOP KNOWLEDGE:
+- ai_ml_general [VERY HIGH]
+- MLOps Practices [VERY HIGH]
+- NLP Techniques [HIGH]
+- CS Fundamentals [HIGH]
+- ML Techniques [HIGH]
+- DL Architectures [HIGH]
+- LLM Practices [MID]
+- Statistical Foundations [MID]
+- Computer Vision [MID]
+- System Design [MID]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       SENIOR LEVEL (5-8 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES:
+- Programming Languages (VERY HIGH): Python, JavaScript, Java, C/C++, Go
+- Python Ecosystem (VERY HIGH): Full ML/DS stack
+- Deep Learning Frameworks (VERY HIGH): PyTorch, TensorFlow, GPU computing
+- LLM & AI Application Development (VERY HIGH): Complete LangChain ecosystem,
+  multiple LLM providers, vector databases, serving (vLLM, Ollama), open source
+  LLMs (Llama, Mistral), enterprise platforms
+- Cloud Platforms (HIGH): Comprehensive AWS/Azure/GCP
+- Databases (HIGH): SQL, NoSQL, vector databases
+- Containerization (HIGH): Docker, Kubernetes, advanced orchestration
+- MLOps Infrastructure (VERY HIGH): MLflow, Weights & Biases, cloud ML platforms,
+  workflow orchestration
+- Big Data (HIGH): Spark, PySpark
+
+TOP KNOWLEDGE:
+- ai_ml_general [VERY HIGH]
+- MLOps Practices [VERY HIGH]
+- NLP Techniques [VERY HIGH]
+- CS Fundamentals [HIGH]
+- ML Techniques [HIGH]
+- DL Architectures [HIGH]
+- Statistical Foundations [HIGH]
+- LLM Practices [MID]
+- Computer Vision [MID]
+- System Design [MID]
+- Data Pipelines [MID]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        STAFF LEVEL (8+ years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TOP SKILL CATEGORIES:
+- Programming Languages (VERY HIGH): Python, Java, JavaScript
+- Python Ecosystem (VERY HIGH): Advanced ML/DS libraries
+- Deep Learning Frameworks (VERY HIGH): PyTorch, TensorFlow
+- LLM & AI Application Development (VERY HIGH): LangChain mastery, vector DBs
+- Cloud Platforms (LOW): AWS, Azure
+- Databases (VERY HIGH): SQL, PostgreSQL, MongoDB, Redis
+- Containerization (MID): Docker, Kubernetes
+- MLOps Infrastructure (VERY HIGH): MLflow, Weights & Biases
+- Big Data (HIGH): Spark, PySpark
+
+TOP KNOWLEDGE:
+- ai_ml_general [VERY HIGH]
+- MLOps Practices [VERY HIGH]
+- NLP Techniques [VERY HIGH]
+- CS Fundamentals [HIGH]
+- ML Techniques [HIGH]
+- DL Architectures [HIGH]
+- Statistical Foundations [HIGH]
+- LLM Practices [MID]
+- System Design [MID]
+
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core AI Specialization:
+                                  Entry  Junior    Mid  Senior   Staff
+LLM Application Developer        40.0%   30.2%  43.7%   47.3%  30.0%
+ML/DL Engineer                   20.0%   27.9%  30.5%   32.1%  35.0%
+Conversational / Voice AI        20.0%    9.3%  15.2%   15.2%  15.0%
+AI-Integrated SWE                20.0%   32.6%  10.7%    5.4%  20.0%
+
+Auxiliary Skill Clusters:
+                                  Entry  Junior    Mid  Senior   Staff
+Cloud & Infrastructure           40.0%   48.8%  56.3%   61.6%  35.0%
+Backend & Data Layer             20.0%   48.8%  42.9%   41.1%  35.0%
+DevOps / CI/CD                   20.0%   18.6%  24.4%   25.0%  20.0%
+Frontend / UI                    20.0%   18.6%  21.3%   22.3%  15.0%
+AI Governance & Ethics              --    4.7%   7.3%    8.9%   5.0%
+Enterprise AI Platforms             --    2.3%   6.7%    8.0%   5.0%
+
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                                    ENTRY  JUNIOR     MID  SENIOR  STAFF
+------------------------------------------------------------------------------------
+Programming Languages                    VERY HIGH VERY  VERY   VERY    VERY
+                                                   HIGH  HIGH   HIGH    HIGH
+Python Ecosystem                            HIGH   VERY  VERY   VERY    VERY
+                                                   HIGH  HIGH   HIGH    HIGH
+Deep Learning & ML Frameworks                MID   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+LLM & AI Application Development             MID   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Cloud Platforms                             LOW    LOW   MID    HIGH     LOW
+Databases                                ABSENT    MID  HIGH    HIGH    VERY
+                                                                         HIGH
+Containerization & Orchestration         ABSENT    LOW  HIGH    HIGH     MID
+MLOps & ML Infrastructure                ABSENT ABSENT HIGH   VERY    VERY
+                                                                HIGH    HIGH
+Version Control                          ABSENT ABSENT  MID     MID     MID
+Big Data Processing                      ABSENT ABSENT  MID    HIGH    HIGH
+React Ecosystem                          ABSENT    LOW   MID     MID     MID
+JavaScript & Node.js Ecosystem           ABSENT    LOW   LOW     MID     LOW
+Workflow Orchestration                   ABSENT ABSENT  MID    HIGH     MID
+Python Web Frameworks                    ABSENT    LOW   LOW     MID     LOW
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.

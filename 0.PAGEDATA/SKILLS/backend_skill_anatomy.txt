@@ -1,0 +1,200 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL) — BACKEND DEVELOPMENT
+================================================================================
+
+Backend developers build the server-side logic that powers applications. You
+design APIs, implement business logic, optimize databases, and architect systems
+that scale to millions of users while maintaining reliability and security.
+
+Success requires mastering a language ecosystem deeply while understanding
+distributed systems, data modeling, and the operational challenges of production
+services.
+
+
+CORE TECHNOLOGIES — LANGUAGE ECOSYSTEMS (100% of postings)
+--------------------------------------------------------------------------------
+
+Backend development splits across six language ecosystems: Java/Spring (39%),
+Python (20%), Node.js/JavaScript (16%), C#/.NET (14%), Go (5%), and language-
+agnostic architecture roles (6%).
+
+Java / Spring Ecosystem (38.5% of postings):
+  Core Framework
+    • Spring Boot, Spring Framework, Spring Cloud, Spring Security, Spring Data
+
+  Persistence & ORM
+    • Hibernate, JPA, JDBC, MyBatis
+
+  Build & Testing
+    • Maven, Gradle, JUnit, TestNG, Mockito
+
+  Application Servers
+    • Apache Tomcat, JBoss, WebLogic, WebSphere
+
+
+Python Backend Ecosystem (20.4% of postings):
+  Web Frameworks
+    • Django, Flask, FastAPI
+
+  Data & ML Libraries
+    • pandas, NumPy, scikit-learn, TensorFlow, PyTorch
+
+  Testing
+    • pytest, unittest
+
+
+Node.js / JavaScript Backend Ecosystem (16.0% of postings):
+  Runtimes & Frameworks
+    • Node.js, Express.js, NestJS
+
+  TypeScript
+    • TypeScript for type-safe backend development
+
+  Build & Package Management
+    • npm, Yarn, Webpack
+
+
+C# / .NET Ecosystem (13.8% of postings):
+  Core Framework
+    • ASP.NET Core, .NET Framework, Entity Framework
+
+  Azure Integration
+    • Azure Functions, Azure App Service, Azure-heavy deployments
+
+
+Go Backend Ecosystem (5.0% of postings):
+  Cloud-Native Services
+    • High-performance microservices, concurrent systems
+
+
+Language-Agnostic Ecosystem (6.3% of postings):
+  Architecture-Focused
+    • No dominant language; emphasizes system design and infrastructure
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (78% mention)
+--------------------------------------------------------------------------------
+
+Java leads at 39%, followed by Python (34%), JavaScript/TypeScript (33%),
+C/C++ (15%), C# (14%), and Go (11%). Polyglot skills increasingly common.
+
+Databases: SQL proficiency (57%) is universal. Relational databases (55%)—
+PostgreSQL, MySQL, Oracle, SQL Server. NoSQL document stores (30%), Redis
+caching (21%), Elasticsearch (13%), Cassandra/HBase (10%). MongoDB, DynamoDB
+dominate NoSQL. Cloud-native databases (12%) simplify operations.
+
+Git (38%) and Unix/Linux (22%) are baseline infrastructure. Cloud platforms
+(54%) host production services. Docker (44%) and Kubernetes (42%) containerize
+deployments.
+
+Knowledge: Microservices architecture (38%) shapes modern backend design.
+System design (37%) guides distributed systems. CS fundamentals (36%)—algorithms,
+data structures, complexity. REST API design (35%) defines service contracts.
+
+CI/CD practices (34%), Agile (32%), and observability (28%) maintain operational
+excellence. Concurrency (22%), database design (22%), security (21%), resilience
+(21%), and scaling strategies (18%) handle production challenges. Authentication
+(17%) and encryption (14%) secure services.
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (88% mention)
+--------------------------------------------------------------------------------
+
+Messaging & Event-Driven (57.8% of postings):
+Kafka (57%) dominates event streaming. RabbitMQ (30%), cloud messaging (22%),
+and message protocols (2%) enable async architectures.
+
+Cloud & Infrastructure (56.6% of postings):
+AWS services (20%), Azure (6%), GCP (3%) provide cloud platforms. Docker (44%)
+and Kubernetes (42%) are near-universal. Terraform (9%) codifies infrastructure.
+
+API Design & Integration (51.0% of postings):
+REST fundamentals. GraphQL (9%), gRPC (8%), API gateways (4%), OpenAPI/Swagger
+(4%) define modern API strategies.
+
+DevOps / CI/CD (47.3% of postings):
+Jenkins (31%), GitHub Actions (31%), GitLab CI/CD (31%), monitoring with
+Prometheus/Grafana (19%), Datadog (12%), observability platforms (10%).
+
+Frontend Overlap (28.3% of postings):
+React (67%), Angular (51%), Vue (6%) for fullstack roles. HTML/CSS (49%),
+jQuery (19%), UI libraries (8%) bridge front and back.
+
+Auth & Security (23.8% of postings):
+OAuth/JWT (29%), identity providers like Okta (12%), privileged access (12%),
+encryption/PKI (4%), security scanning (26%).
+
+Big Data (4.5% of postings):
+Spark (76%), Hadoop (45%), stream processing (16%) for data-intensive backends.
+
+AI / LLM Integration (4.1% of postings):
+LangChain (52%), OpenAI/Claude APIs (26%), deep learning frameworks (23%),
+MLOps (13%) integrate AI into services.
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+Architecture Styles (38.0%)
+Microservices, SOA, serverless, event-driven, clean architecture, API-first
+design structure backend systems.
+
+System Design Practices (37.3%)
+Distributed systems, scalability, cloud architecture, high/low-level design
+guide architectural decisions.
+
+CS Fundamentals (36.0%)
+Algorithms, data structures, complexity analysis optimize backend performance.
+
+REST API Practices (34.7%)
+REST conventions, API design, versioning, integration patterns define service
+interfaces.
+
+CI/CD Practices (33.9%)
+Continuous integration, deployment, release management automate delivery.
+
+Development Process - Agile Methodologies (32.3%)
+Scrum, Agile, Kanban structure iterative development.
+
+Observability Practices (28.3%)
+Monitoring, logging, distributed tracing, alerting provide production visibility.
+
+Programming General Concepts (27.9%)
+Design patterns, debugging, performance optimization, error handling maintain
+code quality.
+
+DevOps General Concepts (24.5%)
+Automation, infrastructure as code, operational practices support reliability.
+
+Concurrency Concepts (22.4%)
+Multi-threading, parallel processing, async programming handle concurrent loads.
+
+Database Design & Operations (21.9%)
+Schema design, indexing, query optimization, partitioning maximize data access.
+
+Security General Concepts (21.3%)
+Application security, IAM, secure coding protect services.
+
+Resilience Patterns (21.2%)
+Scalability, circuit breakers, application resiliency handle failures gracefully.
+
+Testing Practices (20.7%)
+Test automation, TDD, continuous testing, benchmarking ensure correctness.
+
+API General Concepts (19.8%)
+API development, web services, SDKs expose backend functionality.
+
+Scaling Strategies (18.3%)
+Horizontal scaling, load balancing, caching, autoscaling handle growth.
+
+Authentication & Authorization (16.6%)
+OAuth, JWT, SSO, RBAC secure access.
+
+Development Process - Practices (15.8%)
+Code reviews, pair programming, TDD maintain engineering discipline.
+
+Deployment Strategies (15.4%)
+Blue-green, canary releases, configuration management minimize deployment risk.
+
+Encryption & Cryptography (13.7%)
+SSL/TLS, PKI, encryption protect data in transit and at rest.

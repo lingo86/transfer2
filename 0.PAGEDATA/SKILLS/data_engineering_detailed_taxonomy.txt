@@ -1,0 +1,626 @@
+================================================================================
+DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN) — DATA ENGINEERING
+================================================================================
+
+Data Source: Analysis across multiple seniority levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         ENTRY LEVEL (0 years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [MID]: Java
+   └─ Web Languages [MID]: JavaScript
+   └─ Statistical & Scientific Languages [MID]: R
+
+II. Databases
+   └─ SQL Dialects [VERY HIGH]: SQL
+   └─ Relational Databases [MID]: PostgreSQL, MySQL
+   └─ Cloud-Native Relational Databases [MID]: Amazon RDS
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+
+III. Python Ecosystem
+   └─ Python Data Science Libraries [MID]: pandas, NumPy
+   └─ Python Web Frameworks [LOW]: Flask
+
+IV. Big Data Processing
+   └─ Batch Processing Frameworks [MID]: Apache Spark, PySpark
+
+V. Cloud Platforms
+   └─ aws_platform_services [LOW]: Amazon S3 (Object Storage), Amazon Redshift
+      (Data Warehouse), AWS Glue (ETL Service)
+
+VI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [LOW]: Snowflake, Amazon Redshift
+
+VII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [LOW]: Apache Airflow
+
+VIII. Messaging & Event Streaming
+   └─ Event Streaming Platforms [LOW]: Apache Kafka
+
+IX. Version Control
+   └─ Git Platforms & Tools [LOW]: Git
+
+KNOWLEDGE CATEGORIES:
+   • Data Pipeline Concepts [VERY HIGH]
+   • CS Fundamentals [HIGH]
+   • System Design Practices [HIGH]
+   • DB Design [HIGH]
+   • Data Quality & Governance [MID]
+   • CI/CD Practices [MID]
+   • Development Process - Agile Methodologies [MID]
+   • programming_general [LOW]
+   • Data Analysis Practices [LOW]
+   • DB Operations [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       JUNIOR LEVEL (0-2 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [MID]: Java, Scala
+   └─ Web Languages [LOW]: JavaScript, TypeScript
+   └─ Shell & Scripting Languages [LOW]: Bash, Unix Shell
+   └─ Statistical & Scientific Languages [VERY LOW]: R
+
+II. Databases
+   └─ SQL Dialects [VERY HIGH]: SQL, PL/SQL, T-SQL
+   └─ Relational Databases [HIGH]: PostgreSQL, MySQL, Oracle Database, Microsoft
+      SQL Server
+   └─ Cloud-Native Relational Databases [MID]: Amazon RDS, Azure SQL Database,
+      Amazon Aurora
+   └─ NoSQL Document Databases [MID]: MongoDB/MongoDB Atlas, Amazon DynamoDB
+   └─ Analytical Databases [LOW]: Snowflake, Amazon Redshift, Google BigQuery
+   └─ NoSQL Key-Value Stores [LOW]: Redis
+   └─ Search Engines [LOW]: Elasticsearch
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+
+III. Python Ecosystem
+   └─ Python Data Science Libraries [HIGH]: pandas, NumPy, Matplotlib
+   └─ Python Web Frameworks [LOW]: Flask, FastAPI, Django
+
+IV. Big Data Processing
+   └─ Batch Processing Frameworks [HIGH]: Apache Spark, PySpark, Apache Hadoop,
+      Hive
+   └─ Stream Processing Frameworks [LOW]: Apache Flink
+
+V. Cloud Platforms
+   └─ aws_platform_services [MID]: Amazon S3 (Object Storage), Amazon Redshift
+      (Data Warehouse), AWS Glue (ETL Service), AWS Lambda (Serverless Compute),
+      Amazon EC2 (Compute), Amazon Athena (Serverless Query)
+   └─ azure_platform_services [LOW]: Azure Data Factory (Data Integration),
+      Azure Blob Storage (Object Storage), Azure Synapse Analytics (Data
+      Warehouse)
+   └─ gcp_platform_services [VERY LOW]: Google BigQuery (Data Warehouse), Google
+      Cloud Storage (Object Storage)
+
+VI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [HIGH]: Snowflake, Amazon Redshift, Google BigQuery,
+      Databricks
+   └─ Data Lake Table Formats [LOW]: Delta Lake
+
+VII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [HIGH]: Apache Airflow, Prefect
+
+VIII. ETL & Data Integration
+   └─ ETL Platforms [MID]: dbt, AWS Glue, Azure Data Factory, Informatica,
+      Talend
+   └─ Low-Code ETL [LOW]: SQL Server Integration Services, Alteryx
+
+IX. Messaging & Event Streaming
+   └─ Event Streaming Platforms [HIGH]: Apache Kafka
+   └─ Cloud Messaging Services [LOW]: Amazon Kinesis, Amazon SQS, Azure Event
+      Hubs
+   └─ Message Brokers [LOW]: RabbitMQ
+
+X. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, GitLab
+
+XI. Containerization & Orchestration
+   └─ Container Runtimes [LOW]: Docker
+   └─ Kubernetes Distribution & Managed Services [VERY LOW]: Kubernetes
+
+XII. CI/CD
+   └─ CI/CD Platforms [LOW]: GitHub Actions, GitLab CI/CD
+
+XIII. Business Intelligence & Visualization
+   └─ Enterprise BI Platforms [LOW]: Tableau, Power BI, Looker
+
+XIV. Systems & Infrastructure
+   └─ Unix Systems [VERY LOW]: Linux
+
+KNOWLEDGE CATEGORIES:
+   • Data Pipeline Concepts [VERY HIGH]
+   • CS Fundamentals [HIGH]
+   • DB Design [HIGH]
+   • System Design Practices [HIGH]
+   • DB Operations [MID]
+   • Data Quality & Governance [MID]
+   • CI/CD Practices [MID]
+   • Development Process - Agile Methodologies [MID]
+   • Observability Practices [MID]
+   • programming_general [MID]
+   • Architecture Styles [LOW]
+   • Data Analysis Practices [LOW]
+   • devops_general [LOW]
+   • Messaging & Integration Patterns [LOW]
+   • Development Process - Lifecycle [LOW]
+   • security_general [LOW]
+   • REST API Practices [LOW]
+   • Testing Practices [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        MID LEVEL (2-5 years)                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [HIGH]: Java, Scala, Kotlin
+   └─ Web Languages [MID]: JavaScript, TypeScript
+   └─ Shell & Scripting Languages [MID]: Bash, Unix Shell
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Golang [LOW]: Go
+   └─ Systems Languages [LOW]: C/C++
+
+II. Databases
+   └─ SQL Dialects [VERY HIGH]: SQL, PL/SQL, T-SQL
+   └─ Relational Databases [VERY HIGH]: PostgreSQL, MySQL, Oracle Database,
+      Microsoft SQL Server
+   └─ Cloud-Native Relational Databases [HIGH]: Amazon RDS, Amazon Aurora, Azure
+      SQL Database, Google Cloud SQL
+   └─ NoSQL Document Databases [MID]: MongoDB/MongoDB Atlas, Amazon DynamoDB,
+      Azure Cosmos DB
+   └─ Analytical Databases [MID]: Snowflake, Amazon Redshift, Google BigQuery,
+      ClickHouse
+   └─ NoSQL Key-Value Stores [MID]: Redis, Memcached
+   └─ Search Engines [MID]: Elasticsearch, Amazon OpenSearch Service
+   └─ NoSQL Wide-Column Stores [LOW]: Apache Cassandra, Apache HBase
+   └─ Graph Databases [LOW]: Neo4j
+   └─ Time Series Databases [VERY LOW]: InfluxDB
+   └─ NewSQL Databases [VERY LOW]: CockroachDB
+
+III. Python Ecosystem
+   └─ Python Data Science Libraries [VERY HIGH]: pandas, NumPy, Matplotlib,
+      seaborn, SciPy
+   └─ Python Web Frameworks [MID]: Flask, FastAPI, Django
+   └─ Python Testing Frameworks [LOW]: pytest
+
+IV. Big Data Processing
+   └─ Batch Processing Frameworks [VERY HIGH]: Apache Spark, PySpark, Apache
+      Hadoop, Hive, Presto, Dask
+   └─ Stream Processing Frameworks [MID]: Apache Flink, Kafka Streams, Apache
+      Beam
+   └─ Managed Batch Processing Services [LOW]: Databricks, Amazon EMR
+
+V. Cloud Platforms
+   └─ aws_platform_services [HIGH]: Amazon S3 (Object Storage), Amazon Redshift
+      (Data Warehouse), AWS Glue (ETL Service), AWS Lambda (Serverless Compute),
+      Amazon Athena (Serverless Query), Amazon EC2 (Compute), Amazon Kinesis
+      (Streaming), Amazon RDS (Managed Relational DB)
+   └─ azure_platform_services [MID]: Azure Data Factory (Data Integration), Azure
+      Blob Storage (Object Storage), Azure Synapse Analytics (Data Warehouse),
+      Azure Databricks (Analytics Platform), Azure Functions (Serverless Compute)
+   └─ gcp_platform_services [LOW]: Google BigQuery (Data Warehouse), Google
+      Cloud Storage (Object Storage), Google Cloud Dataflow (Data Processing),
+      Google Cloud Composer (Workflow Orchestration)
+
+VI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [VERY HIGH]: Snowflake, Amazon Redshift, Google
+      BigQuery, Databricks, Azure Synapse
+   └─ Data Lake Table Formats [MID]: Delta Lake, Apache Iceberg, Apache Hudi
+
+VII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [VERY HIGH]: Apache Airflow, Prefect, Dagster
+
+VIII. ETL & Data Integration
+   └─ ETL Platforms [HIGH]: dbt, AWS Glue, Azure Data Factory, Informatica,
+      Talend, Fivetran, Matillion
+   └─ Low-Code ETL [LOW]: SQL Server Integration Services, Alteryx
+
+IX. Messaging & Event Streaming
+   └─ Event Streaming Platforms [VERY HIGH]: Apache Kafka, Amazon Kinesis
+   └─ Cloud Messaging Services [MID]: Amazon SQS, Azure Event Hubs, Google Cloud
+      Pub/Sub, Amazon SNS, Azure Service Bus
+   └─ Message Brokers [MID]: RabbitMQ, ActiveMQ
+   └─ Kafka ecosystem tools [LOW]: Confluent Platform
+
+X. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub, GitLab, Bitbucket
+
+XI. Containerization & Orchestration
+   └─ Container Runtimes [MID]: Docker
+   └─ Kubernetes Distribution & Managed Services [LOW]: Kubernetes, Amazon EKS
+
+XII. Infrastructure as Code
+   └─ Multi-Cloud Provisioning [LOW]: Terraform
+   └─ Configuration Management [VERY LOW]: Ansible
+
+XIII. CI/CD
+   └─ CI/CD Platforms [MID]: GitHub Actions, GitLab CI/CD, Azure DevOps, Jenkins
+
+XIV. Monitoring & Observability
+   └─ Metrics & Monitoring - Open Source [LOW]: Grafana, Prometheus/PromQL
+   └─ Log Analytics Platforms [LOW]: Splunk/SPL
+
+XV. Business Intelligence & Visualization
+   └─ Enterprise BI Platforms [MID]: Tableau, Power BI, Looker, Qlik
+   └─ Microsoft BI Stack [LOW]: Power BI
+   └─ Oracle BI Stack [VERY LOW]: Oracle BI
+
+XVI. Java Ecosystem
+   └─ Java Microservice Frameworks [LOW]: Spring Boot
+   └─ Java Build Tools [LOW]: Maven
+
+XVII. Systems & Infrastructure
+   └─ Unix Systems [LOW]: Linux, Unix
+   └─ Application Protocols [VERY LOW]: HTTP/HTTPS
+
+XVIII. React Ecosystem
+   └─ React [LOW]: React
+
+XIX. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [LOW]: Node.js
+
+XX. .NET Ecosystem
+   └─ .NET Web Frameworks [VERY LOW]: ASP.NET
+
+XXI. LLM & AI Application Development
+   └─ LLM Application Frameworks [VERY LOW]: LangChain
+
+KNOWLEDGE CATEGORIES:
+   • Data Pipeline Concepts [VERY HIGH]
+   • CS Fundamentals [HIGH]
+   • System Design Practices [HIGH]
+   • DB Design [HIGH]
+   • DB Operations [HIGH]
+   • Data Quality & Governance [HIGH]
+   • CI/CD Practices [MID]
+   • Architecture Styles [MID]
+   • Development Process - Agile Methodologies [MID]
+   • Observability Practices [MID]
+   • programming_general [MID]
+   • Messaging & Integration Patterns [MID]
+   • Data Analysis Practices [MID]
+   • devops_general [LOW]
+   • Development Process - Lifecycle [LOW]
+   • security_general [LOW]
+   • ai_ml_general [LOW]
+   • REST API Practices [LOW]
+   • Testing Practices [LOW]
+   • Development Process - Practices [LOW]
+   • Resilience Patterns [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                       SENIOR LEVEL (5-8 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [HIGH]: Java, Scala, Kotlin
+   └─ Web Languages [MID]: JavaScript, TypeScript
+   └─ Shell & Scripting Languages [MID]: Bash, Unix Shell
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Golang [LOW]: Go
+   └─ Systems Languages [LOW]: C/C++
+
+II. Databases
+   └─ SQL Dialects [VERY HIGH]: SQL, PL/SQL, T-SQL
+   └─ Relational Databases [VERY HIGH]: PostgreSQL, MySQL, Oracle Database,
+      Microsoft SQL Server
+   └─ Cloud-Native Relational Databases [HIGH]: Amazon RDS, Amazon Aurora, Google
+      Cloud SQL, Azure SQL Database
+   └─ NoSQL Document Databases [HIGH]: MongoDB/MongoDB Atlas, Amazon DynamoDB,
+      Azure Cosmos DB
+   └─ Analytical Databases [HIGH]: Snowflake, Amazon Redshift, Google BigQuery,
+      ClickHouse, Teradata
+   └─ NoSQL Key-Value Stores [MID]: Redis, Memcached
+   └─ Search Engines [MID]: Elasticsearch, Amazon OpenSearch Service
+   └─ NoSQL Wide-Column Stores [MID]: Apache Cassandra, Apache HBase
+   └─ Graph Databases [LOW]: Neo4j
+   └─ Time Series Databases [LOW]: InfluxDB, TimescaleDB
+   └─ NewSQL Databases [VERY LOW]: CockroachDB
+
+III. Python Ecosystem
+   └─ Python Data Science Libraries [VERY HIGH]: pandas, NumPy, Matplotlib,
+      seaborn, SciPy, polars
+   └─ Python Web Frameworks [MID]: FastAPI, Flask, Django
+   └─ Python Testing Frameworks [LOW]: pytest
+
+IV. Big Data Processing
+   └─ Batch Processing Frameworks [VERY HIGH]: Apache Spark, PySpark, Apache
+      Hadoop, Hive, Presto, Dask
+   └─ Stream Processing Frameworks [MID]: Apache Flink, Kafka Streams, Apache
+      Beam
+   └─ Managed Batch Processing Services [MID]: Databricks, Amazon EMR
+
+V. Cloud Platforms
+   └─ aws_platform_services [VERY HIGH]: Amazon S3 (Object Storage), Amazon
+      Redshift (Data Warehouse), AWS Glue (ETL Service), AWS Lambda (Serverless
+      Compute), Amazon Athena (Serverless Query), Amazon Kinesis (Streaming),
+      Amazon EC2 (Compute), Amazon RDS (Managed Relational DB), Amazon DynamoDB
+      (NoSQL DB)
+   └─ azure_platform_services [HIGH]: Azure Data Factory (Data Integration),
+      Azure Synapse Analytics (Data Warehouse), Azure Databricks (Analytics
+      Platform), Azure Blob Storage (Object Storage), Azure Functions (Serverless
+      Compute)
+   └─ gcp_platform_services [MID]: Google BigQuery (Data Warehouse), Google
+      Cloud Storage (Object Storage), Google Cloud Dataflow (Data Processing),
+      Google Cloud Composer (Workflow Orchestration)
+
+VI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [VERY HIGH]: Snowflake, Amazon Redshift, Google
+      BigQuery, Databricks, Azure Synapse
+   └─ Data Lake Table Formats [HIGH]: Delta Lake, Apache Iceberg, Apache Hudi
+
+VII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [VERY HIGH]: Apache Airflow, Prefect, Dagster,
+      AWS Step Functions
+
+VIII. ETL & Data Integration
+   └─ ETL Platforms [VERY HIGH]: dbt, AWS Glue, Azure Data Factory, Informatica,
+      Talend, Fivetran, Matillion
+   └─ Low-Code ETL [LOW]: SQL Server Integration Services
+
+IX. Messaging & Event Streaming
+   └─ Event Streaming Platforms [VERY HIGH]: Apache Kafka, Amazon Kinesis
+   └─ Cloud Messaging Services [HIGH]: Amazon SQS, Azure Event Hubs, Google Cloud
+      Pub/Sub, Amazon SNS, Azure Service Bus
+   └─ Message Brokers [MID]: RabbitMQ, ActiveMQ, MQ/IBM MQ
+   └─ Kafka ecosystem tools [LOW]: Confluent Platform, Kafka Connect
+
+X. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub, GitLab, Bitbucket
+
+XI. Containerization & Orchestration
+   └─ Container Runtimes [HIGH]: Docker
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Amazon EKS,
+      Google Kubernetes Engine
+
+XII. Infrastructure as Code
+   └─ Multi-Cloud Provisioning [MID]: Terraform
+   └─ Configuration Management [LOW]: Ansible
+
+XIII. CI/CD
+   └─ CI/CD Platforms [HIGH]: GitHub Actions, GitLab CI/CD, Azure DevOps, Jenkins
+
+XIV. Monitoring & Observability
+   └─ Metrics & Monitoring - Open Source [MID]: Grafana, Prometheus/PromQL
+   └─ Log Analytics Platforms [LOW]: Splunk/SPL
+   └─ Metrics & Monitoring - Cloud Native [LOW]: Amazon CloudWatch
+
+XV. Business Intelligence & Visualization
+   └─ Enterprise BI Platforms [HIGH]: Tableau, Power BI, Looker, Qlik
+   └─ Microsoft BI Stack [MID]: Power BI
+   └─ Oracle BI Stack [LOW]: Oracle BI
+
+XVI. Java Ecosystem
+   └─ Java Microservice Frameworks [MID]: Spring Boot
+   └─ Java Build Tools [LOW]: Maven, Gradle
+   └─ Spring Modules [LOW]: Spring/Spring Core/Spring Framework
+
+XVII. Systems & Infrastructure
+   └─ Unix Systems [MID]: Linux, Unix
+   └─ Application Protocols [LOW]: HTTP/HTTPS
+
+XVIII. React Ecosystem
+   └─ React [MID]: React
+
+XIX. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [MID]: Node.js
+
+XX. .NET Ecosystem
+   └─ .NET Web Frameworks [LOW]: ASP.NET
+
+XXI. LLM & AI Application Development
+   └─ LLM Application Frameworks [LOW]: LangChain
+   └─ LLM Providers & APIs [VERY LOW]: OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API
+
+XXII. Deep Learning & ML Frameworks
+   └─ Deep Learning Frameworks [LOW]: PyTorch, TensorFlow
+
+XXIII. MLOps & ML Infrastructure
+   └─ Cloud ML Platforms [VERY LOW]: Amazon SageMaker
+
+KNOWLEDGE CATEGORIES:
+   • Data Pipeline Concepts [VERY HIGH]
+   • CS Fundamentals [VERY HIGH]
+   • System Design Practices [VERY HIGH]
+   • DB Design [VERY HIGH]
+   • DB Operations [VERY HIGH]
+   • Data Quality & Governance [VERY HIGH]
+   • CI/CD Practices [HIGH]
+   • Architecture Styles [HIGH]
+   • Development Process - Agile Methodologies [MID]
+   • Observability Practices [MID]
+   • programming_general [MID]
+   • Messaging & Integration Patterns [MID]
+   • Data Analysis Practices [MID]
+   • Development Process - Lifecycle [MID]
+   • devops_general [MID]
+   • security_general [MID]
+   • ai_ml_general [MID]
+   • REST API Practices [LOW]
+   • Testing Practices [LOW]
+   • Development Process - Practices [LOW]
+   • Resilience Patterns [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        STAFF LEVEL (8+ years)                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [HIGH]: Java, Scala
+   └─ Shell & Scripting Languages [MID]: Bash
+   └─ Golang [LOW]: Go
+   └─ Web Languages [LOW]: JavaScript
+
+II. Databases
+   └─ SQL Dialects [VERY HIGH]: SQL
+   └─ Relational Databases [VERY HIGH]: PostgreSQL, Oracle Database, MySQL
+   └─ Cloud-Native Relational Databases [HIGH]: Amazon Aurora, Amazon RDS
+   └─ NoSQL Document Databases [HIGH]: MongoDB/MongoDB Atlas, Amazon DynamoDB
+   └─ Analytical Databases [HIGH]: Snowflake, Amazon Redshift
+   └─ NoSQL Key-Value Stores [MID]: Redis
+   └─ Search Engines [MID]: Elasticsearch
+   └─ NoSQL Wide-Column Stores [MID]: Apache Cassandra
+
+III. Python Ecosystem
+   └─ Python Data Science Libraries [VERY HIGH]: pandas, NumPy
+   └─ Python Web Frameworks [LOW]: FastAPI
+
+IV. Big Data Processing
+   └─ Batch Processing Frameworks [VERY HIGH]: Apache Spark, PySpark, Hive
+   └─ Stream Processing Frameworks [MID]: Apache Flink
+
+V. Cloud Platforms
+   └─ aws_platform_services [VERY HIGH]: Amazon S3 (Object Storage), Amazon
+      Redshift (Data Warehouse), AWS Glue (ETL Service), Amazon Kinesis
+      (Streaming), Amazon Athena (Serverless Query)
+   └─ azure_platform_services [MID]: Azure Synapse Analytics (Data Warehouse),
+      Azure Data Factory (Data Integration)
+   └─ gcp_platform_services [LOW]: Google BigQuery (Data Warehouse)
+
+VI. Data Warehouses & Lakehouse
+   └─ Cloud Data Warehouses [VERY HIGH]: Snowflake, Databricks, Amazon Redshift
+   └─ Data Lake Table Formats [MID]: Delta Lake
+
+VII. Workflow Orchestration
+   └─ Data Pipeline Orchestration [VERY HIGH]: Apache Airflow
+
+VIII. ETL & Data Integration
+   └─ ETL Platforms [VERY HIGH]: dbt, AWS Glue, Informatica
+
+IX. Messaging & Event Streaming
+   └─ Event Streaming Platforms [VERY HIGH]: Apache Kafka
+
+X. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub
+
+XI. Containerization & Orchestration
+   └─ Container Runtimes [MID]: Docker
+   └─ Kubernetes Distribution & Managed Services [LOW]: Kubernetes
+
+XII. Infrastructure as Code
+   └─ Multi-Cloud Provisioning [MID]: Terraform
+
+XIII. CI/CD
+   └─ CI/CD Platforms [MID]: GitHub Actions
+
+XIV. Business Intelligence & Visualization
+   └─ Enterprise BI Platforms [MID]: Tableau, Power BI
+
+XV. Java Ecosystem
+   └─ Java Microservice Frameworks [LOW]: Spring Boot
+
+XVI. Systems & Infrastructure
+   └─ Unix Systems [LOW]: Linux
+
+KNOWLEDGE CATEGORIES:
+   • Data Pipeline Concepts [VERY HIGH]
+   • CS Fundamentals [VERY HIGH]
+   • System Design Practices [VERY HIGH]
+   • DB Design [VERY HIGH]
+   • DB Operations [VERY HIGH]
+   • Data Quality & Governance [VERY HIGH]
+   • CI/CD Practices [HIGH]
+   • Architecture Styles [HIGH]
+   • Observability Practices [MID]
+   • programming_general [MID]
+   • Messaging & Integration Patterns [MID]
+   • Development Process - Agile Methodologies [MID]
+   • Data Analysis Practices [MID]
+   • devops_general [MID]
+   • Development Process - Lifecycle [LOW]
+   • security_general [LOW]
+   • ai_ml_general [LOW]
+
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core Focus:
+                              Entry  Junior    Mid  Senior   Staff
+Data Platform / Pipeline     87.5%   71.2%  90.4%   90.7%  91.8%
+Database-Centric DE          12.5%   28.8%   9.6%    9.3%   8.2%
+
+Auxiliary Skill Clusters:
+                              Entry  Junior    Mid  Senior   Staff
+Cloud & Infrastructure       62.5%   78.1%  79.2%   78.6%  69.4%
+ETL & Orchestration          50.0%   62.5%  62.9%   55.4%  55.1%
+Batch Processing             50.0%   56.2%  56.8%   55.4%  46.9%
+DevOps / CI/CD               37.5%   43.8%  49.2%   46.4%  49.0%
+Cloud DWH / Lakehouse        50.0%   50.0%  44.5%   41.1%  36.7%
+App Development                 --   37.5%  42.9%   39.3%  36.7%
+Streaming / Real-Time        37.5%   34.4%  39.1%   39.3%  34.7%
+NoSQL / Polyglot             37.5%   21.9%  29.2%   26.8%  24.5%
+ML / AI Adjacent                --   15.6%  25.4%   25.0%  20.4%
+Data Governance & Quality       --   15.6%  22.0%   20.5%  18.4%
+BI / Reporting                  --   12.5%  18.3%   17.9%  14.3%
+
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                                    ENTRY  JUNIOR     MID  SENIOR  STAFF
+------------------------------------------------------------------------------------
+Programming Languages                    VERY HIGH VERY  VERY   VERY    VERY
+                                                   HIGH  HIGH   HIGH    HIGH
+Databases                                VERY HIGH VERY  VERY   VERY    VERY
+                                                   HIGH  HIGH   HIGH    HIGH
+Python Ecosystem                            MID   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Big Data Processing                         MID   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Cloud Platforms                             LOW    MID  HIGH   VERY    VERY
+                                                                HIGH    HIGH
+Data Warehouses & Lakehouse                 LOW   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Workflow Orchestration                      LOW   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+ETL & Data Integration                   ABSENT   MID  HIGH   VERY    VERY
+                                                                HIGH    HIGH
+Messaging & Event Streaming                 LOW   HIGH  VERY   VERY    VERY
+                                                         HIGH   HIGH    HIGH
+Version Control                             LOW    MID  HIGH    HIGH    HIGH
+Containerization & Orchestration         ABSENT   LOW   MID    HIGH     MID
+Infrastructure as Code                   ABSENT ABSENT  LOW     MID     MID
+CI/CD                                    ABSENT   LOW   MID    HIGH     MID
+Monitoring & Observability               ABSENT ABSENT  LOW     MID  ABSENT
+Business Intelligence & Visualization    ABSENT   LOW   MID    HIGH     MID
+Java Ecosystem                           ABSENT ABSENT  LOW     MID     LOW
+Systems & Infrastructure                 ABSENT VERY   LOW     MID     LOW
+                                                  LOW
+React Ecosystem                          ABSENT ABSENT  LOW     MID  ABSENT
+JavaScript & Node.js Ecosystem           ABSENT ABSENT  LOW     MID     LOW
+.NET Ecosystem                           ABSENT ABSENT VERY    LOW  ABSENT
+                                                         LOW
+LLM & AI Application Development         ABSENT ABSENT VERY    LOW  ABSENT
+                                                         LOW
+Deep Learning & ML Frameworks            ABSENT ABSENT ABSENT   LOW  ABSENT
+MLOps & ML Infrastructure                ABSENT ABSENT ABSENT VERY  ABSENT
+                                                                LOW
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.

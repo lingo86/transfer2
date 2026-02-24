@@ -1,0 +1,94 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "QA & Testing",
+  "core_distribution": {
+    "aggregate": {
+      "qa_automation": "68.4%",
+      "qa_manual": "16.3%",
+      "qa_performance": "8.4%",
+      "qa_mobile": "3.4%",
+      "qa_embedded": "3.4%"
+    },
+    "ENTRY LEVEL": {
+      "qa_automation": "54.5%",
+      "qa_manual": "38.2%",
+      "qa_embedded": "5.5%",
+      "qa_performance": "1.8%"
+    },
+    "JUNIOR LEVEL": {
+      "qa_automation": "71.2%",
+      "qa_manual": "18.3%",
+      "qa_embedded": "3.7%",
+      "qa_mobile": "3.4%",
+      "qa_performance": "2.5%"
+    },
+    "MID LEVEL": {
+      "qa_automation": "68.9%",
+      "qa_manual": "16.3%",
+      "qa_performance": "8.3%",
+      "qa_mobile": "3.6%",
+      "qa_embedded": "2.8%"
+    },
+    "SENIOR LEVEL": {
+      "qa_automation": "67.4%",
+      "qa_manual": "15.1%",
+      "qa_performance": "10.5%",
+      "qa_embedded": "3.9%",
+      "qa_mobile": "3.2%"
+    },
+    "STAFF LEVEL": {
+      "qa_automation": "67.6%",
+      "qa_performance": "16.2%",
+      "qa_embedded": "8.8%",
+      "qa_mobile": "4.4%",
+      "qa_manual": "2.9%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_cicd": "58.3%",
+      "aux_database": "33.6%",
+      "aux_cloud_containers": "27.7%",
+      "aux_monitoring": "14.8%",
+      "aux_security_testing": "9.8%",
+      "aux_domain_healthcare": "1.2%"
+    },
+    "ENTRY LEVEL": {
+      "aux_database": "23.6%",
+      "aux_cloud_containers": "10.9%",
+      "aux_cicd": "9.1%",
+      "aux_monitoring": "1.8%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_cicd": "57.9%",
+      "aux_database": "30.7%",
+      "aux_cloud_containers": "18.9%",
+      "aux_monitoring": "10.5%",
+      "aux_security_testing": "9.0%",
+      "aux_domain_healthcare": "0.6%"
+    },
+    "MID LEVEL": {
+      "aux_cicd": "58.7%",
+      "aux_database": "32.1%",
+      "aux_cloud_containers": "26.2%",
+      "aux_monitoring": "15.1%",
+      "aux_security_testing": "9.8%",
+      "aux_domain_healthcare": "1.6%"
+    },
+    "SENIOR LEVEL": {
+      "aux_cicd": "59.5%",
+      "aux_database": "37.9%",
+      "aux_cloud_containers": "33.1%",
+      "aux_monitoring": "15.9%",
+      "aux_security_testing": "10.1%",
+      "aux_domain_healthcare": "1.0%"
+    },
+    "STAFF LEVEL": {
+      "aux_cicd": "76.5%",
+      "aux_cloud_containers": "51.5%",
+      "aux_database": "33.8%",
+      "aux_monitoring": "23.5%",
+      "aux_security_testing": "19.1%"
+    }
+  }
+}

@@ -1,0 +1,439 @@
+================================================================================
+DOCUMENT 1: SKILL ANATOMY (4-LAYER MODEL)
+================================================================================
+Primary Profile: Systems & Embedded Engineering
+Target Audience: Fresh Graduates
+
+================================================================================
+CORE TECHNOLOGIES — HARDWARE/SYSTEMS SPECIALIZATIONS (100%)
+================================================================================
+
+The Systems & Embedded domain splits into seven distinct specializations, each
+with its own technical ecosystem. Fresh graduates typically start in either
+Embedded/Firmware or Systems/Kernel tracks, which together represent 62% of
+entry-level opportunities.
+
+--------------------------------------------------------------------------------
+Distribution Across Specializations:
+--------------------------------------------------------------------------------
+  Embedded / Firmware Engineer          31.6%
+  Systems / Kernel / OS Engineer        30.1%
+  Network / Telecom Systems Engineer    12.6%
+  Mainframe Engineer                     7.4%
+  HDL / Chip Design / FPGA               7.2%
+  Automotive Embedded                    7.0%
+  Android Platform / BSP Engineer        3.8%
+
+Note: Entry-level roles concentrate heavily in Embedded/Firmware (43.8%) and
+Systems/Kernel (46.9%). Automotive and Android specializations have limited
+entry opportunities (3.1% and 0% respectively) but grow at junior+ levels.
+
+--------------------------------------------------------------------------------
+
+Embedded / Firmware Engineer Ecosystem (31.6% of postings):
+
+  This is the broadest embedded path, spanning consumer devices, industrial
+  equipment, and IoT products. You'll work closest to hardware, writing code
+  that runs directly on microcontrollers and processors.
+
+  Embedded Systems & Devices
+    • C/C++, Embedded Linux, RTOS (FreeRTOS, VxWorks, QNX)
+    • ARM, RISC-V, x86 architectures, Microcontrollers (STM32, ESP32)
+    • Device drivers, Linux BSP, Yocto Project, Das U-Boot
+    
+  Communication Protocols
+    • Serial: I2C, SPI, UART, USB, CAN Bus
+    • Wireless: Bluetooth, BLE, WiFi
+    
+  Development Tools & Validation
+    • Oscilloscope, Logic Analyzer, Test equipment
+    • Google Test, Robot Framework, Hardware-in-the-loop testing
+
+
+Systems / Kernel / OS Engineer Ecosystem (30.1% of postings):
+
+  This track focuses on operating system internals, low-level system software,
+  and infrastructure that other applications run on top of. Less hardware
+  interaction than embedded, more focus on software architecture at scale.
+
+  Operating Systems & Internals
+    • Linux Kernel, File Systems, Unix internals
+    • eBPF, systemd, D-Bus, ALSA
+    • Device drivers (Linux device drivers, I/O device drivers)
+    • Windows Internals, ACPI, Win32 API
+    
+  Infrastructure & Build Systems
+    • Storage: NVMe, SAN, NAS, RAID, File Systems
+    • Build: Make, CMake, Bazel
+    • Virtualization: KVM, QEMU, VMware, Hyper-V
+    
+  Low-Level Development
+    • GCC, LLVM compilers
+    • C++ Libraries (MFC), Graphics APIs (Vulkan, DirectX)
+
+
+Network / Telecom Systems Engineer Ecosystem (12.6% of postings):
+
+  Specialized in networking protocols, telecom infrastructure, and the software
+  that routes data across networks. Common in telecom companies and networking
+  equipment vendors.
+
+  Network Protocols & Infrastructure
+    • Transport: TCP/IP, UDP, Ethernet, IPv6, Fibre Channel
+    • Routing: BGP, OSPF, MPLS, IS-IS
+    • Overlay: VLAN, VXLAN, SD-WAN, Layer 2/3 Switching
+    
+  Telecom Standards & Security
+    • 5G, LTE, SIP, Diameter, VoIP
+    • IPSec, VPN, QoS, NAT, Multicast
+    
+  Network Tools & Hardware
+    • Cisco, Juniper, SONiC
+    • SNMP, NETCONF, YANG, gNMI
+    • Wireshark, tcpdump network analysis
+
+
+Mainframe Engineer Ecosystem (7.4% of postings):
+
+  A completely isolated labor market focused on legacy enterprise systems.
+  High demand in banking, insurance, and government. Limited entry roles but
+  stable long-term career path.
+
+  Mainframe Platforms & Languages
+    • z/OS, CICS, TSO/ISPF, VSAM
+    • COBOL, JCL, REXX, PL/I
+    
+  Mainframe Databases & Tools
+    • IBM Db2, IMS DB
+    • SQL, PL/SQL
+    
+  Enterprise Integration
+    • Message queuing, batch processing
+    • Legacy VCS (ClearCase, Perforce)
+
+
+HDL / Chip Design / FPGA Ecosystem (7.2% of postings):
+
+  Hardware design focused on digital circuit design, not firmware programming.
+  Entry opportunities limited (6.2%) but grow to 15% at staff level.
+
+  Hardware Description & Design
+    • Verilog, SystemVerilog, VHDL, SystemC
+    • ASIC design, FPGA implementation
+    • Electronic Design Automation (EDA) tools
+    
+  Verification & Simulation
+    • Universal Verification Methodology (UVM)
+    • Cadence Tools, Siemens Questa, Synopsys Verdi
+    
+  Target Platforms
+    • ARM, RISC-V, x86 architectures
+    • SSD, Flash storage controllers
+
+
+Automotive Embedded Ecosystem (7.0% of postings):
+
+  Specialized embedded work for automotive systems with strict safety and
+  compliance requirements. Limited entry roles (3.1%) but 16% at junior level.
+
+  Automotive Standards & Protocols
+    • ISO 26262 (functional safety), ASPICE (process)
+    • AUTOSAR architecture, CAN Bus, LIN, SOME/IP
+    
+  Development Tools
+    • Vector CANoe, CANalyzer, VectorCAST
+    • PREEvision, ECU-TEST, VTest Studio
+    • Unified Diagnostic Services (UDS), MCAL
+    
+  Core Technologies
+    • Embedded C/C++, RTOS
+    • In-vehicle networking, ECU development
+
+
+Android Platform / BSP Engineer Ecosystem (3.8% of postings):
+
+  System-level Android development for device manufacturers and chipset
+  vendors, not app development. Combines embedded Linux with Android specifics.
+
+  Android System Layer
+    • AOSP (Android Open Source Project)
+    • Android Framework, HAL (Hardware Abstraction Layer)
+    • BSP (Board Support Package), Kernel customization
+    
+  Platform Development
+    • Linux Kernel, Device drivers
+    • ARM, RISC-V architectures
+    • Android Auto/Android Automotive OS
+    
+  Profiling & Graphics
+    • Android Profiler, Systrace, Perfetto
+    • Android Graphics, Vulkan
+
+
+================================================================================
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (100% baseline)
+================================================================================
+
+These are the shared technical foundations that cut across all Systems &
+Embedded specializations. Every posting assumes some combination of these,
+making them the baseline skillset for the entire domain.
+
+--------------------------------------------------------------------------------
+
+Programming Languages (70.2%):
+
+  C and C++ dominate systems programming (55.9% mention rate), appearing in
+  everything from firmware to OS kernels to network stacks. Python (36.4%)
+  serves as the scripting glue for testing, automation, and tooling. Shell
+  scripting (14.7%) is essential for Linux environments and build systems.
+  Assembly and low-level languages (8.2%) appear in performance-critical code
+  and bootloaders. The language mix varies by specialization — mainframe adds
+  COBOL, embedded may need Rust for safety-critical systems, telecom sometimes
+  requires Go for network services.
+
+Computer Science & System Design (70.6%):
+
+  Core CS fundamentals (44.9%) — data structures, algorithms, complexity
+  analysis — form the problem-solving foundation across all roles. System
+  design practices (25.7%) matter more as systems grow: distributed systems,
+  architecture patterns, and handling concurrency (16.7%) through
+  multi-threading and synchronization. Memory management and systems
+  programming concepts (10.4%) — IPC, garbage collection, socket programming —
+  are particularly critical in low-level work. Programming paradigms (10.2%),
+  especially OOP and event-driven patterns, shape code organization.
+
+Development Process & Reliability (58.3%):
+
+  Agile methodologies (20.1%) and SDLC practices (19.9%) frame how teams work,
+  though systems engineering often balances agile with longer release cycles.
+  Development practices (17.7%) center on code reviews, TDD, and rapid
+  prototyping. SRE practices (22.9%) — troubleshooting, root cause analysis,
+  incident management — are critical when code runs on real hardware or
+  production systems. Testing (21.6%) spans unit testing, integration testing,
+  and test automation, with specialized hardware-in-the-loop testing for
+  embedded roles.
+
+CI/CD & Tooling (25.6%):
+
+  Version control centered on Git (14.6% CI/CD practices) is universal, though
+  legacy systems may still use SVN or Perforce. Build systems, continuous
+  integration, and release management become increasingly important as you
+  progress from entry to senior roles. DevOps thinking (11.0%) influences how
+  systems engineers approach observability, deployment, and infrastructure.
+
+Architecture & AI Awareness (22.4%):
+
+  Generic architecture knowledge (12.9%) includes understanding software
+  architecture, reliability patterns, and middleware concepts. AI/ML awareness
+  (9.5%) is emerging even in embedded contexts — knowing when machine learning
+  might apply, understanding basic AI concepts, and increasingly deploying ML
+  models at the edge or in systems software.
+
+
+================================================================================
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (variable %)
+================================================================================
+
+These auxiliary capabilities layer on top of any core specialization, creating
+hybrid roles that expand what you can work on. They represent add-on skill
+clusters that differentiate candidates and open up specialized projects.
+
+--------------------------------------------------------------------------------
+
+Testing & Validation (48.6% of postings):
+
+  Beyond basic unit testing, specialized testing becomes a role differentiator.
+  C++ testing frameworks like Google Test (5.4%) are common in systems code.
+  Network and protocol testing (2.9%) with tools like Ixia or Spirent matters
+  for telecom roles. Embedded and safety-critical testing (2.1%) involves
+  hardware-in-the-loop setups, Vector tools for automotive, and formal
+  verification. Test equipment proficiency (9.8%) — oscilloscopes, logic
+  analyzers — bridges software and hardware validation. Test management
+  platforms and BDD frameworks round out professional testing practices.
+
+CI/CD & DevOps (41.9% of postings):
+
+  Modern systems engineering increasingly adopts DevOps practices. Version
+  control with Git platforms (41.6%) is nearly universal, with legacy VCS
+  (6.9%) still present in established codebases. CI/CD platforms (15.0%)
+  automate builds and deployments — Jenkins, GitLab CI, and cloud-native
+  pipelines. The emphasis grows from 25% at entry level to over 40% at mid+
+  levels as engineers take ownership of build systems and release processes.
+
+Cloud & Containers (21.8% of postings):
+
+  Even embedded and systems software is moving toward cloud connectivity and
+  containerized development environments. Kubernetes (37.6% within this
+  cluster) and container runtimes like Docker (30.6%) appear in IoT gateways,
+  edge computing, and development workflows. Cloud platforms (49.7%) —
+  primarily AWS, with some Azure and GCP — matter for cloud-connected devices
+  and hybrid architectures. This capability grows from 12.5% at entry to 26.8%
+  at staff level.
+
+CAD & Engineering Software (13.1% of postings):
+
+  Specialized engineering tools bridge hardware and software development. This
+  spans CAD tools (6.9%), PLM systems (4.2%), engineering analysis and
+  simulation packages (11.8%), and EDA tools for chip design. Simulink appears
+  for control systems and embedded modeling. BIM tools show up in
+  building/infrastructure contexts. These tools matter most in roles that
+  interface with hardware design teams or work in regulated industries.
+
+Security & Cryptography (12.6% of postings):
+
+  Security awareness matters across systems engineering, but specialized
+  security roles go deeper. Encryption and cryptography (22.9% within this
+  cluster) involves PKI, SSL/TLS, secure boot, and cryptographic algorithms.
+  Security practices (19.4%) include secure coding, threat modeling, and data
+  privacy. Network security tools (14.0%) and SAST/DAST scanners (2.9%) appear
+  in security-focused positions. Embedded security for IoT and automotive is
+  increasingly critical.
+
+ML & Edge AI (5.3% of postings):
+
+  Machine learning is entering systems and embedded contexts, primarily through
+  edge inference and model optimization. ML frameworks (36.2% within cluster)
+  focus on deployment rather than training — TensorFlow Lite, ONNX Runtime,
+  model quantization. GPU and accelerator computing (25.9%) involves CUDA,
+  NPUs, and hardware acceleration. Computer vision libraries (11.2%) support
+  applications in robotics, automotive, and industrial automation. This is
+  still emerging (15.6% at entry, driven by research roles) but growing.
+
+Wireless & IoT Protocols (4.9% of postings):
+
+  Specialized wireless communication beyond basic Bluetooth or WiFi. This
+  cluster covers BLE, Zigbee, LoRa, Matter, and Thread for IoT applications.
+  Industrial protocols (10.2%) include Modbus, OPC UA, and fieldbus systems for
+  industrial automation. These skills matter in IoT product development,
+  industrial systems, and smart device roles.
+
+
+================================================================================
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+================================================================================
+
+These knowledge areas represent the professional practices, methodologies, and
+conceptual frameworks that experienced engineers apply. They're listed by
+prevalence across the domain, showing what matters most as you grow beyond
+pure coding.
+
+--------------------------------------------------------------------------------
+
+Programming General (45.6%):
+  Debugging, design patterns, performance optimization, exception handling.
+  The craft of writing maintainable, efficient code at scale.
+
+CS Fundamentals (44.9%):
+  Data structures, algorithms, problem solving, complexity analysis. The
+  analytical foundation that never stops mattering.
+
+System Design Practices (25.7%):
+  System design, distributed systems, OOAD, high-level and low-level design,
+  data architecture. Architecting systems that work at scale.
+
+SRE Practices (22.9%):
+  Troubleshooting, root cause analysis, incident management, problem
+  management. Keeping systems running in production.
+
+Testing Practices (21.6%):
+  Test automation, test case design, code coverage, defect tracking,
+  benchmarking. Building confidence in correctness.
+
+Development Process - Agile (20.1%):
+  Agile, Scrum, Kanban, Lean, SAFe, XP. How teams collaborate and ship.
+
+Development Process - Lifecycle (19.9%):
+  SDLC, requirements analysis, STLC, change management, ALM. The project
+  lifecycle from concept to delivery.
+
+Development Process - Practices (17.7%):
+  Code reviews, TDD, rapid prototyping, design thinking, POC development.
+  Engineering discipline and iteration.
+
+Concurrency Concepts (16.7%):
+  Multi-threading, synchronization, concurrency, parallel processing.
+  Managing simultaneous execution.
+
+CI/CD Practices (14.6%):
+  Continuous integration, continuous deployment, release management, merge
+  policies, IaC, Git flow. Automating the path to production.
+
+Testing Levels (13.5%):
+  Unit, integration, system, end-to-end, component, UAT testing. Different
+  scopes of validation.
+
+Architecture General (12.9%):
+  Software architecture, reliability, middleware, UML modeling. Structural
+  thinking about systems.
+
+DevOps General (11.0%):
+  DevOps culture, source control, build processes, observability, operations.
+  Breaking down dev/ops silos.
+
+Memory & Systems Programming (10.4%):
+  IPC, memory management, socket programming, garbage collection. Low-level
+  systems concepts.
+
+Programming Paradigms (10.2%):
+  OOP, event-driven programming, asynchronous patterns. Organizing code
+  effectively.
+
+AI/ML General (9.5%):
+  Basic AI/ML awareness, understanding when ML applies, AI tooling familiarity.
+  Increasingly relevant even in systems contexts.
+
+Device Driver Development (8.3% aggregate):
+  Writing device drivers, kernel-mode programming, hardware abstraction.
+  Critical for embedded and kernel roles.
+
+Observability Practices (7.9% aggregate):
+  Logging, monitoring, profiling, instrumentation, telemetry, distributed
+  tracing, alerting. Seeing inside running systems.
+
+Infrastructure General (6.6% aggregate):
+  Networking basics, storage concepts, simulations, SaaS models. General
+  infrastructure awareness.
+
+Architecture Styles (5.0% aggregate):
+  Microservices, cloud-native design, SOA, modular design, clean architecture.
+  Modern architectural patterns.
+
+Resilience Patterns (4.8% aggregate):
+  Scalability, application resiliency, fault tolerance, high availability.
+  Building robust systems.
+
+Quality Engineering (4.3% aggregate):
+  Software validation, FMEA, quality processes. Ensuring correctness and
+  safety.
+
+Resilience & Availability (3.2% aggregate):
+  High availability, failover, disaster recovery. Keeping systems up.
+
+Deployment Strategies (2.7% aggregate):
+  Configuration management, deployment patterns. How code reaches production.
+
+Performance & Load Testing (2.3% aggregate):
+  Performance engineering, stress testing, load testing. Validating at scale.
+
+Computer Vision Techniques (2.1% aggregate):
+  Image processing, computer vision algorithms, video analytics. Visual
+  perception for embedded systems.
+
+Encryption & Cryptography (2.0% aggregate):
+  PKI, SSL/TLS, encryption algorithms, cryptography fundamentals. Securing
+  systems and data.
+
+Security Practices (1.8% aggregate):
+  Secure coding, threat modeling, data privacy, DB security. Building secure
+  systems.
+
+REST API Practices (1.6% aggregate):
+  REST design, API integration. Service interfaces.
+
+Scaling Strategies (1.3% aggregate):
+  Caching, load balancing, horizontal scaling, autoscaling, capacity planning.
+  Handling growth.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

@@ -1,0 +1,129 @@
+# Industry-tag-level job market snapshot for coworking_facilities. All counts are per job posting. A posting with multiple industry tags counts in each tag file. Cross-tabulations show seniority vs profile and company class vs profile overlap. Includes city-wise salary distributions, weekly trends, and top companies in this industry.
+
+Total postings: 7
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION (7 postings)
+============================================================
+    Frontend Development: 3 (42.9%)
+    AI & LLM Applications: 1 (14.3%)
+    Backend Development: 1 (14.3%)
+    Data Science & ML: 1 (14.3%)
+    QA & Testing: 1 (14.3%)
+
+============================================================
+SENIORITY DISTRIBUTION (7 postings)
+============================================================
+    SENIOR LEVEL: 4 (57.1%)
+    MID LEVEL: 3 (42.9%)
+
+============================================================
+CITY × SALARY DISTRIBUTION (7 postings)
+============================================================
+
+  Bangalore: 7 postings (100.0%)
+    Salary data available: 7 postings
+    Min salary range: 10.0 - 20.0 LPA
+    Max salary range: 15.0 - 40.0 LPA
+    Estimated salary — median: 30.0, avg: 22.7, min: 12.0, max: 30.0 LPA
+
+============================================================
+COMPANY CLASS DISTRIBUTION (7 postings)
+============================================================
+    ESTABLISHED_SME: 5 (71.4%)
+    LALA: 2 (28.6%)
+
+============================================================
+SENIORITY × PRIMARY PROFILE
+============================================================
+
+  SENIOR LEVEL (4 postings, 57.1% of industry):
+    Frontend Development 75.0%, AI & LLM Applications 25.0%
+
+  MID LEVEL (3 postings, 42.9% of industry):
+    Backend Development 33.3%, Data Science & ML 33.3%, QA & Testing 33.3%
+
+============================================================
+COMPANY CLASS × PRIMARY PROFILE
+============================================================
+
+  ESTABLISHED_SME (5 postings, 71.4% of industry):
+    Frontend Development 60.0%, AI & LLM Applications 20.0%, Backend Development 20.0%
+
+  LALA (2 postings, 28.6% of industry):
+    Data Science & ML 50.0%, QA & Testing 50.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: COMPANY CLASS
+============================================================
+
+  2025-W44 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2025-W45 (1 postings):
+    LALA 100.0%
+
+  2025-W47 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2025-W51 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2025-W52 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2026-W03 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2026-W08 (1 postings):
+    LALA 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2025-W44 (1 postings):
+    Frontend Development 100.0%
+
+  2025-W45 (1 postings):
+    Data Science & ML 100.0%
+
+  2025-W47 (1 postings):
+    Backend Development 100.0%
+
+  2025-W51 (1 postings):
+    Frontend Development 100.0%
+
+  2025-W52 (1 postings):
+    Frontend Development 100.0%
+
+  2026-W03 (1 postings):
+    AI & LLM Applications 100.0%
+
+  2026-W08 (1 postings):
+    QA & Testing 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: SENIORITY
+============================================================
+
+  2025-W44 (1 postings):
+    SENIOR LEVEL 100.0%
+
+  2025-W45 (1 postings):
+    MID LEVEL 100.0%
+
+  2025-W47 (1 postings):
+    MID LEVEL 100.0%
+
+  2025-W51 (1 postings):
+    SENIOR LEVEL 100.0%
+
+  2025-W52 (1 postings):
+    SENIOR LEVEL 100.0%
+
+  2026-W03 (1 postings):
+    SENIOR LEVEL 100.0%
+
+  2026-W08 (1 postings):
+    MID LEVEL 100.0%

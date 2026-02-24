@@ -1,0 +1,339 @@
+================================================================================
+              /companies/startup-early — EARLY-STAGE STARTUPS
+                    Founded ≥2020, seed/angel/Series A funded,
+                    building v1 products with small teams
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: COMPANY CLASS POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STARTUP_EARLY is the frontier — small teams building first versions of
+products that don't exist yet. Backend (~26%) and AI/LLM Applications (~17%)
+together account for more than four in ten roles, making this the most
+AI-dense class after SOONICORN. But unlike SOONICORNs that are scaling
+proven products, early-stage startups are figuring out what the product even
+is. The engineering here is scrappy, fast, and generalist by necessity: you
+ship backend, you write the ML pipeline, you debug the frontend, you deploy
+on Friday night.
+
+What makes this class structurally different from everything else is the
+junior and entry share. Junior is ~15% — nearly double the market average
+(~7.8%) and the highest of any class except IN_PRODUCT_L. Entry-level is
+~4% — more than double the market average (~1.7%). Combined, nearly one
+in five postings targets engineers with 0-2 years of experience. This is
+the single most accessible class for freshers in the Indian tech market.
+The trade-off: low pay, uncertain survival, and no brand recognition.
+
+Hiring volume is small — this is a class of companies with 5-50 person
+teams posting one or two roles each. Demand has been steady at 13-45
+postings per week. Bangalore dominates at ~80%, with Delhi NCR (~11%)
+as the only meaningful secondary hub. The geographic concentration is
+extreme — early-stage startup engineering in India is almost entirely a
+Bangalore phenomenon.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHAT THEY HIRE FOR — ROLE PROFILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Backend Development (~26%) is the largest role, well above market (~18.5%).
+At early-stage startups, backend is everything: building the API, setting
+up the database, writing the business logic, wiring the payment integration.
+Fintech concentrates backend at ~52% — more than half of all fintech
+startup roles are backend. SaaS at ~31%, logistics at ~33%, and real estate
+at ~50% also lean heavily backend. The seniority trajectory tells the
+real story: ~24% at mid, ~36% at senior, ~17% at junior, ~18% at entry.
+Backend is the strongest senior role at early-stage startups — these
+companies desperately need experienced backend engineers who can architect
+systems that scale. At entry and junior, backend is the second-largest
+role behind AI.
+
+AI & LLM Applications (~17%) is nearly triple the market average (~6.4%)
+and defines the current wave of early-stage startup formation. Sales/
+marketing tech concentrates AI at ~37%, AI/ML platforms at ~27%, HR tech
+at ~21%, and e-commerce at ~63%. At junior level, AI is ~29% — the single
+largest junior role. At entry level, AI is ~36% — more than a third of all
+entry roles. This is the only class in the market where AI is the number
+one entry vector. If you're a fresher with genuine AI skills, early-stage
+startups will hire you when no one else will. The weekly data shows AI
+holding at 9-31% throughout the window — volatile but structurally present.
+
+Fullstack Development (~11%) is below market (~13.8%). SaaS (~17%), HR tech
+(~13%), and logistics (~20%) drive fullstack. At junior, fullstack is ~8%;
+at entry, ~9%. Modest but present. Early-stage startups use "fullstack"
+literally — you'll build the entire web layer yourself.
+
+QA & Testing (~10%) is above the market average (~9.3%), which is
+surprising for tiny startups. HR tech (~13%), staffing (~14%), and AI/ML
+platforms (~11%) concentrate QA. At mid-level, QA is ~17% — the second-
+largest mid-level role. But the seniority drop is the sharpest of any
+class: QA collapses from ~17% at mid to ~1% at senior. Early-stage QA is
+a pure mid-level function that disappears as companies either automate
+testing or fold it into engineering.
+
+Systems & Embedded Engineering (~7%) is below market (~9.4%) but meaningful.
+Hardware/semiconductors concentrates systems at ~47%, and data analytics
+at ~33%. At senior, systems is ~10%. These are hardware startups and
+edge-computing companies — a niche within the class.
+
+Domain-Specific Development (~6%) is above market (~4.9%). Fintech (~13%),
+hardware (~35%), and logistics (~13%) drive domain work. At mid-level,
+domain-specific is ~8%. These are specialized engines: payment routing,
+chip validation, supply chain optimization.
+
+Frontend Development (~6%) is above market (~4.3%). SaaS (~9%), sales/
+marketing tech (~11%), and HR tech (~7%) drive frontend. At mid-level,
+frontend is ~8%. At junior, ~6%. Small teams need dedicated frontend
+engineers when the product is UI-heavy.
+
+DevOps & Platform Engineering (~5%) is below market (~8.5%). At senior,
+DevOps is ~7%. Early-stage startups don't have dedicated DevOps teams —
+the backend engineer handles deployment. When DevOps appears, it's at
+healthtech (~11%), logistics (~13%), and cybersecurity (~13%).
+
+Data Science & ML (~4%) is well above market (~1.7%). At junior, data
+science is ~4%, and at senior, ~6%. At entry, ~9%. This class hires more
+data science freshers (proportionally) than any other. The AI/ML platforms
+segment concentrates data science at ~7%.
+
+NOTABLE ABSENCES
+
+Data Engineering (~2%) is thin — below market (~5.5%). Early-stage startups
+don't have enough data to need dedicated data engineers yet.
+
+Generalist Software Engineer (<1%) is nearly absent. Ironic for a class
+where everyone is actually a generalist — the job titles are specific even
+when the work isn't.
+
+Security Engineering (<1%) — no dedicated security at this stage.
+
+Mobile Development (~3%) is near market (~2.7%) but far below IN_PRODUCT_L
+(~10%). Most early-stage startups are web-first.
+
+Enterprise Platforms (~3%) — no SAP, no Salesforce. These companies build
+from scratch.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: SENIORITY STRUCTURE — THE HIRING SHAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The shape is a wide-base pyramid — the most bottom-heavy of any class.
+Mid-level is the core, but the junior and entry bands are the thickest
+in the market.
+
+  Mid-Level:     ~49%  — Near market (~51%). Backend (~24%), QA (~17%),
+                         and AI (~14%) are the big three. The typical
+                         early-stage hire is a 2-4 year engineer who can
+                         own a feature end to end.
+
+  Senior-Level:  ~31%  — Below market (~34%). Backend (~36%) dominates
+                         senior. AI (~14%) and systems (~10%) follow. Senior
+                         hires at early-stage startups are the technical
+                         co-founders and first architects.
+
+  Junior-Level:  ~15%  — Nearly double market (~7.8%). AI (~29%), backend
+                         (~17%), and data engineering (~8%) lead. This is
+                         the widest junior door in the market for AI roles.
+
+  Entry-Level:   ~4%   — More than double market (~1.7%). AI (~36%),
+                         backend (~18%), and data science (~9%) lead. The
+                         entry-level AI share is extraordinary — no other
+                         class offers this.
+
+  Staff-Level:   ~2%   — Thin. These companies barely have staff-level
+                         titles. Tiny sample, don't overread.
+
+The seniority mix is stable, with junior holding at 8-26% across weeks —
+volatile but consistently present at levels above market.
+
+
+SENIORITY × ROLE SHIFTS
+
+AI & LLM Applications goes from ~36% at entry to ~29% at junior, ~14% at
+mid, ~14% at senior, and ~17% at staff. The entry and junior concentration
+is the highest of any role at any class. AI is how freshers get into
+early-stage startups. Market-wide, AI is ~8% at entry; STARTUP_EARLY's
+~36% is more than four times higher.
+
+Backend Development moves the opposite direction: ~18% at entry, ~17% at
+junior, ~24% at mid, ~36% at senior. Backend grows with seniority — the
+most experienced engineers at these companies are backend architects.
+
+QA & Testing is ~9% at entry, ~4% at junior, ~17% at mid, and ~1% at
+senior. The mid-level spike is the clearest of any class — QA is a mid-
+level function at early-stage startups that evaporates at senior. If you
+enter QA here, you have about two years before you need to pivot.
+
+Data Science & ML is ~9% at entry, ~4% at junior, ~1% at mid, ~6% at
+senior. The entry-heavy pattern mirrors AI — early-stage startups hire
+data science freshers but the title consolidates into AI/LLM at mid-level.
+
+Frontend Development is ~6% at junior but ~8% at mid and ~3% at senior.
+Modest throughout. No dramatic shifts.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: INDUSTRY FOOTPRINT — WHERE THEY OPERATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+HR Tech:  ~31%
+The single largest segment — nearly a third of early-stage startup postings.
+These are companies building AI-powered recruitment tools, employee
+management platforms, and workforce analytics. Backend (~25%) and AI (~21%)
+dominate. If you join an early-stage startup, there's a one-in-three chance
+you're building HR software. The HR tech share has held steady at 20-55%
+across weeks — it's the structural base of this class, not a spike.
+
+SaaS:  ~30%
+The second-largest segment. Overlapping heavily with HR tech (many HR tech
+startups are SaaS companies). Backend (~31%) and AI (~18%) lead, with
+fullstack (~17%) and frontend (~9%) present. This is the broadest product
+engineering slice of the class.
+
+Staffing & Outsourcing:  ~29%
+Nearly three in ten postings carry a staffing tag. Backend (~29%), AI (~19%),
+and QA (~14%) dominate. Like at SOONICORN, many early-stage startup roles
+are filled through staffing channels. The implication: you may be doing
+startup work while employed by a staffing firm. Ask about the actual company,
+equity, and terms.
+
+AI/ML Platforms:  ~24%
+Nearly a quarter of postings are AI-platform companies — startups building
+AI products from day one. AI/LLM Applications at ~27%, backend (~12%), QA
+(~11%), and enterprise platforms (~8%) lead. This is where the most
+technically ambitious early-stage work lives.
+
+Fintech:  ~22%
+Early-stage payment, lending, and banking startups. Backend dominates at
+~52% — the highest backend concentration of any segment at any class. If
+you join a fintech early-stage startup, you're writing backend code. Period.
+Domain-specific (~13%) covers payment logic and regulatory compliance.
+
+Sales & Marketing Tech:  ~9%
+AI at ~37% dominates — these are AI-powered marketing automation startups.
+
+Healthtech:  ~9%
+Fullstack (~19%), AI (~15%), and backend (~15%) split the top roles.
+Medical device startups, health analytics, and telemedicine platforms.
+
+What's below 5%: Hardware/semiconductors (~5%), logistics (~5%), data
+analytics (~4%), developer tools (~4%), e-commerce (~3%), cybersecurity
+(~3%), and real estate (~3%) are all present in small numbers.
+
+WHAT'S ABSENT: Banking (<1%), retail (<1%), insurance (0%), IT consulting
+(<1%), cloud infrastructure (<1%). Early-stage startups operate in new
+market categories, not established enterprise verticals.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: SALARY LANDSCAPE — CITY × COMPENSATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Salaries are blended across seniority levels. With ~49% mid-level and ~31%
+senior, the median reflects mid-career compensation at cash-strapped
+startups. This is the lowest-paying class among those hiring engineers with
+meaningful skills — the trade-off is learning velocity, ownership, and
+(sometimes) equity.
+
+  Bangalore:    ~80% of STARTUP_EARLY postings
+                Median salary ~₹20L. Range ₹8L–₹48L.
+                Well below the market-wide Bangalore median (~₹32L). The
+                ₹8L floor is genuine fresher-level compensation. The ₹48L
+                ceiling means senior engineers at well-funded seed/Series A
+                startups can earn respectably — but the median tells the
+                real story. Bangalore is effectively the only city for this
+                class.
+
+  Delhi NCR:    ~11% of STARTUP_EARLY postings
+                Median salary ~₹19L. Range ₹12L–₹28L.
+                Below market (~₹31L). Compressed range — the ₹28L ceiling
+                and ₹12L floor suggest mostly mid-level hiring with no
+                senior-level roles. Delhi NCR early-stage startups are
+                smaller and less well-funded than Bangalore ones.
+
+  Chennai:      ~4% — ₹17L median, ₹6L–₹26L range. Below market. Small.
+
+  Other cities: Mumbai, Pune, Kolkata, Hyderabad all have negligible
+                presence (1-4 postings each). Not viable targets.
+
+COMPARISON NOTE: STARTUP_EARLY pays roughly 60% of the market median.
+Bangalore at ~₹20L is well below MNC_TECH (~₹32L), IN_PRODUCT_L (~₹48L),
+and MAANG (~₹65L). It's above ESTABLISHED_SME (~₹15L) in Bangalore, but
+only marginally — and ESTABLISHED_SME offers more stability. The math only
+works if: (a) you're getting meaningful equity, (b) you value learning
+velocity over income, or (c) you can't get hired elsewhere. For freshers
+who can't crack other classes, the ₹8-12L starting salary is real income
+and real engineering experience.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER & EARLY-CAREER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THE HONEST ASSESSMENT: STARTUP_EARLY is the most accessible class for
+   freshers in the Indian market. Entry + junior together is ~19% of
+   postings — the highest combined share of any class. The catch: low pay
+   (₹8-20L), high risk (many of these companies won't exist in 2 years),
+   and no brand recognition on your resume. But the engineering experience
+   is real, the learning is intense, and the ownership you get in year one
+   here takes five years to earn at a large company.
+
+2. THE BEST ENTRY ROLES: AI/LLM Applications. At ~36% of entry and ~29%
+   of junior roles, AI is the dominant entry vector at early-stage startups.
+   No other class comes close. If you've built an actual AI project (a RAG
+   app, a fine-tuned model, an LLM-powered tool), early-stage startups will
+   hire you when MAANG, GCC, and IN_PRODUCT_L won't look at your resume.
+   Backend (~18% entry, ~17% junior) is the universal second option. Data
+   Science & ML (~9% entry) is a third door for candidates with statistics
+   and ML fundamentals.
+
+3. THE DEEP CAREER TRACK: There isn't one in the traditional sense — these
+   companies are too young to have career ladders. The value is the skill
+   acquisition: 1-2 years building AI applications or backend systems at an
+   early-stage startup gives you the portfolio to jump to SOONICORN,
+   IN_PRODUCT_L, or even MAANG mid-level. Backend grows to ~36% at senior,
+   confirming it as the durable skill that scales beyond startups.
+
+4. THE "DON'T COME HERE FOR" WARNING: Data Engineering (~2%) barely exists.
+   Enterprise Platforms (~3%) doesn't exist. Mobile Development (~3%) is
+   thin. DevOps (~5%) is underdeveloped — you'll do deployment yourself,
+   but there's no DevOps team to join. If you want structured roles in
+   these profiles, go to ESTABLISHED_SME, MNC_TECH, or MNC_NONTECH. Also:
+   don't come here for salary. If you need ₹25L+ in your first job, this
+   isn't it.
+
+5. THE CITY STRATEGY: Bangalore. That's it. ~80% of all postings.
+   Delhi NCR (~11%) is the only alternative, and it's small with a
+   compressed salary range. If you're not in Bangalore and not willing to
+   relocate, early-stage startups are not a realistic target. The good
+   news: some of these startups are remote-friendly — ask about it.
+
+6. THE STEPPING-STONE PLAY: STARTUP_EARLY *is* the stepping stone for
+   freshers who can't get in elsewhere. Spend 1-2 years here building AI
+   or backend skills, ship 2-3 real features, and then jump. The exit
+   targets: SOONICORN (where AI is ~18% of roles and they need experienced
+   engineers), IN_PRODUCT_L (where backend is ~34% and junior is ~15%),
+   or ESTABLISHED_SME (for stability and a salary bump). The salary jump
+   from ₹8-15L at a seed startup to ₹22-35L at a SOONICORN or IN_PRODUCT_L
+   is achievable at 1.5-2 years. Don't stay past 2 years at the same early-
+   stage startup unless it's clearly succeeding — the learning curve
+   flattens and the resume risk grows.
+
+7. THE EMERGING TREND: Every wave of early-stage startup formation tells you
+   what the market thinks the next big thing is. Right now, it's AI-powered
+   HR tech and SaaS. HR tech is ~31% and AI/ML platforms is ~24% — together,
+   more than half of all early-stage startup hiring. The practical
+   implication: if you can build AI features for business applications
+   (not research-grade ML, but practical LLM integration — chatbots, document
+   processing, intelligent search, workflow automation), you are the exact
+   engineer these companies need. The barrier to entry is low: a portfolio
+   of 2-3 LLM-powered projects, basic Python/FastAPI skills, and
+   familiarity with a vector database gets you in the door.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

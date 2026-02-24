@@ -1,0 +1,337 @@
+# This file lists skill categories, subcategories, and their constituent skills per seniority level for a job profile. Each line shows a category>subcategory pair with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+Embedded & IoT > Test Equipment: [MID] Oscilloscope, Logic Analyzer
+Embedded & IoT > HDL & Chip Design: [LOW] ASIC, Verilog, SystemVerilog, VHDL, FPGA, Electronic Design Automation (EDA)
+Embedded & IoT > Processor Architectures: [LOW] ARM
+Embedded & IoT > Serial Communication Protocols: [LOW] USB, I2C, SPI
+Embedded & IoT > Hardware Platforms: [LOW] EEPROM, STM32
+Embedded & IoT > Industrial Automation: [LOW] SCADA
+Embedded & IoT > Robotics: [LOW] ROS, ROS 2
+Embedded & IoT > Embedded Frameworks: [LOW] Qt, QML
+Embedded & IoT > HDL Verification Tools: [LOW] Universal Verification Methodology
+Embedded & IoT > Wireless Communication Protocols: [LOW] Bluetooth Low Energy
+Embedded & IoT > Embedded Linux: [LOW] Embedded Linux
+Programming Languages > Systems Languages: [HIGH] C/C++
+Programming Languages > Python: [HIGH] Python
+Programming Languages > JVM Languages: [MID] Java
+Programming Languages > Shell & Scripting Languages: [MID] Bash, Perl, Ruby
+Programming Languages > Low-Level Languages: [LOW] Assembler, Embedded C
+Programming Languages > Web Languages: [LOW] JavaScript
+Programming Languages > Statistical & Scientific Languages: [LOW] MATLAB
+Systems & Infrastructure > Unix Systems: [MID] Linux
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows
+Systems & Infrastructure > Application Protocols: [LOW] iSCSI, NFS, SSH
+Systems & Infrastructure > Windows Internals: [LOW] Windows Internals
+Systems & Infrastructure > Linux Internals: [LOW] Linux Kernel
+Systems & Infrastructure > Linux Distributions: [LOW] Ubuntu
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub
+Networking & Telecom > Transport Protocols: [LOW] Ethernet, IP, Fibre Channel, TCP/IP
+Networking & Telecom > Network Overlay & Segmentation: [LOW] Layer 2, Switching
+Networking & Telecom > Routing Protocols: [LOW] Routing, IS-IS, OSPF, BGP, MPLS
+Networking & Telecom > Network Hardware: [LOW] SONiC
+
+## JUNIOR LEVEL
+
+Programming Languages > Systems Languages: [VERY HIGH] C/C++, Rust
+Programming Languages > Python: [HIGH] Python
+Programming Languages > Shell & Scripting Languages: [MID] Unix Shell, Bash, Perl, Tcl, Ruby, Lua
+Programming Languages > JVM Languages: [MID] Java, Kotlin, Scala
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#, Visual Basic
+Programming Languages > Low-Level Languages: [LOW] Assembler, Embedded C
+Programming Languages > Statistical & Scientific Languages: [LOW] MATLAB, Wolfram Mathematica
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript
+Programming Languages > Mainframe & Enterprise Legacy Languages: [LOW] COBOL, Delphi, RPG
+Programming Languages > Domain-Specific Languages: [LOW] CAPL, LabVIEW
+Programming Languages > Apple Ecosystem Languages: [VERY LOW] Objective-C, Swift
+Embedded & IoT > Automotive Standards: [MID] ISO 26262, ASPICE, AUTOSAR
+Embedded & IoT > Processor Architectures: [MID] ARM, x86, RISC-V
+Embedded & IoT > RTOS: [LOW] QNX, FreeRTOS, VxWorks
+Embedded & IoT > Embedded Linux: [LOW] Embedded Linux, Yocto Project, V4L2, Linux BSP, Das U-Boot, BitBake
+Embedded & IoT > Serial Communication Protocols: [LOW] UART, I2C, SPI, CAN Bus, USB, LIN
+Embedded & IoT > HDL & Chip Design: [LOW] ASIC, Verilog, Electronic Design Automation (EDA), FPGA, VHDL, SystemVerilog
+Embedded & IoT > Automotive Tools: [LOW] PREEvision, Unified Diagnostic Services, Vector CANoe, Vector VTest Studio, Vector VTSystem, TraceTronic ECU-TEST, CANalyzer, MCAL, ETAS HIL, SystemDesk
+Embedded & IoT > Test Equipment: [LOW] Oscilloscope, Logic Analyzer
+Embedded & IoT > Wireless Communication Protocols: [LOW] Bluetooth, Bluetooth Low Energy, LoRaWAN
+Embedded & IoT > Robotics: [LOW] ROS, ROS 2, ArduPilot
+Embedded & IoT > Control Systems Simulation: [LOW] MathWorks Simulink, Gazebo, Stateflow
+Embedded & IoT > Industrial Automation: [LOW] SCADA, InTouch SCADA, SDI Material Sorter HMI, AVEVA MES, Siemens TIA Portal, Beckhoff TwinCAT, SIMATIC
+Embedded & IoT > Industrial Communication Protocols: [LOW] Modbus, OPC, ABTCP, Allen-Bradley CIP, OPC UA
+Embedded & IoT > Hardware Platforms: [LOW] STM32, ESP32, Universal Flash Storage
+Embedded & IoT > Embedded Frameworks: [VERY LOW] Qt, QML
+Embedded & IoT > HDL Verification Tools: [VERY LOW] Cadence Tools, Universal Verification Methodology
+Systems & Infrastructure > Unix Systems: [HIGH] Linux, Unix
+Systems & Infrastructure > Linux Internals: [MID] Linux Kernel, File Systems, D-Bus, eBPF, ALSA, systemd
+Systems & Infrastructure > Build Systems: [LOW] Make, CMake, Bazel
+Systems & Infrastructure > Application Protocols: [LOW] DHCP, DNS, HTTP/HTTPS, SSH, iSCSI, NFS, SMB, FTP
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows
+Systems & Infrastructure > Compilers: [LOW] GCC, LLVM
+Systems & Infrastructure > Graphics APIs: [VERY LOW] Vulkan, Direct3D, DirectX
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Debian, Red Hat Enterprise Linux, Ubuntu, FreeBSD
+Systems & Infrastructure > Network Analysis: [VERY LOW] Wireshark, tcpdump, PCAP
+Systems & Infrastructure > Virtualization: [VERY LOW] QEMU, VMware, Citrix, KVM, Microsoft Hyper-V, Xen
+Systems & Infrastructure > Windows Internals: [VERY LOW] Windows Internals, ACPI
+Systems & Infrastructure > Storage Systems: [VERY LOW] NVMe, SAN, NAS
+Systems & Infrastructure > C++ Libraries: [VERY LOW] MFC
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Networking & Telecom > Transport Protocols: [MID] Ethernet, TCP/IP, UDP, IP, Fibre Channel, IPv6
+Networking & Telecom > Network Overlay & Segmentation: [LOW] Layer 2, Layer 3, Switching, VXLAN, SD-WAN, VLAN
+Networking & Telecom > Routing Protocols: [LOW] Routing, BGP, OSPF, MPLS, IS-IS
+Networking & Telecom > Network Security & Tunneling: [LOW] Wi-Fi, QoS, VPN, NAT, IPSec, Multicast
+Networking & Telecom > Telecom Standards: [LOW] SIP, 5G, RTCP, LTE, 5G User Plane Function, PGW
+Networking & Telecom > Network Hardware: [LOW] Cisco, SONiC
+Networking & Telecom > Network Management Protocols: [VERY LOW] NETCONF, YANG, SNMP
+Networking & Telecom > Voice & Contact Center: [VERY LOW] VoIP, IVR, CCaaS
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, Gerrit, GitLab, Bitbucket
+Version Control > Legacy VCS: [LOW] Apache Subversion, Perforce Helix Core, ClearCase
+Project Management & Collaboration > Issue Tracking: [LOW] Jira, Broadcom Rally, Bugzilla
+Project Management & Collaboration > Requirements Management: [LOW] IBM DOORS
+Project Management & Collaboration > IDEs & Code Editors: [LOW] Visual Studio, Visual Studio Code, Eclipse
+Project Management & Collaboration > Office & Productivity: [LOW] Microsoft 365/Office 365, Microsoft Excel, Microsoft Word, Microsoft PowerPoint, Google Workspace
+Cloud Platforms > azure_platform_services: [LOW] Azure Storage (General Storage), Azure Database for PostgreSQL (Managed PostgreSQL)
+Cloud Platforms > aws_platform_services: [VERY LOW] Amazon S3 (Object Storage), Amazon EBS (Block Storage), Amazon VPC (Virtual Network)
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Compute Engine (Compute)
+Databases > Relational Databases: [LOW] IBM Db2, Microsoft SQL Server, MySQL, PostgreSQL, Microsoft Access
+Databases > SQL Dialects: [LOW] SQL, PL/SQL, T-SQL
+Databases > NoSQL Document Databases: [VERY LOW] Azure Cosmos DB, MongoDB/MongoDB Atlas
+Databases > Time Series Databases: [VERY LOW] AVEVA Historian
+Databases > Search Engines: [VERY LOW] Elasticsearch
+Databases > Analytical Databases: [VERY LOW] Presto/Trino
+Databases > Cloud-Native Relational Databases: [VERY LOW] Azure SQL Database
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [LOW] Kubernetes, Red Hat OpenShift
+Containerization & Orchestration > Container Runtimes: [LOW] Docker, Podman
+Containerization & Orchestration > Container Orchestration - Non-K8s: [VERY LOW] HashiCorp Nomad, Apache Mesos
+Containerization & Orchestration > Service Mesh: [VERY LOW] HashiCorp Consul
+
+## MID LEVEL
+
+Programming Languages > Systems Languages: [VERY HIGH] C/C++, Rust, Ada
+Programming Languages > Python: [HIGH] Python
+Programming Languages > Shell & Scripting Languages: [MID] Unix Shell, Perl, Bash, Tcl, Ruby, Lua, AWK
+Programming Languages > JVM Languages: [MID] Java, Scala, Kotlin, Groovy
+Programming Languages > Low-Level Languages: [LOW] Embedded C, Assembler
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#, Visual Basic, VBScript
+Programming Languages > Mainframe & Enterprise Legacy Languages: [LOW] COBOL, RPG, REXX
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript, PHP
+Programming Languages > Statistical & Scientific Languages: [LOW] MATLAB, SAS, Minitab, R
+Programming Languages > Domain-Specific Languages: [LOW] LabVIEW, CAPL
+Programming Languages > Apple Ecosystem Languages: [VERY LOW] Objective-C, Swift
+Embedded & IoT > Serial Communication Protocols: [MID] I2C, SPI, UART, CAN Bus, USB, LIN, SOME/IP
+Embedded & IoT > Embedded Linux: [MID] Embedded Linux, Yocto Project, Das U-Boot, Linux BSP, BitBake, Buildroot, V4L2, OpenBMC, OpenWrt
+Embedded & IoT > Processor Architectures: [LOW] ARM, x86, RISC-V
+Embedded & IoT > HDL & Chip Design: [LOW] FPGA, ASIC, Electronic Design Automation (EDA), SystemVerilog, Verilog, VHDL, SystemC
+Embedded & IoT > Test Equipment: [LOW] Oscilloscope, Logic Analyzer
+Embedded & IoT > RTOS: [LOW] QNX, FreeRTOS, VxWorks, RTLinux, ThreadX, LynxOS
+Embedded & IoT > Automotive Standards: [LOW] ISO 26262, ASPICE, AUTOSAR
+Embedded & IoT > Automotive Tools: [LOW] Vector CANoe, Unified Diagnostic Services, CANalyzer, Vector CANape, ETAS HIL, TargetLink, Vector VTSystem, Vector VTest Studio, MCAL, ETAS, TraceTronic ECU-TEST, INCA, SystemDesk
+Embedded & IoT > Industrial Communication Protocols: [LOW] Modbus, OPC UA, OPC, Allen-Bradley CIP
+Embedded & IoT > Industrial Automation: [LOW] SCADA, Siemens TIA Portal, SIMATIC, Beckhoff TwinCAT, AVEVA MES, CODESYS, InTouch SCADA, Honeywell Forge, FDT, SDI Material Sorter HMI
+Embedded & IoT > Control Systems Simulation: [LOW] MathWorks Simulink, Gazebo, Stateflow, VeriStand
+Embedded & IoT > Embedded Frameworks: [LOW] Qt, QML, LVGL
+Embedded & IoT > Wireless Communication Protocols: [LOW] Bluetooth, Bluetooth Low Energy, CoAP, LoRaWAN
+Embedded & IoT > HDL Verification Tools: [VERY LOW] Universal Verification Methodology, Cadence Tools, Synopsys Verdi, Siemens Questa
+Embedded & IoT > Hardware Platforms: [VERY LOW] STM32, ESP32, SSD, EEPROM, Universal Flash Storage, Arduino
+Embedded & IoT > Robotics: [VERY LOW] ROS, ROS 2, ArduPilot
+Systems & Infrastructure > Unix Systems: [MID] Linux, Unix, AIX
+Systems & Infrastructure > Linux Internals: [MID] Linux Kernel, File Systems, systemd, iptables, eBPF, ALSA, D-Bus, Wayland
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows, Microsoft Windows Server
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS, DHCP, DNS, NFS, SSH, FTP, SMB, iSCSI, SFTP
+Systems & Infrastructure > Build Systems: [LOW] CMake, Make, Bazel, Ninja, makepp, Meson
+Systems & Infrastructure > Linux Distributions: [LOW] Ubuntu, Debian, Ubuntu Core, Red Hat Enterprise Linux, FreeBSD, SUSE Linux
+Systems & Infrastructure > Windows Internals: [LOW] Windows Internals, Win32/Win32 API, ACPI, Windows Services, COM
+Systems & Infrastructure > Network Analysis: [LOW] Wireshark, tcpdump, PCAP, Ping
+Systems & Infrastructure > Virtualization: [LOW] KVM, VMware, QEMU, Microsoft Hyper-V, VMware ESXi, Citrix, Xen
+Systems & Infrastructure > Compilers: [LOW] GCC, LLVM
+Systems & Infrastructure > C++ Libraries: [VERY LOW] Boost, MFC
+Systems & Infrastructure > Graphics APIs: [VERY LOW] DirectX, Vulkan, EGL
+Systems & Infrastructure > Storage Systems: [VERY LOW] NVMe, Persistent Memory, SAN, NAS, DAS, RAID, Virtual Tape Libraries
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > Web Servers: [VERY LOW] NGINX, Microsoft IIS
+Networking & Telecom > Transport Protocols: [MID] TCP/IP, Ethernet, UDP, IP, IPv6, Fibre Channel
+Networking & Telecom > Network Security & Tunneling: [LOW] QoS, Wi-Fi, Multicast, IPSec, VPN, NAT, IGMP
+Networking & Telecom > Network Overlay & Segmentation: [LOW] Layer 2, Layer 3, Switching, VXLAN, VLAN, SD-WAN
+Networking & Telecom > Routing Protocols: [LOW] Routing, BGP, OSPF, MPLS, IS-IS
+Networking & Telecom > Telecom Standards: [LOW] 5G, LTE, SIP, Diameter, RTCP, UDR, 5G User Plane Function, HSS, HLR, SDP
+Networking & Telecom > Network Hardware: [LOW] SONiC, Cisco, Arista, Juniper Networks
+Networking & Telecom > Network Management Protocols: [VERY LOW] YANG, SNMP, gNMI, NETCONF
+Networking & Telecom > Voice & Contact Center: [VERY LOW] VoIP, IVR, CCaaS
+Networking & Telecom > Network Testing: [VERY LOW] pyATS
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, Gerrit, Bitbucket, GitLab, SourceTree
+Version Control > Legacy VCS: [LOW] Apache Subversion, Perforce Helix Core, CVS (Concurrent Versions System), ClearCase
+Databases > SQL Dialects: [LOW] SQL, PL/SQL
+Databases > Relational Databases: [LOW] IBM Db2, PostgreSQL, MySQL, Oracle Database, Microsoft SQL Server, MariaDB
+Databases > NoSQL Document Databases: [VERY LOW] MongoDB/MongoDB Atlas, Azure Cosmos DB, Couchbase, Amazon DynamoDB
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis, etcd, Aerospike
+Databases > Cloud-Native Relational Databases: [VERY LOW] Google Cloud Spanner, Azure SQL Database, Amazon Aurora
+Databases > Analytical Databases: [VERY LOW] Teradata, ClickHouse
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra, DataStax Enterprise, Apache HBase
+Databases > Search Engines: [VERY LOW] Elasticsearch
+Databases > Time Series Databases: [VERY LOW] InfluxDB
+Project Management & Collaboration > Issue Tracking: [LOW] Jira, Trello
+Project Management & Collaboration > IDEs & Code Editors: [LOW] Visual Studio, Visual Studio Code, Eclipse
+Project Management & Collaboration > Requirements Management: [VERY LOW] IBM DOORS, Polarion
+Project Management & Collaboration > Office & Productivity: [VERY LOW] Microsoft Excel, Microsoft Word, Microsoft 365/Office 365, Microsoft PowerPoint
+Project Management & Collaboration > Design Tools: [VERY LOW] Adobe Photoshop, Figma
+
+## SENIOR LEVEL
+
+Programming Languages > Systems Languages: [VERY HIGH] C/C++, Rust
+Programming Languages > Python: [HIGH] Python
+Programming Languages > Shell & Scripting Languages: [MID] Unix Shell, Bash, Perl, Tcl, Ruby, Korn Shell, Lua, AWK
+Programming Languages > JVM Languages: [MID] Java, Scala, Kotlin, Groovy
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Low-Level Languages: [LOW] Assembler, Embedded C
+Programming Languages > Mainframe & Enterprise Legacy Languages: [LOW] COBOL, REXX, RPG
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#, Visual Basic, VBScript
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript, PHP
+Programming Languages > Statistical & Scientific Languages: [LOW] MATLAB, SAS
+Programming Languages > Domain-Specific Languages: [VERY LOW] LabVIEW, CAPL
+Programming Languages > Functional Languages: [VERY LOW] Elixir
+Programming Languages > Apple Ecosystem Languages: [VERY LOW] Swift, Objective-C
+Systems & Infrastructure > Unix Systems: [HIGH] Linux, Unix, AIX, Solaris
+Systems & Infrastructure > Linux Internals: [MID] Linux Kernel, File Systems, iptables, eBPF, D-Bus, systemd, Wayland, ALSA
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS, DNS, DHCP, NFS, SMB, SFTP, iSCSI, SMTP, FTP, SSH
+Systems & Infrastructure > Build Systems: [LOW] Make, CMake, Meson, Bazel, Ninja, makepp
+Systems & Infrastructure > Network Analysis: [LOW] Wireshark, tcpdump, PCAP
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows, Microsoft Windows Server
+Systems & Infrastructure > Storage Systems: [LOW] NVMe, NAS, Virtual Tape Libraries, SAN, Persistent Memory, RAID, DAS
+Systems & Infrastructure > Windows Internals: [LOW] Windows Internals, Win32/Win32 API, Windows Services, COM, ACPI
+Systems & Infrastructure > Virtualization: [LOW] VMware, Microsoft Hyper-V, VMware ESXi, KVM, Xen, QEMU, VMware vSphere, Citrix, VMware vCenter
+Systems & Infrastructure > C++ Libraries: [VERY LOW] Boost, MFC
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Ubuntu, Debian, FreeBSD, Red Hat Enterprise Linux, SUSE Linux, CentOS
+Systems & Infrastructure > Compilers: [VERY LOW] GCC, LLVM
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > Graphics APIs: [VERY LOW] Vulkan, Direct3D
+Systems & Infrastructure > Web Servers: [VERY LOW] Microsoft IIS
+Embedded & IoT > Serial Communication Protocols: [MID] SPI, I2C, UART, CAN Bus, USB, LIN, SOME/IP
+Embedded & IoT > Embedded Linux: [LOW] Embedded Linux, Yocto Project, Linux BSP, Das U-Boot, OpenWrt, Buildroot, BitBake, V4L2, OpenBMC
+Embedded & IoT > HDL & Chip Design: [LOW] SystemVerilog, ASIC, Electronic Design Automation (EDA), FPGA, Verilog, VHDL, SystemC
+Embedded & IoT > Processor Architectures: [LOW] ARM, x86, RISC-V
+Embedded & IoT > Automotive Standards: [LOW] AUTOSAR, ISO 26262, ASPICE
+Embedded & IoT > RTOS: [LOW] QNX, FreeRTOS, VxWorks, Tornado, ThreadX, RTLinux
+Embedded & IoT > Automotive Tools: [LOW] Vector CANoe, Unified Diagnostic Services, CANalyzer, PREEvision, INCA, ETAS, MCAL, SystemDesk, Vector CANape, ETAS HIL, XCP, TargetLink, Vector VTest Studio, Vector VTSystem
+Embedded & IoT > HDL Verification Tools: [LOW] Universal Verification Methodology, Synopsys Verdi, Cadence Tools, Siemens Questa
+Embedded & IoT > Wireless Communication Protocols: [LOW] Bluetooth, Bluetooth Low Energy, CoAP
+Embedded & IoT > Test Equipment: [LOW] Logic Analyzer, Oscilloscope
+Embedded & IoT > Industrial Communication Protocols: [LOW] Modbus, Allen-Bradley CIP, OPC UA, OPC, DDS, ABTCP
+Embedded & IoT > Control Systems Simulation: [LOW] MathWorks Simulink, Stateflow, VeriStand
+Embedded & IoT > Hardware Platforms: [LOW] SSD, Universal Flash Storage, STM32, EEPROM, ESP32
+Embedded & IoT > Industrial Automation: [LOW] SCADA, SIMATIC, CODESYS, Siemens TIA Portal, AVEVA MES, InTouch SCADA
+Embedded & IoT > Embedded Frameworks: [LOW] Qt, RDK Media Framework, QML, LVGL
+Embedded & IoT > Robotics: [VERY LOW] ROS, ROS 2, ArduPilot
+Networking & Telecom > Transport Protocols: [MID] TCP/IP, Ethernet, UDP, IP, IPv6, Fibre Channel
+Networking & Telecom > Network Overlay & Segmentation: [LOW] Layer 3, Layer 2, Switching, VLAN, VXLAN, SD-WAN
+Networking & Telecom > Network Security & Tunneling: [LOW] QoS, Wi-Fi, Multicast, IPSec, NAT, VPN, IGMP
+Networking & Telecom > Routing Protocols: [LOW] Routing, BGP, OSPF, MPLS, IS-IS
+Networking & Telecom > Telecom Standards: [LOW] 5G, SIP, LTE, Diameter, RTCP, SDP, HSS, HLR, PGW, UDR, SMPP
+Networking & Telecom > Network Hardware: [LOW] Cisco, SONiC, Cisco NCS, Juniper Networks, Arista
+Networking & Telecom > Network Management Protocols: [LOW] SNMP, NETCONF, YANG, gNMI, RESTCONF
+Networking & Telecom > Voice & Contact Center: [LOW] VoIP, CCaaS, IVR
+Networking & Telecom > Telecom Platforms: [VERY LOW] WinFIOL, Amdocs, NetCracker
+Networking & Telecom > Network Testing: [VERY LOW] TRex, InfoVista
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, Bitbucket, Gerrit, GitLab, GitBucket
+Version Control > Legacy VCS: [LOW] Apache Subversion, ClearCase, Mercurial, Perforce Helix Core, CVS (Concurrent Versions System)
+Databases > Relational Databases: [LOW] IBM Db2, PostgreSQL, MySQL, Oracle Database, Microsoft SQL Server, MariaDB, SQLite
+Databases > SQL Dialects: [LOW] SQL, PL/SQL, T-SQL
+Databases > NoSQL Document Databases: [VERY LOW] Couchbase, MongoDB/MongoDB Atlas, Azure Cosmos DB
+Databases > Search Engines: [VERY LOW] Elasticsearch, Apache Solr, Amazon OpenSearch Service
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Databases > NoSQL Wide-Column Stores: [VERY LOW] ScyllaDB, Apache Cassandra, Apache HBase
+Databases > Analytical Databases: [VERY LOW] Teradata, Presto/Trino, ClickHouse, Apache Impala
+Databases > Time Series Databases: [VERY LOW] AVEVA Historian
+Databases > Cloud-Native NoSQL Databases: [VERY LOW] Amazon ElastiCache
+Databases > NewSQL Databases: [VERY LOW] YugabyteDB, CockroachDB
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Red Hat OpenShift, Google Kubernetes Engine
+Containerization & Orchestration > Container Runtimes: [LOW] Docker, Podman
+Containerization & Orchestration > Kubernetes Tooling: [VERY LOW] Kubernetes Operators, Helm
+Containerization & Orchestration > Service Mesh: [VERY LOW] Envoy Proxy
+Containerization & Orchestration > Container Orchestration - Non-K8s: [VERY LOW] HashiCorp Nomad, Apache Mesos
+Containerization & Orchestration > PaaS Platforms: [VERY LOW] Docker Compose
+Cloud Platforms > aws_platform_services: [VERY LOW] Amazon S3 (Object Storage), AWS IoT Core (IoT Platform), Amazon VPC (Virtual Network), AWS Transit Gateway (Network Hub)
+Cloud Platforms > azure_platform_services: [VERY LOW] Azure Virtual Network (Virtual Network), Azure Virtual Machines (Compute), Azure Storage (General Storage), Azure Functions (Serverless Compute)
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Compute Engine (Compute), Google Cloud Storage (Object Storage)
+Project Management & Collaboration > Issue Tracking: [LOW] Jira, Broadcom Rally, Bugzilla
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Visual Studio, Visual Studio Code, Eclipse
+Project Management & Collaboration > Requirements Management: [VERY LOW] IBM DOORS, Polarion
+Project Management & Collaboration > Office & Productivity: [VERY LOW] Microsoft 365/Office 365, Microsoft Word, Microsoft Excel, Microsoft PowerPoint, Outlook
+Project Management & Collaboration > Design Tools: [VERY LOW] Figma
+
+## STAFF LEVEL
+
+Programming Languages > Systems Languages: [VERY HIGH] C/C++, Rust
+Programming Languages > Python: [HIGH] Python
+Programming Languages > Golang: [MID] Go
+Programming Languages > Shell & Scripting Languages: [MID] Unix Shell, Perl, Bash, Tcl, Lua
+Programming Languages > Low-Level Languages: [MID] Assembler, Embedded C
+Programming Languages > JVM Languages: [MID] Java, Kotlin
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Programming Languages > Mainframe & Enterprise Legacy Languages: [LOW] COBOL, Delphi, REXX
+Programming Languages > Web Languages: [LOW] JavaScript, TypeScript
+Programming Languages > Statistical & Scientific Languages: [LOW] MATLAB
+Programming Languages > Domain-Specific Languages: [VERY LOW] LabVIEW
+Programming Languages > Apple Ecosystem Languages: [VERY LOW] Objective-C, Swift
+Embedded & IoT > HDL & Chip Design: [MID] ASIC, FPGA, SystemVerilog, Verilog, Electronic Design Automation (EDA), VHDL, SystemC
+Embedded & IoT > Processor Architectures: [MID] ARM, x86, RISC-V
+Embedded & IoT > Serial Communication Protocols: [LOW] I2C, SPI, USB, CAN Bus, UART, SOME/IP, LIN
+Embedded & IoT > Hardware Platforms: [LOW] SSD, Universal Flash Storage, EEPROM
+Embedded & IoT > Test Equipment: [LOW] Logic Analyzer, Oscilloscope
+Embedded & IoT > HDL Verification Tools: [LOW] Universal Verification Methodology, Cadence Tools, Siemens Questa, Synopsys Verdi
+Embedded & IoT > Embedded Linux: [LOW] Embedded Linux, OpenBMC, Das U-Boot, Linux BSP
+Embedded & IoT > RTOS: [LOW] QNX, ThreadX, RTLinux, VxWorks, LynxOS, FreeRTOS
+Embedded & IoT > Automotive Standards: [LOW] ISO 26262, ASPICE, AUTOSAR
+Embedded & IoT > Industrial Communication Protocols: [LOW] OPC, Modbus, OPC UA
+Embedded & IoT > Wireless Communication Protocols: [LOW] Bluetooth
+Embedded & IoT > Control Systems Simulation: [LOW] MathWorks Simulink, VeriStand
+Embedded & IoT > Automotive Tools: [VERY LOW] Unified Diagnostic Services, PREEvision, Vector CANoe, CANalyzer
+Embedded & IoT > Industrial Automation: [VERY LOW] Honeywell Forge, SCADA
+Embedded & IoT > Embedded Frameworks: [VERY LOW] Qt
+Embedded & IoT > Robotics: [VERY LOW] ROS
+Systems & Infrastructure > Linux Internals: [MID] Linux Kernel, File Systems, eBPF, Wayland, ALSA
+Systems & Infrastructure > Unix Systems: [MID] Linux, Unix, AIX
+Systems & Infrastructure > Storage Systems: [MID] NVMe, Virtual Tape Libraries, Persistent Memory, NAS, SAN, RAID
+Systems & Infrastructure > Application Protocols: [LOW] DNS, HTTP/HTTPS, NFS, SMB, DHCP, SFTP
+Systems & Infrastructure > Windows Internals: [LOW] Win32/Win32 API, Windows Internals, ACPI, Windows Services
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows, Microsoft Windows Server
+Systems & Infrastructure > Virtualization: [LOW] VMware ESXi, Microsoft Hyper-V, KVM, VMware, QEMU, Xen, Citrix
+Systems & Infrastructure > Network Analysis: [LOW] Wireshark, tcpdump
+Systems & Infrastructure > Linux Distributions: [LOW] FreeBSD, Red Hat Enterprise Linux, SUSE Linux, Ubuntu
+Systems & Infrastructure > Compilers: [LOW] LLVM, GCC
+Systems & Infrastructure > Build Systems: [VERY LOW] CMake, Make
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > Graphics APIs: [VERY LOW] Vulkan
+Systems & Infrastructure > C++ Libraries: [VERY LOW] MFC
+Systems & Infrastructure > Load Balancers: [VERY LOW] HAProxy
+Systems & Infrastructure > Web Servers: [VERY LOW] Microsoft IIS
+Networking & Telecom > Transport Protocols: [MID] TCP/IP, Ethernet, UDP, Fibre Channel, IP, IPv6
+Networking & Telecom > Network Security & Tunneling: [MID] Multicast, QoS, Wi-Fi, IPSec, VPN, NAT, IGMP, Subnets
+Networking & Telecom > Network Overlay & Segmentation: [LOW] Layer 2, Layer 3, Switching, VXLAN, VLAN, SD-WAN
+Networking & Telecom > Routing Protocols: [LOW] BGP, Routing, OSPF, MPLS, IS-IS
+Networking & Telecom > Telecom Standards: [LOW] 5G, LTE, Diameter, SIP
+Networking & Telecom > Network Hardware: [VERY LOW] Cisco, Juniper Networks, SONiC
+Networking & Telecom > Network Management Protocols: [VERY LOW] SNMP, gNMI, NETCONF, YANG
+Networking & Telecom > Network Testing: [VERY LOW] Xena
+Version Control > Git Platforms & Tools: [MID] Git, GitHub, Bitbucket, GitLab
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion
+Cloud Platforms > aws_platform_services: [LOW] Amazon S3 (Object Storage), AWS Lambda (Serverless Compute)
+Cloud Platforms > azure_platform_services: [VERY LOW] Azure Blob Storage (Object Storage), Azure Database for PostgreSQL (Managed PostgreSQL)
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Cloud Storage (Object Storage)
+Project Management & Collaboration > Issue Tracking: [MID] Jira
+Project Management & Collaboration > Requirements Management: [VERY LOW] IBM DOORS, Polarion
+Project Management & Collaboration > Office & Productivity: [VERY LOW] Microsoft Excel
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Visual Studio Code, Visual Studio
+Databases > Relational Databases: [LOW] IBM Db2, PostgreSQL, MySQL, Oracle Database, Microsoft SQL Server
+Databases > SQL Dialects: [LOW] SQL
+Databases > NewSQL Databases: [VERY LOW] YugabyteDB, CockroachDB
+Databases > NoSQL Document Databases: [VERY LOW] MongoDB/MongoDB Atlas, Azure Cosmos DB
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra
+Databases > Cloud-Native Relational Databases: [VERY LOW] Google Cloud Spanner, Azure SQL Database
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Red Hat OpenShift
+Containerization & Orchestration > Container Runtimes: [LOW] Docker
+Containerization & Orchestration > Service Mesh: [VERY LOW] Envoy Proxy, HashiCorp Consul
+Containerization & Orchestration > Container Orchestration - Non-K8s: [VERY LOW] HashiCorp Nomad
+Containerization & Orchestration > Kubernetes Tooling: [VERY LOW] Kubernetes Operators
+Containerization & Orchestration > PaaS Platforms: [VERY LOW] Docker Compose

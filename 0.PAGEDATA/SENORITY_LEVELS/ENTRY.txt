@@ -1,0 +1,386 @@
+================================================================================
+                    /levels/entry — ENTRY-LEVEL SOFTWARE ENGINEER
+                          (No Experience Required)
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  LEVEL CLASSIFICATION · NO PRIOR EXPERIENCE / INTERNSHIPS QUALIFY
+
+  Entry-Level Software Engineer
+
+  The hardest job search you'll ever do — and the one that matters least
+  in five years.
+
+  Entry-level is the smallest slice of the job market — under 2% of all
+  software engineering postings. That's the bad news. The good news: the
+  bar is different here. Nobody expects production experience. They expect
+  aptitude, fundamentals, and hunger. Most entry-level hiring happens
+  through campus drives, referrals, and batch recruitment — not job boards.
+  If you're only applying online, you're fishing in the shallowest pool.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: ROLE LANDSCAPE AT ENTRY LEVEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  The role distribution at entry level looks nothing like the rest of the
+  market. This is where the market tells you what it values in fresh
+  engineers.
+
+  Backend Development (~16%) leads, but by a thinner margin than at any
+  other level. The market doesn't expect freshers to be backend
+  specialists — it expects them to learn.
+
+  Generalist Software Engineer (~13%) is MASSIVELY over-indexed compared
+  to the overall market (~3%). This is the only level where "generalist"
+  is a real hiring category. Companies hiring freshers often don't care
+  about your specialization — they want strong fundamentals and
+  trainability. This is the one stage where being a generalist is an
+  asset, not a liability.
+
+  QA & Testing (~12%) is over-represented. Many companies funnel freshers
+  into QA as a low-risk entry point. This isn't a dead end if you're
+  intentional about it — but if your goal is Backend or Fullstack, be
+  aware that QA is where companies often "park" new hires.
+
+  Data Science & ML (~7%) is dramatically over-indexed vs the overall
+  market (~1.5%). This is misleading — these are mostly rotational
+  programs, research internships, and ML trainee roles at MNC Tech
+  companies. Don't mistake this for market demand for junior data
+  scientists. Real DS/ML hiring happens at senior level.
+
+  AI & LLM Applications (~7%) is also over-indexed vs overall (~6%).
+  Companies are experimenting with fresh talent on applied AI — prompt
+  engineering, LLM integration, chatbot development. A real entry point
+  if you have the right project portfolio.
+
+  Frontend Development (~4%), Mobile (~4%), and Data Engineering (~3%)
+  are thin. Companies rarely hire freshers specifically for these roles
+  — they absorb them into Fullstack or Backend and let specialization
+  emerge.
+
+  Security Engineering (~2%) is slightly over-indexed vs overall (<1%).
+  A few funded startups and consulting firms hire entry-level security
+  roles — a niche but real path if you have CTF or bug bounty experience.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  The employer mix at entry level is dramatically different from the rest
+  of the market. Who actually hires freshers — and what they hire for.
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC TECH (LEGACY)  ·  ~23% of entry-level market (vs ~25% overall)│
+  │  IBM, Cisco, Oracle, Qualcomm, VMware etc.                          │
+  │                                                                      │
+  │  In line — but the hiring profile is wildly different from mid/sr.  │
+  │                                                                      │
+  │  Generalist ~29%  |  Systems & Embedded ~21%  |  Data Science ~19%  │
+  │                                                                      │
+  │  Nearly 1 in 3 entry hires are Generalist — rotational programs     │
+  │  and trainee batches. Systems & Embedded is strong because hardware │
+  │  companies (Qualcomm, VMware) recruit fresh engineers for chip and   │
+  │  firmware teams. The Data Science ~19% is mostly trainee/research   │
+  │  programs — not production DS roles.                                 │
+  │                                                                      │
+  │  Backend is only ~4% here. MNC Tech doesn't hire freshers for       │
+  │  backend — they hire generalists and let them specialize.            │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  ESTABLISHED SME  ·  ~22% of entry-level market                     │
+  │                                                                      │
+  │  Generalist ~17%  |  Backend ~16%  |  QA ~11%  |  Frontend ~9%     │
+  │  DevOps ~9%  |  Enterprise Platforms ~9%                            │
+  │                                                                      │
+  │  Most balanced role distribution of any class at entry level.       │
+  │  These companies hire across the board — if you're a fresher        │
+  │  who isn't sure what you want to do yet, SMEs give you the widest   │
+  │  exposure. They're also more willing to take a chance on             │
+  │  non-pedigree candidates.                                            │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  LALA (SMALL SHOPS)  ·  ~19% of entry-level market (vs ~4% overall)│
+  │                                                                      │
+  │  ▲ MASSIVELY OVER-INDEXED — small companies are the fresher engine. │
+  │                                                                      │
+  │  QA ~21%  |  AI/LLM ~13%  |  Frontend ~10%  |  Data Science ~8%   │
+  │                                                                      │
+  │  Nearly 1 in 5 entry-level jobs are at small shops. This is the     │
+  │  reality most tier-2/3 graduates face. QA-heavy, but also the class │
+  │  most likely to give you an AI/LLM role as a fresher (~13%) —       │
+  │  small companies are experimenting and willing to bet on fresh       │
+  │  talent for applied AI work.                                         │
+  │                                                                      │
+  │  Not glamorous, but real experience. The goal: get in, build a      │
+  │  portfolio, and move up in 1-2 years.                               │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MNC NON-TECH  ·  ~10% of entry-level market (vs ~19% overall)      │
+  │  Goldman Sachs, JP Morgan, Deloitte etc.                            │
+  │                                                                      │
+  │  ▼ Under-indexed — these companies hire fewer freshers.             │
+  │                                                                      │
+  │  Fullstack ~55%  |  QA ~32%                                         │
+  │                                                                      │
+  │  Extremely concentrated. When MNC Non-Tech does hire freshers,      │
+  │  it's almost entirely Fullstack and QA — internal tool development  │
+  │  and testing. Very narrow entry point, but prestigious branding     │
+  │  on your resume.                                                     │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  MAANG  ·  ~9% of entry-level market  (vs ~5% overall)              │
+  │  Google, Meta, Apple, Amazon, Microsoft, Netflix                    │
+  │                                                                      │
+  │  ▲ OVER-INDEXED — MAANG hires freshers more than you'd expect.      │
+  │                                                                      │
+  │  Backend ~62%  |  AI/LLM ~21%                                       │
+  │                                                                      │
+  │  The most concentrated hiring profile of ANY class at entry level.  │
+  │  MAANG entry-level hiring is essentially: "Can you write backend    │
+  │  code?" or "Can you work on AI?" That's it. No QA, no EP, no       │
+  │  generalist roles.                                                   │
+  │                                                                      │
+  │  The bar is high (DSA, system design basics, strong CS              │
+  │  fundamentals), but MAANG proportionally hires MORE freshers than   │
+  │  its overall market share would suggest. If you're aiming here,     │
+  │  backend + AI skills are the path.                                   │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  FUNDED STARTUPS  ·  ~8% of entry-level market (vs ~3% overall)     │
+  │                                                                      │
+  │  ▲ Over-indexed — startups take more chances on freshers.           │
+  │                                                                      │
+  │  Fullstack ~23%  |  Mobile ~15%  |  Security ~15%                   │
+  │                                                                      │
+  │  The only company class where Mobile and Security are meaningfully  │
+  │  hired at entry level. Funded startups need people who can ship     │
+  │  fast across the stack. If you have a strong project portfolio      │
+  │  in mobile or security, this is your best entry point.              │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  SOONICORN  ·  ~6% of entry-level market                            │
+  │                                                                      │
+  │  Backend ~21%  |  QA ~16%  |  Spread across many roles              │
+  │                                                                      │
+  │  Most evenly distributed hiring at entry. Soonicorns hire freshers  │
+  │  across Backend, QA, Data Engineering, Fullstack, Generalist, and   │
+  │  even AI — no single role above ~21%. Decent shot regardless of     │
+  │  your specialization.                                                │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  WITCH · NOT LISTED                                                  │
+  │  TCS, Infosys, Wipro, HCL, Cognizant etc.                          │
+  │                                                                      │
+  │  WITCH companies are among the largest fresher employers in India,  │
+  │  but their bulk hiring happens through campus drives and mass        │
+  │  recruitment portals — not through the kind of individual job        │
+  │  postings captured in this data. Their near-absence here doesn't    │
+  │  mean they're not hiring freshers. It means the hiring channel is   │
+  │  fundamentally different.                                            │
+  │                                                                      │
+  │  If you're from a tier-2/3 college, WITCH campus drives are likely  │
+  │  your most realistic volume entry point. The data elsewhere on      │
+  │  this site (see mid-level) shows that WITCH's share drops           │
+  │  significantly after 2-3 years — many engineers use it as a         │
+  │  stepping stone.                                                     │
+  └──────────────────────────────────────────────────────────────────────┘
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  IN_PRODUCT_L · ~2%  |  UNICORN · <1%  |  T1 GLOBAL · <1%          │
+  │                                                                      │
+  │  Minimal entry-level hiring. Indian Product companies that do hire  │
+  │  freshers want backend engineers almost exclusively (~83% at         │
+  │  IN_PRODUCT_L). Unicorns and T1 Global are essentially closed to    │
+  │  freshers through job postings.                                      │
+  └──────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: INDUSTRY × ROLE MATCHMAKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  NOTE: Entry-level posting volumes are small across all industries, so
+  these concentrations are directional, not definitive. They indicate
+  where fresher hiring tends to cluster.
+
+  The industry landscape at entry level looks VERY different from the
+  overall market.
+
+  INDUSTRIES THAT OVER-INDEX ON FRESHER HIRING (vs overall market):
+
+    → Healthtech/Healthcare (~13% of entry vs ~3% overall):
+      Fullstack ~39%, Generalist ~27%. One of the most fresher-friendly
+      industries. If you can build web apps, healthtech will consider you.
+
+    → Industrial Manufacturing (~12% of entry vs ~4% overall):
+      Generalist ~43%, Systems & Embedded ~20%. Factories and
+      manufacturing firms hire fresh engineers for automation, embedded
+      systems, and general-purpose software. Heavy generalist hiring.
+
+    → Sales & Marketing Tech (~10% of entry vs ~2% overall):
+      QA ~36%. Funnels freshers into testing roles. A way in, but
+      plan your exit toward development.
+
+    → HR Tech (~9% of entry vs ~5% overall):
+      Backend ~23%, broadly spread. One of the more balanced entry
+      points for freshers across multiple roles.
+
+    → Digital Agencies (~5% of entry vs <1% overall):
+      QA ~53%. Agencies hire fresh QA testers in bulk. Not glamorous,
+      but immediate employment.
+
+    → Pharma/Life Sciences (~6% of entry vs ~2% overall):
+      Fullstack ~84%. Extremely concentrated — pharma companies hiring
+      freshers want fullstack web developers for internal tools, almost
+      exclusively.
+
+    → Hardware/Semiconductors (~8% of entry vs ~6% overall):
+      Generalist ~26%, Systems & Embedded ~22%, Data Science ~15%.
+      Campus hiring for chip companies. If you're from an ECE/EE
+      background, this is your natural entry point.
+
+  INDUSTRIES THAT UNDER-INDEX ON FRESHER HIRING:
+
+    → IT Consulting/Services (~13% of entry vs ~39% overall):
+      Dramatically under-represented. Like WITCH, consulting's fresher
+      hiring happens through mass campus drives, not individual postings.
+
+    → Fintech (~2% of entry vs ~7% overall):
+      Almost invisible at entry. Fintech wants experienced backend
+      developers, not freshers.
+
+    → Banking/Traditional Finance (~2% of entry vs ~5% overall):
+      QA ~67% when they do hire. Extremely narrow.
+
+    → E-commerce (~9% of entry vs ~7% overall):
+      Backend ~72%. When e-commerce hires freshers, they want backend
+      engineers — and mostly from MAANG-class companies.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: YOUR FIRST JOB — WHAT ACTUALLY MATTERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  (Bonus editorial section — entry-level specific)
+
+  THE CITY QUESTION
+
+    ~75% of entry-level postings are in Bangalore. This isn't close.
+    No other city comes within striking distance — Delhi NCR is a
+    distant second at ~9%. If you can relocate to Bangalore, your
+    options multiply by an order of magnitude.
+
+    But: median entry-level salary in Bangalore is ~12L. Factor in
+    living costs before committing.
+
+
+  THE "WRONG ROLE" TRAP
+
+    You'll hear: "Don't take a QA job, you'll get stuck." The data
+    partially supports this — QA is ~12% of entry-level hiring but
+    thins out at senior levels.
+
+    But context matters. A QA role at a product company or startup
+    where you can transition to SDET or development in 6-12 months is
+    vastly better than no job. The trap isn't QA itself — it's staying
+    in manual QA at a services company for 3+ years without building
+    development skills.
+
+    The same applies to Generalist roles (~13%). They're a feature at
+    entry level, not a bug. Use the generalist phase to figure out what
+    you actually want to specialize in. By the time you hit junior/mid,
+    the market will force specialization — but you don't need to have it
+    figured out on day one.
+
+
+  CAMPUS vs OFF-CAMPUS
+
+    The near-absence of WITCH and the under-representation of IT
+    consulting in this data tells a structural story: the largest
+    fresher employers in India hire through campus drives, not job
+    boards. If your college has placement cells for TCS, Infosys,
+    Cognizant etc. — use them. They're not glamorous, but they're
+    the highest-volume entry point.
+
+    Off-campus, the realistic targets are: Established SMEs, small
+    shops (LALA), funded startups, and MNC Tech trainee programs.
+    These companies actually post individual fresher roles.
+
+
+  THE PORTFOLIO ADVANTAGE
+
+    At entry level, the difference between candidates is thin —
+    everyone has a degree, everyone "knows" Python or Java. What
+    separates you:
+
+    → A deployed project (not a tutorial clone)
+    → Open-source contributions (even small ones)
+    → A strong DSA foundation (for MAANG/product company interviews)
+    → Domain awareness (if targeting specific industries)
+
+    The data shows MAANG entry hiring is ~62% Backend and ~21% AI/LLM.
+    If you're targeting MAANG: DSA + backend systems + an AI project
+    is the optimal portfolio.
+
+    For everyone else: a working fullstack app + one deployed side
+    project puts you ahead of 80% of applicants.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: TRANSITION GUIDE — ENTRY → JUNIOR (< 2 years)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  WHAT CHANGES
+
+    → You go from "trainable" to "productive." The market expects you
+      to ship code independently, not just learn.
+    → Generalist roles collapse from ~13% to a much smaller share.
+      Specialization begins.
+    → The LALA/small-shop share drops. Companies hiring juniors are
+      slightly more established.
+    → Your first real leverage point: you now have production experience,
+      which 100% of freshers lack.
+
+
+  WHAT TO OPTIMIZE IN YOUR FIRST 12-18 MONTHS
+
+    → Pick a lane: Backend, Fullstack, or whatever your role naturally
+      exposes you to. Get reps in one area rather than spreading thin.
+    → Build production judgment: understand CI/CD, testing, deployment,
+      monitoring — not just code that runs on localhost.
+    → If you're in QA: actively learn automation frameworks (Selenium,
+      Cypress, Playwright). The QA → SDET transition is your escape
+      velocity.
+    → If you're a Generalist: use the exposure to identify what you
+      want to specialize in. By 18 months, have a clear direction.
+
+
+  THE FIRST JOB-SWITCH
+
+    Your first switch (12-24 months in) is the highest-leverage career
+    move you'll make early on. It typically comes with:
+
+    → A role title that matches what you actually want to do
+    → A 30-50% salary jump (common for first switches)
+    → A step up in company class (LALA → SME, WITCH → funded startup)
+
+    Don't optimize your first job for prestige. Optimize it for
+    learning velocity. Then optimize your second job for positioning.
+
+
+================================================================================
+                              END OF CONTENT PLAN
+================================================================================

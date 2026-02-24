@@ -1,0 +1,294 @@
+================================================================================
+DOCUMENT 1: SKILL ANATOMY (4-LAYER MODEL)
+================================================================================
+Primary Profile: Mobile Development
+Target Audience: Fresh Graduates
+
+================================================================================
+CORE TECHNOLOGIES — PLATFORM SPECIALIZATIONS (100%)
+================================================================================
+
+Mobile development divides into three platform approaches: cross-platform
+frameworks (44.1%), Android native (38.1%), and iOS native (17.9%). Entry
+opportunities favor cross-platform (50.0%) while staff-level roles shift
+heavily toward Android (56.2%).
+
+--------------------------------------------------------------------------------
+Distribution Across Specializations:
+--------------------------------------------------------------------------------
+  Cross-Platform Development        44.1%
+  Android Native Development        38.1%
+  iOS Native Development            17.9%
+
+Note: Cross-platform leads at entry (50.0%) and mid (48.1%) but drops to 18.8%
+at staff. Android grows from 33.3% entry to 56.2% staff. iOS remains stable
+around 16-25% across levels.
+
+--------------------------------------------------------------------------------
+
+Cross-Platform Development Ecosystem (44.1% of postings):
+
+  Build apps for iOS and Android from a single codebase using JavaScript,
+  TypeScript, or Dart. Dominant at entry level but decreases at senior ranks.
+
+  Frameworks (55.9%)
+    • React Native, Flutter, Kotlin Multiplatform
+    • Expo (React Native toolchain), Ionic, Apache Cordova/Capacitor
+    • Xamarin/.NET MAUI (Microsoft stack)
+    
+  State Management
+    • Flutter: Riverpod, GetX
+    • React Native: Redux, MobX, Zustand
+
+
+Android Native Development Ecosystem (38.1% of postings):
+
+  Native Android development with Kotlin/Java, the Android SDK, and modern
+  Jetpack libraries. Strongest at staff level (56.2%).
+
+  Core Platform (78.0%)
+    • Kotlin (primary), Java (legacy)
+    • Android SDK, Android Studio IDE
+    • Android Framework, Jetpack, Room (local database)
+    
+  UI & Architecture (45.2%)
+    • Jetpack Compose (modern declarative UI)
+    • LiveData, WorkManager (lifecycle & async)
+    • SharedPreferences (local storage)
+    
+  Tools & Libraries (21.1%)
+    • Retrofit, OkHttp (networking)
+    • Hilt, Dagger, Koin (dependency injection)
+    • Espresso (testing)
+    • ADB, Android Profiler (debugging)
+
+
+iOS Native Development Ecosystem (17.9% of postings):
+
+  Native iOS development with Swift/Objective-C, Xcode, and Apple frameworks.
+  Smallest market share but stable across levels.
+
+  Core Platform (99.1%)
+    • Swift (primary), Objective-C (legacy)
+    • iOS SDK, Xcode IDE, Instruments (profiling)
+    
+  UI Frameworks (68.1%)
+    • SwiftUI (modern declarative UI)
+    • UIKit (traditional imperative UI)
+    
+  Platform Frameworks (31.0%)
+    • Core Data (persistence), UserDefaults (local storage)
+    • GCD (Grand Central Dispatch for concurrency)
+    • MapKit, StoreKit, ARKit
+    • Keychain (secure storage)
+    
+  Tools & Libraries (24.4%)
+    • CocoaPods, Swift Package Manager (dependencies)
+    • Combine, ReactiveSwift (reactive programming)
+    • XCTest, XCUITest (testing)
+
+
+================================================================================
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS (100% baseline)
+================================================================================
+
+These skills cut across all three platform specializations, forming the
+baseline for mobile developers regardless of chosen platform.
+
+--------------------------------------------------------------------------------
+
+Programming & Version Control (73.3%):
+
+  Java/Kotlin (39.0%) are universal even for iOS and cross-platform developers,
+  as they're used in Android build systems, backend services, and tooling. Git
+  (33.3%) is the standard version control across all mobile development.
+
+Core Knowledge (52.3% aggregate):
+
+  Programming fundamentals (52.3%) — debugging, performance optimization,
+  design patterns — are the craft baseline. CS fundamentals (44.4%) provide
+  algorithmic problem-solving foundations. CI/CD practices (36.5%) integrate
+  builds, tests, and deployments. Development practices (33.3%) cover code
+  reviews and TDD. Mobile development practices (31.9%) include app store
+  deployment, push notifications, and offline-first patterns.
+
+APIs & Architecture (68.8% aggregate):
+
+  API knowledge (27.0%) and REST API practices (21.2%) connect mobile apps to
+  backends. UI/UX practices (22.6%) shape user experience design. Architecture
+  knowledge (21.5%) covers software architecture patterns. System design
+  (20.7%) addresses distributed systems and scalability. Mobile architecture
+  patterns (16.6%) like MVVM, MVC, and MVP organize code.
+
+Process & Testing (68.0% aggregate):
+
+  Agile methodologies (26.9%) frame team collaboration. SDLC knowledge (22.3%)
+  covers development lifecycle. Testing practices (22.1%) include test
+  automation and code coverage. SRE practices (22.0%) bring operational
+  thinking. Observability (21.2%) enables monitoring and profiling. Testing
+  levels (19.3%) cover unit, integration, and UI testing.
+
+Development Practices (44.4% aggregate):
+
+  DevOps awareness (14.4%) reflects pipeline integration. Programming paradigms
+  (14.4%) include OOP, reactive, and functional programming. Architecture
+  styles (12.2%) like microservices appear in backend integration. Non-REST
+  protocols (11.7%) cover GraphQL and WebSockets. Testing terminology (11.7%)
+  builds testing literacy. Resilience patterns (10.3%) address scalability.
+  Concurrency (9.2%) manages multi-threading. Memory management (7.0%) prevents
+  leaks. Code principles (6.8%) like SOLID and dependency injection. Security
+  practices (6.2%) include secure coding.
+
+
+================================================================================
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION (variable %)
+================================================================================
+
+These auxiliary capabilities layer onto platform specializations, creating
+full-stack mobile engineers who handle backend, testing, and deployment.
+
+--------------------------------------------------------------------------------
+
+Backend & API Integration (63.7% of postings):
+
+  Most mobile roles require backend integration skills. Cloud platforms (27.0%)
+  emphasize Backend-as-a-Service (11.7%) like Firebase, with AWS, Azure, and
+  GCP appearing minimally. Database knowledge (16.4%) covers SQL (6.9%),
+  relational databases (7.2%), and NoSQL options. API integration (13.6%)
+  includes JSON/XML formats, Protocol Buffers, and API documentation with
+  Postman/Swagger. This cluster is highest at staff (87.5%) where mobile
+  architects design full systems.
+
+Mobile CI/CD & DevOps (56.6% of postings):
+
+  Continuous integration and deployment for mobile apps. Version control
+  (35.8%) with Git platforms is foundational. CI/CD platforms (22.3%) include
+  Jenkins, GitHub Actions, Bitrise, and Codemagic. Mobile-specific CI/CD
+  (4.2%) features Fastlane and Visual Studio App Center. This capability grows
+  from 16.7% at entry to 60.7% at senior, then drops to 37.5% at staff where
+  it's assumed knowledge.
+
+Mobile Testing & QA (50.6% of postings):
+
+  Automated testing and debugging for mobile applications. Mobile testing tools
+  (14.7%) include platform-specific frameworks (Espresso for Android, XCTest
+  for iOS) and debugging tools like Firebase Crashlytics. Cross-platform
+  automation (9.1%) uses Appium and Detox. This cluster peaks at 55.4% for
+  senior engineers leading quality initiatives, then drops to 31.2% at staff.
+
+Web Frontend Overlap (16.1% of postings):
+
+  Web development skills that complement mobile work, particularly for
+  cross-platform developers. React ecosystem (61.8% within cluster) dominates
+  with Redux state management and React Testing Library. JavaScript/Node.js
+  (42.2%) enables server-side work and tooling. Frontend frameworks (22.5%)
+  include HTML/CSS fundamentals. Angular (9.8%) appears in enterprise contexts.
+  This capability is highest at senior level (22.6%) for architects bridging
+  web and mobile.
+
+Fintech/Banking Domain (18.2% of postings):
+
+  Specialized knowledge for financial mobile applications. Payment systems
+  (2.6% UPI and others), insurance technology (2.6%), and banking app
+  specifics. This niche grows from 16.7% at entry to 37.5% at staff level in
+  financial services companies.
+
+
+================================================================================
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+================================================================================
+
+Professional knowledge areas representing mobile development methodologies and
+practices. Listed by aggregate prevalence.
+
+--------------------------------------------------------------------------------
+
+Programming General (52.3%):
+  Debugging, performance optimization, design patterns, exception handling. The
+  craft of writing quality mobile code.
+
+CS Fundamentals (44.4%):
+  Problem solving, algorithms, data structures, complexity analysis.
+  Analytical foundation.
+
+CI/CD Practices (36.5%):
+  Continuous integration, continuous deployment, IaC, GitOps, release
+  management. Automated mobile delivery.
+
+Development Process - Practices (33.3%):
+  Code reviews, TDD, BDD, rapid prototyping, POC development. Quality-focused
+  development.
+
+Mobile Development Practices (31.9%):
+  Mobile app development, app store deployment, native development,
+  cross-platform development, push notifications, offline-first, deep linking.
+
+API General (27.0%):
+  APIs, SDKs, web services, API development. Mobile-backend integration.
+
+Development Process - Agile (26.9%):
+  Agile, Scrum, Kanban, SAFe, Lean. Team collaboration frameworks.
+
+UI/UX Practices (22.6%):
+  UX design, UI design, usability, Material Design, Apple HIG, design systems,
+  component architecture. User experience excellence.
+
+Development Process - Lifecycle (22.3%):
+  SDLC, requirements analysis, change management, ALM. Project lifecycle.
+
+Testing Practices (22.1%):
+  Test automation, test case design, code coverage, defect tracking. Quality
+  validation.
+
+SRE Practices (22.0%):
+  Troubleshooting, root cause analysis, incident management, site reliability,
+  live ops. Operational excellence.
+
+Architecture General (21.5%):
+  Software architecture, ViewModel, architectural patterns, reliability,
+  full-stack development. Structural thinking.
+
+Observability Practices (21.2%):
+  Monitoring, profiling, performance analysis, logging, telemetry, distributed
+  tracing. Production visibility.
+
+REST API Practices (21.2%):
+  REST, API integration, REST API design, SDK development. RESTful services.
+
+System Design Practices (20.7%):
+  System design, distributed systems, cloud architecture, high/low-level
+  design, OOAD. Architectural design.
+
+Testing Levels (19.3%):
+  Unit testing, integration testing, component testing. Testing scope.
+
+Mobile Architecture Patterns (16.6%):
+  MVVM, MVC, MVP, VIPER, MVI. Mobile-specific architectures.
+
+DevOps General (14.4%):
+  CI/CD, DevOps culture, build processes, source control, observability.
+  Modern engineering.
+
+Programming Paradigms (14.4%):
+  OOP, reactive programming, functional programming, async patterns. Code
+  organization.
+
+Architecture Styles (12.2%):
+  Clean architecture, microservices, modular, cloud-native. Modern patterns.
+
+Non-REST API Protocols (11.7%):
+  GraphQL, WebSockets, SOAP. Alternative API protocols.
+
+Testing General (11.7%):
+  Testing terminology, automation frameworks. Testing literacy.
+
+Resilience Patterns (10.3%):
+  Scalability, application resiliency. Building robust apps.
+
+Concurrency Concepts (9.2%):
+  Multi-threading, concurrency, parallel processing. Managing simultaneous
+  execution.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

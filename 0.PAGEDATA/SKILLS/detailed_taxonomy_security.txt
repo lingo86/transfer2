@@ -1,0 +1,717 @@
+================================================================================
+DOCUMENT 2: DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN)
+================================================================================
+Primary Profile: Security Engineering
+
+Data Source: Multiple postings | 5 Seniority Levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          ENTRY LEVEL (0 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Embedded & IoT
+   └─ Industrial Automation [MID]: Honeywell Forge
+
+KNOWLEDGE CATEGORIES:
+   • Security Practices [HIGH]
+   • security_general [HIGH]
+   • CS Fundamentals [HIGH]
+   • infrastructure_general [MID]
+   • Microservices Patterns [MID]
+   • Data Analysis Practices [MID]
+   • Authentication & Authorization Concepts [MID]
+   • Data Visualization Practices [MID]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        JUNIOR LEVEL (0-2 years)                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ Web Languages [HIGH]: JavaScript, TypeScript, PHP
+   └─ JVM Languages [HIGH]: Java, Scala
+   └─ Golang [MID]: Go
+   └─ Shell & Scripting Languages [MID]: Bash, Unix Shell
+   └─ Systems Languages [MID]: C/C++
+
+II. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [HIGH]: Kubernetes, Amazon EKS
+   └─ Container Runtimes [MID]: Docker
+
+III. Security Tools & Practices
+   └─ Penetration Testing [MID]: Burp Suite, Nmap, Metasploit, Ghidra, Frida,
+      Kali Linux
+   └─ SAST/DAST [MID]: Nessus, MobSF, OWASP ZAP, Trivy, Checkmarx, Snyk
+   └─ Network Security [MID]: Firewalls, FortiGate, Forescout
+   └─ SIEM & Cloud Security [LOW]: Wiz
+
+IV. Databases
+   └─ SQL Dialects [MID]: SQL
+   └─ Relational Databases [LOW]: MySQL, PostgreSQL, Oracle Database, MariaDB
+   └─ NoSQL Key-Value Stores [LOW]: Redis
+   └─ Search Engines [LOW]: Elasticsearch
+
+V. Authentication & Authorization
+   └─ Identity Providers [MID]: Microsoft Entra ID/Azure AD, Okta, Microsoft
+      Active Directory, SailPoint, IdentityNow, PingID, Ping Identity
+      PingAccess
+   └─ Protocols & Standards [LOW]: SAML, OAuth 2.0, OpenID Connect, SCIM
+
+VI. Systems & Infrastructure
+   └─ Application Protocols [MID]: HTTP/HTTPS, DNS, FTP, SSH, DHCP
+   └─ Unix Systems [MID]: Linux, Unix
+   └─ Windows Platforms [LOW]: Microsoft Windows
+   └─ Linux Internals [LOW]: Linux Kernel
+   └─ Windows Internals [LOW]: GPO
+   └─ Build Systems [LOW]: Make, Bazel
+
+VII. Networking & Telecom
+   └─ Routing Protocols [MID]: Routing, BGP, OSPF
+   └─ Network Security & Tunneling [MID]: VPN, IPSec, Subnets, NAT, Wi-Fi
+   └─ Transport Protocols [MID]: TCP/IP, IP, UDP
+   └─ Network Overlay & Segmentation [LOW]: VLAN, Layer 2, Switching
+
+VIII. Infrastructure as Code
+   └─ Multi-Cloud Provisioning [MID]: Terraform
+   └─ Cloud Provisioning - AWS [LOW]: AWS CloudFormation
+   └─ Configuration Management [LOW]: Ansible
+
+IX. Cloud Platforms
+   └─ aws_platform_services [LOW]: Amazon VPC (Virtual Network)
+   └─ azure_platform_services [LOW]: Azure Virtual Network (Virtual Network)
+   └─ gcp_platform_services [LOW]: Google Compute Engine (Compute)
+
+X. React Ecosystem
+   └─ React Meta-Frameworks [LOW]: Next.js
+
+KNOWLEDGE CATEGORIES:
+   • Security Practices [HIGH]
+   • security_general [HIGH]
+   • SRE Practices [HIGH]
+   • CS Fundamentals [HIGH]
+   • programming_general [MID]
+   • Architecture Styles [MID]
+   • CI/CD Practices [MID]
+   • Compliance Standards [MID]
+   • Encryption & Cryptography [MID]
+   • Development Process - Agile Methodologies [MID]
+   • System Design Practices [MID]
+   • Specialized Testing [MID]
+   • Data Visualization Practices [MID]
+   • devops_general [MID]
+   • REST API Practices [MID]
+   • testing_general [MID]
+   • ai_ml_general [LOW]
+   • api_general [LOW]
+   • Cloud Deployment Models [LOW]
+   • Development Process - Lifecycle [LOW]
+   • Testing Practices [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Observability Practices [LOW]
+   • Data Analysis Practices [LOW]
+   • LLM Practices [LOW]
+   • Operational Frameworks [LOW]
+   • Development Process - Practices [LOW]
+   • infrastructure_general [LOW]
+   • architecture_general [LOW]
+   • Non-REST API Protocols [LOW]
+   • Data Pipeline Concepts [LOW]
+   • Scaling Strategies [LOW]
+   • Storage & Network Concepts [LOW]
+   • Testing Types [LOW]
+   • frontend_general [LOW]
+   • MLOps Practices [LOW]
+   • Programming Paradigms [LOW]
+   • Resilience Patterns [LOW]
+   • Device Driver Development [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          MID LEVEL (2-5 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [HIGH]: Python
+   └─ JVM Languages [HIGH]: Java, Scala, Groovy
+   └─ Microsoft Ecosystem Languages [MID]: C#
+   └─ Systems Languages [MID]: C/C++, Rust
+   └─ Golang [MID]: Go
+   └─ Web Languages [MID]: JavaScript, TypeScript, PHP
+   └─ Shell & Scripting Languages [MID]: Unix Shell, Ruby, Bash, Perl
+   └─ Low-Level Languages [VERY LOW]: Assembler
+
+II. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [HIGH]: Kubernetes, Amazon
+      EKS, Red Hat OpenShift, Azure Kubernetes Service, Google Kubernetes
+      Engine
+   └─ Container Runtimes [HIGH]: Docker
+   └─ Service Mesh [LOW]: Istio, Envoy Proxy
+   └─ Kubernetes Tooling [VERY LOW]: Helm
+   └─ Kubernetes Policy Engines [VERY LOW]: OPA
+
+III. Authentication & Authorization
+   └─ Protocols & Standards [HIGH]: OAuth 2.0, SAML, LDAP, SCIM, OpenID
+      Connect, OpenID, Kerberos, JWT/JSON Web Token
+   └─ Identity Providers [MID]: Microsoft Active Directory, Microsoft Entra
+      ID/Azure AD, Okta, SailPoint, Ping Identity PingAccess, IdentityNow,
+      Saviynt, ForgeRock, Keycloak, Google Cloud IAM, Auth0
+   └─ Privileged Access [VERY LOW]: HashiCorp Vault, HashiCorp Boundary,
+      CyberArk
+
+IV. Databases
+   └─ SQL Dialects [MID]: SQL, T-SQL
+   └─ Relational Databases [MID]: PostgreSQL, MySQL, Microsoft SQL Server,
+      Oracle Database, IBM Db2, SQLite
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas, Amazon DynamoDB
+   └─ Search Engines [LOW]: Elasticsearch, Amazon OpenSearch Service
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+   └─ NoSQL Key-Value Stores [VERY LOW]: Redis
+
+V. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub
+   └─ Legacy VCS [VERY LOW]: Apache Subversion, Perforce Helix Core, CVS
+      (Concurrent Versions System)
+
+VI. Systems & Infrastructure
+   └─ Unix Systems [MID]: Linux, Unix, AIX, Solaris
+   └─ Windows Platforms [MID]: Microsoft Windows, Microsoft Windows Server
+   └─ Application Protocols [LOW]: HTTP/HTTPS, SMTP, SSH, SFTP, FTP, DNS
+   └─ Other Operating Systems [LOW]: macOS
+   └─ Linux Internals [LOW]: Linux Kernel, File Systems
+   └─ Network Analysis [LOW]: Wireshark, tcpdump
+   └─ Windows Internals [LOW]: GPO, Windows Internals, Win32/Win32 API
+   └─ Linux Distributions [LOW]: Ubuntu, Debian, Red Hat Enterprise Linux,
+      CentOS
+   └─ Virtualization [VERY LOW]: VMware ESXi
+
+VII. Security Tools & Practices
+   └─ SAST/DAST [LOW]: Synopsys Coverity, Tenable, HCL AppScan, Rapid7,
+      Checkmarx, Black Duck, OWASP ZAP, Qualys, Snyk, Trivy
+   └─ Network Security [LOW]: Firewalls, AppArmor, FortiGate, Forescout
+   └─ Encryption & PKI [LOW]: OpenSSL
+   └─ Penetration Testing [LOW]: Burp Suite, Nmap
+   └─ SIEM & Cloud Security [LOW]: Wiz, Amazon GuardDuty, Prisma Cloud
+
+VIII. CI/CD
+   └─ CI/CD Platforms [MID]: GitHub Actions, Azure DevOps, JetBrains TeamCity,
+      Jenkins, GitLab CI/CD, Harness, Travis CI, CircleCI
+   └─ GitOps Tools [VERY LOW]: Argo CD, Argo Rollouts
+
+IX. Networking & Telecom
+   └─ Transport Protocols [LOW]: TCP/IP, UDP
+   └─ Routing Protocols [LOW]: Routing
+   └─ Network Security & Tunneling [LOW]: VPN, Subnets, NAT
+   └─ Network Overlay & Segmentation [LOW]: Switching, VLAN, SD-WAN
+   └─ Network Hardware [VERY LOW]: Cisco, Juniper Networks
+   └─ Network Testing [VERY LOW]: pyATS
+   └─ Network Management Protocols [VERY LOW]: SNMP
+
+X. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [MID]: Node.js
+   └─ Node.js Frameworks [VERY LOW]: NestJS
+   └─ JavaScript Testing Frameworks [VERY LOW]: Karma, Jasmine
+
+XI. Project Management & Collaboration
+   └─ Issue Tracking [MID]: Jira
+   └─ Office & Productivity [LOW]: Microsoft Excel, Google Workspace, Microsoft
+      365/Office 365
+   └─ IDEs & Code Editors [VERY LOW]: Visual Studio Code, IntelliJ IDEA, Eclipse
+
+XII. Infrastructure as Code
+   └─ Multi-Cloud Provisioning [HIGH]: Terraform
+   └─ Configuration Management [MID]: Ansible
+   └─ Cloud Provisioning - AWS [LOW]: AWS CloudFormation
+
+XIII. Java Ecosystem
+   └─ Spring Modules [MID]: Spring/Spring Core/Spring Framework
+   └─ Java Build Tools [LOW]: Maven, Gradle
+   └─ Java ORM & Persistence [LOW]: Hibernate, JDBC
+   └─ Java Testing Frameworks [LOW]: JUnit
+   └─ Java Microservice Frameworks [VERY LOW]: Spring Boot
+   └─ Java Enterprise Specs & APIs [VERY LOW]: JEE/J2EE
+   └─ Java Mocking Libraries [VERY LOW]: Mockito
+
+XIV. React Ecosystem
+   └─ React Meta-Frameworks [MID]: Next.js
+
+XV. Cloud Platforms
+   └─ aws_platform_services [LOW]: Amazon VPC (Virtual Network), AWS Lambda
+      (Serverless Compute), Amazon EC2 (Compute), Amazon S3 (Object Storage),
+      AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access
+      Management), Amazon ECS (Containers)
+   └─ azure_platform_services [LOW]: Azure Virtual Network (Virtual Network),
+      Azure Functions (Serverless Compute), Azure App Service (PaaS)
+   └─ gcp_platform_services [LOW]: Google Compute Engine (Compute), Google
+      Cloud Functions (Serverless Compute)
+
+XVI. .NET Ecosystem
+   └─ .NET Web Frameworks [LOW]: ASP.NET/ASP.NET Core
+
+XVII. Monitoring & Observability
+   └─ Log Analytics Platforms [LOW]: Splunk/SPL, Sumo Logic, Kibana
+   └─ Metrics & Monitoring - Commercial [LOW]: Datadog
+   └─ APM [LOW]: AppDynamics, New Relic
+   └─ Metrics & Monitoring - Open Source [VERY LOW]: Prometheus/PromQL, Grafana
+
+KNOWLEDGE CATEGORIES:
+   • security_general [HIGH]
+   • CS Fundamentals [HIGH]
+   • CI/CD Practices [HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • Security Practices [HIGH]
+   • System Design Practices [HIGH]
+   • SRE Practices [HIGH]
+   • Architecture Styles [HIGH]
+   • Authentication & Authorization Concepts [HIGH]
+   • Encryption & Cryptography [MID]
+   • Programming Paradigms [MID]
+   • Observability Practices [MID]
+   • REST API Practices [MID]
+   • api_general [MID]
+   • devops_general [MID]
+   • Development Process - Practices [MID]
+   • Specialized Testing [MID]
+   • programming_general [MID]
+   • ai_ml_general [MID]
+   • testing_general [MID]
+   • Testing Levels [MID]
+   • Development Process - Lifecycle [MID]
+   • Compliance Standards [MID]
+   • UI/UX Practices [MID]
+   • Testing Practices [MID]
+   • architecture_general [LOW]
+   • Resilience Patterns [LOW]
+   • Operational Frameworks [LOW]
+   • infrastructure_general [LOW]
+   • Data Analysis Practices [LOW]
+   • frontend_general [LOW]
+   • Scaling Strategies [LOW]
+   • Resilience & Availability [LOW]
+   • Cloud Deployment Models [LOW]
+   • Performance & Load Testing [LOW]
+   • DB Programming [LOW]
+   • NLP Techniques [LOW]
+   • Non-REST API Protocols [LOW]
+   • LLM Practices [LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • MLOps Practices [VERY LOW]
+   • Quality Engineering [VERY LOW]
+   • Deployment Strategies [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+   • Data Visualization Practices [VERY LOW]
+   • Mobile Development Practices [VERY LOW]
+   • Testing Types [VERY LOW]
+   • Microservices Patterns [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         SENIOR LEVEL (5-8 years)                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [HIGH]: Java, Scala
+   └─ Systems Languages [MID]: C/C++, Rust
+   └─ Golang [MID]: Go
+   └─ Shell & Scripting Languages [MID]: Bash, Unix Shell, Perl
+   └─ Web Languages [MID]: JavaScript, TypeScript, PHP
+   └─ Microsoft Ecosystem Languages [MID]: C#
+   └─ Low-Level Languages [VERY LOW]: Assembler
+
+II. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [VERY HIGH]: Kubernetes,
+      Amazon EKS, Azure Kubernetes Service, Google Kubernetes Engine
+   └─ Container Runtimes [HIGH]: Docker
+   └─ Kubernetes Tooling [MID]: Helm
+   └─ Service Mesh [LOW]: Istio, Envoy Proxy
+   └─ Kubernetes Policy Engines [VERY LOW]: OPA
+
+III. Authentication & Authorization
+   └─ Protocols & Standards [HIGH]: OAuth 2.0, SAML, OpenID Connect, LDAP,
+      OpenID, JWT/JSON Web Token, SCIM
+   └─ Identity Providers [MID]: Okta, Microsoft Active Directory, Microsoft
+      Entra ID/Azure AD, SailPoint, Ping Identity PingAccess, IdentityNow,
+      Auth0, Keycloak, Saviynt, ForgeRock
+   └─ Privileged Access [LOW]: CyberArk, AWS Secrets Manager, HashiCorp Vault,
+      Azure Key Vault
+
+IV. Infrastructure as Code
+   └─ Multi-Cloud Provisioning [HIGH]: Terraform
+   └─ Configuration Management [MID]: Ansible
+   └─ Cloud Provisioning - AWS [MID]: AWS CloudFormation
+
+V. Databases
+   └─ SQL Dialects [MID]: SQL, T-SQL, PL/SQL
+   └─ Relational Databases [MID]: PostgreSQL, MySQL, Oracle Database, Microsoft
+      SQL Server
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas, Amazon DynamoDB
+   └─ NoSQL Key-Value Stores [LOW]: Redis
+   └─ Search Engines [LOW]: Elasticsearch
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+
+VI. Cloud Platforms
+   └─ aws_platform_services [MID]: AWS Lambda (Serverless Compute), Amazon VPC
+      (Virtual Network), Amazon EC2 (Compute), AWS IAM/AWS Identity and Access
+      Management (IAM) (Identity & Access Management), Amazon S3 (Object
+      Storage), Security Groups (Network Security Groups)
+   └─ azure_platform_services [LOW]: Azure Virtual Network (Virtual Network),
+      Azure Functions (Serverless Compute)
+   └─ gcp_platform_services [VERY LOW]: Google Compute Engine (Compute)
+
+VII. Systems & Infrastructure
+   └─ Unix Systems [MID]: Linux, Unix, AIX
+   └─ Application Protocols [MID]: HTTP/HTTPS, SSH, DNS
+   └─ Windows Platforms [LOW]: Microsoft Windows, Microsoft Windows Server
+   └─ Network Analysis [LOW]: Wireshark, tcpdump
+   └─ Linux Internals [LOW]: Linux Kernel
+   └─ Linux Distributions [LOW]: Ubuntu, Red Hat Enterprise Linux
+   └─ Other Operating Systems [LOW]: macOS
+   └─ Windows Internals [VERY LOW]: Win32/Win32 API, Windows Internals, GPO
+
+VIII. Security Tools & Practices
+   └─ SAST/DAST [LOW]: Snyk, Black Duck, Checkmarx, Synopsys Coverity, OWASP
+      ZAP
+   └─ SIEM & Cloud Security [LOW]: Prisma Cloud, Wiz, YARA, Amazon GuardDuty
+   └─ Penetration Testing [VERY LOW]: Burp Suite
+
+IX. Networking & Telecom
+   └─ Transport Protocols [MID]: TCP/IP, IP
+   └─ Routing Protocols [LOW]: Routing, OSPF, BGP
+   └─ Network Security & Tunneling [LOW]: VPN, Subnets, IPSec, NAT
+   └─ Network Overlay & Segmentation [LOW]: Switching, VXLAN, Layer 2, Layer 3,
+      SD-WAN
+   └─ Network Hardware [VERY LOW]: Cisco
+
+X. Monitoring & Observability
+   └─ Log Analytics Platforms [MID]: Splunk/SPL, Sumo Logic, Observe, Kibana
+   └─ Metrics & Monitoring - Open Source [MID]: Prometheus/PromQL, Grafana
+   └─ Metrics & Monitoring - Commercial [LOW]: Datadog
+   └─ Incident Management [LOW]: PagerDuty
+   └─ APM [LOW]: Airbrake
+   └─ Metrics & Monitoring - Cloud Native [LOW]: Amazon CloudWatch, Azure
+      Monitor/KQL
+   └─ Distributed Tracing [VERY LOW]: Jaeger
+   └─ Log Collection & Shipping [VERY LOW]: AWS CloudTrail
+
+XI. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, GitLab
+   └─ Legacy VCS [VERY LOW]: Apache Subversion
+
+XII. CI/CD
+   └─ CI/CD Platforms [MID]: GitHub Actions, Jenkins, JetBrains TeamCity, Azure
+      DevOps, Travis CI, Tekton, GitLab CI/CD, AWS CodePipeline
+   └─ GitOps Tools [VERY LOW]: Argo CD
+   └─ Deployment Tools [VERY LOW]: Octopus Deploy
+
+XIII. Java Ecosystem
+   └─ Spring Modules [LOW]: Spring/Spring Core/Spring Framework
+   └─ Java Microservice Frameworks [LOW]: Spring Boot
+   └─ Java Enterprise Specs & APIs [LOW]: JEE/J2EE
+   └─ Java ORM & Persistence [LOW]: Hibernate, JDBC
+   └─ Java Build Tools [LOW]: Maven, Gradle
+   └─ Java Testing Frameworks [VERY LOW]: JUnit, Spock
+
+XIV. Messaging & Event Streaming
+   └─ Event Streaming Platforms [MID]: Apache Kafka
+   └─ Cloud Messaging Services [LOW]: Google Cloud Pub/Sub, Amazon Kinesis,
+      Amazon SQS, Amazon EventBridge, Amazon SNS
+   └─ Message Brokers [VERY LOW]: RabbitMQ
+
+XV. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [LOW]: Node.js
+   └─ Node.js Frameworks [VERY LOW]: NestJS, Express.js
+   └─ JavaScript Testing Frameworks [VERY LOW]: Jest
+   └─ JavaScript Build Tools [VERY LOW]: Webpack
+   └─ JavaScript Package Managers [VERY LOW]: npm
+
+XVI. .NET Ecosystem
+   └─ .NET Web Frameworks [LOW]: ASP.NET/ASP.NET Core, ASP.NET MVC
+
+XVII. React Ecosystem
+   └─ React Meta-Frameworks [MID]: Next.js
+
+XVIII. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira
+   └─ Office & Productivity [LOW]: Microsoft Excel
+   └─ IDEs & Code Editors [VERY LOW]: Visual Studio Code
+
+KNOWLEDGE CATEGORIES:
+   • CI/CD Practices [HIGH]
+   • System Design Practices [HIGH]
+   • security_general [HIGH]
+   • Security Practices [HIGH]
+   • Architecture Styles [HIGH]
+   • SRE Practices [MID]
+   • Authentication & Authorization Concepts [MID]
+   • programming_general [MID]
+   • ai_ml_general [MID]
+   • Observability Practices [MID]
+   • Testing Practices [MID]
+   • Operational Frameworks [MID]
+   • REST API Practices [MID]
+   • Compliance Standards [MID]
+   • Development Process - Lifecycle [MID]
+   • Specialized Testing [MID]
+   • Development Process - Practices [MID]
+   • architecture_general [LOW]
+   • Testing Levels [LOW]
+   • Resilience Patterns [LOW]
+   • infrastructure_general [LOW]
+   • Programming Paradigms [LOW]
+   • ML Techniques [LOW]
+   • Data Visualization Practices [LOW]
+   • Storage & Network Concepts [LOW]
+   • Cloud Deployment Models [LOW]
+   • Performance & Load Testing [LOW]
+   • Messaging & Integration Patterns [LOW]
+   • Resilience & Availability [LOW]
+   • MLOps Practices [LOW]
+   • DB Operations [LOW]
+   • Deployment Strategies [LOW]
+   • etl_general [LOW]
+   • Data Pipeline Concepts [LOW]
+   • Memory & Systems Programming [LOW]
+   • DB Programming [LOW]
+   • UI/UX Practices [LOW]
+   • Architecture Patterns [LOW]
+   • Non-REST API Protocols [LOW]
+   • Scaling Strategies [VERY LOW]
+   • Code Principles [VERY LOW]
+   • Quality Engineering [VERY LOW]
+   • testing_general [VERY LOW]
+   • Frontend Rendering Concepts [VERY LOW]
+   • Testing Types [VERY LOW]
+   • Data Quality & Governance [VERY LOW]
+   • NLP Techniques [VERY LOW]
+   • Mobile Development Practices [VERY LOW]
+   • frontend_general [VERY LOW]
+   • Microservices Patterns [VERY LOW]
+   • AI Governance [VERY LOW]
+   • Concurrency Concepts [VERY LOW]
+   • LLM Practices [VERY LOW]
+   • Data Analysis Practices [VERY LOW]
+   • Mobile Architecture Patterns [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          STAFF LEVEL (8+ years)                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [VERY HIGH]: Java
+   └─ Systems Languages [HIGH]: C/C++, Rust
+   └─ Golang [HIGH]: Go
+   └─ Web Languages [MID]: JavaScript, TypeScript
+   └─ Low-Level Languages [LOW]: Assembler
+   └─ Shell & Scripting Languages [LOW]: Unix Shell, Bash
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Apple Ecosystem Languages [LOW]: Objective-C, Swift
+
+II. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [VERY HIGH]: Kubernetes,
+      Google Kubernetes Engine, Amazon EKS, Azure Kubernetes Service, Red Hat
+      OpenShift
+   └─ Container Runtimes [VERY HIGH]: Docker
+   └─ Kubernetes Tooling [LOW]: Helm
+   └─ Kubernetes Policy Engines [LOW]: OPA
+   └─ Container Orchestration - Non-K8s [LOW]: Amazon ECS
+
+III. Authentication & Authorization
+   └─ Protocols & Standards [HIGH]: OAuth 2.0, SAML, OpenID Connect, SCIM,
+      JWT/JSON Web Token, LDAP, OpenID
+   └─ Privileged Access [MID]: CyberArk, HashiCorp Vault, Azure Key Vault, AWS
+      Secrets Manager
+   └─ Identity Providers [MID]: SailPoint, PingID, Keycloak, Microsoft Active
+      Directory, Auth0, Okta, Ping Identity PingAccess, Microsoft Entra
+      ID/Azure AD, ForgeRock
+
+IV. Infrastructure as Code
+   └─ Multi-Cloud Provisioning [HIGH]: Terraform
+   └─ Configuration Management [MID]: Ansible
+   └─ Cloud Provisioning - AWS [MID]: AWS CloudFormation, AWS CDK
+
+V. CI/CD
+   └─ CI/CD Platforms [HIGH]: GitHub Actions, Jenkins, JetBrains TeamCity,
+      GitLab CI/CD, Azure DevOps
+   └─ Deployment Tools [LOW]: Octopus Deploy
+
+VI. Databases
+   └─ SQL Dialects [MID]: SQL, PL/SQL
+   └─ Relational Databases [MID]: PostgreSQL, Oracle Database, MySQL
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+
+VII. Cloud Platforms
+   └─ aws_platform_services [LOW]: AWS Lambda (Serverless Compute), Amazon EC2
+      (Compute), Amazon S3 (Object Storage), AWS IAM/AWS Identity and Access
+      Management (IAM) (Identity & Access Management)
+   └─ azure_platform_services [LOW]: Azure Application Gateway (Load Balancer &
+      WAF)
+
+VIII. Security Tools & Practices
+   └─ Network Security [MID]: Firewalls
+   └─ SAST/DAST [MID]: Snyk, OWASP ZAP, Tenable, Qualys, Checkmarx, Black Duck
+   └─ Penetration Testing [MID]: Burp Suite, Ghidra, Frida
+   └─ Encryption & PKI [LOW]: AWS KMS, OpenSSL
+   └─ SIEM & Cloud Security [LOW]: Wiz
+
+IX. Systems & Infrastructure
+   └─ Unix Systems [MID]: Linux, Unix
+   └─ Windows Platforms [MID]: Microsoft Windows
+   └─ Other Operating Systems [MID]: macOS
+   └─ Build Systems [LOW]: Make
+   └─ Network Analysis [LOW]: Wireshark, tcpdump
+   └─ Virtualization [LOW]: VMware
+   └─ Linux Internals [LOW]: Linux Kernel
+
+X. Java Ecosystem
+   └─ Java ORM & Persistence [MID]: Hibernate
+   └─ Spring Modules [LOW]: Spring/Spring Core/Spring Framework
+   └─ Java Build Tools [LOW]: Maven, Gradle
+   └─ Java Microservice Frameworks [LOW]: Spring Boot, Dropwizard
+   └─ Java Enterprise Specs & APIs [LOW]: JEE/J2EE
+   └─ Java Testing Frameworks [LOW]: JUnit, Spock
+
+XI. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub, GitLab
+   └─ Legacy VCS [LOW]: Perforce Helix Core
+
+XII. Testing Frameworks & Tools
+   └─ Code Quality - SonarSource [MID]: SonarQube
+   └─ C++ Testing [LOW]: Google Test
+
+XIII. Monitoring & Observability
+   └─ Metrics & Monitoring - Open Source [LOW]: Prometheus/PromQL, Grafana
+   └─ Log Analytics Platforms [LOW]: Splunk/SPL, Sumo Logic
+   └─ Metrics & Monitoring - Commercial [LOW]: Datadog
+   └─ Metrics & Monitoring - Cloud Native [LOW]: Amazon CloudWatch
+
+XIV. Networking & Telecom
+   └─ Telecom Standards [LOW]: SIP
+   └─ Routing Protocols [LOW]: Routing
+   └─ Network Overlay & Segmentation [LOW]: Layer 3
+   └─ Transport Protocols [LOW]: TCP/IP
+
+XV. API Development & Integration
+   └─ Text & Document Data Formats [LOW]: YAML
+
+XVI. JavaScript & Node.js Ecosystem
+   └─ JavaScript Package Managers [LOW]: npm
+   └─ JavaScript Runtimes [LOW]: Node.js
+   └─ JavaScript Testing Frameworks [LOW]: Jest
+
+KNOWLEDGE CATEGORIES:
+   • CI/CD Practices [HIGH]
+   • System Design Practices [HIGH]
+   • Architecture Styles [HIGH]
+   • security_general [HIGH]
+   • Security Practices [HIGH]
+   • ai_ml_general [HIGH]
+   • Operational Frameworks [MID]
+   • SRE Practices [MID]
+   • Authentication & Authorization Concepts [MID]
+   • Programming Paradigms [MID]
+   • Development Process - Practices [MID]
+   • Development Process - Agile Methodologies [MID]
+   • devops_general [MID]
+   • architecture_general [MID]
+   • REST API Practices [MID]
+   • api_general [MID]
+   • Development Process - Lifecycle [MID]
+   • Cloud Deployment Models [MID]
+   • Non-REST API Protocols [MID]
+   • CS Fundamentals [MID]
+   • Specialized Testing [LOW]
+   • Deployment Strategies [LOW]
+   • Encryption & Cryptography [LOW]
+   • programming_general [LOW]
+   • Observability Practices [LOW]
+   • Resilience Patterns [LOW]
+   • Scaling Strategies [LOW]
+   • Mobile Development Practices [LOW]
+   • Microservices Patterns [LOW]
+   • infrastructure_general [LOW]
+   • Compliance Standards [LOW]
+   • Data Visualization Practices [LOW]
+   • ML Techniques [LOW]
+   • Testing Practices [LOW]
+   • Testing Levels [LOW]
+   • Data Quality & Governance [LOW]
+   • DB Operations [LOW]
+   • Data Pipeline Concepts [LOW]
+   • Storage & Network Concepts [LOW]
+   • Performance & Load Testing [LOW]
+   • Resilience & Availability [LOW]
+   • Memory & Systems Programming [LOW]
+   • Concurrency Concepts [LOW]
+   • analytics_general [LOW]
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core Security Specializations:
+                          ENTRY    JUNIOR    MID    SENIOR    STAFF
+IAM/Identity              11.1%     9.1%   42.3%    32.7%   31.4%
+Cloud/DevSecOps            0.0%    36.4%   23.4%    35.6%   42.9%
+Application Security      44.4%    21.2%   25.2%    19.2%   11.4%
+Infrastructure/Network    22.2%    33.3%    9.0%    12.5%   14.3%
+
+Auxiliary Capability Clusters:
+                          ENTRY    JUNIOR    MID    SENIOR    STAFF
+App Development Overlap    0.0%    51.5%   67.6%    61.5%   71.4%
+Monitoring & Observability 22.2%   24.2%   35.1%    38.5%   31.4%
+Databases                  0.0%    18.2%   33.3%    37.5%   37.1%
+Cryptography & Encryption  0.0%    15.2%   20.7%    26.9%    8.6%
+Compliance & Standards    33.3%    36.4%   17.1%    15.4%   11.4%
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                              ENTRY    JUNIOR      MID    SENIOR    STAFF
+------------------------------------------------------------------------------------
+Embedded & IoT                        MID      ABSENT      ABSENT ABSENT    ABSENT
+Programming Languages                 ABSENT   VERY HIGH   HIGH   VERY      VERY
+                                                                  HIGH      HIGH
+Containerization & Orchestration      ABSENT   HIGH        HIGH   VERY      VERY
+                                                                  HIGH      HIGH
+Security Tools & Practices            ABSENT   MID         LOW    LOW       MID
+Databases                             ABSENT   MID         MID    MID       MID
+Authentication & Authorization        ABSENT   MID         HIGH   HIGH      HIGH
+Systems & Infrastructure              ABSENT   MID         MID    MID       MID
+Networking & Telecom                  ABSENT   MID         LOW    MID       LOW
+Infrastructure as Code                ABSENT   MID         HIGH   HIGH      HIGH
+Cloud Platforms                       ABSENT   LOW         LOW    MID       LOW
+React Ecosystem                       ABSENT   LOW         MID    MID       ABSENT
+Version Control                       ABSENT   ABSENT      HIGH   MID       MID
+CI/CD                                 ABSENT   ABSENT      MID    MID       HIGH
+JavaScript & Node.js Ecosystem        ABSENT   ABSENT      MID    LOW       LOW
+Project Mgmt & Collaboration          ABSENT   ABSENT      MID    LOW       ABSENT
+Java Ecosystem                        ABSENT   ABSENT      MID    LOW       MID
+.NET Ecosystem                        ABSENT   ABSENT      LOW    LOW       ABSENT
+Monitoring & Observability            ABSENT   ABSENT      LOW    MID       LOW
+Messaging & Event Streaming           ABSENT   ABSENT      ABSENT MID       ABSENT
+Testing Frameworks & Tools            ABSENT   ABSENT      ABSENT ABSENT    MID
+API Development & Integration         ABSENT   ABSENT      ABSENT ABSENT    LOW
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

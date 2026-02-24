@@ -1,0 +1,447 @@
+================================================================================
+              /industries/fintech — Fintech
+    Payments, lending, neobanks, and digital financial services
+================================================================================
+
+WHAT IS FINTECH?
+
+Fintech is where software meets money. This industry covers companies
+building payments infrastructure, digital lending platforms, neobanks,
+insurance tech, wealth management tools, and financial APIs. In India,
+think Razorpay, PhonePe, Paytm, CRED, Zerodha, PolicyBazaar, and the
+engineering arms of traditional banks going digital. Globally, it's
+Stripe, Square, Plaid, and Revolut. India's UPI revolution has made this
+one of the most dynamic and well-funded engineering ecosystems in the
+country.
+
+The key distinction: fintech engineers build products that move real money.
+That means regulatory compliance, transaction safety, and fault tolerance
+are not nice-to-haves — they're non-negotiable. This shapes every aspect
+of the hiring landscape.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Fintech is the most backend-dominant industry in the Indian job market.
+Backend development at ~29% is a full 10 percentage points above the
+market-wide ~19%. Nearly three in ten roles are writing server-side code —
+APIs, payment processing pipelines, ledger systems, and transaction
+engines. No other industry we track comes close to this concentration.
+
+The second distinctive feature is Domain-Specific Development at ~11%,
+more than double the market-wide ~5%. These are roles that require
+financial domain knowledge: payment gateway integrations, lending rule
+engines, KYC/AML compliance systems, and regulatory reporting tools.
+Fintech doesn't just need engineers who can code — it needs engineers who
+understand money flows.
+
+Fullstack (~15%) sits just above the market average, while DevOps (~9%)
+and QA (~9%) are in line. AI/LLM at ~5% is below the market's ~7% — fintech
+has been slower to adopt AI in core products because the stakes of getting
+it wrong are regulatory, not just reputational.
+
+The employer mix is genuinely diverse. Established SMEs (~27%) lead —
+these are the Razorpays, Zerodhas, and dozens of profitable fintech
+product companies. MNC Non-Tech (~22%) represents banks and financial
+institutions (Goldman Sachs, JP Morgan, Barclays) building digital
+platforms. MNC Tech (~20%) contributes companies like Visa, Mastercard,
+and FIS building payments infrastructure. Indian Product Large companies
+like PhonePe and Paytm add ~7%. Soonicorns contribute ~8%. WITCH and GCC
+are each under 1% — this is emphatically a product industry, not a
+services play.
+
+Fintech skews senior: ~37% of roles are senior-level, above the market's
+~33%. Staff level at ~7% is also above average. Demand has been steady,
+with MNC Non-Tech's share growing in recent months as traditional
+financial institutions accelerate their India tech buildouts.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  ESTABLISHED SME  ·  ~27% of Fintech hiring                        │
+│  Razorpay, Zerodha, Pine Labs, Cashfree, Juspay, and dozens of    │
+│  profitable Indian fintech product companies                       │
+│                                                                      │
+│  Backend ~35%  ·  Fullstack ~14%  ·  Domain-Specific ~10%          │
+│  QA ~10%  ·  DevOps ~8%                                           │
+│                                                                      │
+│  The single largest employer class, and the most backend-heavy at  │
+│  ~35% — more than a third of their roles. These companies are      │
+│  building payment rails, lending engines, and financial APIs from  │
+│  scratch. Domain-Specific at ~10% reflects the regulatory and      │
+│  compliance engineering fintech demands. QA at ~10% is healthy,    │
+│  driven by the zero-tolerance-for-bugs nature of financial         │
+│  software. This is the class most accessible to strong mid-level   │
+│  engineers and ambitious freshers — product work, real ownership,  │
+│  and a clear engineering culture.                                  │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC NON-TECH  ·  ~22% of Fintech hiring                           │
+│  Goldman Sachs, JP Morgan, Barclays, Deutsche Bank, Deloitte       │
+│                                                                      │
+│  Backend ~26%  ·  Fullstack ~24%  ·  DevOps ~10%                   │
+│  Enterprise Platforms ~9%  ·  QA ~8%                               │
+│                                                                      │
+│  Banks and financial institutions building digital platforms. The   │
+│  fullstack share at ~24% is notably higher than any other class —  │
+│  these firms need engineers who can build customer-facing banking   │
+│  portals end-to-end. Enterprise Platforms at ~9% includes core     │
+│  banking system integrations. AI/LLM at ~6% signals banks          │
+│  experimenting with AI for fraud detection and advisory tools.     │
+│  This class has been growing its share significantly, becoming     │
+│  one of the top employers in recent months. Pay is competitive,    │
+│  brand value is high, but the work can be more process-heavy than │
+│  at a startup.                                                     │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC TECH  ·  ~20% of Fintech hiring                               │
+│  Visa, Mastercard, FIS, Fiserv, and payments infrastructure cos    │
+│                                                                      │
+│  Backend ~21%  ·  Domain-Specific ~17%  ·  Fullstack ~15%          │
+│  DevOps ~9%  ·  AI/LLM ~7%                                        │
+│                                                                      │
+│  Domain-Specific at ~17% is the standout — the highest of any      │
+│  class. These are companies where financial domain knowledge is    │
+│  the core product: payment protocol implementations, card network  │
+│  processing, settlement systems. MNC Tech in fintech is not the    │
+│  same as MNC Tech in SaaS — here, the domain expertise matters as │
+│  much as the coding skill. AI/LLM at ~7% is the highest of any    │
+│  major class in fintech, suggesting these firms are leading AI     │
+│  adoption for fraud detection and risk scoring.                    │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  SOONICORN  ·  ~8% of Fintech hiring                               │
+│  Late-stage fintech startups (Series C+)                           │
+│                                                                      │
+│  Backend ~31%  ·  Fullstack ~18%  ·  QA ~12%  ·  Domain ~12%      │
+│                                                                      │
+│  Backend-and-domain-heavy, mirroring the SME pattern but with more │
+│  venture capital behind it. QA at ~12% is above average — these    │
+│  companies are scaling fast and need testing infrastructure.       │
+│  AI/LLM at just ~2% is notably low, confirming that growth-stage  │
+│  fintech companies prioritize payment reliability over AI          │
+│  experimentation. Data Analytics at ~4% is the highest of any      │
+│  class — these companies are data-rich and investing in business   │
+│  intelligence.                                                     │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  INDIAN PRODUCT LARGE  ·  ~7% of Fintech hiring                    │
+│  PhonePe, Paytm, CRED, and similar scaled fintech platforms        │
+│                                                                      │
+│  Backend ~32%  ·  DevOps ~20%  ·  Generalist SWE ~9%              │
+│  Domain ~8%  ·  QA ~6%  ·  Mobile ~6%                             │
+│                                                                      │
+│  DevOps at ~20% is the highest of any class — these are companies  │
+│  operating at massive transaction scale where uptime is everything.│
+│  Generalist SWE at ~9% reflects the MAANG-like hiring approach of │
+│  India's largest fintech companies. Backend at ~32% confirms the   │
+│  industry pattern. Mobile at ~6% makes sense — these are consumer- │
+│  facing payment apps. The fullstack share at just ~4% is           │
+│  strikingly low — large fintech companies prefer specialists over  │
+│  generalists.                                                      │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  STARTUP FUNDED + STARTUP EARLY  ·  ~9% combined                   │
+│                                                                      │
+│  Funded Startups (~5%): The most role-diverse class. Backend ~24%, │
+│  QA ~14%, Frontend ~11%, DevOps ~11%, AI/LLM ~9%. These startups  │
+│  need the full product stack and are more willing to experiment    │
+│  with AI than larger fintech companies.                            │
+│                                                                      │
+│  Early Startups (~4%): Backend-extreme at ~51% — half their roles  │
+│  are backend. Domain-Specific at ~15% is also high. These are tiny │
+│  teams building the core payment or lending engine first, with     │
+│  everything else coming later. High risk, high ownership.          │
+│                                                                      │
+│  LALA (~3%): Enterprise Platforms at ~28% — the highest of any     │
+│  class. These are small firms doing core banking integrations and  │
+│  financial platform configurations.                                │
+│                                                                      │
+│  Unicorn (~3%): Domain-Specific leads at ~23%, with strong mobile  │
+│  (~15%) and data engineering (~11%). These are the Credits and     │
+│  PolicyBazaars with mature product lines needing specialized       │
+│  domain engineers.                                                 │
+│                                                                      │
+│  WITCH (~0.5%) and GCC (~0.5%) are effectively absent. Fintech    │
+│  does not outsource its engineering to services companies.         │
+└──────────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: ROLE DEMAND — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BACKEND DEVELOPMENT  ·  ~29%
+
+The defining role of fintech, and the highest backend concentration of
+any major industry. At mid-level (~30%), senior (~30%), junior (~22%),
+and staff (~25%), backend is the #1 profile at every seniority band
+without exception. Early Startups are extreme at ~51% backend. The work
+is payment processing, transaction APIs, ledger systems, and
+microservices handling financial data with strict consistency guarantees.
+Java and Go dominate; Python is less common here because fintech values
+type safety and performance. If you can build reliable, high-throughput
+backend systems, fintech is probably the strongest job market for you in
+all of Indian tech. The demand is rock-steady across weeks.
+
+FULLSTACK DEVELOPMENT  ·  ~15%
+
+Just above the market average of ~14%. MNC Non-Tech leads at ~24% (banks
+building digital portals), while Soonicorns (~18%) and MNC Tech (~15%)
+follow. At junior level, fullstack is ~18% — the #2 entry path after
+backend. Fullstack in fintech means building dashboards for merchants,
+admin panels for lending operations, and customer-facing financial
+tools. It's legitimate product work with real users. Demand is stable.
+
+DOMAIN-SPECIFIC DEVELOPMENT  ·  ~11%
+
+This is fintech's signature role — more than double the market-wide ~5%.
+Domain-Specific means payment gateway integrations, KYC/AML compliance
+engines, lending rule systems, regulatory reporting, and financial
+protocol implementations. MNC Tech leads at ~17%, followed by Early
+Startups (~15%) and Unicorns (~23%). At staff level, Domain-Specific is
+~14%, the #3 staff profile — confirming this is a deep career track, not
+a transitional role. If you develop financial domain expertise alongside
+your coding skills, you become very hard to replace. This is fintech's
+moat-building role.
+
+DEVOPS & PLATFORM ENGINEERING  ·  ~9%
+
+Right at market average. But Indian Product Large companies (PhonePe,
+Paytm) hire DevOps at ~20% — the highest of any class — because
+transaction-scale infrastructure demands exceptional reliability. At
+staff level, DevOps is ~16%, the #2 staff profile. DevOps in fintech is
+not generic cloud work — it's building payment systems that handle
+millions of transactions with five-nines uptime. Funded Startups (~11%)
+and MNC Non-Tech (~10%) also have meaningful DevOps demand.
+
+QA & TESTING  ·  ~9%
+
+Right at market average (~9%). Concentrated in Soonicorns (~12%), Funded
+Startups (~14%), Unicorns (~13%), and Established SMEs (~10%). QA in
+fintech is high-stakes: you're testing payment flows, loan disbursement
+logic, and regulatory compliance paths. At junior level, QA is ~13%,
+the #3 entry path. But at staff level, it drops to ~3% — the usual
+pyramid. The difference in fintech is that QA automation skills
+(API testing, contract testing, payment simulation) are genuinely
+transferable to backend and DevOps roles.
+
+ENTERPRISE PLATFORMS  ·  ~5%
+
+Below the market-wide ~10%. Concentrated in MNC Non-Tech (~9%) and Lala
+(~28%). This is core banking system configuration — Temenos, Finacle,
+Oracle Banking — plus Salesforce for financial CRM. A viable track if
+you want to work in banking tech, but it's platform configuration, not
+software engineering.
+
+AI & LLM APPLICATIONS  ·  ~5%
+
+Below the market-wide ~7%. Fintech is cautious with AI because mistakes
+in financial products have regulatory consequences. MNC Tech (~7%) and
+MNC Non-Tech (~6%) lead — these are fraud detection, credit scoring, and
+risk assessment models. Funded Startups at ~9% are the most AI-forward.
+At staff level, AI/LLM jumps to ~11%, suggesting leadership roles are
+forming. At entry level, AI is ~22% (tiny sample), indicating some
+willingness to hire fresh AI talent. This will grow, but slowly.
+
+FRONTEND DEVELOPMENT  ·  ~5%
+
+Just at market average (~4%). Concentrated in Funded Startups (~11%) and
+Lala (~10%). Fintech prefers fullstack engineers over frontend
+specialists. At junior level, frontend is ~7%. A realistic entry path
+but not a strong long-term career in fintech specifically.
+
+DATA ENGINEERING  ·  ~5%
+
+Just below market average (~6%). Unicorns (~11%) and MNC Non-Tech (~5%)
+are the main employers. Fintech companies generate enormous transaction
+data — building pipelines for analytics, fraud detection, and regulatory
+reporting is real work. Steady but not a defining role.
+
+MOBILE DEVELOPMENT  ·  ~3%
+
+Just above market average (~3%). Concentrated in Unicorns (~15%), Funded
+Startups (~8%), and Indian Product Large (~6%). Consumer fintech apps
+(payment apps, neobanks) need mobile engineers, but the volume is thin.
+
+NOTABLE GAPS
+
+Systems & Embedded Engineering at ~1% is far below market-wide ~9%.
+Fintech is pure software — no hardware, no embedded, no firmware.
+
+Generalist Software Engineer at ~2% is below market average. Fintech
+hires specialists, not generalists. You need to know your track.
+
+Data Science & ML at ~1% is thin. Fintech uses AI/LLM engineers for
+applied work, not data scientists for research.
+
+Security Engineering at ~1% is surprisingly low for an industry handling
+money. This may be because security is embedded in backend roles rather
+than staffed separately.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: SENIORITY STRUCTURE — WHO HAS A CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-Level:     ~46%  — Below market-wide ~52%. Fintech has a flatter
+                         distribution with more room at senior and staff
+                         levels than the average industry.
+
+  Senior-Level:  ~37%  — Above market-wide ~33%. Fintech values
+                         experience. Nearly four in ten roles are senior,
+                         reflecting the complexity and risk tolerance
+                         required in financial software.
+
+  Junior-Level:   ~9%  — Above market-wide ~8%. Slightly more junior-
+                         friendly than average — a meaningful signal.
+
+  Staff-Level:    ~7%  — Well above market-wide ~6%. Fintech invests in
+                         technical leadership. Staff roles skew backend
+                         (~25%), DevOps (~16%), and Domain-Specific (~14%).
+                         The IC career ladder goes deep here.
+
+  Entry-Level:   ~1%  — Below market-wide ~2%. Genuine entry-level roles
+                         are scarce in formal postings. The tiny sample
+                         shows fullstack and mobile as entry profiles.
+
+WHAT THIS MEANS FOR FRESHERS
+
+Fintech's junior share at ~9% is above market average, which is good news.
+But the composition is demanding: backend at ~22% leads, followed by
+fullstack (~18%), QA (~13%), and DevOps (~10%). Domain-Specific is ~7% even
+at junior level, meaning some companies expect financial domain knowledge
+from relatively early on.
+
+Entry-level at ~1% is thin — formal postings barely target freshers. But
+fintech startups (Established SMEs and Funded Startups) frequently hire
+junior engineers through direct applications and referrals.
+
+Your most realistic entry path: target Established SMEs (Razorpay, Pine
+Labs, Cashfree-type companies) for backend or fullstack roles. These
+companies have the highest backend concentration (~35%) and are more
+willing to invest in junior talent than MNC Non-Tech banks (which skew
+heavily senior). Funded Startups are another option — they hire across
+more roles and have the highest AI/LLM share, but carry startup risk.
+
+Avoid targeting Indian Product Large (PhonePe, Paytm) as a fresher —
+their Generalist SWE and DevOps-heavy hiring patterns mirror MAANG's
+competitive bar.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: WHERE THE JOBS ARE — CITY CONCENTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Bangalore:   ~62% of Fintech postings
+               Median salary ~₹30L. Range ₹4L–₹112L.
+               Below the market-wide Bangalore concentration of ~65%,
+               meaning fintech is slightly more geographically distributed.
+               The median of ₹30L is just below market-wide ₹32L. The
+               ceiling of ₹112L is solid but lower than AI/ML Platforms
+               (₹200L) or SaaS (₹195L), reflecting fintech's flatter
+               compensation bands. Every employer class is present here.
+
+  Pune:        ~14% of Fintech postings
+               Median salary ~₹50L. Range ₹7L–₹88L.
+               The big surprise. Pune's median of ₹50L is the highest
+               of any city in fintech — and dramatically above Pune's
+               market-wide median of ₹29L. This isn't because Pune pays
+               more generally. It's because fintech hiring in Pune skews
+               heavily senior, likely driven by the engineering centers
+               of a few large financial institutions. Don't expect ₹50L
+               as a fresher in Pune — this is a seniority-skew artifact.
+               But at ~14%, Pune is a genuinely significant fintech hub,
+               well above its market-wide ~8%.
+
+  Hyderabad:   ~8% of Fintech postings
+               Median salary ~₹29L. Range ₹14L–₹61L.
+               Right at its market-wide share. The floor of ₹14L (highest
+               of any city) confirms no entry-level hiring happens here.
+               Banks and MNC Tech offices drive the volume. Solid mid-
+               career market.
+
+  Delhi NCR:   ~6% of Fintech postings
+               Median salary ~₹36L. Range ₹7L–₹93L.
+               Right at market share. Gurgaon hosts several fintech
+               startups and bank tech offices. The median of ₹36L is
+               above Delhi's market-wide ₹31L — fintech pays a premium
+               in the NCR. A legitimate option for North India.
+
+  Chennai:     ~5% of Fintech postings
+               Median salary ~₹28L. Range ₹13L–₹83L.
+               Slightly below market share. Core banking and payments
+               companies (Temenos, FIS) have Chennai operations. The
+               floor of ₹13L suggests mostly mid-level roles.
+
+  Mumbai:      ~4% of Fintech postings
+               Median salary ~₹29L. Range ₹7L–₹68L.
+               You'd expect India's financial capital to lead fintech
+               hiring. It doesn't. Mumbai is only ~4%, barely above
+               market average. The reason: fintech engineering happens
+               in Bangalore and Pune, not where the banks have their
+               traditional HQs. Mumbai fintech roles skew toward product
+               management and business, not engineering.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. YES, TARGET FINTECH — IT'S ONE OF THE STRONGEST PRODUCT MARKETS.
+   Fintech's junior share (~9%) is above market average, WITCH and GCC are
+   essentially absent (meaning you're competing for product roles, not
+   service bench slots), and the employer mix is diverse. This is a
+   legitimate first-job industry for tier 2/3 engineers who can code.
+
+2. BACKEND IS THE KING — BUILD JAVA OR GO SKILLS.
+   Backend at ~29% is the highest of any major industry. Fintech favors
+   Java (Spring Boot) and Go for their type safety and performance. Python
+   is less dominant here than in SaaS or AI. Learn to build REST APIs with
+   proper transaction handling, database consistency patterns (ACID),
+   and idempotency — these are fintech table stakes.
+
+3. DOMAIN KNOWLEDGE IS YOUR MOAT.
+   Domain-Specific Development at ~11% is fintech's unique role. Learn how
+   payment gateways work, understand UPI settlement flows, read the RBI's
+   digital payments guidelines. An engineer who understands both code AND
+   money flows is worth two who only know code. This differentiation
+   compounds over your career — at staff level, domain roles are ~14%.
+
+4. TARGET ESTABLISHED SMEs AS YOUR FIRST EMPLOYER.
+   Razorpay, Pine Labs, Cashfree, Juspay, Simpl — these companies are
+   ~27% of fintech hiring, have the highest backend share (~35%), and
+   hire junior engineers who demonstrate strong fundamentals. They're
+   product companies with real engineering cultures. More accessible than
+   banks (MNC Non-Tech), more stable than early startups.
+
+5. BANGALORE FIRST, PUNE AS A STRONG SECOND.
+   Bangalore has ~62% of fintech roles. But Pune at ~14% is a genuine
+   alternative with strong salary data (the ₹50L median is seniority-
+   skewed, but even adjusted, Pune fintech pays well). Delhi NCR at ~6%
+   works for North India. Mumbai, despite being the finance capital, is
+   not a fintech engineering hub.
+
+6. THE MID-CAREER PLAY: SPECIALIZE IN PAYMENTS OR LENDING INFRASTRUCTURE.
+   Fintech's staff share (~7%) is above market average, and staff roles
+   concentrate in backend (~25%), DevOps (~16%), and Domain-Specific
+   (~14%). After 2-3 years of backend work, specialize in either payments
+   infrastructure (settlement systems, payment orchestration) or lending
+   tech (credit decisioning, underwriting engines). These specializations
+   command premium compensation and are extremely hard to hire for.
+
+7. AI IN FINTECH IS GROWING — BUT FROM A CAUTIOUS BASE.
+   AI/LLM at ~5% is below market average, but at staff level it's ~11%,
+   suggesting leadership is forming. Fraud detection, credit risk scoring,
+   and automated compliance are the use cases. If you combine backend
+   fintech experience with applied ML skills, you'll be positioned for
+   what's likely to be a significant growth area — just don't expect
+   fintech to move as fast on AI as SaaS or consumer tech.
+
+================================================================================
+                              END OF CONTENT
+================================================================================

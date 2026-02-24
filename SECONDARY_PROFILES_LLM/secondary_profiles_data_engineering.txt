@@ -1,0 +1,32 @@
+================================================================================
+SECONDARY PROFILES: Data Engineering
+================================================================================
+
+Differentiator: PIPELINE vs DATABASE FOCUS
+
+Core variants:
+  Data Platform / Pipeline  — Spark, Kafka, Snowflake, Airflow, ETL tools;
+                              builds and manages data pipelines and warehouses
+  Database-Centric DE       — Databases + cloud only; no big data/DWH/ETL/streaming;
+                              closer to DBA or database developer
+
+Auxiliary tags (layered on any variant):
+  Batch Processing          — Spark, Hadoop, Hive
+  Streaming / Real-Time     — Kafka, Flink, Kinesis
+  Cloud DWH / Lakehouse     — Snowflake, Databricks, BigQuery, Redshift, Delta Lake
+  ETL & Orchestration       — ADF, Glue, Informatica, Airflow
+  Cloud & Infrastructure    — AWS/Azure/GCP, Docker, Kubernetes, Terraform
+  NoSQL / Polyglot          — MongoDB, Cassandra, DynamoDB, Redis, Elasticsearch
+  BI / Reporting            — BI tools extending into visualization
+  DevOps / CI/CD            — Git, CI/CD, monitoring
+  ML / AI Adjacent          — MLOps, ML infra, LLM tooling
+  Data Governance & Quality — Data catalog, lineage, quality frameworks
+  App Development Overlap   — Java/Spring, .NET, React, Node.js (hybrid roles)
+
+Shared baseline (across all variants and tags):
+  Languages: Python, Java, SQL, JavaScript/TypeScript, C#, Shell/Bash, Go, C/C++
+  Data: SQL dialects, relational DBs, analytical DBs, cloud-native DBs
+  Tools: Git, issue tracking, Unix systems, pipeline orchestration
+  Knowledge: Data Pipelines, CS Fundamentals, System Design, DB Design,
+    Data Quality, CI/CD, Agile, Observability, Architecture Styles,
+    Messaging Patterns, Data Analysis, Security

@@ -1,0 +1,237 @@
+# Industry-tag-level job market snapshot for consumer_apps_lifestyle. All counts are per job posting. A posting with multiple industry tags counts in each tag file. Cross-tabulations show seniority vs profile and company class vs profile overlap. Includes city-wise salary distributions, weekly trends, and top companies in this industry.
+
+Total postings: 29
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION (29 postings)
+============================================================
+    Mobile Development: 8 (27.6%)
+    QA & Testing: 7 (24.1%)
+    Fullstack Development: 5 (17.2%)
+    Backend Development: 4 (13.8%)
+    DevOps & Platform Engineering: 2 (6.9%)
+    Data Science & ML: 1 (3.4%)
+    Frontend Development: 1 (3.4%)
+    Data Engineering: 1 (3.4%)
+
+============================================================
+SENIORITY DISTRIBUTION (29 postings)
+============================================================
+    MID LEVEL: 13 (44.8%)
+    SENIOR LEVEL: 7 (24.1%)
+    ENTRY LEVEL: 5 (17.2%)
+    JUNIOR LEVEL: 4 (13.8%)
+
+============================================================
+CITY × SALARY DISTRIBUTION (29 postings)
+============================================================
+
+  Chennai: 14 postings (48.3%)
+    Salary data available: 14 postings
+    Min salary range: 8.0 - 38.0 LPA
+    Max salary range: 17.0 - 60.0 LPA
+    Estimated salary — median: 40.0, avg: 35.0, min: 13.0, max: 49.0 LPA
+
+  Bangalore: 12 postings (41.4%)
+    Salary data available: 12 postings
+    Min salary range: 3.0 - 30.0 LPA
+    Max salary range: 5.0 - 45.0 LPA
+    Estimated salary — median: 12.0, avg: 14.9, min: 4.0, max: 38.0 LPA
+
+  Delhi NCR: 2 postings (6.9%)
+    Salary data available: 2 postings
+    Min salary range: 5.0 - 10.0 LPA
+    Max salary range: 10.0 - 19.0 LPA
+    Estimated salary — median: 10.5, avg: 10.5, min: 7.0, max: 14.0 LPA
+
+  Pune: 1 postings (3.4%)
+    Salary data available: 1 postings
+    Min salary range: 14.0 - 14.0 LPA
+    Max salary range: 22.0 - 22.0 LPA
+    Estimated salary — median: 18.0, avg: 18.0, min: 18.0, max: 18.0 LPA
+
+============================================================
+COMPANY CLASS DISTRIBUTION (29 postings)
+============================================================
+    UNICORN: 10 (34.5%)
+    LALA: 7 (24.1%)
+    ESTABLISHED_SME: 5 (17.2%)
+    STARTUP_FUNDED: 4 (13.8%)
+    STARTUP_EARLY: 2 (6.9%)
+    MNC_TECH: 1 (3.4%)
+
+============================================================
+SENIORITY × PRIMARY PROFILE
+============================================================
+
+  MID LEVEL (13 postings, 44.8% of industry):
+    Mobile Development 38.5%, DevOps & Platform Engineering 15.4%, QA & Testing 15.4%, Fullstack Development 15.4%, Data Science & ML 7.7%, Backend Development 7.7%
+
+  SENIOR LEVEL (7 postings, 24.1% of industry):
+    QA & Testing 57.1%, Backend Development 28.6%, Data Engineering 14.3%
+
+  ENTRY LEVEL (5 postings, 17.2% of industry):
+    Mobile Development 40.0%, Frontend Development 20.0%, QA & Testing 20.0%, Fullstack Development 20.0%
+
+  JUNIOR LEVEL (4 postings, 13.8% of industry):
+    Fullstack Development 50.0%, Backend Development 25.0%, Mobile Development 25.0%
+
+============================================================
+COMPANY CLASS × PRIMARY PROFILE
+============================================================
+
+  UNICORN (10 postings, 34.5% of industry):
+    QA & Testing 40.0%, Mobile Development 30.0%, Backend Development 20.0%, Data Science & ML 10.0%
+
+  LALA (7 postings, 24.1% of industry):
+    Fullstack Development 42.9%, Mobile Development 28.6%, Backend Development 14.3%, Frontend Development 14.3%
+
+  ESTABLISHED_SME (5 postings, 17.2% of industry):
+    Mobile Development 40.0%, QA & Testing 40.0%, Fullstack Development 20.0%
+
+  STARTUP_FUNDED (4 postings, 13.8% of industry):
+    Backend Development 25.0%, QA & Testing 25.0%, Fullstack Development 25.0%, Data Engineering 25.0%
+
+  STARTUP_EARLY (2 postings, 6.9% of industry):
+    DevOps & Platform Engineering 50.0%, Mobile Development 50.0%
+
+  MNC_TECH (1 postings, 3.4% of industry):
+    DevOps & Platform Engineering 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: COMPANY CLASS
+============================================================
+
+  2025-W44 (1 postings):
+    LALA 100.0%
+
+  2025-W45 (1 postings):
+    STARTUP_EARLY 100.0%
+
+  2025-W47 (1 postings):
+    LALA 100.0%
+
+  2025-W48 (1 postings):
+    STARTUP_FUNDED 100.0%
+
+  2025-W49 (2 postings):
+    STARTUP_FUNDED 100.0%
+
+  2025-W50 (1 postings):
+    LALA 100.0%
+
+  2025-W51 (1 postings):
+    LALA 100.0%
+
+  2026-W01 (1 postings):
+    ESTABLISHED_SME 100.0%
+
+  2026-W02 (8 postings):
+    ESTABLISHED_SME 37.5%, UNICORN 37.5%, STARTUP_FUNDED 12.5%, LALA 12.5%
+
+  2026-W03 (4 postings):
+    UNICORN 50.0%, MNC_TECH 25.0%, LALA 25.0%
+
+  2026-W04 (3 postings):
+    UNICORN 66.7%, STARTUP_EARLY 33.3%
+
+  2026-W05 (2 postings):
+    UNICORN 50.0%, ESTABLISHED_SME 50.0%
+
+  2026-W07 (2 postings):
+    UNICORN 50.0%, LALA 50.0%
+
+  2026-W08 (1 postings):
+    UNICORN 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2025-W44 (1 postings):
+    Mobile Development 100.0%
+
+  2025-W45 (1 postings):
+    Mobile Development 100.0%
+
+  2025-W47 (1 postings):
+    Mobile Development 100.0%
+
+  2025-W48 (1 postings):
+    Data Engineering 100.0%
+
+  2025-W49 (2 postings):
+    QA & Testing 50.0%, Fullstack Development 50.0%
+
+  2025-W50 (1 postings):
+    Fullstack Development 100.0%
+
+  2025-W51 (1 postings):
+    Frontend Development 100.0%
+
+  2026-W01 (1 postings):
+    Mobile Development 100.0%
+
+  2026-W02 (8 postings):
+    Mobile Development 37.5%, Backend Development 25.0%, Fullstack Development 25.0%, QA & Testing 12.5%
+
+  2026-W03 (4 postings):
+    Backend Development 50.0%, QA & Testing 25.0%, DevOps & Platform Engineering 25.0%
+
+  2026-W04 (3 postings):
+    DevOps & Platform Engineering 33.3%, Data Science & ML 33.3%, QA & Testing 33.3%
+
+  2026-W05 (2 postings):
+    QA & Testing 100.0%
+
+  2026-W07 (2 postings):
+    QA & Testing 50.0%, Fullstack Development 50.0%
+
+  2026-W08 (1 postings):
+    Mobile Development 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: SENIORITY
+============================================================
+
+  2025-W44 (1 postings):
+    JUNIOR LEVEL 100.0%
+
+  2025-W45 (1 postings):
+    ENTRY LEVEL 100.0%
+
+  2025-W47 (1 postings):
+    ENTRY LEVEL 100.0%
+
+  2025-W48 (1 postings):
+    SENIOR LEVEL 100.0%
+
+  2025-W49 (2 postings):
+    ENTRY LEVEL 100.0%
+
+  2025-W50 (1 postings):
+    MID LEVEL 100.0%
+
+  2025-W51 (1 postings):
+    ENTRY LEVEL 100.0%
+
+  2026-W01 (1 postings):
+    MID LEVEL 100.0%
+
+  2026-W02 (8 postings):
+    MID LEVEL 62.5%, JUNIOR LEVEL 25.0%, SENIOR LEVEL 12.5%
+
+  2026-W03 (4 postings):
+    SENIOR LEVEL 50.0%, MID LEVEL 50.0%
+
+  2026-W04 (3 postings):
+    MID LEVEL 66.7%, SENIOR LEVEL 33.3%
+
+  2026-W05 (2 postings):
+    MID LEVEL 50.0%, SENIOR LEVEL 50.0%
+
+  2026-W07 (2 postings):
+    SENIOR LEVEL 50.0%, JUNIOR LEVEL 50.0%
+
+  2026-W08 (1 postings):
+    MID LEVEL 100.0%

@@ -1,0 +1,414 @@
+================================================================================
+              /companies/gcc — GCC
+                    Walmart Labs, Target India, JPMC Tech, Goldman GCC
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: COMPANY CLASS POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GCC is where Fortune 500 companies run their real engineering out of India —
+not outsourced maintenance, but first-party product development on systems
+that process billions in transactions. Roughly three in ten roles are backend
+development, another one in six is fullstack, and data engineering (~9%) runs
+well above the market average. The engineering work here is building and
+operating the platforms behind Walmart's supply chain, Target's inventory
+systems, JP Morgan's trading infrastructure, and Goldman's risk engines.
+This class is defined by a single idea: applying serious software engineering
+to traditional industry problems at enormous scale.
+
+The hiring shape skews experienced. Mid-level (~45%) and senior (~38%)
+together account for more than eight in ten postings. Staff-level (~12%) is
+double the market average. Entry-level is functionally zero — one posting
+out of 817. This is not where freshers walk in; this is where 3-8 year
+engineers build deep careers. Hiring volume has been steady-to-growing, with
+weekly postings climbing from the 24-50 range in late 2025 to 80-160 in
+January-February 2026. GCC demand is structurally expanding, not cycling.
+Geographically, this is a Bangalore-dominated story (~67%), with Hyderabad,
+Chennai, and Mumbai splitting the remainder.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHAT THEY HIRE FOR — ROLE PROFILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Backend Development (~30%) is the dominant role, running well above the
+market average (~18.5%). At GCC, backend means building the transactional
+engines, APIs, and microservice architectures that power retail checkout,
+payment processing, portfolio management, and trade execution. The retail
+and e-commerce segments — which together define two-thirds of GCC hiring —
+both concentrate backend at ~31-32%. The remarkable thing about backend at
+GCC is its consistency across seniority: ~29% at mid, ~31% at senior, ~32%
+at staff. It doesn't thin out as you climb — it's the dominant role at every
+level. Weekly share has been stable at 20-40%, with backend consistently
+the top role in every single week of the 12-week window. This is not a role
+that's trending — it's the structural backbone.
+
+Fullstack Development (~16%) is roughly in line with the market average
+(~13.8%) but plays a specific role at GCC. This is where internal tools,
+dashboards, and customer-facing portals get built — the operational software
+that banking and retail teams use daily. Fullstack concentrations run
+highest in the banking/finance segment (~22%) and wealth management (~19%).
+The seniority dynamics are revealing: fullstack is the single largest
+junior-level role at GCC at ~26%, but drops to ~15% at senior and ~6% at
+staff. This is the classic stepping-stone profile — the way in for early-
+career engineers, not the long-term destination. Fullstack has trended
+upward from ~5% in early weeks to a steady 16-22% in recent months.
+
+DevOps & Platform Engineering (~11%) runs above the market average (~8.5%).
+At GCC, DevOps means managing deployment pipelines, Kubernetes clusters,
+and infrastructure-as-code for massive enterprise systems that must meet
+financial-services-grade reliability. The e-commerce segment (~13%) and
+retail (~12%) are the heaviest DevOps consumers. The seniority pattern is
+a steady climb: ~7% at mid, ~15% at senior, ~13% at staff. DevOps at GCC
+is a senior career track, not a junior one — only ~7% of junior roles are
+DevOps here, compared to ~9.5% market-wide at junior.
+
+Data Engineering (~9%) is significantly above the market average (~5.5%).
+This is GCC's signature differentiator. Retail and e-commerce companies
+generate colossal data volumes — inventory feeds, transaction logs, customer
+behavior streams — and GCC India offices are where the pipelines, lakes,
+and warehousing infrastructure get built. The e-commerce segment
+concentrates data engineering at ~12%. At mid-level, data engineering holds
+~12% of roles, and it spikes to ~14% at staff — one of the highest staff-
+level concentrations of any role. This is a compounding career track at
+GCC. If you're good at building data infrastructure, GCC is one of the
+best places in the Indian market to do it.
+
+AI & LLM Applications (~7%) is roughly in line with the market (~6.4%),
+but the trajectory tells the real story. AI was a thin ~2-3% in the early
+weeks of the data window, then surged to ~13% in W04 before settling to
+~7% in recent weeks. GCC companies are actively building AI capabilities —
+the healthtech segment (~26% AI) and the staffing-tagged postings (~38% AI)
+show where early adoption is concentrated. At staff level, AI hits ~14%,
+making it the second-largest staff-level role alongside data engineering.
+The banking and wealth segments are still only ~3% AI, but the direction
+is clear: AI adoption is coming to financial services GCCs, and it's
+accelerating.
+
+Enterprise Platforms (~5%) is half the market average (~10.4%). GCC
+companies are large enough to build their own tooling rather than
+customize SAP or Salesforce. When enterprise platforms appear, it's
+concentrated in the IT consulting-tagged segment (~11%) and banking (~3%).
+Enterprise platforms peak at mid and senior (~5-7%) and thin at junior
+(~2%). Not a strong entry vector.
+
+Generalist Software Engineer (~4%) is above the market average (~2.9%).
+Within banking and wealth management segments, generalist holds ~10-11% —
+these are the "software engineer" titles at JP Morgan and Goldman where
+you're expected to work across systems as needed. Generalist is a
+meaningful junior-level entry point (~2%) but is really concentrated at
+mid-level (~7%). It drops to ~1% at senior, suggesting GCCs expect
+engineers to specialize by that point.
+
+Domain-Specific Development (~4%) sits near the market average (~4.9%).
+This covers specialized work: trade execution engines, inventory
+optimization algorithms, risk scoring models. The junior-level
+concentration is notable at ~13% — the second-largest junior role after
+fullstack — driven by banking and wealth management teams hiring juniors
+for domain-specific financial engineering work.
+
+Mobile Development (~4%) is above market (~2.7%). This is retail and
+banking app development — the Walmart app, banking mobile platforms.
+Mobile spiked to ~16% in W52 (likely a concentrated hire cycle) but
+has since settled to ~1-4% in recent weeks. Modestly present but not a
+major career track here.
+
+NOTABLE ABSENCES
+
+Systems & Embedded Engineering (~2.6%) is dramatically below the market
+average (~9.4%) and even further below MAANG (~14%). GCC companies are
+not building hardware or low-level firmware. If systems engineering is
+your strength, look at MAANG, MNC_TECH (Qualcomm, Nokia), or the
+hardware/semiconductor segment.
+
+QA & Testing (~2.4%) is thin — a quarter of its market-wide share (~9.3%).
+Like MAANG, GCC expects engineering teams to own quality. If QA is your
+profile, target WITCH, ESTABLISHED_SME, or MNC_NONTECH.
+
+Frontend Development (~2.8%) is below market (~4.3%). Frontend work gets
+absorbed into fullstack roles at GCC.
+
+Security Engineering (<1%) is nearly absent despite GCC's heavy financial
+services presence. Surprising, but the data is clear — dedicated security
+roles are rare. Security work likely gets handled by platform and DevOps
+teams or centralized at US headquarters.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: SENIORITY STRUCTURE — THE HIRING SHAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The shape is a top-heavy plateau. Two massive bands — mid-level and senior —
+sit nearly equal, with a thick staff layer on top and almost nothing below.
+
+  Mid-Level:     ~45%  — The largest band, but only by seven points over
+                         senior. Market-wide, mid-level is ~51%. GCC runs
+                         6 points below the market at mid — the gap is
+                         absorbed by senior and staff hiring.
+
+  Senior-Level:  ~38%  — This is where GCC stands apart. Market-wide,
+                         senior is ~34%. GCC over-indexes on senior hiring.
+                         Backend (~31%), DevOps (~15%), and fullstack (~15%)
+                         dominate the senior band. GCC companies are buying
+                         experienced talent to lead teams, not training
+                         freshers.
+
+  Staff-Level:   ~12%  — More than double the market average (~5.7%). This
+                         is exceptional. Backend (~32%), AI (~14%), data
+                         engineering (~14%), and DevOps (~13%) dominate at
+                         staff. GCC is one of the best places in the market
+                         to reach staff-level engineering roles in India.
+
+  Junior-Level:   ~6%  — Below market (~7.8%). Fullstack dominates at ~26%,
+                         followed by backend (~22%) and domain-specific
+                         (~13%). The junior door is narrow but it exists,
+                         and the path in is fullstack or backend.
+
+  Entry-Level:   ~0.1% — Functionally nonexistent. One posting in the entire
+                         dataset. GCC does not hire freshers. Period.
+
+The seniority mix has fluctuated week to week. Late 2025 (W49-W52) saw
+senior-level share spike to 40-52% of weekly postings, suggesting a wave
+of experienced hiring. Since W01, the mix has rebalanced toward mid-level
+(41-56%), but senior remains consistently above 27% every week. W06 shows
+a fresh senior surge (~45%), suggesting another experience-heavy hiring
+push. Staff-level share has been steady at 9-16% throughout — consistently
+present, never spiking.
+
+
+SENIORITY × ROLE SHIFTS
+
+Fullstack Development starts at ~26% at junior but drops to ~15% at senior
+and ~6% at staff. This is the clearest stepping-stone at GCC. Junior
+engineers enter through fullstack, then specialize. Market-wide, fullstack
+shows a similar but less dramatic decline (from ~11% junior to ~13% staff).
+At GCC, the drop is much steeper — if you enter as a fullstack junior, plan
+to pivot into backend, data engineering, or DevOps within 2-3 years.
+
+Data Engineering holds steady at ~12% at mid, drops slightly to ~6% at
+senior, then surges to ~14% at staff. This is the late-career escalator.
+Data engineering work becomes more architecturally important (and better
+compensated) as you gain seniority, and GCC is one of the best places in
+the market to ride this trajectory.
+
+DevOps & Platform Engineering grows from ~7% at mid to ~15% at senior and
+~13% at staff. This is a senior destination role — GCC DevOps work requires
+deep infrastructure expertise that only comes with years of experience. At
+junior level, DevOps is only ~7%, well below market-wide junior DevOps
+(~9.5%).
+
+AI & LLM Applications is thin at mid (~3%) but jumps to ~9% at senior and
+~14% at staff. GCC is hiring AI talent at the top, not the bottom. This
+is a role you grow into at GCC, or more likely, a role you bring expertise
+to from outside. Junior AI is ~9% — the fourth-largest junior role —
+suggesting some early-career doors exist for AI specialists.
+
+Domain-Specific Development peaks at junior (~13%) and collapses to ~3% at
+senior and ~1% at staff. Like MAANG, this is a mid-career plateau. The
+banking and wealth management segments drive this: junior engineers are
+hired for domain-specific financial engineering, but the role label
+disappears as they become backend or AI engineers at senior levels.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: INDUSTRY FOOTPRINT — WHERE THEY OPERATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Retail:  ~67%
+Two-thirds of GCC hiring carries a retail tag. This is Walmart Labs and
+Target India. The role distribution is backend-heavy (~31%), with strong
+DevOps (~12%) and data engineering (~11%). If you join a GCC, odds are
+you'll be working on inventory management, pricing engines, supply chain
+optimization, or in-store technology platforms. This is the heart of the
+GCC engineering identity in India. Retail's weekly share has trended down
+from ~91% in the early weeks to ~50-59% in recent weeks — not because
+retail is shrinking, but because banking and wealth management GCC hiring
+is growing and diluting the share.
+
+E-commerce & Marketplaces:  ~54%
+Heavily overlapping with retail (Walmart and Target are both retailers and
+e-commerce operators). The role mix is similar but with higher data
+engineering (~12%) and DevOps (~13%). E-commerce-tagged roles tend to be
+more technically demanding — real-time recommendation engines, search
+ranking, checkout flow optimization. Market-wide, e-commerce is only ~6%
+of postings; GCC's ~54% tells you this class is massively over-indexed on
+e-commerce engineering.
+
+Banking & Traditional Finance:  ~22%
+This is JP Morgan Chase and Goldman Sachs in India. Backend (~25%) and
+fullstack (~22%) dominate, with a notable generalist engineer share (~10%).
+Banking GCC work is about trade processing, risk management systems, and
+regulatory compliance engines. This segment has grown from ~2-4% of weekly
+postings in late 2025 to ~26-37% in recent weeks — a structural expansion,
+not a blip. Financial services GCCs are expanding their India engineering
+teams aggressively.
+
+Wealth Management & Wealthtech:  ~21%
+Almost entirely overlapping with banking — Goldman Sachs and JP Morgan's
+wealth management divisions. Backend (~28%) and fullstack (~19%) dominate.
+The generalist software engineer share (~11%) is the highest of any GCC
+industry segment, reflecting the "do whatever the team needs" hiring
+philosophy of Wall Street tech teams. Like banking, this tag has surged
+from ~2% to ~25-39% of weekly postings in recent weeks.
+
+IT Consulting Services:  ~18%
+This likely reflects the consulting and professional services arms of
+GCC parent companies (Accenture-style work within Walmart or Goldman's
+internal consulting teams). Enterprise platforms spike here (~11%),
+and it's the only GCC segment where enterprise platforms are meaningful.
+
+What's small: Healthtech (~3%) has appeared in recent weeks (W04-W06),
+suggesting a new GCC entrant or expansion. Insurance (~2%) is thin.
+Staffing (~2%) reflects contract roles.
+
+WHAT'S ABSENT: Fintech (~1%), SaaS (~1%), cloud infrastructure (~2%),
+hardware/semiconductors (<1%), automotive, edtech, and social media —
+all absent. GCC is not where you go to work on payments, cloud platforms,
+or consumer-facing tech products. This class serves traditional industry
+giants digitizing their operations, not technology-first companies.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: SALARY LANDSCAPE — CITY × COMPENSATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Salaries are blended across seniority levels. With mid-level (~45%) and
+senior (~38%) together holding ~83% of postings, and staff at ~12%, the
+overall median is pulled upward by the heavy senior and staff concentration.
+GCC pays at or near MAANG levels for experienced engineers — but the access
+point is different. You don't compete with a million college applicants;
+you compete with experienced engineers who already know distributed systems.
+
+  Bangalore:    ~67% of GCC postings
+                Median salary ~₹68L. Range ₹20L–₹165L.
+                The median is more than double the market-wide Bangalore
+                median (~₹32L) and actually exceeds MAANG Bangalore (~₹65L).
+                The ₹20L floor is the lowest of any GCC city, suggesting
+                some junior-adjacent roles exist. But the headline is the
+                ceiling: ₹165L for staff-level engineers. Bangalore is where
+                the broadest seniority spectrum exists and where the most
+                junior-level GCC roles are available.
+
+  Hyderabad:    ~11% of GCC postings
+                Median salary ~₹36L. Range ₹22L–₹61L.
+                A striking contrast to Bangalore. The median matches the
+                market-wide Hyderabad median (~₹29L) with a modest premium,
+                and the compressed range (₹22L-₹61L) signals that Hyderabad
+                GCC roles skew mid-level without much senior or staff
+                presence. If you see a GCC Hyderabad role, expect mid-level
+                compensation, not the ₹68L median you'd see in Bangalore.
+
+  Chennai:      ~9% of GCC postings
+                Median salary ~₹57L. Range ₹34L–₹98L.
+                Surprisingly high. The ₹34L floor is the highest of any GCC
+                city except Pune — meaning zero junior hiring in Chennai. The
+                median is double the market-wide Chennai median (~₹28L). The
+                ₹98L ceiling suggests meaningful staff-level presence. Chennai
+                GCC roles are senior-skewed and well-compensated.
+
+  Mumbai Region: ~8% of GCC postings
+                Median salary ~₹36L. Range ₹22L–₹101L.
+                Similar to Hyderabad in median but with a much wider range.
+                The ₹101L ceiling means some staff-level roles exist, but
+                the ₹36L median tells you most Mumbai GCC hiring is mid-
+                level. The market-wide Mumbai median is ~₹29L, so GCC pays
+                a modest 25% premium here.
+
+  Pune:         ~4% of GCC postings
+                Median salary ~₹38L. Range ₹22L–₹61L.
+                Small volume. Compressed range. Mid-level only. The ₹38L
+                median is above market (~₹29L) but well below Bangalore
+                and Chennai GCC medians.
+
+  Delhi NCR:    ~1% of GCC postings — effectively absent. The few roles
+                that exist show a ₹52L median with a wide range (₹26L-₹109L),
+                likely a handful of senior positions.
+
+COMPARISON NOTE: GCC's salary profile is bimodal. Bangalore (~₹68L median)
+pays at MAANG levels or above. Every other city pays ₹36-57L — still above
+market, but not in the same universe as Bangalore GCC. The market-wide
+mid-level median is ~₹29L; GCC's blended median across cities reflects
+the heavy senior/staff concentration. For a mid-level engineer, expect
+₹35-50L at most GCC offices, or ₹55-75L in Bangalore. At senior and staff,
+GCC compensation competes directly with MAANG — ₹80-165L is realistic for
+staff engineers at Walmart Labs or Goldman GCC in Bangalore.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER & EARLY-CAREER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THE HONEST ASSESSMENT: GCC does not hire freshers. Entry-level is 0.1%
+   of postings — one role out of 817. Junior is ~6%. The realistic entry
+   point is at 2-4 years of experience, targeting the mid-level band that
+   holds ~45% of all hiring. If you're graduating this year, GCC is a
+   year-three or year-four goal, not a year-one goal. Accept this and plan
+   accordingly.
+
+2. THE BEST ENTRY ROLE: Fullstack development. At junior level, ~26% of
+   GCC roles are fullstack — it's the single largest junior-level role,
+   well above market-wide junior fullstack (~11%). Backend is second at
+   ~22%. The sequence for a junior trying to break into GCC is clear:
+   get strong at fullstack development (React/Node or Angular/Java stacks),
+   particularly with experience building internal tools or dashboards for
+   data-heavy applications. That's what GCC fullstack actually means —
+   not pretty consumer UIs, but functional enterprise interfaces that
+   surface complex data.
+
+3. THE DEEP CAREER TRACK: Data engineering. It's ~12% at mid, ~6% at
+   senior (a temporary dip as the label shifts to architecture), then
+   surges to ~14% at staff. GCC is one of the best places in the Indian
+   market to build a data engineering career. The retail and e-commerce
+   data volumes are genuinely massive, and the work compounds: pipeline
+   architecture, data governance, real-time analytics infrastructure. The
+   second long-term bet is DevOps & Platform Engineering (~7% at mid,
+   ~15% at senior, ~13% at staff), which follows a steep senior-track
+   trajectory.
+
+4. THE "DON'T COME HERE FOR" WARNING: Systems & Embedded Engineering
+   (~2.6% vs ~9.4% market-wide) is nearly absent. QA & Testing (~2.4%
+   vs ~9.3%) doesn't exist as a dedicated function. Frontend Development
+   (~2.8% vs ~4.3%) gets absorbed into fullstack. If systems engineering
+   is your profile, target MAANG or MNC_TECH. If QA is your profile,
+   target WITCH or MNC_NONTECH. If you're a frontend specialist, look at
+   IN_PRODUCT_L or STARTUP_FUNDED where frontend runs 5-7%.
+
+5. THE CITY STRATEGY: Bangalore is the only realistic target for early-
+   career GCC entry. It holds ~67% of all postings, has the widest salary
+   range (including a ₹20L floor that signals some junior hiring), and
+   is where Walmart Labs, Target India, and Goldman GCC all have their
+   largest India offices. Hyderabad (~11%) and Chennai (~9%) exist but
+   skew senior — their salary floors (₹22L and ₹34L respectively) tell
+   you junior hiring is thin to nonexistent there. Mumbai (~8%) is
+   mid-level only. Do not target Pune or Delhi NCR for GCC.
+
+6. THE STEPPING-STONE PLAY: Start at IN_PRODUCT_L (Flipkart, Swiggy,
+   Razorpay) or STARTUP_FUNDED in a backend or fullstack role. These
+   companies hire at junior level, give you exposure to high-scale
+   e-commerce and transactional systems (the exact domain GCC cares about),
+   and pay well enough (₹12-30L range) to build financial stability.
+   Spend 2-3 years building depth in backend microservices, data pipelines,
+   or Kubernetes-based deployment. Then target GCC's mid-level band. An
+   alternative path is through WITCH or MNC_TECH for 2-3 years if you
+   want financial services domain exposure (banking GCC hiring is
+   expanding rapidly). The key is: GCC's mid-level band (~45%) is the
+   realistic door, and it opens at 3-4 years of experience.
+
+7. THE EMERGING TREND: Financial services GCC hiring is the story.
+   Banking and wealth management tags have surged from ~2-4% of weekly
+   GCC postings in late 2025 to ~25-39% in recent weeks. JP Morgan and
+   Goldman are aggressively scaling their India engineering teams. AI
+   adoption is following: AI/LLM roles jumped from ~2% to ~13% in W04
+   and have settled at ~3-7% — early but directional. If you're building
+   your skillset now, combining backend or data engineering depth with
+   financial domain knowledge (payments, risk, trading systems) is the
+   highest-leverage combination for GCC. The retail GCC hiring base
+   (Walmart, Target) is mature and steady; the growth is in finance.
+   That's where the new seats are being created.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

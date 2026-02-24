@@ -1,0 +1,104 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "DevOps & Platform Engineering",
+  "core_distribution": {
+    "aggregate": {
+      "devops_cloud_native": "44.6%",
+      "devops_cicd": "23.5%",
+      "devops_sre": "15.6%",
+      "devops_infra_sysadmin": "14.3%",
+      "devops_network": "2.0%"
+    },
+    "ENTRY LEVEL": {
+      "devops_cloud_native": "34.6%",
+      "devops_infra_sysadmin": "30.8%",
+      "devops_sre": "26.9%",
+      "devops_cicd": "3.8%",
+      "devops_network": "3.8%"
+    },
+    "JUNIOR LEVEL": {
+      "devops_cloud_native": "37.8%",
+      "devops_infra_sysadmin": "26.5%",
+      "devops_sre": "18.5%",
+      "devops_cicd": "12.2%",
+      "devops_network": "5.0%"
+    },
+    "MID LEVEL": {
+      "devops_cloud_native": "40.9%",
+      "devops_cicd": "29.5%",
+      "devops_infra_sysadmin": "14.2%",
+      "devops_sre": "13.7%",
+      "devops_network": "1.7%"
+    },
+    "SENIOR LEVEL": {
+      "devops_cloud_native": "49.4%",
+      "devops_cicd": "20.8%",
+      "devops_sre": "16.4%",
+      "devops_infra_sysadmin": "11.8%",
+      "devops_network": "1.6%"
+    },
+    "STAFF LEVEL": {
+      "devops_cloud_native": "54.7%",
+      "devops_sre": "19.7%",
+      "devops_cicd": "11.7%",
+      "devops_infra_sysadmin": "11.7%",
+      "devops_network": "2.2%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_app_development": "75.3%",
+      "aux_cloud_services": "44.9%",
+      "aux_database_admin": "32.4%",
+      "aux_security": "28.2%",
+      "aux_ai_ml_infra": "12.7%",
+      "aux_messaging": "12.6%",
+      "aux_big_data_infra": "7.9%"
+    },
+    "ENTRY LEVEL": {
+      "aux_app_development": "69.2%",
+      "aux_cloud_services": "50.0%",
+      "aux_security": "30.8%",
+      "aux_database_admin": "19.2%",
+      "aux_ai_ml_infra": "15.4%",
+      "aux_big_data_infra": "7.7%",
+      "aux_messaging": "3.8%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_app_development": "60.5%",
+      "aux_cloud_services": "48.7%",
+      "aux_database_admin": "28.2%",
+      "aux_security": "24.4%",
+      "aux_messaging": "10.1%",
+      "aux_ai_ml_infra": "8.4%",
+      "aux_big_data_infra": "8.0%"
+    },
+    "MID LEVEL": {
+      "aux_app_development": "76.8%",
+      "aux_cloud_services": "40.7%",
+      "aux_database_admin": "30.3%",
+      "aux_security": "25.9%",
+      "aux_ai_ml_infra": "12.4%",
+      "aux_messaging": "9.3%",
+      "aux_big_data_infra": "7.1%"
+    },
+    "SENIOR LEVEL": {
+      "aux_app_development": "75.6%",
+      "aux_cloud_services": "47.4%",
+      "aux_database_admin": "34.1%",
+      "aux_security": "30.4%",
+      "aux_messaging": "14.9%",
+      "aux_ai_ml_infra": "13.7%",
+      "aux_big_data_infra": "8.2%"
+    },
+    "STAFF LEVEL": {
+      "aux_app_development": "81.2%",
+      "aux_cloud_services": "56.1%",
+      "aux_database_admin": "44.4%",
+      "aux_security": "37.7%",
+      "aux_messaging": "26.5%",
+      "aux_ai_ml_infra": "14.3%",
+      "aux_big_data_infra": "11.2%"
+    }
+  }
+}

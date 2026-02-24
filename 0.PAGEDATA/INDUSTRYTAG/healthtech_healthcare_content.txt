@@ -1,0 +1,455 @@
+================================================================================
+            /industries/healthtech-healthcare — Healthtech / Healthcare
+       Digital health, telemedicine, hospital tech, and healthcare services
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Healthtech is the QA-heaviest product engineering industry in the market. QA
+& testing at ~16% is nearly double the market average (~9%). When patients'
+health data and clinical decisions depend on your software, testing isn't a
+nice-to-have — it's regulatory survival. That one number tells you more about
+this industry's character than anything else.
+
+Beyond QA, the core of the work is fullstack development (~22%) and backend
+(~15%). But notice: backend here at ~15% is well below the market's ~19%.
+Healthtech isn't building high-throughput transaction engines or distributed
+commerce platforms. It's building electronic health records, telemedicine
+portals, appointment booking systems, hospital management dashboards, and
+patient-facing apps — products where the user interface matters as much as
+the server logic. That's why fullstack dominates and why domain-specific
+development (~8%) runs at well above the market average (~5%).
+
+The employer landscape is SME-first. Established SMEs own a third of all
+hiring (~33%), followed by MNC Tech (~17%) and MNC Non-Tech (~17%). Together
+with soonicorns (~11%) and funded startups (~9%), the industry is a mix of
+specialized healthtech product companies and tech/consulting firms serving
+healthcare clients. MAANG is absent. WITCH is absent. This is a niche
+industry with niche employers.
+
+Healthtech is a small industry by volume — less than 3% of the overall job
+market. Hiring is steady but not growing dramatically. Don't come here
+expecting a flood of openings. Come here because you want to build software
+that matters in a domain where getting it wrong has real consequences.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  ESTABLISHED SMEs  ·  ~33% of healthtech hiring                    │
+│  Companies like Practo, 1mg, MFine, PharmEasy, and mid-size        │
+│  health-tech product firms                                          │
+│                                                                      │
+│  QA & Testing ~26%  ·  Fullstack ~18%  ·  Backend ~17%             │
+│  Domain-Specific ~7%  ·  Data Engineering ~7%                      │
+│                                                                      │
+│  QA at ~26% is staggering — more than one in four roles. This is  │
+│  triple the QA share at soonicorns (~8%) and well above any other │
+│  employer class. These companies are building regulated health     │
+│  products where compliance testing, HIPAA-adjacent requirements,   │
+│  and data integrity validation are non-negotiable. If you're a     │
+│  QA engineer, healthtech SMEs are one of the richest markets in   │
+│  all of Indian tech. The fullstack + backend at ~35% combined     │
+│  confirms this is also a product engineering employer, not just a  │
+│  testing shop. SMEs have been consistently the top or near-top    │
+│  employer class and are the most accessible entry point.           │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC Tech  ·  ~17% of healthtech hiring                            │
+│  Companies like Philips, GE Healthcare, Siemens Healthineers,      │
+│  and similar                                                        │
+│                                                                      │
+│  QA & Testing ~20%  ·  Systems & Embedded ~19%  ·  Domain ~14%    │
+│  Fullstack ~13%  ·  Generalist ~9%                                 │
+│                                                                      │
+│  This is the medical devices and hospital equipment cluster.       │
+│  Systems & embedded at ~19% is massive — over 3x the industry    │
+│  average (~6%) and double the market average (~9%). These are     │
+│  roles building firmware for medical devices, imaging equipment    │
+│  software, and IoT-connected hospital hardware. Domain-specific   │
+│  at ~14% (vs ~8% industry) confirms deep healthcare specialization│
+│  — HL7/FHIR integrations, DICOM imaging protocols, and clinical  │
+│  data standards. Generalist at ~9% (vs ~3% industry) suggests    │
+│  these companies also hire broadly for general engineering needs.  │
+│  MNC Tech's share has been relatively stable.                      │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC Non-Tech  ·  ~17% of healthtech hiring                        │
+│  Companies like Deloitte, McKinsey, and large hospital/pharma      │
+│  chains building internal platforms                                 │
+│                                                                      │
+│  Fullstack ~28%  ·  Backend ~11%  ·  Data Engineering ~11%         │
+│  QA ~10%  ·  Enterprise Platforms ~7%                              │
+│                                                                      │
+│  Fullstack at ~28% is the highest of any employer class. These    │
+│  are consulting and healthcare corporations building internal      │
+│  portals — patient management systems, claims processing tools,   │
+│  and operational dashboards. Data engineering at ~11% (vs ~6%     │
+│  industry) is elevated, reflecting the data-heavy nature of       │
+│  healthcare operations. Enterprise platforms at ~7% (vs ~4%       │
+│  industry) hints at Salesforce Health Cloud and SAP                │
+│  implementations. Data analytics & BI at ~3% is double the        │
+│  industry average, confirming the reporting-and-insights focus.   │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  SOONICORN (Late-Stage Startups)  ·  ~11% of healthtech hiring     │
+│  Companies like Innovaccer, Niramai, CureFit, and similar          │
+│  Series C+ healthtech companies                                    │
+│                                                                      │
+│  Fullstack ~32%  ·  Backend ~24%  ·  Domain-Specific ~11%          │
+│  QA ~8%  ·  Mobile ~5%                                             │
+│                                                                      │
+│  Fullstack + backend at ~56% combined — the most product-         │
+│  engineering-heavy mix of any employer class here. These are       │
+│  companies building the core product, fast. Domain-specific at    │
+│  ~11% (vs ~8% industry) confirms healthcare-native engineering.   │
+│  Data science at ~4% (vs ~2.5% industry) is relatively elevated   │
+│  — likely ML for clinical decision support or diagnostics. If     │
+│  you want to build health products at a company with real traction│
+│  but startup velocity, soonicorns are the sweet spot. Their share │
+│  has been growing in recent months.                                │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  FUNDED STARTUPS  ·  ~9% of healthtech hiring                      │
+│  Series A/B VC-backed healthtech companies                          │
+│                                                                      │
+│  Fullstack ~37%  ·  Data Engineering ~15%  ·  DevOps ~8%           │
+│  QA ~7%  ·  Data Analytics & BI ~7%                                │
+│                                                                      │
+│  Fullstack at ~37% is the highest of any employer class in the    │
+│  entire industry. Lean teams, building v1 products, and they need │
+│  engineers who do everything from API to UI. Data engineering at   │
+│  ~15% is more than double the industry average — these startups   │
+│  are building health data pipelines from scratch. Data analytics  │
+│  & BI at ~7% is 4x the industry average (~1.7%), suggesting      │
+│  reporting and dashboards for healthcare providers are a core     │
+│  product feature. Backend is surprisingly low at ~5%, which means │
+│  the backend work is almost certainly folded into fullstack roles. │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  GCC  ·  ~5% of healthtech hiring                                  │
+│  Companies like Optum (UnitedHealth), Philips India, and similar   │
+│                                                                      │
+│  Fullstack ~27%  ·  Enterprise Platforms ~21%  ·  Backend ~21%     │
+│  AI & LLM ~18%                                                     │
+│                                                                      │
+│  AI & LLM at ~18% is dramatically above the industry average      │
+│  (~4%) — the highest AI concentration of any employer class here. │
+│  Healthcare GCCs are building AI-powered clinical tools: diagnostic│
+│  assistants, medical image analysis, patient triage systems.       │
+│  Enterprise platforms at ~21% (vs ~4% industry) suggests EHR      │
+│  system customization and integration work. Small slice of total  │
+│  hiring but technically interesting roles. GCC share has been      │
+│  growing notably.                                                   │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Others  ·  ~8% combined                                           │
+│  Early Startups (~4%), LALA (~2%), Indian Product (~2%)            │
+│                                                                      │
+│  Early startups show an interesting AI & LLM concentration (~15%) │
+│  alongside systems & embedded (~11%) — new healthtech ventures    │
+│  are building AI-first clinical tools or connected medical         │
+│  devices. LALA shops concentrate in systems & embedded (~25%) and │
+│  domain-specific development (~25%), likely consulting for medical │
+│  device firms. Indian product companies (companies like PhonePe,  │
+│  Flipkart aren't here — these are health-focused) show ~60%      │
+│  backend, suggesting specialized health platform engineering.      │
+│  MAANG and WITCH are entirely absent from healthtech.             │
+└──────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: ROLE DEMAND — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FULLSTACK DEVELOPMENT (~22%)
+The dominant role, at well above the market average (~14%). Healthtech is
+fullstack territory because the products demand it — you're building
+telemedicine video UIs, patient portals, clinical dashboards, and appointment
+booking flows that each need both frontend polish and backend robustness.
+Funded startups lead at ~37%, soonicorns at ~32%, MNC Non-Tech at ~28%. At
+entry level, a striking ~36% of openings are fullstack. At staff level, it's
+still ~23%. This is a career-track role in healthtech — you can ride it from
+entry to staff. Demand has been consistently strong and stable.
+
+QA & TESTING (~16%)
+This is healthtech's defining characteristic. At ~16%, QA is nearly double the
+market average (~9%). Established SMEs drive this at a jaw-dropping ~26%, and
+MNC Tech follows at ~20%. The work isn't just clicking through test cases —
+it's regulatory compliance testing, medical data validation, HIPAA and DISHA
+compliance verification, regression testing for clinical workflows, and
+ensuring that a dashboard displaying a patient's medication history never shows
+the wrong data. At junior level, QA is the single largest profile at ~24%.
+This is the most accessible entry point in healthtech, and it's a career with
+real substance here — not a dead end.
+
+BACKEND DEVELOPMENT (~15%)
+Below the market average (~19%), which is notable. Healthtech doesn't need the
+raw backend horsepower of e-commerce or fintech — it needs reliable,
+well-tested, compliant systems. SMEs lead at ~17%, soonicorns at ~24%. Much
+of the "backend" work in this industry gets absorbed into fullstack roles,
+especially at startups. Still a solid profile, but not the dominant one.
+
+DOMAIN-SPECIFIC DEVELOPMENT (~8%)
+Well above the market's ~5%. This is the healthcare-specialized engineering
+track: building HL7/FHIR integrations, DICOM viewers for medical imaging,
+clinical decision support systems, pharmacy management modules, and insurance
+claims processing engines. MNC Tech leads at ~14%, followed by soonicorns
+at ~11%. At senior level, domain-specific jumps to ~11%, confirming that
+healthcare domain expertise becomes more valued with experience. This is the
+hidden career accelerator — engineers who understand both code and clinical
+workflows are extremely hard to replace.
+
+DATA ENGINEERING (~6%)
+Slightly above the market average (~5.5%). Funded startups lead at ~15%, MNC
+Non-Tech at ~11%. Healthcare generates massive structured and unstructured
+data — patient records, lab results, imaging files, insurance claims. The data
+engineering work here involves building HIPAA-compliant pipelines, de-
+identification systems, and clinical data lakes. At staff level, data
+engineering rises to ~15%, indicating a clear path to technical leadership.
+
+SYSTEMS & EMBEDDED ENGINEERING (~6%)
+Below the market's ~9%, but heavily concentrated at MNC Tech (~19%) and LALA
+(~25%). This is the medical devices track — firmware for patient monitors,
+imaging equipment, connected health devices, and hospital IoT. If you want to
+work on embedded systems in healthcare, companies like Philips, GE Healthcare,
+and Siemens Healthineers are essentially the only employers. At entry level,
+systems & embedded claims ~18% of openings.
+
+DEVOPS & PLATFORM ENGINEERING (~5%)
+Below the market's ~8%. At staff level, DevOps jumps to ~13%, showing that
+platform reliability matters at the senior end. Healthcare platforms need
+high availability (a hospital system can't go down), but the scale is smaller
+than e-commerce or fintech, hence the lower overall share.
+
+AI & LLM APPLICATIONS (~4%)
+Below the market average (~6.7%), but concentrated in a few high-signal
+pockets. GCCs lead at ~18%, early startups at ~15%. The work: clinical AI
+assistants, medical image analysis, NLP for clinical notes, and diagnostic
+decision support. This is a growth area — AI's healthcare applications are
+expanding rapidly, and the GCC signal suggests global health companies are
+investing heavily in India-based AI teams.
+
+ENTERPRISE PLATFORMS (~4%)
+Below the market's ~10.5%. GCCs lead at ~21% — likely EHR system
+(Epic, Cerner) implementation and customization work. MNC Non-Tech at ~7%.
+At junior level, enterprise platforms hold ~3%. This is a niche track for
+people who want to specialize in health IT systems integration.
+
+NOTABLE GAPS
+
+Mobile Development at ~2.3% is below the market's ~2.7%. Surprising for an
+industry with patient-facing apps, but it suggests the mobile work is done
+by product companies not captured in this dataset or folded into fullstack.
+
+Security Engineering at under 1% is thin despite healthcare's sensitivity
+to data breaches. Security concerns in healthtech are likely handled within
+compliance and DevOps roles rather than as standalone positions.
+
+Data Analytics & BI at ~1.7% is above the market's ~0.5% — a small but
+notable signal that healthcare companies value reporting and analytics more
+than most industries.
+
+Generalist Software Engineer at ~3% matches the market (~2.8%), but look
+closely: at entry level, generalist is ~25% — the second-largest entry
+profile. MNC Tech also has ~9% generalist. Healthcare companies sometimes
+hire broadly and let people specialize.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: SENIORITY STRUCTURE — WHO HAS A CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-Level:     ~47%  — Below the market's ~52%. Healthtech has a slightly
+                         flatter seniority curve than most industries. The
+                         mid-level mix is fullstack (~23%), QA (~17%), and
+                         backend (~17%). Standard 2-5 year experience band.
+
+  Senior-Level:  ~30%  — Close to the market's ~33%. Fullstack (~18%),
+                         backend (~16%), and QA (~15%) lead. Domain-specific
+                         jumps to ~11% at this level, confirming that
+                         healthcare expertise is rewarded with seniority.
+
+  Junior-Level:  ~9%   — Above the market's ~7.6%. Good news for freshers.
+                         QA (~24%) is the dominant junior profile, followed
+                         by fullstack (~21%) and backend (~11%). Domain-
+                         specific is ~10% even at junior level.
+
+  Staff-Level:   ~7%   — Above the market's ~5.6%. Fullstack (~23%),
+                         backend (~15%), data engineering (~15%), DevOps
+                         (~13%), and QA (~13%) are the top staff profiles.
+                         Technical leadership exists here across multiple
+                         tracks.
+
+  Entry-Level:   ~6%   — This is exceptional. At ~6%, healthtech has nearly
+                         4x the market's entry-level share (~1.6%). Fullstack
+                         (~36%), generalist (~25%), and systems & embedded
+                         (~18%) dominate. This is one of the most entry-level-
+                         friendly industries in the entire market.
+
+
+WHAT THIS MEANS FOR FRESHERS
+
+Healthtech is one of the best industries for freshers. Period. Entry-level
+roles at ~6% are nearly 4x the market average, and junior roles at ~9% are
+above average too. Combined, entry + junior is about ~15% of all healthtech
+postings — versus roughly ~9% market-wide. This is not an accident: healthcare
+software is growing fast, the employer base is SME-heavy (which means less
+prestige-filtering in hiring), and the compliance-driven nature of the work
+creates demand for structured QA testing that fresh graduates can learn
+quickly.
+
+The entry-level mix is clear: fullstack (~36%) is the dominant need, followed
+by generalist software engineer (~25%) and systems & embedded (~18%). The
+generalist share is remarkable — one in four entry-level roles doesn't require
+a specific specialization. This is the "we'll train you" signal.
+
+At junior level, the picture shifts: QA (~24%) becomes the largest profile,
+followed by fullstack (~21%), backend (~11%), and domain-specific (~10%).
+
+Your realistic entry paths:
+
+1. QA at an Established SME. With ~26% of SME roles in QA and SMEs hiring a
+   third of the industry, this is the widest door. Learn manual and automated
+   testing, understand healthcare compliance basics, and you're hireable.
+
+2. Fullstack at a funded startup or soonicorn. Fullstack at ~37% of startup
+   roles and ~32% of soonicorn roles is enormous. Build a portfolio project
+   that shows a health-related dashboard or patient portal and you stand out.
+
+3. Generalist at MNC Tech. Companies like Philips and GE Healthcare hire ~9%
+   generalists. Apply as a generalist software engineer — they'll place you
+   based on team needs, which could be QA, embedded, or product development.
+
+4. Systems & embedded at MNC Tech. If you have embedded systems skills from
+   college projects, companies like Philips and Siemens Healthineers hire for
+   medical device engineering, and ~18% of entry-level roles are in this space.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: WHERE THE JOBS ARE — CITY CONCENTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Bangalore:   ~63% of healthtech postings
+               Median salary ~₹30L. Range ₹4L–₹75L.
+               Bangalore is dominant but slightly below its market share
+               (~63% vs ~65%). The median (~₹30L) is close to the market-
+               wide Bangalore median (~₹32L) — no significant premium.
+               The salary ceiling (~₹75L) is notably lower than many
+               industries, reflecting the SME-heavy employer base. Entry-
+               level roles do exist (floor at ₹4L). Bangalore is the
+               primary market but not as overwhelmingly so as in e-commerce
+               or fintech.
+
+  Hyderabad:   ~11% of healthtech postings
+               Median salary ~₹34L. Range ₹7L–₹88L.
+               Hyderabad slightly overindexes (~11% vs ~9% market). The
+               median (~₹34L) is above both the Bangalore healthtech median
+               and the market-wide Hyderabad median (~₹29L). The higher
+               ceiling (~₹88L) and elevated median suggest the Hyderabad
+               roles skew more senior — likely MNC Tech and GCC positions
+               at companies like Philips and Optum.
+
+  Delhi NCR:   ~11% of healthtech postings
+               Median salary ~₹34L. Range ₹7L–₹109L.
+               Delhi NCR overindexes significantly (~11% vs ~6.5% market).
+               The salary ceiling (~₹109L) is the highest of any city in
+               healthtech, and the median (~₹34L) is above the market's
+               Delhi median (~₹31L). Likely driven by healthcare consulting
+               firms and pharma company tech teams in Gurgaon.
+
+  Pune:        ~9% of healthtech postings
+               Median salary ~₹14L. Range ₹7L–₹50L.
+               Pune matches its market share (~9% vs ~8.5%) but the salary
+               profile is a red flag. The median of ~₹14L is less than half
+               the market-wide Pune median (~₹29L). This is one of the
+               lowest medians you'll see in any industry in any city. The
+               employer mix here almost certainly skews toward SMEs and LALA
+               shops hiring junior and entry-level engineers at low pay. If
+               you're in Pune and targeting healthtech, negotiate hard or
+               target the rare MNC Tech role.
+
+  Chennai:     ~4% of healthtech postings
+               Median salary ~₹32L. Range ₹6L–₹57L.
+               Chennai slightly underindexes (~4% vs ~6% market). Median
+               (~₹32L) is above the market's Chennai median (~₹28L),
+               suggesting the small healthtech presence here is driven by
+               higher-quality roles. Limited volume.
+
+  Mumbai:      ~2% of healthtech postings
+               Median salary ~₹27L. Range ₹14L–₹50L.
+               Thin presence. Mumbai's healthcare industry is enormous but
+               its engineering footprint is not. The roles here are likely
+               at a handful of pharma or hospital tech companies.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. SHOULD YOU TARGET HEALTHTECH AS YOUR FIRST JOB?
+   Yes — emphatically. Entry-level at ~6% is nearly 4x the market average,
+   and junior at ~9% is above average. The employer base is SME-heavy, which
+   means interviews that are practical rather than algorithm-puzzle-heavy.
+   The tradeoff: salaries are lower than in fintech or e-commerce, and the
+   employer names won't impress in the same way. But if you need to get your
+   foot in the door, healthtech is one of the widest doors in tech.
+
+2. QA IS YOUR HIGHEST-PROBABILITY ENTRY POINT.
+   QA at ~16% overall and ~24% of junior roles is the signature of this
+   industry. Learn Selenium, Postman, basic API testing, and understand
+   what compliance testing means in a healthcare context. Companies like
+   Practo, 1mg, and mid-size healthtech SMEs actively hire junior QA
+   engineers. This is not a dead-end role — healthcare QA is specialized
+   and valued.
+
+3. FULLSTACK IS THE HIGHEST-CEILING ENTRY POINT.
+   Fullstack at ~36% of entry-level and ~21% of junior roles gives you
+   multiple options. Build a project that shows you can build a patient
+   portal or health dashboard (React + Node.js + a PostgreSQL database).
+   Target funded startups and soonicorns where fullstack concentration
+   is 32-37%.
+
+4. ESTABLISHED SMEs ARE YOUR MOST ACCESSIBLE EMPLOYER.
+   At ~33% of hiring, healthtech SMEs are the largest employer class. Their
+   interviews are practical — they want to know if you can write clean code
+   and test it. Companies like Practo, PharmEasy, and similar mid-size
+   health-tech firms hire across QA, fullstack, and backend. Apply broadly.
+
+5. BANGALORE IS STILL DOMINANT, BUT NOT YOUR ONLY OPTION.
+   Bangalore at ~63% is the primary market, but Hyderabad and Delhi NCR at
+   ~11% each offer viable alternatives with good salary medians (~₹34L each).
+   Avoid Pune for healthtech specifically — the ₹14L median signals a low-
+   quality employer mix unless you've identified a specific MNC Tech role.
+
+6. THE MID-CAREER PLAY: DOMAIN SPECIALIZATION.
+   Healthcare domain knowledge is the rarest skill in this industry. After
+   2-3 years of fullstack or QA, invest in understanding HL7/FHIR standards,
+   clinical workflows, and healthcare compliance (HIPAA, DISHA). Domain-
+   specific development jumps to ~11% at senior level. Engineers who can
+   speak both "code" and "clinical" are the ones who reach staff level.
+
+7. AI IN HEALTHCARE IS SMALL TODAY BUT GROWING FAST.
+   AI & LLM at ~4% is below the market average, but GCCs at ~18% AI
+   concentration and early startups at ~15% tell you where it's headed.
+   If you build an AI project with a healthcare angle — medical image
+   classification, clinical NLP, or a symptom-checker chatbot — you'll be
+   targeting the fastest-growing niche in this industry. The GCC signal
+   especially suggests global health companies are scaling their India-based
+   AI teams.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

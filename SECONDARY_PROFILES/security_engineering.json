@@ -1,0 +1,119 @@
+{
+  "primary_profile": "Security Engineering",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["security_general", "System Design Practices", "CI/CD Practices", "CS Fundamentals", "SRE Practices", "Architecture Styles", "devops_general", "Development Process - Agile Methodologies", "ai_ml_general", "api_general", "Observability Practices", "programming_general", "Security Practices", "Development Process - Lifecycle", "REST API Practices", "Development Process - Practices", "Programming Paradigms", "architecture_general", "Resilience Patterns", "Testing Practices", "testing_general", "Authentication & Authorization Concepts"],
+    "Programming Languages": ["Python", "JVM Languages", "Golang", "Web Languages", "Systems Languages", "Shell & Scripting Languages"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "sec_iam_identity",
+        "name": "IAM / Identity Engineer",
+        "description": "Roles focused on identity and access management — OAuth 2.0, SAML, OpenID Connect, SCIM, Active Directory, SSO, RBAC. Building and managing authentication/authorization systems.",
+        "defining_categories": [
+          { "category": "Authentication & Authorization", "subcategories": null }
+        ],
+        "defining_knowledge": ["Authentication & Authorization Concepts"],
+        "defining_skills_hint": ["OAuth 2.0", "SAML", "OpenID Connect", "SCIM", "Active Directory", "Entra ID", "LDAP", "SSO", "RBAC", "MFA", "Zero Trust", "IAM", "CyberArk"]
+      },
+      {
+        "id": "sec_infra_network",
+        "name": "Infrastructure / Network Security Engineer",
+        "description": "Roles focused on securing infrastructure and networks — firewalls, IDS/IPS, SIEM, network security, penetration testing, encryption. Defensive and offensive security.",
+        "defining_categories": [
+          {
+            "category": "Security Tools & Practices",
+            "subcategories": ["Network Security", "Penetration Testing", "Encryption & PKI", "_general"]
+          },
+          { "category": "Systems & Infrastructure", "subcategories": null },
+          { "category": "Networking & Telecom", "subcategories": null }
+        ],
+        "defining_skills_hint": ["Firewalls", "IDS", "SIEM", "Network Security", "Burp Suite", "OpenSSL", "Penetration Testing", "AppArmor"]
+      },
+      {
+        "id": "sec_appsec",
+        "name": "Application Security Engineer",
+        "description": "Roles focused on securing applications — secure coding, threat modeling, SAST/DAST, OWASP, code review for security. Security embedded in the development process. Distinctively strong in performance engineering.",
+        "defining_categories": [
+          {
+            "category": "Security Tools & Practices",
+            "subcategories": ["SAST/DAST"]
+          }
+        ],
+        "defining_knowledge": ["Security Practices", "Specialized Testing", "Compliance Standards"],
+        "defining_skills_hint": ["Secure Coding", "Threat Modeling", "Security Testing", "Application Security", "OWASP", "Secure API Design", "Data Privacy", "PCI DSS"],
+        "additional_categories": {
+          "Knowledge": ["Performance & Load Testing"]
+        }
+      },
+      {
+        "id": "sec_cloud_devsecops",
+        "name": "Cloud Security / DevSecOps Engineer",
+        "description": "Roles focused on securing cloud infrastructure and CI/CD pipelines — cloud security posture, container security, IaC security, secret management. Security-focused platform engineering.",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null },
+          { "category": "Infrastructure as Code", "subcategories": null }
+        ],
+        "defining_knowledge": ["Operational Frameworks"],
+        "exclusions_hint": "Distinguished from DevOps by strong security knowledge overlay (Compliance Standards, Encryption, Security Practices)",
+        "defining_skills_hint": ["DevSecOps", "Secret Management", "Kubernetes", "Terraform", "AWS", "Azure", "GCP", "Docker"]
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_cryptography",
+        "name": "Cryptography & Encryption",
+        "description": "PKI, SSL/TLS, cryptographic protocols — deep crypto expertise",
+        "defining_knowledge": ["Encryption & Cryptography"],
+        "defining_skills_hint": ["Encryption", "PKI", "Cryptography", "SSL/TLS", "FIPS", "OpenSSL"]
+      },
+      {
+        "id": "aux_compliance",
+        "name": "Compliance & Standards",
+        "description": "Regulatory compliance — FIPS, PCI DSS, OWASP, data privacy",
+        "defining_knowledge": ["Compliance Standards"],
+        "defining_skills_hint": ["FIPS", "PCI DSS", "OWASP", "Data Privacy"]
+      },
+      {
+        "id": "aux_monitoring",
+        "name": "Security Monitoring & Observability",
+        "description": "Log analysis, SIEM, monitoring for security events",
+        "defining_categories": [
+          { "category": "Monitoring & Observability", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_app_development",
+        "name": "Application Development Overlap",
+        "description": "Java, React, Node.js — security engineers who also build application features",
+        "defining_categories": [
+          { "category": "Java Ecosystem", "subcategories": null },
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null },
+          { "category": ".NET Ecosystem", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_databases",
+        "name": "Database Security",
+        "description": "Database security, access control, encryption at rest",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If Authentication & Authorization dominates with IAM/identity skills (OAuth, SAML, OIDC, AD) -> sec_iam_identity.",
+    "step_2": "If Security Tools & Practices dominates with Systems/Networking (firewalls, IDS, pen testing, network security) -> sec_infra_network.",
+    "step_3": "If Cloud + Containers + IaC dominate with security knowledge overlay (DevSecOps, secret management) -> sec_cloud_devsecops.",
+    "step_4": "If security knowledge is primarily AppSec-oriented (secure coding, threat modeling, SAST/DAST, OWASP) -> sec_appsec.",
+    "step_5": "Tag auxiliary profiles independently.",
+    "note": "SecTools + Auth overlap is only 3/170 — IAM/identity engineers and infrastructure security engineers are completely different hires. AppSec engineers are developer-adjacent. Cloud/DevSecOps bridges security and platform engineering."
+  },
+  "ignored": {
+    "Knowledge": ["Specialized Testing", "infrastructure_general", "Testing Levels", "UI/UX Practices", "Operational Frameworks", "Cloud Deployment Models"],
+    "note": "Security engineering has the BROADEST language requirements of any profile — Python (26-74%), JVM (22-47%), Golang (14-46%), Web Languages (18-38%), Systems Languages (10-51%), and Shell (14-35%) all make PRIMARY across all 4 profiles. This reflects the diverse codebases security engineers must audit and protect. ai_ml_general at 8-33% reflects growing LLM/GenAI security concerns. AppSec distinctively needs Performance & Load Testing (18%) for Performance Engineering — security testing under load conditions."
+  }
+}

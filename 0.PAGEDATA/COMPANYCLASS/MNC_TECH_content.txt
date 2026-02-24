@@ -1,0 +1,393 @@
+================================================================================
+              /companies/mnc-tech — MNC TECH
+                    IBM, Cisco, Oracle, SAP, Qualcomm, VMware,
+                    Dell, Nokia, Intel, Juniper
+================================================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: COMPANY CLASS POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MNC_TECH is India's enterprise and systems engineering backbone. The role
+profile tells the story immediately: systems & embedded engineering leads
+at ~17% — nearly double the market average and the highest of any company
+class. Enterprise platforms (~13%) and DevOps (~10%) are both over-indexed.
+These are companies that build the chips, networking gear, databases, cloud
+platforms, and enterprise software that every other company runs on. If MAANG
+builds consumer-facing internet products and IN_PRODUCT_L builds Indian
+consumer apps, MNC_TECH builds the technology stack that both depend on.
+
+The hiring shape skews experienced: mid-level (~46%) and senior (~38%)
+together hold ~84% of all postings. Staff-level at ~7% is above market
+average. Junior is ~8% and entry is ~1.4% — accessible but not easy.
+Hiring volume is substantial, making this one of the largest company
+classes by total postings, with demand holding steady across the data
+window. Bangalore dominates at ~74%, with Pune (~10%) as a notable
+secondary hub — driven by the large Cisco, Dell, and Nokia offices there.
+
+The positioning: MNC_TECH is where you go to build the platforms, chips,
+and infrastructure that the rest of the industry takes for granted. The
+engineering is deeper, more specialized, and less visible than consumer
+product work — but it's the foundation everything else sits on.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHAT THEY HIRE FOR — ROLE PROFILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Systems & Embedded Engineering (~17%) is the flagship role — nearly double
+the market average (~9.4%) and the highest concentration of any major
+company class. At Qualcomm, this is chip design verification and firmware.
+At Cisco and Nokia, it's networking stack development. At Dell, it's
+storage controller firmware. At Intel, it's processor validation. The
+hardware/semiconductors segment concentrates systems at ~51% — half of all
+roles in that segment. Network security infrastructure hits ~43%. The
+seniority trajectory is the most striking in the entire class: ~20% at
+junior, ~14% at mid, ~17% at senior, and ~29% at staff. Systems &
+embedded is the deepest career track at MNC_TECH. It starts strong and
+becomes dominant at the top. At entry level, systems is ~21% — the
+second-largest entry role. If you have embedded or VLSI skills, this is
+your market.
+
+Backend Development (~15%) runs below the market average (~18.5%). Backend
+at MNC_TECH is different from backend at product companies — it's database
+internals at Oracle, cloud control plane services at VMware, or platform
+APIs at SAP. Less high-throughput web services, more deeply technical
+platform engineering. IT consulting (~16%), SaaS (~22%), and logistics
+(~33%) concentrate backend. The seniority pattern is flat: ~16% at mid,
+~16% at senior, ~14% at staff, ~14% at junior. Backend is a durable
+constant at every level — it doesn't spike or drop. It's a reliable
+career path, not a dramatic escalator.
+
+Enterprise Platforms (~13%) is the second-highest concentration after
+systems — well above the market average (~10.4%). This is SAP
+implementations, Oracle ERP customization, Salesforce integrations, and
+ServiceNow workflow engineering. IT consulting-tagged roles concentrate
+enterprise at ~23%, AI/ML platforms at ~24%, and cloud infrastructure at
+~18%. The seniority shape is mid-heavy: ~16% at mid, ~11% at senior,
+~8% at staff, ~11% at junior. Enterprise platforms peak in the mid-career
+band. At entry level, enterprise is ~5% — modest but present. If you're
+coming from a tier 2/3 college with SAP or Oracle training, MNC_TECH is
+where that skill has value.
+
+Fullstack Development (~12%) is below the market average (~13.8%). At
+MNC_TECH, fullstack means building internal tools, admin consoles, and
+management UIs for infrastructure products — not consumer-facing
+applications. SaaS (~13%), ERP (~30%), and IoT (~25%) drive fullstack
+demand. The seniority pattern holds steady at 12-13% from junior through
+senior, dropping to ~7% at staff. Fullstack is a durable mid-career
+profile here but doesn't scale to the top.
+
+DevOps & Platform Engineering (~10%) runs above the market average (~8.5%).
+At MNC_TECH, DevOps means CI/CD infrastructure for massive codebases, cloud
+platform operations at VMware or Oracle Cloud, and deployment automation
+for hardware-software products. SaaS (~15%) and cloud infrastructure
+(~16%) are the heaviest DevOps consumers. The seniority pattern shows a
+gentle climb: ~11% at mid, ~10% at senior, ~10% at staff, ~9% at junior.
+Flat and consistent — DevOps is a steady career at MNC_TECH without
+dramatic peaks or drops.
+
+QA & Testing (~7%) runs below the market average (~9.3%) but is more
+present than at MAANG (~1.8%) or GCC (~2.4%). Industrial manufacturing
+(~15%), healthtech (~20%), cybersecurity (~13%), and data analytics (~18%)
+are the heaviest QA consumers. At junior level, QA is ~8% — the fifth-
+largest junior role. QA thins to ~5% at staff. It's a functional entry
+point but, as everywhere, not a long-term career track.
+
+Data Engineering (~5%) is in line with the market (~5.5%). IT consulting
+(~8%) and cloud infrastructure (~7%) drive data engineering demand. The
+seniority pattern is slightly front-loaded: ~5% at mid, ~6% at senior,
+~4% at staff. Data engineering is present but not a strength of this class
+— GCC and MAANG offer deeper data engineering careers.
+
+AI & LLM Applications (~5%) is below the market average (~6.4%). When AI
+appears, it's in SaaS (~8%), data analytics (~12%), and developer tools
+(~8%) — more "AI features in enterprise products" than pure AI research.
+At staff level, AI rises to ~9%, suggesting these companies are investing
+in AI leadership for next-generation product features. At entry level,
+AI is ~4% — thin.
+
+Domain-Specific Development (~5%) is near market (~4.9%). Fintech (~18%),
+gaming (~36%), and pharma (~31%) concentrate domain-specific work. These
+are niche roles building specialized engines — payment gateways, game
+logic, pharmaceutical data models.
+
+NOTABLE ABSENCES
+
+Mobile Development (~1.8%) is thin — below market (~2.7%) and far below
+IN_PRODUCT_L (~10%). MNC_TECH doesn't build consumer mobile apps.
+
+Frontend Development (~3.2%) is below market (~4.3%). Frontend gets
+absorbed into fullstack at these companies.
+
+Data Science & ML (~1.6%) is low. The AI hiring at MNC_TECH is labeled
+"AI & LLM Applications" rather than data science — the shift from
+research to production AI is visible in the title distribution.
+
+Generalist Software Engineer (~2.3%) is near market (~2.9%), but at entry
+level it spikes to ~28% — the single largest entry-level role. MNC_TECH
+uses the generalist title heavily for campus hires who will be slotted
+into specific teams later. This is the actual fresher door.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: SENIORITY STRUCTURE — THE HIRING SHAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The shape is a senior-heavy plateau — similar to GCC but with a thicker
+staff layer, reflecting the deep specialization these companies need at
+the top.
+
+  Mid-Level:     ~46%  — Below the market average (~51%). Backend (~16%),
+                         enterprise platforms (~16%), systems (~14%), and
+                         fullstack (~13%) are roughly equal. No single role
+                         dominates mid-level — it's the most balanced role
+                         mix of any seniority band.
+
+  Senior-Level:  ~38%  — Above market (~34%). Systems (~17%), backend
+                         (~16%), and fullstack (~13%) lead. MNC_TECH
+                         over-indexes on senior hiring relative to the
+                         market. These companies need experienced engineers
+                         who understand deep technical domains.
+
+  Junior-Level:   ~8%  — In line with market (~7.8%). Systems (~20%),
+                         backend (~14%), fullstack (~12%), and enterprise
+                         (~11%) are the big four at junior. The systems
+                         share at junior is the highest of any role at any
+                         class — if you're a junior embedded/systems
+                         engineer, MNC_TECH is the single best market.
+
+  Staff-Level:    ~7%  — Above market (~5.7%). Systems at ~29% dominates
+                         staff — nearly a third of all staff roles are
+                         systems & embedded. Backend (~14%) and DevOps
+                         (~10%) follow. Staff at MNC_TECH is a systems
+                         engineer's destination.
+
+  Entry-Level:   ~1.4% — Below market (~1.7%). Generalist (~28%), systems
+                         (~21%), and data science (~20%) are the big three.
+                         The data science entry share is surprising and
+                         unique to MNC_TECH — no other class has ~20% of
+                         entry roles in data science. This likely reflects
+                         campus programs at companies like Intel or IBM.
+
+Seniority mix has been stable across the data window, with mid-level
+holding at 40-50% and senior at 33-41%. No visible structural shift.
+
+
+SENIORITY × ROLE SHIFTS
+
+Systems & Embedded Engineering goes from ~21% at entry to ~20% at junior,
+dips to ~14% at mid, rises to ~17% at senior, and peaks at ~29% at staff.
+This is the clearest compounding career track in the class. The mid-level
+dip is misleading — it reflects the influx of non-systems roles at mid-
+level, not a decline in systems work. Market-wide, systems goes from ~8%
+at entry to ~13% at staff; MNC_TECH's trajectory is much steeper.
+
+Enterprise Platforms peaks at mid-level (~16%) and declines to ~11% at
+senior and ~8% at staff. This is a structural plateau. Enterprise platform
+engineers at MNC_TECH hit a ceiling — the most senior architecture roles
+go to systems and backend engineers. Market-wide, enterprise follows a
+similar pattern, but the drop is less steep.
+
+Generalist Software Engineer is ~28% at entry, ~7% at junior, and <2%
+everywhere else. This is purely a fresher label. The ~28% entry share is
+the highest generalist entry concentration of any class — MNC_TECH is the
+class most likely to hire you as a "generalist" and then specialize you.
+
+Data Science & ML is ~20% at entry, ~1.3% at junior, and <2% beyond.
+Another entry-only signal. MNC_TECH hires data science graduates off
+campus, but the role label nearly vanishes as they get absorbed into AI/LLM
+or systems roles. If you have a data science degree, MNC_TECH will hire
+you — but you'll likely be doing something else within a year.
+
+QA & Testing holds ~6-8% from junior through mid, then drops to ~5% at
+staff. Flatter than at ESTABLISHED_SME or IN_PRODUCT_L, which suggests
+MNC_TECH QA is more specialized (hardware validation, protocol testing)
+and less of a stepping-stone.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: INDUSTRY FOOTPRINT — WHERE THEY OPERATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IT Consulting Services:  ~44%
+The largest segment — nearly half of MNC_TECH postings carry this tag.
+This reflects IBM's consulting arm, Oracle's implementation services,
+and SAP's professional services. Enterprise platforms dominate at ~23%,
+with backend (~16%) and fullstack (~13%) following. If you join MNC_TECH
+through the IT consulting door, you'll likely be doing ERP implementations,
+cloud migrations, or enterprise integration work.
+
+Cloud Infrastructure:  ~32%
+The second-largest segment. This is VMware's virtualization stack, Oracle
+Cloud, Dell's cloud storage, and IBM Cloud. Enterprise platforms (~18%),
+DevOps (~16%), and systems (~13%) dominate. Cloud infrastructure at
+MNC_TECH means building the platform, not just using it — a crucial
+distinction from roles at ESTABLISHED_SME or WITCH that consume cloud.
+
+AI/ML Platforms:  ~19%
+Enterprise platforms leads here at ~24%, which is counterintuitive until
+you realize this reflects companies embedding AI capabilities into
+existing enterprise products (SAP AI, Oracle AI, IBM Watson). Systems
+(~14%), backend (~12%), and DevOps (~12%) round it out. AI at MNC_TECH
+is "enterprise AI" — building AI features into platforms, not training
+foundation models.
+
+Hardware & Semiconductors:  ~18%
+Qualcomm, Intel, Nokia, Cisco — the chip and networking hardware companies.
+Systems & embedded at ~51% dominates. QA (~8%) is the second-largest
+role — hardware validation is a real discipline here. DevOps (~9%)
+reflects the increasingly software-driven verification and testing
+pipelines in semiconductor development.
+
+SaaS:  ~18%
+The software-products slice of MNC_TECH. Backend (~22%), DevOps (~15%),
+and fullstack (~13%) lead. This is Oracle's SaaS products, SAP's cloud
+offerings, and VMware's subscription services. The most "product
+engineering" segment within the class.
+
+Industrial Manufacturing:  ~7%
+Systems & embedded (~25%) and QA (~15%) dominate. These are companies
+building industrial automation, factory control systems, and
+manufacturing test equipment.
+
+What's below 5%: Fintech (~5%), cybersecurity (~5%), network/security
+infrastructure (~4%), developer tools (~3%), automotive (~3%), data
+analytics (~3%), IoT (~2%), and conglomerates (~2%) are all present but
+small. The long tail is diverse but thin.
+
+WHAT'S ABSENT: Food delivery (0%), social media (<1%), HR tech (<1%),
+wealth management (<1%), and banking (<1%). MNC_TECH operates in technology
+and industrial verticals. Consumer-facing and financial services
+engineering happens elsewhere.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: SALARY LANDSCAPE — CITY × COMPENSATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Salaries are blended across seniority levels. With mid-level (~46%) and
+senior (~38%) holding 84% of postings, the median reflects mid-to-senior
+compensation. MNC_TECH pays at or near market medians — a clear step below
+MAANG and GCC, but solidly above ESTABLISHED_SME.
+
+  Bangalore:    ~74% of MNC_TECH postings
+                Median salary ~₹32L. Range ₹12L–₹75L.
+                Right at the market-wide Bangalore median (~₹32L). The ₹12L
+                floor confirms junior/entry-level hiring exists. The ₹75L
+                ceiling reflects staff-level compensation for deep
+                specialists — respectable but well below MAANG's ₹195L.
+                Bangalore is where the volume and the broadest seniority
+                range exist.
+
+  Pune:         ~10% of MNC_TECH postings
+                Median salary ~₹29L. Range ₹18L–₹68L.
+                At market-wide Pune median (~₹29L). Pune is the strongest
+                secondary MNC_TECH hub — Cisco, Dell, and Nokia all have
+                significant Pune offices. The ₹18L floor means some junior
+                hiring happens here.
+
+  Hyderabad:    ~7% of MNC_TECH postings
+                Median salary ~₹29L. Range ₹11L–₹68L.
+                At market-wide Hyderabad median (~₹29L). The ₹11L floor is
+                the lowest of any MNC_TECH city, suggesting the most junior-
+                accessible roles may be here. Likely driven by IBM, Oracle,
+                or Dell Hyderabad offices.
+
+  Chennai:      ~4% of MNC_TECH postings
+                Median salary ~₹28L. Range ₹17L–₹64L.
+                At market-wide Chennai median (~₹28L). Modest volume. Dell
+                and Nokia have Chennai operations.
+
+  Delhi NCR:    ~3% of MNC_TECH postings
+                Median salary ~₹52L. Range ₹19L–₹71L.
+                The outlier — ₹52L is well above every other MNC_TECH city.
+                This signals a heavily senior-skewed sample in Delhi NCR.
+                The volume is small; don't read the ₹52L as a typical
+                compensation. It likely reflects a handful of senior-level
+                positions at IBM or SAP's NCR offices.
+
+  Mumbai Region: ~2% — small volume, ~₹29L median.
+
+  Kolkata:      <1% — negligible.
+
+COMPARISON NOTE: MNC_TECH pays at market-average levels. Bangalore median
+(~₹32L) matches the market, and secondary cities (₹28-29L) are in line.
+This is the mid-tier of the salary ladder — below MAANG (~₹65L), GCC
+(~₹68L), and IN_PRODUCT_L (~₹48L), but above ESTABLISHED_SME (~₹15L) and
+WITCH. The premium comes not in salary but in depth of engineering
+experience — the systems, infrastructure, and platform work at MNC_TECH
+builds skills that are highly valued at MAANG and GCC later.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER & EARLY-CAREER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THE HONEST ASSESSMENT: MNC_TECH is accessible to freshers, but through
+   narrow doors. Entry-level is ~1.4%, and junior is ~8%. The realistic
+   path is campus recruitment — Qualcomm, Cisco, Dell, and IBM all run
+   campus programs at engineering colleges. If you miss campus placement,
+   the junior band at 1-2 years of experience is the next window. The
+   bar is lower than MAANG but higher than ESTABLISHED_SME: you need
+   solid fundamentals in either systems/embedded (C, RTOS, hardware
+   interfaces) or backend (Java, cloud services).
+
+2. THE BEST ENTRY ROLES: Three paths. Generalist Software Engineer (~28%
+   of entry) is the widest door — MNC_TECH hires under this title and
+   specializes you later. Systems & Embedded (~21% of entry) is for
+   candidates with embedded, VLSI, or hardware skills — this is the
+   role where MNC_TECH hires more freshers than any other class. Data
+   Science & ML (~20% of entry) is the surprise — campus data science
+   hires are real here. At junior level, systems (~20%) dominates,
+   followed by backend (~14%) and fullstack (~12%).
+
+3. THE DEEP CAREER TRACK: Systems & Embedded Engineering. From ~21% at
+   entry to ~29% at staff — the steepest compounding trajectory in the
+   class. If you enter MNC_TECH through systems or embedded, you're on a
+   path that becomes more valuable (and harder to replicate) every year.
+   No other company class offers this depth in systems engineering.
+   Qualcomm firmware → MAANG systems engineering is one of the most
+   well-worn career paths in Indian tech for good reason.
+
+4. THE "DON'T COME HERE FOR" WARNING: Mobile Development (~1.8%) barely
+   exists. Frontend Development (~3.2%) is thin. If you're a mobile or
+   frontend developer, look at IN_PRODUCT_L or STARTUP_FUNDED. Data
+   Engineering (~5%) is present but unremarkable — GCC is better. If
+   you want pure consumer product work, MNC_TECH is the wrong class
+   entirely.
+
+5. THE CITY STRATEGY: Bangalore (~74%) is the primary target with the
+   widest seniority range. Pune (~10%) is the strongest secondary option
+   — the ₹18L floor confirms junior hiring, and the Cisco/Dell/Nokia
+   cluster makes it a genuine engineering hub. Hyderabad (~7%) has the
+   lowest salary floor (~₹11L), making it the most junior-accessible.
+   Avoid targeting Delhi NCR for early-career MNC_TECH — the volume is
+   tiny and skews heavily senior.
+
+6. THE STEPPING-STONE PLAY: MNC_TECH is both a destination and a
+   launchpad. If you're a systems/embedded engineer, start here and stay
+   — this class offers the deepest career path. If you're a backend or
+   DevOps engineer using MNC_TECH as a stepping stone to MAANG, spend
+   2-3 years building cloud infrastructure or platform engineering depth,
+   then target MAANG's mid-level band (~70% of MAANG hiring). The path
+   from Cisco DevOps or Oracle Cloud backend to Google or Amazon is well-
+   established. If you can't crack MNC_TECH directly, start at
+   ESTABLISHED_SME in a backend or systems role for 1-2 years, then move.
+
+7. THE EMERGING TREND: Enterprise AI integration is the structural shift.
+   AI/ML platforms is ~19% of industry tags, and enterprise platforms
+   companies are embedding AI into their products. The engineer who
+   understands both SAP/Oracle enterprise architecture and modern AI/ML
+   deployment is increasingly valuable. This isn't about becoming a
+   researcher — it's about knowing how to ship AI features inside
+   enterprise products. If you're building your skillset, the combination
+   of systems or platform engineering depth + AI deployment skills
+   positions you for the highest-growth roles at MNC_TECH over the next
+   3-5 years.
+
+
+================================================================================
+                              END OF CONTENT
+================================================================================

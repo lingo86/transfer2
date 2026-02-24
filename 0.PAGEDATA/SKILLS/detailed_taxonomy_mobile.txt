@@ -1,0 +1,740 @@
+================================================================================
+DOCUMENT 2: DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN)
+================================================================================
+Primary Profile: Mobile Development
+
+Data Source: Multiple postings | 5 Seniority Levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          ENTRY LEVEL (0 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Mobile Development
+   └─ Cross-Platform Mobile Frameworks [HIGH]: Flutter, React Native
+   └─ Android IDEs [HIGH]: Android Studio, Android SDK
+   └─ iOS IDEs & Tooling [HIGH]: Xcode, iOS SDK
+   └─ iOS Development Platforms [HIGH]: iOS
+   └─ Android Development Platforms [MID]: Android/AOSP
+   └─ iOS UI Frameworks [MID]: SwiftUI, UIKit
+   └─ ios_platform_frameworks [MID]: Core Data (iOS Persistence), GCD (iOS
+      Concurrency)
+   └─ android_platform_libraries [MID]: Android Framework (Android Core
+      Framework), Room (Android Local Database), Jetpack (Android Component
+      Library)
+   └─ Android UI & Layout [MID]: Jetpack Compose
+   └─ Android Lifecycle & Async [LOW]: LiveData
+
+II. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub
+
+III. Programming Languages
+   └─ JVM Languages [HIGH]: Kotlin, Java
+   └─ Web Languages [MID]: JavaScript, TypeScript
+   └─ Python [LOW]: Python
+   └─ Systems Languages [LOW]: C/C++
+   └─ Apple Ecosystem Languages [LOW]: Swift, Objective-C
+
+IV. Cloud Platforms
+   └─ Backend-as-a-Service [MID]: Google Firebase
+   └─ aws_platform_services [LOW]: AWS Lambda (Serverless Compute)
+
+V. Databases
+   └─ NoSQL Document Databases [MID]: MongoDB/MongoDB Atlas
+   └─ SQL Dialects [LOW]: SQL
+
+KNOWLEDGE CATEGORIES:
+   • programming_general [HIGH]
+   • CS Fundamentals [HIGH]
+   • Mobile Development Practices [HIGH]
+   • UI/UX Practices [HIGH]
+   • Development Process - Practices [HIGH]
+   • api_general [HIGH]
+   • Development Process - Agile Methodologies [MID]
+   • REST API Practices [MID]
+   • architecture_general [MID]
+   • Programming Paradigms [MID]
+   • CI/CD Practices [MID]
+   • Testing Levels [MID]
+   • Mobile Architecture Patterns [MID]
+   • Testing Types [MID]
+   • frontend_general [MID]
+   • Deployment Strategies [LOW]
+   • ai_ml_general [LOW]
+   • Non-REST API Protocols [LOW]
+   • Code Principles [LOW]
+   • Frontend Performance & Rendering [LOW]
+   • Specialized Testing [LOW]
+   • ML Paradigms [LOW]
+   • Testing Practices [LOW]
+   • Data Analysis Practices [LOW]
+   • testing_general [LOW]
+   • Architecture Styles [LOW]
+   • Resilience Patterns [LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        JUNIOR LEVEL (0-2 years)                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Mobile Development
+   └─ Cross-Platform Mobile Frameworks [HIGH]: Kotlin Multiplatform, Flutter,
+      React Native, Expo
+   └─ iOS Development Platforms [HIGH]: iOS
+   └─ Android IDEs [MID]: Android SDK, Android Studio
+   └─ iOS UI Frameworks [MID]: SwiftUI, UIKit
+   └─ iOS IDEs & Tooling [MID]: Xcode, iOS SDK, Instruments
+   └─ android_platform_libraries [MID]: Room (Android Local Database), Jetpack
+      (Android Component Library), Android Framework (Android Core Framework),
+      Android Core Services (Android Core Framework), SharedPreferences
+      (Android Local Storage)
+   └─ Android Lifecycle & Async [MID]: LiveData, WorkManager
+   └─ Android Development Platforms [MID]: Android/AOSP
+   └─ Android UI & Layout [MID]: Jetpack Compose, MotionLayout
+   └─ Android Networking Libraries [LOW]: Retrofit, OkHttp
+   └─ ios_platform_frameworks [LOW]: Keychain (iOS Secure Storage),
+      UserDefaults (iOS Local Storage), Cocoa (iOS Application Framework),
+      PDFKit (iOS PDF Rendering)
+   └─ Flutter State Management [LOW]: Riverpod, GetX
+   └─ iOS Dependency Managers [LOW]: Swift Package Manager, CocoaPods
+   └─ Android Image Loading Libraries [LOW]: Picasso
+   └─ Mobile Testing & Debugging Tools [VERY LOW]: Firebase Crashlytics
+   └─ iOS Networking [VERY LOW]: URLSession
+   └─ Android Dependency Injection [VERY LOW]: Koin
+   └─ Android Testing Frameworks [VERY LOW]: Espresso
+   └─ Android Graphics & Media [VERY LOW]: ExoPlayer/Media3
+   └─ Android Build & Tooling [VERY LOW]: ADB
+   └─ Android Profiling Tools [VERY LOW]: Android Profiler, Perfetto
+
+II. Programming Languages
+   └─ JVM Languages [HIGH]: Kotlin, Java
+   └─ Python [LOW]: Python
+   └─ Systems Languages [LOW]: C/C++
+   └─ Web Languages [LOW]: TypeScript, JavaScript, ECMAScript, PHP
+   └─ Apple Ecosystem Languages [LOW]: Swift, Objective-C
+   └─ Shell & Scripting Languages [LOW]: Ruby, Unix Shell, Lua, Bash
+   └─ Golang [VERY LOW]: Go
+
+III. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub
+
+IV. API Development & Integration
+   └─ Columnar & Binary Data Formats [MID]: Protocol Buffers (Protobuf)
+   └─ Text & Document Data Formats [LOW]: JSON
+   └─ Streaming Protocols [VERY LOW]: WebRTC
+
+V. CI/CD
+   └─ CI/CD Platforms [MID]: Jenkins, GitHub Actions, GitLab CI/CD, Bitrise
+
+VI. Cloud Platforms
+   └─ Backend-as-a-Service [LOW]: Google Firebase
+
+KNOWLEDGE CATEGORIES:
+   • programming_general [VERY HIGH]
+   • CS Fundamentals [VERY HIGH]
+   • Development Process - Practices [HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • api_general [HIGH]
+   • Testing Levels [HIGH]
+   • CI/CD Practices [HIGH]
+   • Mobile Architecture Patterns [HIGH]
+   • REST API Practices [HIGH]
+   • architecture_general [MID]
+   • Mobile Development Practices [MID]
+   • Programming Paradigms [MID]
+   • UI/UX Practices [MID]
+   • Observability Practices [MID]
+   • System Design Practices [MID]
+   • testing_general [MID]
+   • Development Process - Lifecycle [MID]
+   • SRE Practices [MID]
+   • Frontend Rendering Concepts [LOW]
+   • devops_general [LOW]
+   • Testing Practices [LOW]
+   • Testing Types [LOW]
+   • Architecture Styles [LOW]
+   • Resilience Patterns [LOW]
+   • ai_ml_general [LOW]
+   • infrastructure_general [LOW]
+   • Memory & Systems Programming [LOW]
+   • Non-REST API Protocols [LOW]
+   • security_general [LOW]
+   • Concurrency Concepts [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • frontend_general [LOW]
+   • Scaling Strategies [LOW]
+   • Frontend Architecture Patterns [LOW]
+   • DB Operations [LOW]
+   • Data Analysis Practices [LOW]
+   • Resilience & Availability [LOW]
+   • Statistical & Mathematical Foundations [LOW]
+   • Security Practices [LOW]
+   • Code Principles [LOW]
+   • Quality Engineering [VERY LOW]
+   • Data Visualization Practices [VERY LOW]
+   • ML Paradigms [VERY LOW]
+   • Performance & Load Testing [VERY LOW]
+   • DB Design [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          MID LEVEL (2-5 years)                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Mobile Development
+   └─ Cross-Platform Mobile Frameworks [HIGH]: React Native, Flutter, Kotlin
+      Multiplatform, Xamarin, Expo, Ionic, Apache Cordova/Capacitor
+   └─ iOS Development Platforms [MID]: iOS, CarPlay, watchOS
+   └─ Android IDEs [MID]: Android SDK, Android Studio
+   └─ Android Development Platforms [MID]: Android/AOSP, Android TV, Wear OS
+   └─ android_platform_libraries [MID]: Android Framework (Android Core
+      Framework), Jetpack (Android Component Library), Room (Android Local
+      Database), SharedPreferences (Android Local Storage), Android Core
+      Services (Android Core Framework), NDK (Android Native Development)
+   └─ iOS IDEs & Tooling [MID]: Xcode, iOS SDK, Instruments, XcodeGen
+   └─ iOS UI Frameworks [MID]: SwiftUI, UIKit
+   └─ Android UI & Layout [LOW]: Jetpack Compose
+   └─ Android Lifecycle & Async [LOW]: LiveData, WorkManager
+   └─ ios_platform_frameworks [LOW]: Core Data (iOS Persistence), Cocoa (iOS
+      Application Framework), UserDefaults (iOS Local Storage), GCD (iOS
+      Concurrency), Foundation (iOS Core Framework), MapKit (iOS Maps),
+      StoreKit (iOS In-App Purchases), Keychain (iOS Secure Storage)
+   └─ Mobile Testing & Debugging Tools [LOW]: Firebase Crashlytics, Flipper
+   └─ Android Testing Frameworks [LOW]: Espresso, Robolectric
+   └─ Android Networking Libraries [LOW]: Retrofit, OkHttp
+   └─ Android Dependency Injection [LOW]: Hilt, Dagger
+   └─ iOS Testing Frameworks [LOW]: XCUITest, XCTest, TestFlight
+   └─ iOS Reactive Frameworks [LOW]: Combine, ReactiveSwift
+   └─ Mobile CI/CD [LOW]: Fastlane, Visual Studio App Center
+   └─ Flutter State Management [LOW]: Riverpod, GetX
+   └─ Android Build & Tooling [LOW]: ADB, AOSP Build System, Android Toolchain,
+      Logcat
+   └─ Android Profiling Tools [VERY LOW]: Android Profiler, Systrace
+   └─ Android Graphics & Media [VERY LOW]: Android Multimedia Framework,
+      ExoPlayer/Media3, Android Graphics
+   └─ Android Hardware & System Interfaces [VERY LOW]: NFC, HAL, Audio HAL,
+      AIDL
+   └─ iOS Dependency Managers [VERY LOW]: CocoaPods, Swift Package Manager,
+      Carthage
+   └─ Android Packaging & Runtime [VERY LOW]: Dalvik Virtual Machine, APKs
+   └─ Mobile Push Notification Services [VERY LOW]: FCM
+   └─ iOS Layout Tools [VERY LOW]: Auto Layout
+   └─ iOS Graphics & Animation [VERY LOW]: Core Animation
+   └─ Android Compliance & Verification [VERY LOW]: CTS, VTS
+
+II. Programming Languages
+   └─ JVM Languages [HIGH]: Kotlin, Java, Groovy
+   └─ Apple Ecosystem Languages [MID]: Swift, Objective-C
+   └─ Web Languages [MID]: JavaScript, TypeScript, ECMAScript, PHP
+   └─ Systems Languages [LOW]: C/C++
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Python [LOW]: Python
+   └─ Golang [LOW]: Go
+   └─ Shell & Scripting Languages [VERY LOW]: Unix Shell
+   └─ Statistical & Scientific Languages [VERY LOW]: SAS
+   └─ Low-Level Languages [VERY LOW]: Assembler
+
+III. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub, Bitbucket, SourceTree, Gerrit
+   └─ Legacy VCS [VERY LOW]: Apache Subversion, Mercurial
+
+IV. Java Ecosystem
+   └─ Kotlin Ecosystem [LOW]: Kotlin Coroutines, MockK, Ktor
+   └─ Java Build Tools [LOW]: Gradle, Maven
+   └─ Java Testing Frameworks [LOW]: JUnit
+   └─ Java Mocking Libraries [LOW]: Mockito
+   └─ Java Concurrency & Reactive [LOW]: RxJava
+   └─ Java Native & Interop [VERY LOW]: JNI
+   └─ Java Microservice Frameworks [VERY LOW]: Spring Boot
+   └─ Java Enterprise Specs & APIs [VERY LOW]: JSP, Java Servlets, JEE/J2EE
+   └─ Java ORM & Persistence [VERY LOW]: Hibernate, JPA
+   └─ Spring Modules [VERY LOW]: Spring/Spring Core/Spring Framework
+   └─ Java Application Servers [VERY LOW]: Apache Tomcat
+
+V. Cloud Platforms
+   └─ Backend-as-a-Service [LOW]: Google Firebase
+   └─ aws_platform_services [VERY LOW]: AWS Lambda (Serverless Compute), AWS
+      Fargate (Serverless Containers), Amazon S3 (Object Storage), Amazon EC2
+      (Compute)
+   └─ azure_platform_services [VERY LOW]: Azure App Service (PaaS), Azure
+      Functions (Serverless Compute)
+   └─ gcp_platform_services [VERY LOW]: Google App Engine (PaaS)
+
+VI. Fintech & Banking
+   └─ Insurance Technology [VERY LOW]: Duck Creek Policy
+
+VII. Systems & Infrastructure
+   └─ Unix Systems [VERY LOW]: Linux, Unix
+   └─ Windows Platforms [VERY LOW]: Microsoft Windows
+   └─ Application Protocols [VERY LOW]: HTTP/HTTPS, Apple Bonjour
+   └─ Other Operating Systems [VERY LOW]: macOS
+   └─ Build Systems [VERY LOW]: CMake, Bazel
+   └─ Linux Internals [VERY LOW]: Linux Kernel, ALSA
+   └─ Windows Internals [VERY LOW]: Win32/Win32 API, COM, Windows Internals
+   └─ Web Servers [VERY LOW]: Microsoft IIS
+   └─ Network Analysis [VERY LOW]: tcpdump, Wireshark
+
+VIII. Databases
+   └─ SQL Dialects [LOW]: SQL, PL/SQL
+   └─ Relational Databases [LOW]: SQLite, Oracle Database, Microsoft SQL Server
+   └─ Enterprise Databases [VERY LOW]: SAP HANA
+   └─ Cloud-Native Relational Databases [VERY LOW]: Supabase
+   └─ NoSQL Document Databases [VERY LOW]: MongoDB/MongoDB Atlas
+   └─ Search Engines [VERY LOW]: Elasticsearch
+
+IX. CI/CD
+   └─ CI/CD Platforms [MID]: Jenkins, GitHub Actions, Bitrise, Azure DevOps,
+      Codemagic, GitLab CI/CD, Bamboo, CircleCI, Harness
+   └─ Feature Flags [VERY LOW]: LaunchDarkly
+   └─ Deployment Tools [VERY LOW]: Octopus Deploy
+
+X. API Development & Integration
+   └─ Text & Document Data Formats [LOW]: JSON, XML, YAML, XML Schema (XSD)
+   └─ Columnar & Binary Data Formats [LOW]: Protocol Buffers (Protobuf), Google
+      FlatBuffers
+   └─ API Documentation & Design [LOW]: Postman, OpenAPI/Swagger
+   └─ Streaming Protocols [VERY LOW]: HTTP Live Streaming, MPEG-DASH, WebRTC,
+      RTP, RTSP
+   └─ API Protocols [VERY LOW]: OData, Socket.IO
+
+XI. React Ecosystem
+   └─ React State Management [MID]: Redux/Redux Toolkit, MobX, Zustand, Recoil
+   └─ React Testing [LOW]: React Testing Library
+   └─ React Data Fetching [VERY LOW]: SWR, React Query/TanStack Query
+   └─ React Redux Middleware [VERY LOW]: Redux Saga
+
+XII. JavaScript & Node.js Ecosystem
+   └─ JavaScript Testing Frameworks [MID]: Jest, Karma, Jasmine
+   └─ JavaScript Runtimes [LOW]: Node.js
+   └─ JavaScript Build Tools [VERY LOW]: Webpack
+   └─ JavaScript ORMs [VERY LOW]: Sequelize
+
+XIII. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [LOW]: HTML, CSS3/CSS
+   └─ CSS Preprocessors [VERY LOW]: Sass/SCSS, LESS
+   └─ Other Frontend Frameworks [VERY LOW]: Vue.js
+
+XIV. Angular Ecosystem
+   └─ Angular State Management [VERY LOW]: RxJS
+
+KNOWLEDGE CATEGORIES:
+   • programming_general [VERY HIGH]
+   • CS Fundamentals [HIGH]
+   • CI/CD Practices [HIGH]
+   • Development Process - Practices [HIGH]
+   • Mobile Development Practices [HIGH]
+   • api_general [HIGH]
+   • Development Process - Lifecycle [HIGH]
+   • SRE Practices [HIGH]
+   • Development Process - Agile Methodologies [MID]
+   • Testing Practices [MID]
+   • Observability Practices [MID]
+   • architecture_general [MID]
+   • UI/UX Practices [MID]
+   • Testing Levels [MID]
+   • System Design Practices [MID]
+   • REST API Practices [MID]
+   • Mobile Architecture Patterns [MID]
+   • Programming Paradigms [MID]
+   • devops_general [MID]
+   • testing_general [MID]
+   • Resilience Patterns [LOW]
+   • Specialized Testing [LOW]
+   • Quality Engineering [LOW]
+   • Data Visualization Practices [LOW]
+   • Security Practices [LOW]
+   • Scaling Strategies [LOW]
+   • Testing Types [LOW]
+   • infrastructure_general [LOW]
+   • ai_ml_general [LOW]
+   • Encryption & Cryptography [LOW]
+   • security_general [LOW]
+   • analytics_general [LOW]
+   • Internationalization & Localization [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Deployment Strategies [LOW]
+   • Performance & Load Testing [LOW]
+   • Accessibility [LOW]
+   • Creational Design Patterns [LOW]
+   • Frontend Performance & Rendering [VERY LOW]
+   • Architecture Patterns [VERY LOW]
+   • frontend_general [VERY LOW]
+   • Resilience & Availability [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+   • AI Governance [VERY LOW]
+   • Cloud Deployment Models [VERY LOW]
+   • Speech & Audio Processing [VERY LOW]
+   • etl_general [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • DB Operations [VERY LOW]
+   • Frontend Architecture Patterns [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Structural Design Patterns [VERY LOW]
+   • Behavioral Design Patterns [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • DB Design [VERY LOW]
+   • Computer Vision Techniques [VERY LOW]
+   • LLM Practices [VERY LOW]
+   • MLOps Practices [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         SENIOR LEVEL (5-8 years)                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Mobile Development
+   └─ Cross-Platform Mobile Frameworks [HIGH]: React Native, Flutter, Kotlin
+      Multiplatform, Expo, Ionic, Apache Cordova/Capacitor, Xamarin
+   └─ android_platform_libraries [HIGH]: Android Framework (Android Core
+      Framework), Room (Android Local Database), Jetpack (Android Component
+      Library), Android Core Services (Android Core Framework), NDK (Android
+      Native Development)
+   └─ Android Development Platforms [MID]: Android/AOSP, Android TV, Android
+      Auto/Android Automotive OS
+   └─ iOS Development Platforms [MID]: iOS, CarPlay
+   └─ iOS IDEs & Tooling [MID]: Xcode, iOS SDK, Instruments
+   └─ Android UI & Layout [MID]: Jetpack Compose
+   └─ Android IDEs [MID]: Android SDK, Android Studio
+   └─ iOS UI Frameworks [MID]: SwiftUI, UIKit
+   └─ Android Lifecycle & Async [LOW]: WorkManager, LiveData
+   └─ ios_platform_frameworks [LOW]: Core Data (iOS Persistence), Cocoa (iOS
+      Application Framework), GCD (iOS Concurrency), ARKit (iOS Augmented
+      Reality), MapKit (iOS Maps), StoreKit (iOS In-App Purchases), EventKit
+      (iOS Calendar Integration), CallKit (iOS Telephony Integration), SiriKit
+      (iOS Voice Assistant Integration), Contacts Framework/AddressBook (iOS
+      Contacts)
+   └─ iOS Graphics & Animation [LOW]: Core Animation, Metal, Core Graphics
+   └─ iOS Dependency Managers [LOW]: CocoaPods, Swift Package Manager
+   └─ Mobile Testing & Debugging Tools [LOW]: Flipper, Firebase Crashlytics
+   └─ Android Profiling Tools [LOW]: Android Profiler
+   └─ Android Networking Libraries [LOW]: Retrofit, OkHttp
+   └─ Android Build & Tooling [LOW]: ADB, AOSP Build System, Android Toolchain,
+      Logcat
+   └─ iOS Testing Frameworks [LOW]: XCTest, XCUITest
+   └─ Android Hardware & System Interfaces [LOW]: NFC, AIDL, HAL
+   └─ Mobile CI/CD [LOW]: Fastlane, Visual Studio App Center
+   └─ Android Testing Frameworks [LOW]: Espresso, UIAutomator2
+   └─ iOS Media Playback [LOW]: AVFoundation
+   └─ Android Dependency Injection [LOW]: Dagger, Koin, Hilt
+   └─ Android Graphics & Media [VERY LOW]: Android Multimedia Framework,
+      ExoPlayer/Media3, Android Graphics
+   └─ Android Image Loading Libraries [VERY LOW]: Coil
+   └─ iOS Networking [VERY LOW]: CFNetwork
+   └─ iOS Layout Tools [VERY LOW]: Auto Layout, SnapKit
+   └─ Android Compliance & Verification [VERY LOW]: CTS, VTS
+   └─ Android Emulators [VERY LOW]: Cuttlefish
+   └─ iOS Reactive Frameworks [VERY LOW]: Combine
+
+II. Programming Languages
+   └─ JVM Languages [HIGH]: Kotlin, Java, Groovy
+   └─ Apple Ecosystem Languages [MID]: Swift, Objective-C
+   └─ Web Languages [MID]: JavaScript, TypeScript, ECMAScript
+   └─ Systems Languages [LOW]: C/C++
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Golang [LOW]: Go
+   └─ Python [VERY LOW]: Python
+
+III. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub, Bitbucket, Gerrit, GitLab
+   └─ Legacy VCS [LOW]: Apache Subversion, Mercurial
+
+IV. Java Ecosystem
+   └─ Java Testing Frameworks [MID]: JUnit
+   └─ Kotlin Ecosystem [LOW]: Kotlin Coroutines, MockK, Ktor
+   └─ Java Build Tools [LOW]: Gradle
+   └─ Java Mocking Libraries [LOW]: Mockito
+   └─ Java Concurrency & Reactive [VERY LOW]: RxJava
+   └─ Java Microservice Frameworks [VERY LOW]: Spring Boot
+   └─ Java Serialization & Data Binding [VERY LOW]: Gson
+   └─ Java Native & Interop [VERY LOW]: JNI
+   └─ Java ORM & Persistence [VERY LOW]: Hibernate
+
+V. Fintech & Banking
+   └─ Payment Systems [MID]: UPI
+
+VI. Testing Frameworks & Tools
+   └─ Web Performance Auditing [MID]: Lighthouse/Google Lighthouse, WebPageTest
+   └─ Mobile Automation [LOW]: Detox, Appium
+   └─ Code Quality - SonarSource [VERY LOW]: SonarQube
+   └─ C++ Testing [VERY LOW]: Google Test
+
+VII. Cloud Platforms
+   └─ Backend-as-a-Service [LOW]: Google Firebase
+   └─ aws_platform_services [VERY LOW]: Amazon EC2 (Compute)
+
+VIII. JavaScript & Node.js Ecosystem
+   └─ JavaScript Testing Frameworks [MID]: Jest, Karma, Jasmine
+   └─ JavaScript Runtimes [MID]: Node.js
+   └─ Node.js Frameworks [VERY LOW]: NestJS
+   └─ JavaScript Build Tools [VERY LOW]: Webpack
+
+IX. React Ecosystem
+   └─ React State Management [LOW]: Redux/Redux Toolkit, MobX, Zustand
+   └─ React Testing [LOW]: React Testing Library
+   └─ React Redux Middleware [VERY LOW]: Redux Saga
+
+X. CI/CD
+   └─ CI/CD Platforms [MID]: Bitrise, GitHub Actions, Jenkins, GitLab CI/CD,
+      CircleCI, Azure DevOps
+
+XI. Systems & Infrastructure
+   └─ Other Operating Systems [LOW]: macOS
+   └─ Application Protocols [VERY LOW]: HTTP/HTTPS
+   └─ Unix Systems [VERY LOW]: Linux
+   └─ Linux Distributions [VERY LOW]: Ubuntu
+   └─ Mobile Device Management [VERY LOW]: AirWatch, Intune
+
+XII. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira, Bugzilla
+   └─ Design Tools [LOW]: Figma
+
+XIII. Angular Ecosystem
+   └─ Angular State Management [LOW]: RxJS
+
+XIV. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [LOW]: HTML
+
+XV. Databases
+   └─ Relational Databases [LOW]: SQLite
+   └─ SQL Dialects [VERY LOW]: SQL
+
+XVI. API Development & Integration
+   └─ Text & Document Data Formats [VERY LOW]: JSON
+
+KNOWLEDGE CATEGORIES:
+   • programming_general [VERY HIGH]
+   • CS Fundamentals [HIGH]
+   • Development Process - Practices [HIGH]
+   • api_general [HIGH]
+   • System Design Practices [HIGH]
+   • CI/CD Practices [HIGH]
+   • Mobile Development Practices [HIGH]
+   • architecture_general [HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • Testing Practices [HIGH]
+   • Observability Practices [HIGH]
+   • Development Process - Lifecycle [HIGH]
+   • SRE Practices [HIGH]
+   • REST API Practices [MID]
+   • UI/UX Practices [MID]
+   • Non-REST API Protocols [MID]
+   • Programming Paradigms [MID]
+   • Architecture Styles [MID]
+   • devops_general [MID]
+   • Code Principles [MID]
+   • Memory & Systems Programming [MID]
+   • Frontend Rendering Concepts [MID]
+   • testing_general [MID]
+   • Resilience Patterns [LOW]
+   • Specialized Testing [LOW]
+   • Quality Engineering [LOW]
+   • Data Visualization Practices [LOW]
+   • Security Practices [LOW]
+   • Testing Types [LOW]
+   • infrastructure_general [LOW]
+   • ai_ml_general [LOW]
+   • Encryption & Cryptography [LOW]
+   • security_general [LOW]
+   • analytics_general [LOW]
+   • Internationalization & Localization [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Deployment Strategies [LOW]
+   • Performance & Load Testing [LOW]
+   • Accessibility [LOW]
+   • Creational Design Patterns [LOW]
+   • Frontend Performance & Rendering [VERY LOW]
+   • Architecture Patterns [VERY LOW]
+   • frontend_general [VERY LOW]
+   • Resilience & Availability [VERY LOW]
+   • Data Pipeline Concepts [VERY LOW]
+   • AI Governance [VERY LOW]
+   • Cloud Deployment Models [VERY LOW]
+   • Speech & Audio Processing [VERY LOW]
+   • etl_general [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • DB Operations [VERY LOW]
+   • Frontend Architecture Patterns [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Structural Design Patterns [VERY LOW]
+   • Behavioral Design Patterns [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • DB Design [VERY LOW]
+   • Computer Vision Techniques [VERY LOW]
+   • LLM Practices [VERY LOW]
+   • MLOps Practices [VERY LOW]
+   • Mobile Architecture Patterns [VERY LOW]
+   • Testing Levels [VERY LOW]
+   • Concurrency Concepts [VERY LOW]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          STAFF LEVEL (8+ years)                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Mobile Development
+   └─ iOS Development Platforms [VERY HIGH]: iOS
+   └─ Android Development Platforms [HIGH]: Android/AOSP, Android Auto/Android
+      Automotive OS
+   └─ ios_platform_frameworks [MID]: XPC (iOS Inter-Process Communication),
+      Keychain (iOS Secure Storage), GCD (iOS Concurrency), Cocoa (iOS
+      Application Framework)
+   └─ iOS IDEs & Tooling [MID]: Xcode, iOS SDK
+   └─ Cross-Platform Mobile Frameworks [MID]: React Native, Flutter, Expo
+   └─ iOS UI Frameworks [MID]: SwiftUI
+   └─ iOS Dependency Managers [MID]: Swift Package Manager, CocoaPods
+   └─ android_platform_libraries [LOW]: Android Framework (Android Core
+      Framework)
+   └─ Mobile Testing & Debugging Tools [LOW]: Firebase Crashlytics
+
+II. Programming Languages
+   └─ JVM Languages [HIGH]: Java, Kotlin, Scala
+   └─ Microsoft Ecosystem Languages [HIGH]: C#, F#
+   └─ Apple Ecosystem Languages [HIGH]: Swift, Objective-C
+   └─ Python [HIGH]: Python
+   └─ Web Languages [MID]: JavaScript, TypeScript
+   └─ Systems Languages [MID]: C/C++
+   └─ Shell & Scripting Languages [MID]: Ruby, Perl, Unix Shell
+
+III. Cloud Platforms
+   └─ Backend-as-a-Service [LOW]: Google Firebase
+
+IV. Systems & Infrastructure
+   └─ Unix Systems [MID]: Linux
+   └─ Application Protocols [MID]: HTTP/HTTPS
+   └─ Network Analysis [LOW]: Wireshark
+
+V. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub
+
+VI. Monitoring & Observability
+   └─ Log Analytics Platforms [MID]: Splunk/SPL
+   └─ APM [MID]: Cisco AppDynamics, Dynatrace
+   └─ Metrics & Monitoring - Open Source [LOW]: Grafana
+
+VII. Databases
+   └─ Relational Databases [MID]: Oracle Database, MySQL, SQLite
+   └─ SQL Dialects [LOW]: SQL
+
+VIII. Networking & Telecom
+   └─ Network Security & Tunneling [MID]: VPN
+   └─ Transport Protocols [LOW]: TCP/IP
+
+IX. Big Data Processing
+   └─ Stream Processing Frameworks [LOW]: Apache Flink
+   └─ Batch Processing Frameworks [LOW]: Apache Spark
+
+X. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes
+   └─ Container Runtimes [MID]: Docker
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [VERY HIGH]
+   • programming_general [VERY HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • Mobile Development Practices [HIGH]
+   • Testing Practices [HIGH]
+   • Development Process - Practices [HIGH]
+   • System Design Practices [HIGH]
+   • Architecture Styles [HIGH]
+   • architecture_general [HIGH]
+   • SRE Practices [HIGH]
+   • REST API Practices [HIGH]
+   • devops_general [HIGH]
+   • Resilience Patterns [HIGH]
+   • Mobile Architecture Patterns [MID]
+   • testing_general [MID]
+   • Security Practices [MID]
+   • Development Process - Lifecycle [MID]
+   • Programming Paradigms [MID]
+   • ai_ml_general [MID]
+   • DB Design [MID]
+   • DB Operations [MID]
+   • CI/CD Practices [MID]
+   • api_general [MID]
+   • Non-REST API Protocols [MID]
+   • Observability Practices [MID]
+   • Resilience & Availability [MID]
+   • frontend_general [LOW]
+   • Performance & Load Testing [LOW]
+   • Specialized Testing [LOW]
+   • Testing Levels [LOW]
+   • Encryption & Cryptography [LOW]
+   • infrastructure_general [LOW]
+   • Memory & Systems Programming [LOW]
+   • Messaging & Integration Patterns [LOW]
+   • Microservices Patterns [LOW]
+   • Accessibility [LOW]
+   • Deployment Strategies [LOW]
+   • security_general [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Quality Engineering [LOW]
+   • Concurrency Concepts [LOW]
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core Platform Specializations:
+                          ENTRY    JUNIOR    MID    SENIOR    STAFF
+Cross-Platform            50.0%    37.7%   48.1%    39.3%   18.8%
+Android Native            33.3%    39.3%   35.9%    41.1%   56.2%
+iOS Native                16.7%    23.0%   15.9%    19.6%   25.0%
+
+Auxiliary Capability Clusters:
+                          ENTRY    JUNIOR    MID    SENIOR    STAFF
+Backend & API Integration 61.1%    70.5%   64.3%    57.7%   87.5%
+CI/CD & DevOps            16.7%    49.2%   58.6%    60.7%   37.5%
+Testing & QA              27.8%    41.0%   51.9%    55.4%   31.2%
+Web Frontend Overlap      22.2%    13.1%   13.8%    22.6%    6.2%
+Fintech/Banking           16.7%    16.4%   17.3%    19.0%   37.5%
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                              ENTRY    JUNIOR      MID    SENIOR    STAFF
+------------------------------------------------------------------------------------
+Mobile Development                    HIGH     HIGH        HIGH   HIGH      VERY
+                                                                            HIGH
+Version Control                       HIGH     HIGH        HIGH   HIGH      HIGH
+Programming Languages                 HIGH     HIGH        HIGH   HIGH      HIGH
+Cloud Platforms                       MID      LOW         LOW    LOW       LOW
+Databases                             MID      ABSENT      LOW    LOW       MID
+API Development & Integration         ABSENT   MID         LOW    VERY      ABSENT
+                                                                  LOW
+CI/CD                                 ABSENT   MID         MID    MID       ABSENT
+Java Ecosystem                        ABSENT   ABSENT      LOW    MID       ABSENT
+React Ecosystem                       ABSENT   ABSENT      MID    LOW       ABSENT
+JavaScript & Node.js Ecosystem        ABSENT   ABSENT      MID    MID       ABSENT
+Frontend Frameworks & Libraries       ABSENT   ABSENT      LOW    LOW       ABSENT
+Angular Ecosystem                     ABSENT   ABSENT      VERY   LOW       ABSENT
+                                                           LOW
+Fintech & Banking                     ABSENT   ABSENT      VERY   MID       ABSENT
+                                                           LOW
+Systems & Infrastructure              ABSENT   ABSENT      VERY   LOW       MID
+                                                           LOW
+Testing Frameworks & Tools            ABSENT   ABSENT      ABSENT MID       ABSENT
+Project Mgmt & Collaboration          ABSENT   ABSENT      ABSENT LOW       ABSENT
+Monitoring & Observability            ABSENT   ABSENT      ABSENT ABSENT    MID
+Networking & Telecom                  ABSENT   ABSENT      ABSENT ABSENT    MID
+Big Data Processing                   ABSENT   ABSENT      ABSENT ABSENT    LOW
+Containerization & Orchestration      ABSENT   ABSENT      ABSENT ABSENT    MID
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

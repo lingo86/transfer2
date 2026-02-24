@@ -1,0 +1,102 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Data Science & ML",
+  "core_distribution": {
+    "aggregate": {
+      "dsml_classical_ml": "35.6%",
+      "dsml_genai_llm": "33.0%",
+      "dsml_nlp": "15.5%",
+      "dsml_cv": "10.7%",
+      "dsml_speech_audio": "3.0%",
+      "dsml_edge_embedded_ml": "1.8%"
+    },
+    "ENTRY LEVEL": {
+      "dsml_cv": "28.9%",
+      "dsml_nlp": "21.1%",
+      "dsml_genai_llm": "21.1%",
+      "dsml_classical_ml": "21.1%",
+      "dsml_speech_audio": "5.3%",
+      "dsml_edge_embedded_ml": "2.6%"
+    },
+    "JUNIOR LEVEL": {
+      "dsml_classical_ml": "38.7%",
+      "dsml_cv": "22.7%",
+      "dsml_genai_llm": "21.3%",
+      "dsml_nlp": "16.0%",
+      "dsml_speech_audio": "1.3%"
+    },
+    "MID LEVEL": {
+      "dsml_genai_llm": "36.6%",
+      "dsml_classical_ml": "34.2%",
+      "dsml_nlp": "15.3%",
+      "dsml_cv": "8.1%",
+      "dsml_speech_audio": "4.1%",
+      "dsml_edge_embedded_ml": "1.4%"
+    },
+    "SENIOR LEVEL": {
+      "dsml_classical_ml": "38.8%",
+      "dsml_genai_llm": "35.3%",
+      "dsml_nlp": "15.9%",
+      "dsml_cv": "5.9%",
+      "dsml_edge_embedded_ml": "2.9%",
+      "dsml_speech_audio": "1.2%"
+    },
+    "STAFF LEVEL": {
+      "dsml_classical_ml": "42.9%",
+      "dsml_genai_llm": "28.6%",
+      "dsml_cv": "10.7%",
+      "dsml_nlp": "7.1%",
+      "dsml_speech_audio": "3.6%",
+      "dsml_edge_embedded_ml": "3.6%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_mlops": "59.1%",
+      "aux_data_engineering": "52.5%",
+      "aux_dl_frameworks": "51.7%",
+      "aux_cloud_infra": "50.8%",
+      "aux_app_development": "27.7%",
+      "aux_big_data": "22.1%"
+    },
+    "ENTRY LEVEL": {
+      "aux_dl_frameworks": "39.5%",
+      "aux_data_engineering": "31.6%",
+      "aux_cloud_infra": "28.9%",
+      "aux_mlops": "26.3%",
+      "aux_app_development": "10.5%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_mlops": "58.7%",
+      "aux_dl_frameworks": "54.7%",
+      "aux_cloud_infra": "52.0%",
+      "aux_data_engineering": "52.0%",
+      "aux_app_development": "37.3%",
+      "aux_big_data": "6.7%"
+    },
+    "MID LEVEL": {
+      "aux_mlops": "62.0%",
+      "aux_dl_frameworks": "53.2%",
+      "aux_cloud_infra": "52.5%",
+      "aux_data_engineering": "51.9%",
+      "aux_app_development": "27.8%",
+      "aux_big_data": "25.1%"
+    },
+    "SENIOR LEVEL": {
+      "aux_mlops": "60.6%",
+      "aux_data_engineering": "56.5%",
+      "aux_cloud_infra": "54.7%",
+      "aux_dl_frameworks": "50.0%",
+      "aux_big_data": "27.1%",
+      "aux_app_development": "26.5%"
+    },
+    "STAFF LEVEL": {
+      "aux_mlops": "64.3%",
+      "aux_data_engineering": "64.3%",
+      "aux_dl_frameworks": "53.6%",
+      "aux_cloud_infra": "35.7%",
+      "aux_big_data": "32.1%",
+      "aux_app_development": "32.1%"
+    }
+  }
+}

@@ -1,0 +1,422 @@
+# Company-class-level job market snapshot for MNC_NONTECH. All counts are per job posting. A posting with multiple company classes counts in each class file. Cross-tabulations show seniority vs profile and industry vs profile overlap. Includes city-wise salary distributions, weekly trends, and top companies in this class.
+
+Total postings: 6317
+
+============================================================
+PRIMARY PROFILE DISTRIBUTION (6317 postings)
+============================================================
+    Enterprise Platforms: 1292 (20.5%)
+    Fullstack Development: 1065 (16.9%)
+    Backend Development: 1036 (16.4%)
+    Data Engineering: 473 (7.5%)
+    AI & LLM Applications: 452 (7.2%)
+    DevOps & Platform Engineering: 393 (6.2%)
+    QA & Testing: 371 (5.9%)
+    Frontend Development: 305 (4.8%)
+    Domain-Specific Development: 287 (4.5%)
+    Mobile Development: 191 (3.0%)
+    Systems & Embedded Engineering: 156 (2.5%)
+    Generalist Software Engineer: 151 (2.4%)
+    Data Analytics & BI: 55 (0.9%)
+    Data Science & ML: 46 (0.7%)
+    Security Engineering: 44 (0.7%)
+
+============================================================
+SENIORITY DISTRIBUTION (6317 postings)
+============================================================
+    MID LEVEL: 4107 (65.0%)
+    SENIOR LEVEL: 1411 (22.3%)
+    JUNIOR LEVEL: 388 (6.1%)
+    STAFF LEVEL: 366 (5.8%)
+    ENTRY LEVEL: 45 (0.7%)
+
+============================================================
+CITY × SALARY DISTRIBUTION (6317 postings)
+============================================================
+
+  Bangalore: 2665 postings (42.2%)
+    Salary data available: 2665 postings
+    Min salary range: 15.0 - 75.0 LPA
+    Max salary range: 25.0 - 150.0 LPA
+    Estimated salary — median: 32.0, avg: 43.7, min: 20.0, max: 112.0 LPA
+
+  Pune: 955 postings (15.1%)
+    Salary data available: 955 postings
+    Min salary range: 14.0 - 68.0 LPA
+    Max salary range: 22.0 - 108.0 LPA
+    Estimated salary — median: 29.0, avg: 36.1, min: 18.0, max: 88.0 LPA
+
+  Chennai: 859 postings (13.6%)
+    Salary data available: 859 postings
+    Min salary range: 13.0 - 64.0 LPA
+    Max salary range: 21.0 - 102.0 LPA
+    Estimated salary — median: 28.0, avg: 32.5, min: 17.0, max: 83.0 LPA
+
+  Hyderabad: 792 postings (12.5%)
+    Salary data available: 792 postings
+    Min salary range: 14.0 - 68.0 LPA
+    Max salary range: 22.0 - 108.0 LPA
+    Estimated salary — median: 29.0, avg: 32.9, min: 18.0, max: 88.0 LPA
+
+  Mumbai Region: 499 postings (7.9%)
+    Salary data available: 499 postings
+    Min salary range: 14.0 - 68.0 LPA
+    Max salary range: 22.0 - 135.0 LPA
+    Estimated salary — median: 29.0, avg: 39.3, min: 18.0, max: 101.0 LPA
+
+  Delhi NCR: 455 postings (7.2%)
+    Salary data available: 455 postings
+    Min salary range: 14.0 - 71.0 LPA
+    Max salary range: 24.0 - 114.0 LPA
+    Estimated salary — median: 31.0, avg: 41.4, min: 19.0, max: 93.0 LPA
+
+  Kolkata: 92 postings (1.5%)
+    Salary data available: 92 postings
+    Min salary range: 11.0 - 34.0 LPA
+    Max salary range: 19.0 - 52.0 LPA
+    Estimated salary — median: 24.0, avg: 22.8, min: 15.0, max: 43.0 LPA
+
+============================================================
+INDUSTRY TAG DISTRIBUTION (6317 postings)
+============================================================
+    it_consulting_services: 3633 (57.5%)
+    banking_traditional_finance: 1514 (24.0%)
+    wealth_management_wealthtech: 544 (8.6%)
+    fintech: 453 (7.2%)
+    saas: 304 (4.8%)
+    data_analytics_platforms: 289 (4.6%)
+    industrial_manufacturing: 257 (4.1%)
+    healthtech_healthcare: 149 (2.4%)
+    logistics_supply_chain: 126 (2.0%)
+    pharma_life_sciences: 121 (1.9%)
+    insurance_insurtech: 84 (1.3%)
+    automotive_mobility: 65 (1.0%)
+    energy_oil_gas: 59 (0.9%)
+    retail: 59 (0.9%)
+    media_publishing: 53 (0.8%)
+    cleantech_climate_tech: 51 (0.8%)
+    agritech: 50 (0.8%)
+    sales_marketing_tech: 39 (0.6%)
+    staffing_outsourcing: 34 (0.5%)
+    gaming_entertainment: 28 (0.4%)
+    ecommerce_marketplaces: 18 (0.3%)
+    digital_agencies: 15 (0.2%)
+    travel_hospitality_tech: 12 (0.2%)
+    hardware_semiconductors: 12 (0.2%)
+    erp_business_process_software: 12 (0.2%)
+    conglomerate_diversified: 11 (0.2%)
+    iot_embedded_systems: 11 (0.2%)
+    ai_ml_platforms: 9 (0.1%)
+    cloud_infrastructure: 9 (0.1%)
+    real_estate_proptech: 7 (0.1%)
+    food_delivery: 6 (0.1%)
+    construction_tech: 4 (0.1%)
+    hr_tech: 3 (0.0%)
+    legaltech: 2 (0.0%)
+    developer_tools_devops: 1 (0.0%)
+    edtech: 1 (0.0%)
+
+============================================================
+SENIORITY × PRIMARY PROFILE
+============================================================
+
+  MID LEVEL (4107 postings, 65.0% of class):
+    Enterprise Platforms 24.5%, Fullstack Development 16.6%, Backend Development 15.5%, Data Engineering 7.5%, AI & LLM Applications 7.2%, Frontend Development 6.0%, QA & Testing 4.8%, DevOps & Platform Engineering 4.3%, Domain-Specific Development 3.6%, Mobile Development 3.4%, Generalist Software Engineer 2.3%, Systems & Embedded Engineering 2.3%, Data Analytics & BI 1.1%, Data Science & ML 0.6%, Security Engineering 0.3%
+
+  SENIOR LEVEL (1411 postings, 22.3% of class):
+    Backend Development 20.7%, Fullstack Development 17.2%, Enterprise Platforms 12.8%, QA & Testing 8.5%, Data Engineering 8.4%, DevOps & Platform Engineering 8.4%, Domain-Specific Development 6.0%, AI & LLM Applications 4.1%, Frontend Development 3.3%, Systems & Embedded Engineering 3.1%, Generalist Software Engineer 2.4%, Mobile Development 2.4%, Security Engineering 1.1%, Data Science & ML 0.9%, Data Analytics & BI 0.6%
+
+  JUNIOR LEVEL (388 postings, 6.1% of class):
+    Enterprise Platforms 18.0%, DevOps & Platform Engineering 15.5%, Backend Development 12.1%, AI & LLM Applications 11.6%, Fullstack Development 9.8%, QA & Testing 9.5%, Domain-Specific Development 6.4%, Data Engineering 5.2%, Generalist Software Engineer 2.8%, Frontend Development 2.1%, Systems & Embedded Engineering 1.8%, Mobile Development 1.8%, Security Engineering 1.8%, Data Science & ML 1.5%
+
+  STAFF LEVEL (366 postings, 5.8% of class):
+    Fullstack Development 23.0%, Backend Development 15.8%, AI & LLM Applications 14.8%, DevOps & Platform Engineering 10.4%, Enterprise Platforms 8.5%, Domain-Specific Development 6.6%, Data Engineering 6.6%, Generalist Software Engineer 3.0%, Security Engineering 2.5%, Systems & Embedded Engineering 2.5%, Mobile Development 1.9%, QA & Testing 1.9%, Frontend Development 1.4%, Data Science & ML 1.1%, Data Analytics & BI 0.3%
+
+  ENTRY LEVEL (45 postings, 0.7% of class):
+    Fullstack Development 42.2%, QA & Testing 22.2%, Domain-Specific Development 8.9%, Mobile Development 4.4%, Systems & Embedded Engineering 4.4%, Enterprise Platforms 4.4%, Backend Development 4.4%, Data Engineering 2.2%, DevOps & Platform Engineering 2.2%, Generalist Software Engineer 2.2%, AI & LLM Applications 2.2%
+
+============================================================
+INDUSTRY TAG × PRIMARY PROFILE
+============================================================
+
+  it_consulting_services (3633 postings, 57.5% of class):
+    Enterprise Platforms 29.4%, Fullstack Development 15.6%, Backend Development 15.1%, AI & LLM Applications 8.0%, Data Engineering 6.5%, Frontend Development 6.2%, QA & Testing 3.9%, DevOps & Platform Engineering 3.8%, Mobile Development 3.7%, Domain-Specific Development 2.8%, Systems & Embedded Engineering 1.7%, Generalist Software Engineer 1.7%, Data Analytics & BI 1.1%, Security Engineering 0.3%, Data Science & ML 0.2%
+
+  banking_traditional_finance (1514 postings, 24.0% of class):
+    Backend Development 21.7%, Fullstack Development 16.4%, DevOps & Platform Engineering 10.2%, Data Engineering 9.2%, Domain-Specific Development 8.4%, AI & LLM Applications 6.8%, Enterprise Platforms 5.5%, QA & Testing 5.3%, Generalist Software Engineer 4.7%, Frontend Development 3.4%, Mobile Development 2.6%, Systems & Embedded Engineering 1.9%, Data Science & ML 1.7%, Security Engineering 1.5%, Data Analytics & BI 0.7%
+
+  wealth_management_wealthtech (544 postings, 8.6% of class):
+    Backend Development 22.6%, Fullstack Development 16.0%, Data Engineering 11.9%, Domain-Specific Development 9.4%, DevOps & Platform Engineering 9.2%, QA & Testing 5.7%, AI & LLM Applications 5.3%, Enterprise Platforms 5.3%, Generalist Software Engineer 4.6%, Mobile Development 2.8%, Frontend Development 2.6%, Systems & Embedded Engineering 2.0%, Data Analytics & BI 0.9%, Security Engineering 0.9%, Data Science & ML 0.7%
+
+  fintech (453 postings, 7.2% of class):
+    Backend Development 24.9%, Fullstack Development 21.4%, DevOps & Platform Engineering 10.4%, QA & Testing 10.2%, Enterprise Platforms 8.8%, Domain-Specific Development 8.2%, Data Engineering 5.3%, AI & LLM Applications 5.1%, Generalist Software Engineer 2.2%, Frontend Development 1.1%, Security Engineering 0.9%, Systems & Embedded Engineering 0.9%, Mobile Development 0.4%, Data Analytics & BI 0.2%
+
+  saas (304 postings, 4.8% of class):
+    Backend Development 22.0%, Fullstack Development 18.4%, DevOps & Platform Engineering 11.5%, QA & Testing 10.9%, Data Engineering 10.5%, Enterprise Platforms 6.6%, Domain-Specific Development 5.9%, AI & LLM Applications 4.6%, Generalist Software Engineer 2.3%, Systems & Embedded Engineering 1.6%, Mobile Development 1.3%, Data Analytics & BI 1.3%, Security Engineering 1.0%, Data Science & ML 1.0%, Frontend Development 1.0%
+
+  data_analytics_platforms (289 postings, 4.6% of class):
+    Fullstack Development 24.6%, Backend Development 21.5%, Data Engineering 12.1%, QA & Testing 10.4%, AI & LLM Applications 6.9%, Domain-Specific Development 6.6%, DevOps & Platform Engineering 5.5%, Frontend Development 4.2%, Enterprise Platforms 3.8%, Generalist Software Engineer 1.7%, Mobile Development 1.0%, Systems & Embedded Engineering 1.0%, Security Engineering 0.3%, Data Science & ML 0.3%
+
+  industrial_manufacturing (257 postings, 4.1% of class):
+    Fullstack Development 20.6%, Systems & Embedded Engineering 17.9%, Enterprise Platforms 16.3%, DevOps & Platform Engineering 9.7%, Data Engineering 7.4%, Backend Development 6.6%, Domain-Specific Development 5.8%, QA & Testing 5.1%, Frontend Development 3.5%, Generalist Software Engineer 1.6%, Mobile Development 1.6%, AI & LLM Applications 1.6%, Data Science & ML 1.2%, Security Engineering 1.2%
+
+  healthtech_healthcare (149 postings, 2.4% of class):
+    Fullstack Development 25.5%, Data Engineering 12.8%, QA & Testing 11.4%, Backend Development 10.1%, DevOps & Platform Engineering 8.7%, Enterprise Platforms 7.4%, Domain-Specific Development 6.0%, AI & LLM Applications 5.4%, Systems & Embedded Engineering 3.4%, Data Science & ML 2.7%, Data Analytics & BI 2.7%, Mobile Development 2.0%, Generalist Software Engineer 1.3%, Security Engineering 0.7%
+
+  logistics_supply_chain (126 postings, 2.0% of class):
+    QA & Testing 53.2%, Fullstack Development 23.0%, Backend Development 10.3%, Enterprise Platforms 6.3%, Mobile Development 1.6%, Generalist Software Engineer 1.6%, AI & LLM Applications 0.8%, Systems & Embedded Engineering 0.8%, Data Analytics & BI 0.8%, DevOps & Platform Engineering 0.8%, Data Engineering 0.8%
+
+  pharma_life_sciences (121 postings, 1.9% of class):
+    Fullstack Development 26.4%, Domain-Specific Development 14.9%, Enterprise Platforms 14.0%, QA & Testing 9.9%, AI & LLM Applications 9.1%, Backend Development 5.8%, Data Engineering 5.8%, DevOps & Platform Engineering 5.0%, Systems & Embedded Engineering 2.5%, Frontend Development 2.5%, Data Science & ML 1.7%, Generalist Software Engineer 0.8%, Mobile Development 0.8%, Data Analytics & BI 0.8%
+
+  insurance_insurtech (84 postings, 1.3% of class):
+    Fullstack Development 29.8%, Enterprise Platforms 11.9%, Frontend Development 9.5%, AI & LLM Applications 9.5%, Backend Development 8.3%, Data Engineering 7.1%, DevOps & Platform Engineering 7.1%, QA & Testing 7.1%, Domain-Specific Development 6.0%, Mobile Development 1.2%, Systems & Embedded Engineering 1.2%, Generalist Software Engineer 1.2%
+
+  automotive_mobility (65 postings, 1.0% of class):
+    Systems & Embedded Engineering 23.1%, DevOps & Platform Engineering 16.9%, Backend Development 16.9%, Data Engineering 9.2%, Fullstack Development 9.2%, QA & Testing 7.7%, Frontend Development 4.6%, AI & LLM Applications 4.6%, Domain-Specific Development 3.1%, Enterprise Platforms 3.1%, Mobile Development 1.5%
+
+  energy_oil_gas (59 postings, 0.9% of class):
+    Enterprise Platforms 39.0%, Backend Development 16.9%, Fullstack Development 15.3%, Systems & Embedded Engineering 8.5%, Security Engineering 6.8%, DevOps & Platform Engineering 5.1%, Data Engineering 3.4%, Domain-Specific Development 3.4%, Frontend Development 1.7%
+
+  retail (59 postings, 0.9% of class):
+    Enterprise Platforms 20.3%, Fullstack Development 15.3%, Backend Development 15.3%, Data Engineering 10.2%, Domain-Specific Development 10.2%, DevOps & Platform Engineering 8.5%, Systems & Embedded Engineering 6.8%, Mobile Development 6.8%, QA & Testing 3.4%, Frontend Development 1.7%, Generalist Software Engineer 1.7%
+
+  media_publishing (53 postings, 0.8% of class):
+    Fullstack Development 28.3%, Backend Development 18.9%, QA & Testing 9.4%, DevOps & Platform Engineering 9.4%, Data Engineering 9.4%, Frontend Development 9.4%, Mobile Development 5.7%, Enterprise Platforms 5.7%, AI & LLM Applications 1.9%, Security Engineering 1.9%
+
+  cleantech_climate_tech (51 postings, 0.8% of class):
+    Backend Development 19.6%, Fullstack Development 17.6%, Enterprise Platforms 17.6%, QA & Testing 17.6%, Domain-Specific Development 7.8%, Data Engineering 7.8%, Systems & Embedded Engineering 5.9%, Generalist Software Engineer 2.0%, Security Engineering 2.0%, DevOps & Platform Engineering 2.0%
+
+  agritech (50 postings, 0.8% of class):
+    Enterprise Platforms 34.0%, Fullstack Development 22.0%, Data Engineering 14.0%, DevOps & Platform Engineering 10.0%, Backend Development 8.0%, Generalist Software Engineer 4.0%, AI & LLM Applications 4.0%, Domain-Specific Development 2.0%, Data Analytics & BI 2.0%
+
+  sales_marketing_tech (39 postings, 0.6% of class):
+    Data Engineering 25.6%, Fullstack Development 20.5%, Backend Development 17.9%, Frontend Development 7.7%, QA & Testing 5.1%, AI & LLM Applications 5.1%, Systems & Embedded Engineering 5.1%, DevOps & Platform Engineering 5.1%, Mobile Development 2.6%, Enterprise Platforms 2.6%, Data Science & ML 2.6%
+
+  staffing_outsourcing (34 postings, 0.5% of class):
+    Backend Development 38.2%, QA & Testing 11.8%, Frontend Development 8.8%, Fullstack Development 8.8%, Systems & Embedded Engineering 8.8%, DevOps & Platform Engineering 5.9%, Enterprise Platforms 2.9%, Generalist Software Engineer 2.9%, Data Science & ML 2.9%, Domain-Specific Development 2.9%, AI & LLM Applications 2.9%, Data Engineering 2.9%
+
+  gaming_entertainment (28 postings, 0.4% of class):
+    DevOps & Platform Engineering 28.6%, Fullstack Development 28.6%, Data Engineering 17.9%, Backend Development 7.1%, AI & LLM Applications 3.6%, Mobile Development 3.6%, Frontend Development 3.6%, Systems & Embedded Engineering 3.6%, Domain-Specific Development 3.6%
+
+  ecommerce_marketplaces (18 postings, 0.3% of class):
+    Backend Development 22.2%, Enterprise Platforms 22.2%, Mobile Development 22.2%, DevOps & Platform Engineering 11.1%, Domain-Specific Development 5.6%, Frontend Development 5.6%, Data Engineering 5.6%, Systems & Embedded Engineering 5.6%
+
+  digital_agencies (15 postings, 0.2% of class):
+    Backend Development 40.0%, Enterprise Platforms 13.3%, Generalist Software Engineer 6.7%, AI & LLM Applications 6.7%, Fullstack Development 6.7%, QA & Testing 6.7%, DevOps & Platform Engineering 6.7%, Frontend Development 6.7%, Data Engineering 6.7%
+
+  travel_hospitality_tech (12 postings, 0.2% of class):
+    Backend Development 50.0%, Fullstack Development 33.3%, Mobile Development 8.3%, Generalist Software Engineer 8.3%
+
+  hardware_semiconductors (12 postings, 0.2% of class):
+    Systems & Embedded Engineering 41.7%, Data Engineering 16.7%, Enterprise Platforms 16.7%, Fullstack Development 8.3%, DevOps & Platform Engineering 8.3%, QA & Testing 8.3%
+
+  erp_business_process_software (12 postings, 0.2% of class):
+    Fullstack Development 91.7%, Enterprise Platforms 8.3%
+
+  conglomerate_diversified (11 postings, 0.2% of class):
+    Fullstack Development 27.3%, DevOps & Platform Engineering 27.3%, Data Engineering 18.2%, QA & Testing 9.1%, Systems & Embedded Engineering 9.1%, Domain-Specific Development 9.1%
+
+  iot_embedded_systems (11 postings, 0.2% of class):
+    Enterprise Platforms 27.3%, Fullstack Development 18.2%, Data Engineering 18.2%, Systems & Embedded Engineering 9.1%, Backend Development 9.1%, DevOps & Platform Engineering 9.1%, QA & Testing 9.1%
+
+  ai_ml_platforms (9 postings, 0.1% of class):
+    Fullstack Development 55.6%, Security Engineering 11.1%, AI & LLM Applications 11.1%, Data Engineering 11.1%, Backend Development 11.1%
+
+  cloud_infrastructure (9 postings, 0.1% of class):
+    QA & Testing 33.3%, Backend Development 33.3%, Enterprise Platforms 11.1%, Domain-Specific Development 11.1%, AI & LLM Applications 11.1%
+
+  real_estate_proptech (7 postings, 0.1% of class):
+    Fullstack Development 28.6%, AI & LLM Applications 28.6%, Data Engineering 28.6%, Systems & Embedded Engineering 14.3%
+
+  food_delivery (6 postings, 0.1% of class):
+    Fullstack Development 33.3%, QA & Testing 16.7%, Enterprise Platforms 16.7%, Domain-Specific Development 16.7%, DevOps & Platform Engineering 16.7%
+
+  construction_tech (4 postings, 0.1% of class):
+    Security Engineering 50.0%, Systems & Embedded Engineering 25.0%, QA & Testing 25.0%
+
+  hr_tech (3 postings, 0.0% of class):
+    Data Science & ML 33.3%, Enterprise Platforms 33.3%, DevOps & Platform Engineering 33.3%
+
+  legaltech (2 postings, 0.0% of class):
+    Enterprise Platforms 100.0%
+
+  developer_tools_devops (1 postings, 0.0% of class):
+    Fullstack Development 100.0%
+
+  edtech (1 postings, 0.0% of class):
+    Fullstack Development 100.0%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: INDUSTRY TAGS
+============================================================
+
+  2025-W43 (151 postings):
+    it_consulting_services 55.0%, banking_traditional_finance 27.2%, industrial_manufacturing 7.9%, wealth_management_wealthtech 5.3%, healthtech_healthcare 4.6%, retail 3.3%, data_analytics_platforms 2.6%, pharma_life_sciences 2.6%, saas 2.6%, fintech 2.0%, agritech 1.3%, digital_agencies 0.7%, cleantech_climate_tech 0.7%, staffing_outsourcing 0.7%, real_estate_proptech 0.7%, insurance_insurtech 0.7%, hardware_semiconductors 0.7%, iot_embedded_systems 0.7%
+
+  2025-W44 (156 postings):
+    it_consulting_services 50.0%, banking_traditional_finance 31.4%, wealth_management_wealthtech 9.6%, fintech 9.0%, industrial_manufacturing 7.7%, healthtech_healthcare 4.5%, automotive_mobility 2.6%, insurance_insurtech 1.9%, agritech 1.3%, pharma_life_sciences 1.3%, logistics_supply_chain 1.3%, saas 1.3%, hardware_semiconductors 0.6%, iot_embedded_systems 0.6%, retail 0.6%, food_delivery 0.6%, cloud_infrastructure 0.6%, cleantech_climate_tech 0.6%, data_analytics_platforms 0.6%, staffing_outsourcing 0.6%, digital_agencies 0.6%, ai_ml_platforms 0.6%
+
+  2025-W45 (241 postings):
+    it_consulting_services 62.7%, banking_traditional_finance 26.6%, wealth_management_wealthtech 5.4%, industrial_manufacturing 3.7%, fintech 3.7%, healthtech_healthcare 1.7%, cleantech_climate_tech 1.7%, saas 1.2%, media_publishing 1.2%, hardware_semiconductors 1.2%, iot_embedded_systems 1.2%, staffing_outsourcing 1.2%, automotive_mobility 1.2%, data_analytics_platforms 1.2%, digital_agencies 1.2%, pharma_life_sciences 0.8%, agritech 0.8%, logistics_supply_chain 0.8%, gaming_entertainment 0.8%, insurance_insurtech 0.8%, retail 0.4%, food_delivery 0.4%, real_estate_proptech 0.4%
+
+  2025-W46 (134 postings):
+    it_consulting_services 38.8%, banking_traditional_finance 37.3%, industrial_manufacturing 13.4%, wealth_management_wealthtech 5.2%, automotive_mobility 5.2%, fintech 5.2%, saas 4.5%, healthtech_healthcare 3.7%, insurance_insurtech 3.7%, agritech 3.0%, data_analytics_platforms 2.2%, staffing_outsourcing 2.2%, media_publishing 1.5%, cleantech_climate_tech 1.5%, hr_tech 1.5%, digital_agencies 1.5%, gaming_entertainment 0.7%, energy_oil_gas 0.7%, cloud_infrastructure 0.7%, pharma_life_sciences 0.7%, retail 0.7%
+
+  2025-W47 (151 postings):
+    it_consulting_services 37.1%, banking_traditional_finance 37.1%, industrial_manufacturing 9.3%, healthtech_healthcare 9.3%, wealth_management_wealthtech 8.6%, saas 7.3%, automotive_mobility 5.3%, fintech 5.3%, staffing_outsourcing 2.0%, retail 2.0%, energy_oil_gas 1.3%, cleantech_climate_tech 1.3%, gaming_entertainment 1.3%, media_publishing 1.3%, agritech 1.3%, digital_agencies 0.7%, sales_marketing_tech 0.7%, pharma_life_sciences 0.7%, data_analytics_platforms 0.7%, real_estate_proptech 0.7%
+
+  2025-W48 (228 postings):
+    it_consulting_services 51.8%, banking_traditional_finance 40.8%, industrial_manufacturing 4.4%, fintech 3.9%, wealth_management_wealthtech 3.5%, data_analytics_platforms 2.6%, pharma_life_sciences 1.8%, automotive_mobility 1.8%, insurance_insurtech 1.8%, cleantech_climate_tech 1.3%, healthtech_healthcare 0.4%, agritech 0.4%, energy_oil_gas 0.4%, hardware_semiconductors 0.4%, iot_embedded_systems 0.4%, staffing_outsourcing 0.4%, logistics_supply_chain 0.4%, digital_agencies 0.4%
+
+  2025-W49 (121 postings):
+    it_consulting_services 47.1%, banking_traditional_finance 26.4%, energy_oil_gas 7.4%, wealth_management_wealthtech 6.6%, industrial_manufacturing 6.6%, agritech 5.0%, healthtech_healthcare 5.0%, staffing_outsourcing 2.5%, fintech 2.5%, saas 2.5%, insurance_insurtech 2.5%, media_publishing 1.7%, data_analytics_platforms 1.7%, automotive_mobility 1.7%, pharma_life_sciences 1.7%, retail 1.7%, logistics_supply_chain 1.7%, iot_embedded_systems 1.7%, digital_agencies 0.8%, sales_marketing_tech 0.8%, food_delivery 0.8%, ai_ml_platforms 0.8%, cleantech_climate_tech 0.8%
+
+  2025-W50 (163 postings):
+    it_consulting_services 49.7%, banking_traditional_finance 27.0%, energy_oil_gas 7.4%, wealth_management_wealthtech 6.7%, industrial_manufacturing 5.5%, fintech 4.3%, healthtech_healthcare 3.7%, agritech 2.5%, cleantech_climate_tech 2.5%, pharma_life_sciences 2.5%, data_analytics_platforms 2.5%, retail 1.8%, staffing_outsourcing 1.8%, saas 1.2%, insurance_insurtech 1.2%, gaming_entertainment 0.6%, media_publishing 0.6%, automotive_mobility 0.6%, cloud_infrastructure 0.6%
+
+  2025-W51 (145 postings):
+    it_consulting_services 51.7%, banking_traditional_finance 28.3%, industrial_manufacturing 7.6%, healthtech_healthcare 6.9%, fintech 4.8%, saas 3.4%, wealth_management_wealthtech 3.4%, agritech 2.8%, insurance_insurtech 2.1%, energy_oil_gas 2.1%, pharma_life_sciences 2.1%, data_analytics_platforms 1.4%, automotive_mobility 1.4%, cleantech_climate_tech 1.4%, ai_ml_platforms 1.4%, retail 0.7%, digital_agencies 0.7%, media_publishing 0.7%, staffing_outsourcing 0.7%
+
+  2025-W52 (120 postings):
+    it_consulting_services 66.7%, banking_traditional_finance 16.7%, wealth_management_wealthtech 6.7%, industrial_manufacturing 5.8%, energy_oil_gas 4.2%, automotive_mobility 3.3%, healthtech_healthcare 3.3%, pharma_life_sciences 2.5%, saas 2.5%, data_analytics_platforms 1.7%, insurance_insurtech 1.7%, fintech 1.7%, agritech 1.7%, retail 1.7%, staffing_outsourcing 0.8%, food_delivery 0.8%
+
+  2026-W01 (144 postings):
+    banking_traditional_finance 34.0%, it_consulting_services 29.9%, pharma_life_sciences 16.0%, wealth_management_wealthtech 16.0%, healthtech_healthcare 13.9%, industrial_manufacturing 10.4%, logistics_supply_chain 5.6%, data_analytics_platforms 4.2%, automotive_mobility 2.8%, cleantech_climate_tech 2.8%, fintech 2.1%, agritech 1.4%, retail 1.4%, saas 1.4%, ai_ml_platforms 1.4%, insurance_insurtech 0.7%, energy_oil_gas 0.7%, media_publishing 0.7%, travel_hospitality_tech 0.7%, digital_agencies 0.7%
+
+  2026-W02 (763 postings):
+    it_consulting_services 49.5%, banking_traditional_finance 26.0%, fintech 12.1%, wealth_management_wealthtech 10.0%, saas 7.6%, data_analytics_platforms 6.4%, industrial_manufacturing 4.8%, logistics_supply_chain 2.8%, pharma_life_sciences 2.2%, healthtech_healthcare 2.1%, insurance_insurtech 1.7%, automotive_mobility 1.2%, energy_oil_gas 0.8%, media_publishing 0.8%, retail 0.8%, sales_marketing_tech 0.8%, cleantech_climate_tech 0.5%, staffing_outsourcing 0.5%, gaming_entertainment 0.5%, agritech 0.4%, erp_business_process_software 0.4%, food_delivery 0.3%, conglomerate_diversified 0.3%, travel_hospitality_tech 0.3%, hardware_semiconductors 0.3%, developer_tools_devops 0.1%, ecommerce_marketplaces 0.1%, iot_embedded_systems 0.1%, digital_agencies 0.1%, construction_tech 0.1%
+
+  2026-W03 (730 postings):
+    it_consulting_services 42.1%, banking_traditional_finance 21.4%, fintech 14.4%, saas 13.2%, wealth_management_wealthtech 12.7%, logistics_supply_chain 7.3%, data_analytics_platforms 5.3%, healthtech_healthcare 3.3%, pharma_life_sciences 3.2%, industrial_manufacturing 2.9%, insurance_insurtech 2.2%, media_publishing 1.9%, retail 1.2%, energy_oil_gas 1.0%, sales_marketing_tech 1.0%, ecommerce_marketplaces 1.0%, staffing_outsourcing 0.7%, cleantech_climate_tech 0.4%, automotive_mobility 0.4%, ai_ml_platforms 0.4%, travel_hospitality_tech 0.4%, gaming_entertainment 0.3%, real_estate_proptech 0.3%, agritech 0.1%, edtech 0.1%, cloud_infrastructure 0.1%, hardware_semiconductors 0.1%, iot_embedded_systems 0.1%, erp_business_process_software 0.1%, legaltech 0.1%, construction_tech 0.1%
+
+  2026-W04 (517 postings):
+    it_consulting_services 58.4%, banking_traditional_finance 25.5%, wealth_management_wealthtech 13.3%, data_analytics_platforms 6.2%, fintech 6.2%, saas 4.8%, logistics_supply_chain 3.1%, industrial_manufacturing 2.1%, pharma_life_sciences 1.5%, healthtech_healthcare 1.4%, energy_oil_gas 1.2%, insurance_insurtech 1.2%, cleantech_climate_tech 1.0%, retail 0.8%, automotive_mobility 0.6%, travel_hospitality_tech 0.6%, gaming_entertainment 0.4%, media_publishing 0.4%, sales_marketing_tech 0.4%, agritech 0.2%, conglomerate_diversified 0.2%, legaltech 0.2%, erp_business_process_software 0.2%, ecommerce_marketplaces 0.2%, construction_tech 0.2%
+
+  2026-W05 (553 postings):
+    it_consulting_services 63.3%, banking_traditional_finance 21.7%, wealth_management_wealthtech 8.0%, fintech 6.0%, data_analytics_platforms 4.0%, industrial_manufacturing 3.4%, saas 3.3%, media_publishing 2.2%, retail 1.8%, logistics_supply_chain 1.6%, gaming_entertainment 1.3%, agritech 1.1%, cleantech_climate_tech 1.1%, pharma_life_sciences 0.9%, insurance_insurtech 0.9%, cloud_infrastructure 0.9%, ecommerce_marketplaces 0.5%, healthtech_healthcare 0.5%, sales_marketing_tech 0.5%, staffing_outsourcing 0.4%, automotive_mobility 0.4%, hr_tech 0.2%, digital_agencies 0.2%
+
+  2026-W06 (477 postings):
+    it_consulting_services 65.4%, banking_traditional_finance 23.5%, data_analytics_platforms 7.8%, fintech 6.3%, wealth_management_wealthtech 5.7%, industrial_manufacturing 3.4%, saas 3.1%, pharma_life_sciences 1.3%, sales_marketing_tech 1.3%, retail 0.8%, cleantech_climate_tech 0.8%, hardware_semiconductors 0.6%, energy_oil_gas 0.6%, erp_business_process_software 0.6%, logistics_supply_chain 0.6%, automotive_mobility 0.6%, conglomerate_diversified 0.4%, ecommerce_marketplaces 0.4%, insurance_insurtech 0.4%, healthtech_healthcare 0.4%, iot_embedded_systems 0.2%, digital_agencies 0.2%, media_publishing 0.2%, staffing_outsourcing 0.2%, agritech 0.2%
+
+  2026-W07 (729 postings):
+    it_consulting_services 73.5%, banking_traditional_finance 15.6%, wealth_management_wealthtech 8.1%, fintech 5.6%, data_analytics_platforms 5.1%, industrial_manufacturing 1.8%, saas 1.8%, insurance_insurtech 1.2%, pharma_life_sciences 1.1%, media_publishing 0.8%, automotive_mobility 0.7%, cleantech_climate_tech 0.5%, gaming_entertainment 0.5%, sales_marketing_tech 0.4%, healthtech_healthcare 0.4%, logistics_supply_chain 0.4%, agritech 0.3%, travel_hospitality_tech 0.3%, erp_business_process_software 0.3%, conglomerate_diversified 0.3%, construction_tech 0.1%, staffing_outsourcing 0.1%, retail 0.1%, ecommerce_marketplaces 0.1%
+
+  2026-W08 (794 postings):
+    it_consulting_services 72.3%, banking_traditional_finance 18.0%, wealth_management_wealthtech 7.2%, fintech 6.0%, data_analytics_platforms 4.9%, saas 4.8%, industrial_manufacturing 1.9%, healthtech_healthcare 1.3%, sales_marketing_tech 1.3%, insurance_insurtech 0.9%, logistics_supply_chain 0.8%, agritech 0.6%, pharma_life_sciences 0.6%, retail 0.5%, conglomerate_diversified 0.5%, ecommerce_marketplaces 0.4%, gaming_entertainment 0.4%, energy_oil_gas 0.4%, real_estate_proptech 0.3%, erp_business_process_software 0.3%, automotive_mobility 0.1%, cleantech_climate_tech 0.1%, staffing_outsourcing 0.1%, travel_hospitality_tech 0.1%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: PRIMARY PROFILE
+============================================================
+
+  2025-W43 (151 postings):
+    Backend Development 18.5%, Enterprise Platforms 16.6%, Data Engineering 13.9%, Fullstack Development 11.3%, DevOps & Platform Engineering 9.9%, AI & LLM Applications 6.6%, Domain-Specific Development 6.0%, Frontend Development 4.0%, QA & Testing 2.6%, Mobile Development 2.6%, Security Engineering 2.6%, Data Science & ML 2.0%, Systems & Embedded Engineering 2.0%, Generalist Software Engineer 0.7%, Data Analytics & BI 0.7%
+
+  2025-W44 (156 postings):
+    Backend Development 17.9%, Enterprise Platforms 17.3%, DevOps & Platform Engineering 14.1%, Fullstack Development 12.8%, Data Engineering 9.0%, Frontend Development 6.4%, QA & Testing 4.5%, Mobile Development 4.5%, AI & LLM Applications 3.8%, Systems & Embedded Engineering 3.8%, Domain-Specific Development 3.2%, Data Science & ML 1.3%, Generalist Software Engineer 0.6%, Data Analytics & BI 0.6%
+
+  2025-W45 (241 postings):
+    Backend Development 14.9%, Fullstack Development 13.7%, Data Engineering 10.4%, Enterprise Platforms 10.4%, Frontend Development 8.7%, AI & LLM Applications 7.9%, Domain-Specific Development 7.1%, DevOps & Platform Engineering 6.6%, Mobile Development 6.2%, QA & Testing 5.4%, Systems & Embedded Engineering 3.3%, Generalist Software Engineer 2.5%, Data Analytics & BI 1.7%, Security Engineering 0.8%, Data Science & ML 0.4%
+
+  2025-W46 (134 postings):
+    AI & LLM Applications 17.2%, Fullstack Development 13.4%, DevOps & Platform Engineering 12.7%, Enterprise Platforms 12.7%, Data Engineering 9.7%, Backend Development 9.7%, Domain-Specific Development 6.0%, Frontend Development 5.2%, QA & Testing 5.2%, Systems & Embedded Engineering 3.0%, Data Science & ML 2.2%, Data Analytics & BI 1.5%, Mobile Development 0.7%, Generalist Software Engineer 0.7%
+
+  2025-W47 (151 postings):
+    Backend Development 19.2%, Fullstack Development 13.9%, Enterprise Platforms 13.9%, DevOps & Platform Engineering 11.9%, Domain-Specific Development 9.9%, QA & Testing 7.9%, Data Engineering 6.0%, Frontend Development 6.0%, Mobile Development 2.6%, Systems & Embedded Engineering 2.6%, Security Engineering 2.0%, AI & LLM Applications 2.0%, Data Science & ML 1.3%, Generalist Software Engineer 0.7%
+
+  2025-W48 (228 postings):
+    DevOps & Platform Engineering 18.9%, Enterprise Platforms 18.4%, Domain-Specific Development 12.3%, Backend Development 11.0%, Fullstack Development 8.8%, Data Engineering 6.1%, Frontend Development 5.7%, AI & LLM Applications 4.8%, QA & Testing 3.9%, Data Science & ML 2.6%, Systems & Embedded Engineering 2.6%, Data Analytics & BI 1.3%, Security Engineering 1.3%, Generalist Software Engineer 1.3%, Mobile Development 0.9%
+
+  2025-W49 (121 postings):
+    Enterprise Platforms 19.0%, Fullstack Development 15.7%, DevOps & Platform Engineering 10.7%, Backend Development 9.9%, Data Engineering 9.1%, QA & Testing 8.3%, Frontend Development 8.3%, AI & LLM Applications 7.4%, Domain-Specific Development 5.8%, Systems & Embedded Engineering 2.5%, Data Analytics & BI 1.7%, Security Engineering 0.8%, Data Science & ML 0.8%
+
+  2025-W50 (163 postings):
+    Enterprise Platforms 25.2%, Backend Development 17.2%, DevOps & Platform Engineering 13.5%, Fullstack Development 12.3%, Data Engineering 6.7%, QA & Testing 6.7%, Domain-Specific Development 4.9%, AI & LLM Applications 3.7%, Frontend Development 3.7%, Security Engineering 3.1%, Mobile Development 1.2%, Data Science & ML 0.6%, Systems & Embedded Engineering 0.6%, Generalist Software Engineer 0.6%
+
+  2025-W51 (145 postings):
+    Enterprise Platforms 21.4%, Backend Development 18.6%, Fullstack Development 13.8%, Data Engineering 10.3%, QA & Testing 9.0%, Frontend Development 6.9%, DevOps & Platform Engineering 4.1%, Domain-Specific Development 4.1%, Systems & Embedded Engineering 2.8%, Security Engineering 2.1%, AI & LLM Applications 2.1%, Data Analytics & BI 2.1%, Data Science & ML 1.4%, Generalist Software Engineer 1.4%
+
+  2025-W52 (120 postings):
+    Backend Development 16.7%, Enterprise Platforms 16.7%, Fullstack Development 13.3%, QA & Testing 13.3%, DevOps & Platform Engineering 9.2%, Data Engineering 6.7%, AI & LLM Applications 5.8%, Systems & Embedded Engineering 5.0%, Frontend Development 5.0%, Domain-Specific Development 4.2%, Mobile Development 1.7%, Data Analytics & BI 0.8%, Generalist Software Engineer 0.8%, Security Engineering 0.8%
+
+  2026-W01 (144 postings):
+    Fullstack Development 25.0%, Backend Development 14.6%, AI & LLM Applications 11.1%, Enterprise Platforms 10.4%, QA & Testing 10.4%, Systems & Embedded Engineering 6.2%, Domain-Specific Development 4.9%, DevOps & Platform Engineering 4.2%, Frontend Development 3.5%, Generalist Software Engineer 3.5%, Data Engineering 3.5%, Mobile Development 2.1%, Security Engineering 0.7%
+
+  2026-W02 (763 postings):
+    Enterprise Platforms 20.8%, Fullstack Development 18.6%, Backend Development 16.6%, Data Engineering 6.9%, QA & Testing 6.6%, Frontend Development 5.8%, AI & LLM Applications 4.8%, Domain-Specific Development 4.5%, DevOps & Platform Engineering 3.9%, Systems & Embedded Engineering 3.5%, Generalist Software Engineer 3.0%, Mobile Development 3.0%, Data Science & ML 0.7%, Data Analytics & BI 0.7%, Security Engineering 0.5%
+
+  2026-W03 (730 postings):
+    Fullstack Development 25.1%, Enterprise Platforms 16.2%, Backend Development 14.0%, QA & Testing 9.2%, Data Engineering 7.7%, Domain-Specific Development 6.6%, DevOps & Platform Engineering 5.3%, Frontend Development 3.7%, AI & LLM Applications 3.2%, Generalist Software Engineer 3.2%, Mobile Development 2.7%, Systems & Embedded Engineering 1.6%, Data Analytics & BI 1.1%, Data Science & ML 0.4%, Security Engineering 0.1%
+
+  2026-W04 (517 postings):
+    Enterprise Platforms 28.8%, Fullstack Development 15.9%, Backend Development 15.1%, Data Engineering 7.2%, QA & Testing 6.8%, Frontend Development 4.6%, Domain-Specific Development 3.9%, Mobile Development 3.7%, DevOps & Platform Engineering 3.5%, Generalist Software Engineer 2.9%, AI & LLM Applications 2.5%, Data Analytics & BI 2.5%, Systems & Embedded Engineering 2.1%, Security Engineering 0.6%
+
+  2026-W05 (553 postings):
+    Enterprise Platforms 28.9%, Backend Development 17.9%, Fullstack Development 15.4%, AI & LLM Applications 7.2%, DevOps & Platform Engineering 6.0%, Data Engineering 5.8%, Generalist Software Engineer 4.0%, QA & Testing 3.6%, Mobile Development 3.1%, Domain-Specific Development 2.9%, Frontend Development 2.2%, Data Science & ML 1.8%, Systems & Embedded Engineering 0.7%, Data Analytics & BI 0.4%, Security Engineering 0.2%
+
+  2026-W06 (477 postings):
+    Enterprise Platforms 24.1%, Backend Development 20.1%, Fullstack Development 18.0%, Data Engineering 7.5%, Mobile Development 6.5%, Frontend Development 5.9%, QA & Testing 3.6%, AI & LLM Applications 3.1%, DevOps & Platform Engineering 2.9%, Domain-Specific Development 2.5%, Systems & Embedded Engineering 2.1%, Generalist Software Engineer 1.9%, Security Engineering 0.8%, Data Analytics & BI 0.8%
+
+  2026-W07 (729 postings):
+    Enterprise Platforms 19.5%, AI & LLM Applications 19.2%, Backend Development 17.3%, Fullstack Development 15.0%, Data Engineering 6.0%, Frontend Development 5.5%, QA & Testing 4.4%, DevOps & Platform Engineering 4.0%, Systems & Embedded Engineering 2.5%, Domain-Specific Development 2.3%, Generalist Software Engineer 1.8%, Mobile Development 1.5%, Security Engineering 0.5%, Data Science & ML 0.4%, Data Analytics & BI 0.1%
+
+  2026-W08 (794 postings):
+    Enterprise Platforms 20.4%, Backend Development 17.8%, Fullstack Development 17.4%, AI & LLM Applications 8.9%, Data Engineering 8.7%, DevOps & Platform Engineering 5.2%, QA & Testing 4.2%, Mobile Development 3.8%, Frontend Development 3.4%, Domain-Specific Development 3.1%, Generalist Software Engineer 3.0%, Systems & Embedded Engineering 2.5%, Data Analytics & BI 0.6%, Security Engineering 0.5%, Data Science & ML 0.5%
+
+============================================================
+WEEK-BY-WEEK DISTRIBUTION: SENIORITY
+============================================================
+
+  2025-W43 (151 postings):
+    MID LEVEL 63.6%, SENIOR LEVEL 21.2%, STAFF LEVEL 7.9%, JUNIOR LEVEL 6.6%, ENTRY LEVEL 0.7%
+
+  2025-W44 (156 postings):
+    MID LEVEL 59.6%, SENIOR LEVEL 25.0%, JUNIOR LEVEL 10.9%, STAFF LEVEL 4.5%
+
+  2025-W45 (241 postings):
+    MID LEVEL 67.2%, SENIOR LEVEL 20.7%, STAFF LEVEL 5.8%, JUNIOR LEVEL 5.4%, ENTRY LEVEL 0.8%
+
+  2025-W46 (134 postings):
+    MID LEVEL 45.5%, SENIOR LEVEL 31.3%, STAFF LEVEL 13.4%, JUNIOR LEVEL 9.7%
+
+  2025-W47 (151 postings):
+    MID LEVEL 53.0%, SENIOR LEVEL 24.5%, STAFF LEVEL 13.2%, JUNIOR LEVEL 6.0%, ENTRY LEVEL 3.3%
+
+  2025-W48 (228 postings):
+    MID LEVEL 35.1%, SENIOR LEVEL 30.7%, JUNIOR LEVEL 27.6%, STAFF LEVEL 5.7%, ENTRY LEVEL 0.9%
+
+  2025-W49 (121 postings):
+    MID LEVEL 38.8%, JUNIOR LEVEL 33.1%, SENIOR LEVEL 20.7%, STAFF LEVEL 7.4%
+
+  2025-W50 (163 postings):
+    MID LEVEL 41.1%, SENIOR LEVEL 33.1%, JUNIOR LEVEL 16.0%, STAFF LEVEL 9.8%
+
+  2025-W51 (145 postings):
+    MID LEVEL 45.5%, SENIOR LEVEL 36.6%, STAFF LEVEL 11.7%, JUNIOR LEVEL 6.2%
+
+  2025-W52 (120 postings):
+    MID LEVEL 65.8%, SENIOR LEVEL 25.8%, STAFF LEVEL 6.7%, JUNIOR LEVEL 1.7%
+
+  2026-W01 (144 postings):
+    MID LEVEL 47.9%, SENIOR LEVEL 29.9%, ENTRY LEVEL 11.1%, JUNIOR LEVEL 9.0%, STAFF LEVEL 2.1%
+
+  2026-W02 (763 postings):
+    MID LEVEL 58.5%, SENIOR LEVEL 29.0%, JUNIOR LEVEL 6.9%, STAFF LEVEL 5.0%, ENTRY LEVEL 0.7%
+
+  2026-W03 (730 postings):
+    MID LEVEL 62.3%, SENIOR LEVEL 25.3%, STAFF LEVEL 8.4%, JUNIOR LEVEL 3.0%, ENTRY LEVEL 1.0%
+
+  2026-W04 (517 postings):
+    MID LEVEL 68.7%, SENIOR LEVEL 24.0%, JUNIOR LEVEL 3.7%, STAFF LEVEL 3.5%, ENTRY LEVEL 0.2%
+
+  2026-W05 (553 postings):
+    MID LEVEL 69.8%, SENIOR LEVEL 17.7%, STAFF LEVEL 8.1%, JUNIOR LEVEL 4.2%, ENTRY LEVEL 0.2%
+
+  2026-W06 (477 postings):
+    MID LEVEL 74.2%, SENIOR LEVEL 17.2%, STAFF LEVEL 4.4%, JUNIOR LEVEL 4.0%, ENTRY LEVEL 0.2%
+
+  2026-W07 (729 postings):
+    MID LEVEL 80.9%, SENIOR LEVEL 14.5%, JUNIOR LEVEL 2.3%, STAFF LEVEL 1.9%, ENTRY LEVEL 0.3%
+
+  2026-W08 (794 postings):
+    MID LEVEL 78.2%, SENIOR LEVEL 15.0%, STAFF LEVEL 4.0%, JUNIOR LEVEL 2.5%, ENTRY LEVEL 0.3%

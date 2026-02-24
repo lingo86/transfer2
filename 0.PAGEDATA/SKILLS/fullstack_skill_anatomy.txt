@@ -1,0 +1,286 @@
+================================================================================
+SKILL ANATOMY (4-LAYER MODEL): Fullstack Development
+================================================================================
+
+CORE TECHNOLOGIES — BACKEND ECOSYSTEM (42% Java, 26% .NET, 15% Agnostic,
+                                        11% JavaScript, 6% Python)
+--------------------------------------------------------------------------------
+
+The fullstack job market is fundamentally divided by backend technology
+choice. Your backend ecosystem determines not just which framework you learn,
+but the entire technology stack, deployment patterns, and even which companies
+will interview you. Choose one ecosystem to master first.
+
+Java / Spring Fullstack Ecosystem (42.3% of postings):
+  Java Microservice Frameworks
+    • Spring Boot, Micronaut
+  
+  Spring Modules
+    • Spring/Spring Core/Spring Framework, Spring Data/Spring Data JPA,
+      Spring Security, Spring Cloud, Spring Batch
+  
+  Java ORM & Persistence
+    • Hibernate, JPA, JDBC, Apache MyBatis
+  
+  Java Build Tools
+    • Maven, Gradle
+  
+  Java Testing Frameworks
+    • JUnit, TestNG, Spock, Mockito
+  
+  Java Enterprise Specs & APIs
+    • JEE/J2EE, JAX-RS, JSP
+  
+  Java Web Frameworks
+    • Spring MVC, Apache Struts
+  
+  Java Application Servers
+    • Apache Tomcat, IBM WebSphere, JBoss EAP, Jetty
+
+
+C# / .NET Fullstack Ecosystem (26.4% of postings):
+  .NET Web Frameworks
+    • ASP.NET/ASP.NET Core, ASP.NET MVC, ASP.NET Web API, ASP.NET Web Forms,
+      Blazor
+  
+  .NET ORM
+    • Entity Framework/EF Core, NHibernate
+  
+  .NET Testing Frameworks
+    • NUnit, MSTest
+  
+  .NET Desktop Frameworks
+    • WPF
+
+
+JavaScript / Node Fullstack Ecosystem (10.7% of postings):
+  JavaScript Runtimes
+    • Node.js
+  
+  Node.js Frameworks
+    • Express.js, NestJS, Fastify
+  
+  JavaScript Testing Frameworks
+    • Jest, Mocha, Jasmine, Karma
+  
+  JavaScript Build Tools
+    • Webpack, Vite, Babel
+  
+  JavaScript ORMs
+    • Prisma, Sequelize
+  
+  JavaScript Package Managers
+    • npm, Yarn
+
+
+Python Fullstack Ecosystem (5.6% of postings):
+  Python Web Frameworks
+    • Django, Flask, FastAPI
+
+
+Backend-Agnostic Fullstack Ecosystem (15.0% of postings):
+  Databases
+    • MySQL, PostgreSQL, Microsoft SQL Server, MongoDB/MongoDB Atlas, Redis,
+      Oracle Database, Elasticsearch
+  
+  Cloud Platforms
+    • AWS, Azure, GCP, Amazon S3, AWS Lambda, Amazon EC2, Azure App Service,
+      Google Cloud Run
+
+
+
+FOUNDATION TECHNOLOGIES — THE UNIVERSALS
+--------------------------------------------------------------------------------
+
+Every fullstack role, regardless of backend choice, expects fluency in the
+web triad and data fundamentals. These aren't optional extras—they're the
+baseline that makes you employable.
+
+Web Languages (58% of postings):
+JavaScript and TypeScript are non-negotiable. Even in Java or .NET shops,
+your frontend will use JavaScript. TypeScript has become the professional
+standard—most modern teams won't hire fullstack developers who can't read
+and write typed JavaScript. PHP remains common in legacy systems and content
+management contexts.
+
+Python (23% of postings):
+Python appears as a secondary skill even in non-Python shops, typically for
+scripting, automation, data processing, or machine learning integration. Not
+your primary backend language in most fullstack roles, but valuable as a
+utility tool.
+
+Relational Databases & SQL (71% of postings):
+Every fullstack developer must understand relational data. MySQL and
+PostgreSQL dominate the market, with SQL Server common in .NET environments.
+You need to write queries, design schemas, and understand basic database
+operations—this isn't something you can avoid or delegate.
+
+NoSQL Document Databases (21% of postings):
+MongoDB is the most common document store you'll encounter. These databases
+complement relational systems for specific use cases—flexible schemas, rapid
+prototyping, or document-centric data. Understanding when to use NoSQL versus
+SQL is part of professional judgment.
+
+Node.js Runtime (26% of postings):
+Even if you're not in a JavaScript backend shop, Node.js often powers build
+tools, development servers, and frontend tooling. It's infrastructure for
+modern web development, not just a backend choice.
+
+
+
+AUXILIARY TECHNOLOGIES — CAPABILITY EXPANSION
+--------------------------------------------------------------------------------
+
+These represent specialized capabilities that layer onto any core stack.
+Companies hire for combinations: "Java + React + AWS" or ".NET + Angular +
+Azure." Build depth in your core first, then add auxiliary skills based on
+market demand in your region or career goals.
+
+DevOps / CI/CD (72% of postings):
+Every modern team expects developers to understand the delivery pipeline.
+You're not just writing code—you're responsible for how it gets tested,
+built, and deployed. Git is universal, and you'll work with CI/CD platforms
+like Jenkins, GitHub Actions, or Azure DevOps. Understanding Docker,
+automated testing, and deployment workflows is now part of the core developer
+role, not a separate specialization.
+
+Cloud & Containers (65% of postings):
+The industry runs on cloud platforms. AWS dominates, but Azure is strong in
+.NET shops and enterprise contexts. You don't need to be a cloud architect,
+but you must understand how to deploy applications, configure basic services,
+and work with containerized environments. Docker and Kubernetes appear in
+most senior roles.
+
+Frontend General / HTML-CSS-JavaScript (64% of postings):
+The raw fundamentals never go away. Even with React or Angular, you're
+ultimately producing HTML, styling with CSS, and manipulating the DOM. Entry
+roles often emphasize these basics heavily because many bootcamp grads can
+use frameworks but struggle with underlying browser concepts.
+
+React Frontend (58% of postings):
+React is the dominant frontend framework in fullstack roles. Most React jobs
+just need the core library, but Next.js appears in about 10% of positions for
+server-side rendering and modern application architecture. Redux and state
+management tools show up less often than you'd expect—many teams rely on
+React's built-in state or lightweight alternatives.
+
+Testing & QA (47% of postings):
+Testing is no longer someone else's job. Modern fullstack roles expect you
+to write unit tests, integration tests, and understand test automation.
+Selenium and Cypress are common for UI testing, with SonarQube frequently
+mentioned for code quality checks.
+
+Angular Frontend (40% of postings):
+Angular has a strong foothold in enterprise environments, especially
+alongside Java and .NET backends. It's more prescriptive than React—companies
+choose Angular when they want strong opinions and structure built in. The
+ecosystem is simpler than React (fewer choices to make), but the framework
+itself has a steeper learning curve.
+
+Messaging & Events (20% of postings):
+Kafka dominates event streaming, with RabbitMQ and cloud messaging services
+(Azure Service Bus, Amazon SQS) appearing in systems that need asynchronous
+communication between services. This is more common in microservices
+architectures and senior roles.
+
+AI / LLM Integration (16% of postings):
+A growing category. Most commonly, this means integrating third-party AI
+services (OpenAI, Azure AI) into applications rather than building models
+yourself. GitHub Copilot and AI coding assistants are now standard tools.
+Enterprise AI platforms like Amazon Bedrock appear in larger organizations.
+
+Mobile / Cross-Platform (7% of postings):
+React Native and Flutter appear when fullstack roles extend to mobile app
+development. This is more common in smaller companies or product teams where
+one person owns multiple surfaces.
+
+Vue Frontend (7% of postings):
+Vue has a dedicated but smaller following than React or Angular. It's popular
+in certain companies and regions, particularly where developers want React's
+component model without the complexity of its ecosystem.
+
+
+
+PROFESSIONAL KNOWLEDGE — PRACTICES & PRINCIPLES
+--------------------------------------------------------------------------------
+
+CS Fundamentals (49%)
+  • Problem Solving, Data Structures, Algorithms, Complexity Analysis
+
+Development Process - Agile Methodologies (48%)
+  • Agile, Scrum, Kanban, SAFe, XP (Extreme Programming), Lean
+
+Architecture Styles (41%)
+  • Microservices, Cloud-Native Design, SOA, Serverless, Layered (N-Tier),
+    API-First Design, Modular, Hexagonal, Clean Architecture
+
+CI/CD Practices (36%)
+  • Continuous Integration, Continuous Deployment, IaC, Release Management,
+    GitOps, Git Flow, Merge Policies
+
+Development Process - Practices (33%)
+  • Code Reviews, TDD, BDD, Rapid Prototyping, POC Development,
+    Design Thinking
+
+REST API Practices (26%)
+  • REST, REST API Design, API Integration, API Documentation,
+    API Lifecycle Management, API Versioning
+
+System Design Practices (25%)
+  • System Design, Distributed Systems, Distributed System Design, OOAD,
+    Cloud Architecture, High-Level Design (HLD), Low-Level Design (LLD),
+    Data Architecture
+
+Programming Paradigms (18%)
+  • OOP, Functional Programming, Asynchronous Programming/async/await,
+    Event-Driven Programming
+
+Testing Levels (19%)
+  • Unit Testing, Integration Testing, End-to-End Testing,
+    User Acceptance Testing (UAT)
+
+SRE Practices (18%)
+  • Troubleshooting, Root Cause Analysis, Site Reliability Engineering (SRE),
+    Incident Management, Live Ops
+
+Non-REST API Protocols (12%)
+  • GraphQL, gRPC, SOAP, WebSockets, Webhooks
+
+Resilience Patterns (12%)
+  • Scalability, Application Resiliency, Circuit Breaker
+
+Testing Practices (13%)
+  • Test Automation, Continuous Testing, Test Case Design, Code Coverage,
+    Defect Tracking
+
+UI/UX Practices (12%)
+  • UI Design, UX Design, Component Architecture, Usability, Design Systems,
+    Wireframes
+
+DB Design (11%)
+  • Data Modeling, Schema Design, ORM
+
+DB Operations (11%)
+  • Query Optimization, Database Performance Tuning, DB Administration,
+    Replication, DB Migration
+
+Security Practices (10%)
+  • Secure Coding, Secure API Design, Data Privacy, Threat Modeling,
+    Anonymization
+
+Observability Practices (10%)
+  • Monitoring, Logging, Performance Analysis, Distributed Tracing,
+    Alerting, Telemetry, Profiling
+
+Frontend Rendering Concepts (9%)
+  • Responsive Design, State Management
+
+Architecture Patterns (9%)
+  • Event-Driven (EDA), Domain-Driven Design (DDD), CQRS, Event Sourcing
+
+Deployment Strategies (6%)
+  • Deployment Strategies, Configuration Management
+
+Messaging & Integration Patterns (5%)
+  • Message Queuing, Event-Driven Messaging, Pub/Sub, Stream Processing,
+    Enterprise Integration Patterns

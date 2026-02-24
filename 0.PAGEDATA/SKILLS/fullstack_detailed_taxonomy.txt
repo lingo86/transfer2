@@ -1,0 +1,1026 @@
+================================================================================
+DOCUMENT 2: DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN)
+================================================================================
+
+Data Source: ~20,000 postings | 5 Seniority Levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+╔==============================================================================╗
+║                            ENTRY LEVEL (0 years)                             ║
+╚==============================================================================╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Web Languages [VERY HIGH]: JavaScript, PHP, TypeScript, ECMAScript
+   └─ Python [VERY HIGH]: Python
+   └─ JVM Languages [VERY HIGH]: Java
+   └─ Shell & Scripting Languages [HIGH]: Ruby
+   └─ Systems Languages [LOW]: C/C++
+   └─ Microsoft Ecosystem Languages [LOW]: C#
+   └─ Golang [LOW]: Go
+
+II. Databases
+   └─ SQL Dialects [VERY HIGH]: SQL
+   └─ Relational Databases [MID]: MySQL, PostgreSQL, Microsoft SQL Server
+   └─ NoSQL Document Databases [LOW]: MongoDB/MongoDB Atlas
+   └─ NoSQL Key-Value Stores [LOW]: Memcached, Redis
+
+III. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [VERY HIGH]: HTML/HTML5, CSS/CSS3
+   └─ UI Component Libraries [LOW]: Tailwind CSS, Bootstrap, MUI
+   └─ 3D & Graphics [LOW]: Three.js
+   └─ Animation Libraries [LOW]: Tween.js
+
+IV. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [VERY HIGH]: Node.js
+   └─ Node.js Frameworks [LOW]: Express.js
+
+V. Version Control
+   └─ Git Platforms & Tools [MID]: Git, GitHub
+
+VI. React Ecosystem
+   └─ React Meta-Frameworks [LOW]: Next.js
+   └─ React Data Fetching [LOW]: RTK Query
+
+VII. Cloud Platforms
+   └─ Jamstack Hosting Platforms [LOW]: Vercel
+   └─ Backend-as-a-Service [LOW]: Google Firebase
+   └─ aws_platform_services [LOW]: Amazon EC2 (Compute), Amazon S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon CloudFront (CDN)
+
+VIII. Python Ecosystem
+   └─ Python Web Frameworks [LOW]: Django
+   └─ Python Data Science Libraries [LOW]: NumPy, SciPy, Pandas
+   └─ Python Visualization [LOW]: Plotly
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [VERY HIGH]
+   • Programming Paradigms [VERY HIGH]
+   • frontend_general [HIGH]
+   • SRE Practices [HIGH]
+   • programming_general [HIGH]
+   • Development Process - Practices [MID]
+   • api_general [MID]
+   • UI/UX Practices [MID]
+   • architecture_general [MID]
+   • REST API Practices [LOW]
+   • Architecture Styles [LOW]
+   • System Design Practices [LOW]
+   • Development Process - Agile Methodologies [LOW]
+   • ai_ml_general [LOW]
+   • Frontend Rendering Concepts [LOW]
+   • devops_general [LOW]
+   • ML Paradigms [LOW]
+   • Resilience Patterns [LOW]
+   • Scaling Strategies [LOW]
+   • Storage & Network Concepts [LOW]
+   • Deployment Strategies [LOW]
+   • Data Analysis Practices [LOW]
+   • Observability Practices [LOW]
+   • Testing Practices [LOW]
+   • Encryption & Cryptography [LOW]
+   • testing_general [LOW]
+   • infrastructure_general [LOW]
+   • NLP Techniques [LOW]
+   • Speech & Audio Processing [LOW]
+   • Computer Vision Techniques [LOW]
+   • ML Techniques [LOW]
+   • Testing Levels [LOW]
+   • DB Operations [LOW]
+   • Analytics Types [LOW]
+   • Data Pipeline Concepts [LOW]
+   • Stack Archetypes [LOW]
+   • DB Design [LOW]
+   • CI/CD Practices [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Specialized Testing [LOW]
+
+
+╔==============================================================================╗
+║                           JUNIOR LEVEL (0-2 years)                           ║
+╚==============================================================================╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Web Languages [VERY HIGH]: JavaScript, TypeScript, ECMAScript, PHP, Adobe ColdFusion
+   └─ JVM Languages [HIGH]: Java, Kotlin
+   └─ Python [HIGH]: Python
+   └─ Microsoft Ecosystem Languages [MID]: C#, Visual Basic
+   └─ Golang [LOW]: Go
+   └─ Systems Languages [LOW]: C/C++
+   └─ Shell & Scripting Languages [LOW]: Ruby, Unix Shell
+   └─ Apple Ecosystem Languages [VERY LOW]: Objective-C, Swift
+   └─ Domain-Specific Languages [VERY LOW]: APL
+   └─ Mainframe & Enterprise Legacy Languages [VERY LOW]: COBOL
+   └─ Statistical & Scientific Languages [VERY LOW]: R, MATLAB
+
+II. Databases
+   └─ Relational Databases [HIGH]: MySQL, PostgreSQL, Microsoft SQL Server, Oracle Database, MariaDB, IBM Db2
+   └─ SQL Dialects [HIGH]: SQL, PL/SQL, T-SQL
+   └─ NoSQL Document Databases [MID]: MongoDB/MongoDB Atlas, Amazon DynamoDB, Amazon DocumentDB
+   └─ Cloud-Native Relational Databases [LOW]: Amazon RDS, Azure SQL Database, Amazon Aurora
+   └─ NoSQL Key-Value Stores [LOW]: Redis, Memcached
+   └─ Search Engines [LOW]: Elasticsearch, Amazon OpenSearch Service, Apache Solr
+   └─ Cloud-Native NoSQL Databases [VERY LOW]: Amazon ElastiCache, Google Cloud Bigtable
+   └─ NewSQL Databases [VERY LOW]: Vitess
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra
+
+III. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub, Bitbucket, GitLab
+   └─ Legacy VCS [LOW]: Apache Subversion, Mercurial
+
+IV. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [HIGH]: HTML/HTML5, CSS/CSS3, AJAX, Flexbox, CSS Grid
+   └─ Legacy Frontend [MID]: jQuery, Backbone.js, Knockout.js, Dojo
+   └─ UI Component Libraries [LOW]: Bootstrap, MUI, Tailwind CSS
+   └─ Other Frontend Frameworks [LOW]: Ember.js, Stencil
+   └─ CSS Preprocessors [VERY LOW]: Sass/SCSS, Less
+   └─ Micro Frontend Tools [VERY LOW]: Module Federation
+
+V. Containerization & Orchestration
+   └─ Container Runtimes [MID]: Docker
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Red Hat OpenShift, Azure Kubernetes Service
+   └─ Container Orchestration - Non-K8s [LOW]: Amazon ECS, Docker Swarm
+   └─ Kubernetes Tooling [VERY LOW]: Helm, Kubernetes Operators
+
+VI. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [MID]: Node.js
+   └─ Node.js Frameworks [LOW]: Express.js, NestJS, Fastify
+   └─ JavaScript Testing Frameworks [LOW]: Jest, Mocha, Jasmine
+   └─ JavaScript Build Tools [LOW]: Webpack, Vite, Babel
+   └─ JavaScript Task Runners [VERY LOW]: Gulp
+   └─ JavaScript Package Managers [VERY LOW]: npm, Yarn
+   └─ JavaScript ORMs [VERY LOW]: Prisma, Sequelize
+   └─ JavaScript Test Utilities [VERY LOW]: Chai
+
+VII. Java Ecosystem
+   └─ Java Microservice Frameworks [MID]: Spring Boot
+   └─ Spring Modules [MID]: Spring/Spring Core/Spring Framework, Spring Data/Spring Data JPA, Spring Security, Spring Batch
+   └─ Java Build Tools [LOW]: Maven, Gradle
+   └─ Java ORM & Persistence [LOW]: Hibernate, JPA, JDBC, Apache MyBatis
+   └─ Java Enterprise Specs & APIs [LOW]: JEE/J2EE, JSP
+   └─ Java Testing Frameworks [LOW]: JUnit, TestNG
+   └─ Java Web Frameworks [LOW]: Spring MVC, GWT
+   └─ Java Core Libraries [LOW]: Java SDK
+   └─ Java Application Servers [LOW]: Apache Tomcat, IBM WebSphere, JBoss EAP, Jetty
+   └─ Java Mocking Libraries [VERY LOW]: Mockito
+   └─ Java Logging Frameworks [VERY LOW]: SLF4J
+
+VIII. .NET Ecosystem
+   └─ .NET Web Frameworks [MID]: ASP.NET/ASP.NET Core, ASP.NET MVC, ASP.NET Web API, ASP.NET Web Forms, Blazor
+   └─ .NET ORM [LOW]: Entity Framework/EF Core
+   └─ .NET Desktop Frameworks [VERY LOW]: WPF
+   └─ .NET Testing Frameworks [VERY LOW]: xUnit
+
+IX. CI/CD
+   └─ CI/CD Platforms [MID]: Jenkins, Azure DevOps, GitHub Actions, Travis CI, JetBrains TeamCity, Azure Pipelines, GitLab CI/CD, Buildkite, Harness, Team Foundation Server
+   └─ GitOps Tools [VERY LOW]: Argo CD
+
+X. Cloud Platforms
+   └─ aws_platform_services [LOW]: Amazon S3 (Object Storage), AWS Lambda (Serverless Compute), Amazon EC2 (Compute), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), Amazon VPC (Virtual Network), Amazon CloudFront (CDN)
+   └─ azure_platform_services [VERY LOW]: Azure Functions (Serverless Compute), Azure Blob Storage (Object Storage)
+   └─ Jamstack Hosting Platforms [VERY LOW]: Vercel
+
+XI. React Ecosystem
+   └─ React Meta-Frameworks [LOW]: Next.js
+   └─ React State Management [VERY LOW]: Redux/Redux Toolkit, MobX, Zustand
+   └─ React Testing [VERY LOW]: React Testing Library, Enzyme
+   └─ React Data Fetching [VERY LOW]: Relay
+   └─ React Redux Middleware [VERY LOW]: Redux Saga
+
+XII. Python Ecosystem
+   └─ Python Web Frameworks [LOW]: Django, Flask, FastAPI, Django REST Framework
+   └─ Python Data Science Libraries [LOW]: Pandas, NumPy
+   └─ Python ORM [VERY LOW]: SQLAlchemy, Django ORM
+   └─ Python Testing [VERY LOW]: pytest, unittest
+   └─ Python ML Libraries [VERY LOW]: Scikit-learn
+
+XIII. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira
+   └─ IDEs & Code Editors [LOW]: Visual Studio, Eclipse, IntelliJ IDEA
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [VERY HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • CI/CD Practices [HIGH]
+   • api_general [HIGH]
+   • Development Process - Practices [HIGH]
+   • programming_general [HIGH]
+   • REST API Practices [MID]
+   • System Design Practices [MID]
+   • Architecture Styles [MID]
+   • Testing Levels [MID]
+   • frontend_general [MID]
+   • Development Process - Lifecycle [MID]
+   • SRE Practices [MID]
+   • architecture_general [MID]
+   • ai_ml_general [MID]
+   • devops_general [MID]
+   • Programming Paradigms [MID]
+   • Testing Practices [MID]
+   • Resilience Patterns [MID]
+   • UI/UX Practices [MID]
+   • Non-REST API Protocols [MID]
+   • Frontend Rendering Concepts [LOW]
+   • security_general [LOW]
+   • DB Design [LOW]
+   • Data Analysis Practices [LOW]
+   • Observability Practices [LOW]
+   • testing_general [LOW]
+   • DB Operations [LOW]
+   • DB Programming [LOW]
+   • Security Practices [LOW]
+   • Data Pipeline Concepts [LOW]
+   • Mobile Development Practices [LOW]
+   • Specialized Testing [LOW]
+   • Data Visualization Practices [LOW]
+   • Scaling Strategies [LOW]
+   • Architecture Patterns [LOW]
+   • Quality Engineering [LOW]
+   • Stack Archetypes [LOW]
+   • Testing Types [LOW]
+   • LLM Practices [LOW]
+   • Performance & Load Testing [LOW]
+   • Microservices Patterns [LOW]
+   • Data Quality & Governance [LOW]
+   • ML Paradigms [LOW]
+   • Concurrency Concepts [LOW]
+   • Compliance Standards [LOW]
+   • Code Principles [LOW]
+   • Deployment Strategies [LOW]
+   • Accessibility [VERY LOW]
+   • Frontend Architecture Patterns [VERY LOW]
+   • Computer Vision Techniques [VERY LOW]
+   • Authentication & Authorization Concepts [VERY LOW]
+   • Resilience & Availability [VERY LOW]
+   • Messaging & Integration Patterns [VERY LOW]
+   • Frontend Performance & Rendering [VERY LOW]
+   • AI Governance [VERY LOW]
+   • Mobile Architecture Patterns [VERY LOW]
+   • Cloud Deployment Models [VERY LOW]
+   • NLP Techniques [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • infrastructure_general [VERY LOW]
+   • Internationalization & Localization [VERY LOW]
+   • Memory & Systems Programming [VERY LOW]
+   • DL Architectures [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • Structural Design Patterns [VERY LOW]
+
+
+╔==============================================================================╗
+║                            MID LEVEL (2-5 years)                             ║
+╚==============================================================================╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Web Languages [VERY HIGH]: JavaScript, TypeScript, ECMAScript, PHP
+   └─ JVM Languages [HIGH]: Java, Kotlin, Scala, Groovy
+   └─ Python [MID]: Python
+   └─ Microsoft Ecosystem Languages [MID]: C#, Visual Basic, VBScript
+   └─ Golang [LOW]: Go
+   └─ Systems Languages [LOW]: C/C++, Rust
+   └─ Shell & Scripting Languages [LOW]: Unix Shell, Ruby, Perl, Bash, Tcl, Zsh
+   └─ Mainframe & Enterprise Legacy Languages [VERY LOW]: COBOL
+   └─ Functional Languages [VERY LOW]: Haskell, Elixir
+   └─ Statistical & Scientific Languages [VERY LOW]: R, MATLAB, SAS
+   └─ Domain-Specific Languages [VERY LOW]: APL
+   └─ Low-Level Languages [VERY LOW]: Assembler
+   └─ Apple Ecosystem Languages [VERY LOW]: Swift, Objective-C
+
+II. Databases
+   └─ Relational Databases [HIGH]: PostgreSQL, Microsoft SQL Server, MySQL, Oracle Database, IBM Db2, MariaDB, SQLite, Microsoft Access
+   └─ SQL Dialects [HIGH]: SQL, T-SQL, PL/SQL, PL/pgSQL
+   └─ NoSQL Document Databases [MID]: MongoDB/MongoDB Atlas, Amazon DynamoDB, Azure Cosmos DB, Couchbase, Amazon DocumentDB, Apache CouchDB
+   └─ NoSQL Key-Value Stores [LOW]: Redis, Memcached
+   └─ Cloud-Native Relational Databases [LOW]: Amazon RDS, Azure SQL Database, Supabase, Amazon Aurora, Google Cloud SQL
+   └─ Search Engines [LOW]: Elasticsearch, Amazon OpenSearch Service, Apache Solr
+   └─ NoSQL Wide-Column Stores [VERY LOW]: Apache Cassandra, ScyllaDB, Apache HBase
+   └─ Cloud-Native NoSQL Databases [VERY LOW]: Google Cloud Firestore, Google Cloud Bigtable, Amazon ElastiCache
+   └─ Analytical Databases [VERY LOW]: ClickHouse, Teradata, Amazon Athena, Apache Drill, Presto/Trino
+   └─ In-Memory Data Grids [VERY LOW]: Hazelcast, Apache Ignite
+   └─ SQL Server Tools [VERY LOW]: SQL Server Profiler
+   └─ NewSQL Databases [VERY LOW]: YugabyteDB, TiDB, CockroachDB
+   └─ Enterprise Databases [VERY LOW]: SAP Sybase ASE
+   └─ Graph Databases [VERY LOW]: Neo4j
+   └─ Time Series Databases [VERY LOW]: InfluxDB
+   └─ Database Migration Tools [VERY LOW]: Liquibase
+
+III. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [HIGH]: CSS/CSS3, HTML/HTML5, AJAX, DOM, XHTML, CSS Grid, Flexbox, DHTML
+   └─ UI Component Libraries [LOW]: Bootstrap, Tailwind CSS, MUI, Ant Design, shadcn/ui, Radix UI
+   └─ Legacy Frontend [LOW]: jQuery, Backbone.js, Knockout.js, Ext JS, Dojo
+   └─ CSS Preprocessors [LOW]: Sass/SCSS, Less, Stylus
+   └─ Other Frontend Frameworks [VERY LOW]: Progress Kendo UI, Ember.js, Svelte, Lit, Progress Telerik, Stencil, Astro
+   └─ Charting Libraries [VERY LOW]: D3.js, Highcharts, Chart.js
+   └─ Micro Frontend Tools [VERY LOW]: Module Federation, single-spa
+   └─ CSS-in-JS Solutions [VERY LOW]: Styled Components, CSS-in-JS
+   └─ 3D & Graphics [VERY LOW]: Three.js, WebGL
+   └─ Template Engines [VERY LOW]: Handlebars
+   └─ Mapping Libraries [VERY LOW]: Google Maps, Mapbox
+   └─ Animation Libraries [VERY LOW]: Framer Motion, GSAP
+
+IV. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub, GitLab, Bitbucket, Gerrit
+   └─ Legacy VCS [LOW]: Apache Subversion, Team Foundation Version Control, CVS (Concurrent Versions System), Mercurial, Perforce Helix Core
+
+V. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [HIGH]: Node.js
+   └─ JavaScript Testing Frameworks [LOW]: Jest, Mocha, Jasmine, Karma, Vitest
+   └─ Node.js Frameworks [LOW]: Express.js, NestJS, Fastify, Sails.js
+   └─ JavaScript Build Tools [LOW]: Webpack, Vite, Babel, Rollup
+   └─ JavaScript Package Managers [VERY LOW]: npm, Yarn
+   └─ JavaScript Task Runners [VERY LOW]: Gulp, Grunt
+   └─ JavaScript Test Utilities [VERY LOW]: Chai, SuperTest, Sinon
+   └─ JavaScript ORMs [VERY LOW]: Prisma, Sequelize, TypeORM, Mongoose
+   └─ JavaScript Monorepo Tools [VERY LOW]: Turborepo, Nx
+
+VI. .NET Ecosystem
+   └─ .NET Web Frameworks [MID]: ASP.NET/ASP.NET Core, ASP.NET MVC, ASP.NET Web API, ASP.NET Web Forms, Blazor
+   └─ .NET ORM [LOW]: Entity Framework/EF Core, Dapper, ADO.NET
+   └─ .NET Testing Frameworks [LOW]: xUnit, NUnit, MSTest
+   └─ .NET Desktop Frameworks [VERY LOW]: WPF, WinForms, UWP
+   └─ .NET Build Tools [VERY LOW]: dotnet CLI, NuGet
+
+VII. Containerization & Orchestration
+   └─ Container Runtimes [MID]: Docker
+   └─ Kubernetes Distribution & Managed Services [MID]: Kubernetes, Red Hat OpenShift, Amazon EKS, Azure Kubernetes Service, Google Kubernetes Engine, Rancher
+   └─ Kubernetes Tooling [LOW]: Helm, kubectl, Kubernetes Operators
+   └─ Container Orchestration - Non-K8s [VERY LOW]: Amazon ECS, Docker Swarm, HashiCorp Nomad
+   └─ PaaS Platforms [VERY LOW]: Docker Compose, VMware Tanzu Application Service/Cloud Foundry
+   └─ Service Mesh [VERY LOW]: Envoy Proxy, Istio, HashiCorp Consul, Linkerd
+
+VIII. Java Ecosystem
+   └─ Java Microservice Frameworks [MID]: Spring Boot, Micronaut, Dropwizard, Vert.x, Helidon, Quarkus
+   └─ Spring Modules [LOW]: Spring/Spring Core/Spring Framework, Spring Data/Spring Data JPA, Spring Security, Spring Batch, Spring Cloud, Spring Integration, Spring AOP
+   └─ Java Testing Frameworks [LOW]: JUnit, TestNG, Spock, JBehave
+   └─ Java ORM & Persistence [LOW]: Hibernate, JPA, JDBC, Apache MyBatis
+   └─ Java Enterprise Specs & APIs [LOW]: JEE/J2EE, JSP, Java Servlets, JAX-WS, JSTL, JAX-RS, EJB
+   └─ Java Build Tools [LOW]: Maven, Gradle, Apache Ant
+   └─ Java Web Frameworks [LOW]: Spring MVC, Apache Struts, JSF, Play Framework, GWT, Grails, Spring WebFlux
+   └─ Java Application Servers [VERY LOW]: Apache Tomcat, JBoss EAP, Oracle WebLogic, IBM WebSphere, WildFly, Jetty
+   └─ Java Mocking Libraries [VERY LOW]: Mockito, PowerMock
+   └─ Java Core Libraries [VERY LOW]: Java SDK, Java Collections Framework
+   └─ Java Concurrency & Reactive [VERY LOW]: Streams API
+   └─ Java Template Engines [VERY LOW]: FreeMarker
+   └─ Java Serialization & Data Binding [VERY LOW]: JAXB
+   └─ Java Document & Reporting Libraries [VERY LOW]: JasperReports
+   └─ Java UI Frameworks [VERY LOW]: JavaFX, Swing
+   └─ Java Logging Frameworks [VERY LOW]: Apache Log4j
+
+IX. CI/CD
+   └─ CI/CD Platforms [MID]: Jenkins, Azure DevOps, GitHub Actions, GitLab CI/CD, Azure Pipelines, Team Foundation Server, JetBrains TeamCity, AWS CodeBuild, AWS CodePipeline, Harness, CircleCI, Bamboo, Travis CI, GoCD, Concourse CI
+   └─ Deployment Tools [VERY LOW]: Octopus Deploy, IBM UrbanCode Deploy
+   └─ GitOps Tools [VERY LOW]: Argo CD
+   └─ Feature Flags [VERY LOW]: LaunchDarkly, Split, Unleash
+
+X. React Ecosystem
+   └─ React Meta-Frameworks [LOW]: Next.js
+   └─ React State Management [LOW]: Redux/Redux Toolkit, Zustand, MobX, Recoil
+   └─ React Testing [LOW]: React Testing Library, Enzyme
+   └─ React Data Fetching [VERY LOW]: TanStack Query, RTK Query, Relay
+   └─ React Redux Middleware [VERY LOW]: Redux Saga, Redux Thunk
+
+XI. Cloud Platforms
+   └─ aws_platform_services [LOW]: AWS Lambda (Serverless Compute), Amazon S3 (Object Storage), Amazon EC2 (Compute), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), AWS Fargate (Serverless Containers), Amazon CloudFront (CDN), Amazon VPC (Virtual Network), Amazon Route 53 (DNS), Amazon ALB (Application Load Balancer), Amazon EBS (Block Storage), Amazon SES (Email Service), Amazon Connect (Contact Center), Security Groups (Network Security Groups), Amazon NLB (Network Load Balancer), AWS Application Integration (Integration Services)
+   └─ azure_platform_services [LOW]: Azure App Service (PaaS), Azure Functions (Serverless Compute), Azure Storage (General Storage), Azure Portal (Management Console), Azure Virtual Machines (Compute), Azure Blob Storage (Object Storage), Azure Virtual Network (Virtual Network), Azure Application Gateway (Load Balancer & WAF), Service Fabric (Microservices Platform)
+   └─ gcp_platform_services [VERY LOW]: Google Cloud Storage (Object Storage), Google Cloud SDK (CLI & Tooling), Google Cloud Run (Serverless Containers), Google Compute Engine (Compute), Google App Engine (PaaS), Google Cloud Functions (Serverless Compute)
+   └─ Backend-as-a-Service [VERY LOW]: Google Firebase, Heroku, AWS Amplify, Twilio
+   └─ Jamstack Hosting Platforms [VERY LOW]: Vercel
+
+XII. Messaging & Event Streaming
+   └─ Event Streaming Platforms [LOW]: Apache Kafka, Apache Pulsar, Confluent Cloud
+   └─ Cloud Messaging Services [LOW]: Amazon SQS, Azure Service Bus, Amazon SNS, Azure Event Hubs, Google Cloud Pub/Sub, Amazon Kinesis, Amazon EventBridge, Azure Event Grid
+   └─ Message Brokers [LOW]: RabbitMQ, Apache ActiveMQ/Apache Artemis, MQ/IBM MQ, Microsoft Message Queuing, Red Hat AMQ
+   └─ Kafka ecosystem tools [VERY LOW]: Kafka Streams
+   └─ Messaging Protocols [VERY LOW]: MQTT
+
+XIII. Systems & Infrastructure
+   └─ Unix Systems [LOW]: Linux, Unix, Solaris
+   └─ Windows Platforms [VERY LOW]: Microsoft Windows
+   └─ Application Protocols [VERY LOW]: HTTP/HTTPS, DNS, SMTP
+   └─ Web Servers [VERY LOW]: NGINX, Microsoft IIS, Apache HTTP Server
+   └─ Windows Internals [VERY LOW]: Windows Services, Win32/Win32 API, Windows Internals
+   └─ Linux Distributions [VERY LOW]: Ubuntu, CentOS, Red Hat Enterprise Linux
+   └─ Virtualization [VERY LOW]: Microsoft Hyper-V, Nutanix, VMware vSphere, KVM, VMware
+   └─ Network Analysis [VERY LOW]: tcpdump
+   └─ Build Systems [VERY LOW]: Make
+   └─ Linux Internals [VERY LOW]: File Systems
+   └─ Graphics APIs [VERY LOW]: Direct3D
+
+XIV. Testing Frameworks & Tools
+   └─ Web UI Automation - Open Source [LOW]: Selenium, Cypress, Playwright, Puppeteer, Protractor, WebdriverIO, TestCafe
+   └─ Code Quality - SonarSource [LOW]: SonarQube, SonarLint, SonarCloud
+   └─ API Testing Tools [VERY LOW]: SoapUI, REST Assured, SmartBear ReadyAPI, Karate
+   └─ Performance Testing - Commercial [VERY LOW]: Micro Focus LoadRunner, BlazeMeter, SOASTA
+   └─ BDD Frameworks [VERY LOW]: Cucumber, Robot Framework, FitNesse
+   └─ Web Performance Auditing [VERY LOW]: Lighthouse/Google Lighthouse, WebPageTest
+   └─ Web UI Automation - Commercial [VERY LOW]: Eggplant, Micro Focus UFT
+   └─ Code Quality - Static Analysis [VERY LOW]: Embold, PMD
+   └─ Performance Testing - Open Source [VERY LOW]: Apache JMeter, Locust
+   └─ Mobile Automation [VERY LOW]: Appium, Detox
+   └─ Cloud Testing Platforms [VERY LOW]: Sauce Labs
+
+XV. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira, Trello, Broadcom Rally, Bugzilla, Digital.ai Agility
+   └─ IDEs & Code Editors [LOW]: Visual Studio, Visual Studio Code, Eclipse, IntelliJ IDEA
+   └─ Office & Productivity [VERY LOW]: Microsoft 365/Office 365, Google Workspace, Microsoft Excel, Microsoft Word, Microsoft PowerPoint, Outlook
+   └─ Design Tools [VERY LOW]: Figma, Adobe Photoshop
+
+XVI. Angular Ecosystem
+   └─ Angular State Management [VERY LOW]: NgRx
+
+KNOWLEDGE CATEGORIES:
+   • CS Fundamentals [VERY HIGH]
+   • Development Process - Agile Methodologies [VERY HIGH]
+   • Development Process - Practices [HIGH]
+   • programming_general [HIGH]
+   • Architecture Styles [HIGH]
+   • CI/CD Practices [HIGH]
+   • api_general [HIGH]
+   • REST API Practices [HIGH]
+   • architecture_general [MID]
+   • System Design Practices [MID]
+   • devops_general [MID]
+   • Testing Levels [MID]
+   • SRE Practices [MID]
+   • Programming Paradigms [MID]
+   • Development Process - Lifecycle [MID]
+   • UI/UX Practices [MID]
+   • frontend_general [MID]
+   • Resilience Patterns [MID]
+   • ai_ml_general [MID]
+   • Testing Practices [MID]
+   • DB Operations [MID]
+   • Non-REST API Protocols [MID]
+   • DB Design [MID]
+   • Frontend Rendering Concepts [LOW]
+   • Observability Practices [LOW]
+   • Security Practices [LOW]
+   • Architecture Patterns [LOW]
+   • testing_general [LOW]
+   • security_general [LOW]
+   • Scaling Strategies [LOW]
+   • Deployment Strategies [LOW]
+   • Code Principles [LOW]
+   • DB Programming [LOW]
+   • Messaging & Integration Patterns [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Performance & Load Testing [LOW]
+   • Specialized Testing [LOW]
+   • Testing Types [LOW]
+   • Mobile Development Practices [LOW]
+   • Concurrency Concepts [LOW]
+   • Resilience & Availability [LOW]
+   • Data Pipeline Concepts [LOW]
+   • infrastructure_general [LOW]
+   • Frontend Performance & Rendering [LOW]
+   • Structural Design Patterns [LOW]
+   • Frontend Architecture Patterns [LOW]
+   • Behavioral Design Patterns [LOW]
+   • Compliance Standards [LOW]
+   • LLM Practices [LOW]
+   • Encryption & Cryptography [VERY LOW]
+   • Accessibility [VERY LOW]
+   • Data Analysis Practices [VERY LOW]
+   • Mobile Architecture Patterns [VERY LOW]
+   • Microservices Patterns [VERY LOW]
+   • Data Visualization Practices [VERY LOW]
+   • Quality Engineering [VERY LOW]
+   • analytics_general [VERY LOW]
+   • ML Paradigms [VERY LOW]
+   • Stack Archetypes [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • Internationalization & Localization [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • etl_general [VERY LOW]
+   • Data Quality & Governance [VERY LOW]
+   • NLP Techniques [VERY LOW]
+   • Web Security Vulnerabilities [VERY LOW]
+   • Cloud Deployment Models [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • Memory & Systems Programming [VERY LOW]
+   • ML Techniques [VERY LOW]
+   • MLOps Practices [VERY LOW]
+   • Statistical & Mathematical Foundations [VERY LOW]
+   • Creational Design Patterns [VERY LOW]
+   • Computer Vision Techniques [VERY LOW]
+   • Speech & Audio Processing [VERY LOW]
+   • Device Driver Development [VERY LOW]
+   • database_general [VERY LOW]
+
+
+╔==============================================================================╗
+║                           SENIOR LEVEL (5-8 years)                           ║
+╚==============================================================================╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Web Languages [VERY HIGH]: JavaScript, TypeScript, ECMAScript, PHP
+   └─ JVM Languages [HIGH]: Java, Kotlin, Scala, Groovy, Clojure
+   └─ Microsoft Ecosystem Languages [HIGH]: C#, Visual Basic, F#
+   └─ Python [MID]: Python
+   └─ Golang [LOW]: Go
+   └─ Shell & Scripting Languages [LOW]: Bash, Unix Shell, Ruby, Perl, AWK
+   └─ Systems Languages [LOW]: C/C++, Rust
+   └─ Functional Languages [VERY LOW]: Haskell, Elixir
+   └─ Domain-Specific Languages [VERY LOW]: APL
+
+II. Databases
+   └─ Relational Databases [HIGH]: PostgreSQL, Microsoft SQL Server, MySQL, Oracle Database, IBM Db2, MariaDB, SQLite, Microsoft Access
+   └─ SQL Dialects [HIGH]: SQL, T-SQL, PL/SQL
+   └─ NoSQL Document Databases [MID]: MongoDB/MongoDB Atlas, Amazon DynamoDB, Azure Cosmos DB, Couchbase, Apache CouchDB
+   └─ NoSQL Key-Value Stores [LOW]: Redis, Memcached, Aerospike
+   └─ NoSQL Wide-Column Stores [LOW]: Apache Cassandra, Apache HBase, ScyllaDB
+   └─ Cloud-Native Relational Databases [LOW]: Amazon RDS, Azure SQL Database, Amazon Aurora, Supabase, Google Cloud SQL
+   └─ Search Engines [LOW]: Elasticsearch, Apache Solr, Amazon OpenSearch Service, Azure AI Search
+   └─ Cloud-Native NoSQL Databases [VERY LOW]: Google Cloud Firestore, Google Cloud Bigtable, Amazon ElastiCache
+   └─ Analytical Databases [VERY LOW]: ClickHouse, Amazon Athena, Apache Druid, Apache Drill
+   └─ SQL Server Tools [VERY LOW]: SQL Server Profiler, SQL Server Management Studio (SSMS)
+   └─ Graph Databases [VERY LOW]: Neo4j, TigerGraph, ArangoDB
+   └─ Database Migration Tools [VERY LOW]: Flyway, Liquibase
+   └─ In-Memory Data Grids [VERY LOW]: Hazelcast
+   └─ Enterprise Databases [VERY LOW]: SAP Sybase ASE, SAP HANA
+   └─ NewSQL Databases [VERY LOW]: CockroachDB, YugabyteDB
+
+III. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [HIGH]: CSS/CSS3, HTML/HTML5, AJAX, DOM, DHTML, XHTML, CSS Grid, Flexbox
+   └─ Legacy Frontend [LOW]: jQuery, Knockout.js, Backbone.js, Ext JS, Dojo, RequireJS
+   └─ UI Component Libraries [LOW]: Bootstrap, Tailwind CSS, MUI, Ant Design
+   └─ CSS Preprocessors [LOW]: Sass/SCSS, Less, Stylus
+   └─ Charting Libraries [VERY LOW]: D3.js, Highcharts, Chart.js, Apache ECharts
+   └─ Other Frontend Frameworks [VERY LOW]: Ember.js, Progress Kendo UI, Preact, Progress Telerik, Svelte, Astro
+   └─ CSS-in-JS Solutions [VERY LOW]: Styled Components, CSS-in-JS
+   └─ Micro Frontend Tools [VERY LOW]: Module Federation
+   └─ Mapping Libraries [VERY LOW]: Mapbox
+   └─ Template Engines [VERY LOW]: Pug
+   └─ Animation Libraries [VERY LOW]: Framer Motion, GSAP
+
+IV. Java Ecosystem
+   └─ Java Microservice Frameworks [HIGH]: Spring Boot, Micronaut, Quarkus, Dropwizard
+   └─ Spring Modules [MID]: Spring/Spring Core/Spring Framework, Spring Security, Spring Data/Spring Data JPA, Spring Cloud, Spring Batch, Spring AOP
+   └─ Java ORM & Persistence [LOW]: Hibernate, JPA, JDBC, jOOQ
+   └─ Java Build Tools [LOW]: Maven, Gradle, Apache Ant
+   └─ Java Enterprise Specs & APIs [LOW]: JEE/J2EE, JSP, Java Servlets, EJB, JAX-RS, JSTL, JAX-WS
+   └─ Java Testing Frameworks [LOW]: JUnit, TestNG
+   └─ Java Web Frameworks [LOW]: Spring MVC, Spring WebFlux, Play Framework, GWT, JSF, Apache Struts, Grails
+   └─ Java Application Servers [LOW]: JBoss EAP, Apache Tomcat, Oracle WebLogic, IBM WebSphere, WildFly, Open Liberty, Jetty, Apache Karaf
+   └─ Java Mocking Libraries [LOW]: Mockito
+   └─ Java Core Libraries [VERY LOW]: Java SDK, Java Collections Framework
+   └─ Java Document & Reporting Libraries [VERY LOW]: JasperReports
+   └─ Java UI Frameworks [VERY LOW]: Swing
+   └─ Java Serialization & Data Binding [VERY LOW]: JAXB
+   └─ Java DI & Component Frameworks [VERY LOW]: OSGi
+   └─ Java Template Engines [VERY LOW]: Thymeleaf
+   └─ Java Logging Frameworks [VERY LOW]: Apache Log4j
+   └─ Kotlin Ecosystem [VERY LOW]: Kotlin Coroutines
+
+V. Containerization & Orchestration
+   └─ Container Runtimes [HIGH]: Docker, Podman
+   └─ Kubernetes Distribution & Managed Services [HIGH]: Kubernetes, Red Hat OpenShift, Amazon EKS, Azure Kubernetes Service, Google Kubernetes Engine, VMware Tanzu
+   └─ Container Orchestration - Non-K8s [LOW]: Amazon ECS, Apache Mesos, Docker Swarm
+   └─ Kubernetes Tooling [VERY LOW]: Helm, Kubernetes Operators, Kustomize, Custom Resource Definitions (CRDs)
+   └─ PaaS Platforms [VERY LOW]: VMware Tanzu Application Service/Cloud Foundry
+   └─ Service Mesh [VERY LOW]: Istio, Linkerd, AWS App Mesh
+   └─ Kubernetes Policy Engines [VERY LOW]: OPA
+
+VI. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub, Bitbucket, GitLab
+   └─ Legacy VCS [LOW]: Apache Subversion, Team Foundation Version Control, Mercurial, Perforce Helix Core, CVS (Concurrent Versions System)
+
+VII. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [HIGH]: Node.js
+   └─ JavaScript Testing Frameworks [LOW]: Jest, Jasmine, Mocha, Karma, Vitest
+   └─ Node.js Frameworks [LOW]: Express.js, NestJS
+   └─ JavaScript Build Tools [LOW]: Webpack, Vite, Babel
+   └─ JavaScript Package Managers [VERY LOW]: npm, Yarn, pnpm
+   └─ JavaScript Task Runners [VERY LOW]: Gulp, Grunt
+   └─ JavaScript Test Utilities [VERY LOW]: Chai
+   └─ JavaScript ORMs [VERY LOW]: Mongoose, Sequelize, Prisma
+
+VIII. CI/CD
+   └─ CI/CD Platforms [HIGH]: Jenkins, Azure DevOps, GitHub Actions, GitLab CI/CD, Team Foundation Server, Azure Pipelines, JetBrains TeamCity, AWS CodePipeline, Bamboo, CircleCI, GoCD, Tekton, Harness, AWS CodeBuild, Google Cloud Build
+   └─ Deployment Tools [VERY LOW]: Octopus Deploy, Spinnaker, IBM UrbanCode Deploy
+   └─ GitOps Tools [VERY LOW]: Argo CD, Flux CD
+   └─ Feature Flags [VERY LOW]: LaunchDarkly
+
+IX. .NET Ecosystem
+   └─ .NET Web Frameworks [MID]: ASP.NET/ASP.NET Core, ASP.NET MVC, ASP.NET Web API, ASP.NET Web Forms, Blazor
+   └─ .NET ORM [LOW]: Entity Framework/EF Core, Dapper, ADO.NET, NHibernate
+   └─ .NET Testing Frameworks [LOW]: NUnit, xUnit, MSTest
+   └─ .NET Desktop Frameworks [VERY LOW]: WPF
+   └─ .NET Build Tools [VERY LOW]: NuGet
+
+X. Messaging & Event Streaming
+   └─ Event Streaming Platforms [MID]: Apache Kafka, Confluent Cloud, Apache Pulsar
+   └─ Message Brokers [LOW]: RabbitMQ, Apache ActiveMQ/Apache Artemis, MQ/IBM MQ, Microsoft Message Queuing, NATS, Solace PubSub+
+   └─ Cloud Messaging Services [LOW]: Amazon SQS, Amazon SNS, Azure Service Bus, Azure Event Hubs, Google Cloud Pub/Sub, Amazon Kinesis, Amazon EventBridge, Azure Event Grid
+   └─ Kafka ecosystem tools [VERY LOW]: Kafka Streams
+   └─ Messaging Protocols [VERY LOW]: MQTT
+
+XI. React Ecosystem
+   └─ React Meta-Frameworks [LOW]: Next.js
+   └─ React State Management [LOW]: Redux/Redux Toolkit, Zustand, MobX
+   └─ React Testing [LOW]: React Testing Library, Enzyme
+   └─ React Data Fetching [VERY LOW]: TanStack Query, Relay
+   └─ React Redux Middleware [VERY LOW]: Redux Saga, Redux Thunk
+
+XII. Cloud Platforms
+   └─ aws_platform_services [LOW]: AWS Lambda (Serverless Compute), Amazon S3 (Object Storage), Amazon EC2 (Compute), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), Amazon CloudFront (CDN), Amazon VPC (Virtual Network), AWS Fargate (Serverless Containers), Amazon ALB (Application Load Balancer), Amazon Route 53 (DNS), Amazon NLB (Network Load Balancer), Amazon EFS (File Storage), Amazon Connect (Contact Center), Security Groups (Network Security Groups)
+   └─ azure_platform_services [LOW]: Azure Functions (Serverless Compute), Azure App Service (PaaS), Azure Storage (General Storage), Azure Blob Storage (Object Storage), Azure Virtual Machines (Compute), Azure Cognitive Services (AI Services), Azure Portal (Management Console), Azure Data Lake Storage (Analytical Storage), Azure Application Gateway (Load Balancer & WAF), Azure Virtual Network (Virtual Network)
+   └─ gcp_platform_services [VERY LOW]: Google Cloud Storage (Object Storage), Google Cloud Run (Serverless Containers), Google Compute Engine (Compute), Google Cloud SDK (CLI & Tooling), Google Cloud Functions (Serverless Compute)
+   └─ Backend-as-a-Service [VERY LOW]: Google Firebase, AWS Amplify, Heroku, Twilio
+
+XIII. Systems & Infrastructure
+   └─ Unix Systems [LOW]: Linux, Unix
+   └─ Web Servers [LOW]: Apache HTTP Server, NGINX, Microsoft IIS, Varnish
+   └─ Application Protocols [VERY LOW]: HTTP/HTTPS, DNS, SMTP, FTP, SSH, SFTP
+   └─ Windows Platforms [VERY LOW]: Microsoft Windows
+   └─ Windows Internals [VERY LOW]: Windows Services, Windows Internals, Win32/Win32 API, COM
+   └─ Linux Distributions [VERY LOW]: Red Hat Enterprise Linux, Ubuntu, CentOS
+   └─ Virtualization [VERY LOW]: VMware
+   └─ Other Operating Systems [VERY LOW]: macOS
+   └─ Build Systems [VERY LOW]: Make
+   └─ Network Analysis [VERY LOW]: Wireshark
+
+XIV. API Development & Integration
+   └─ Text & Document Data Formats [LOW]: JSON, XML, XML Schema (XSD), JSON Schema, YAML
+   └─ API Gateways [LOW]: Amazon API Gateway, Azure API Management, Google Cloud Apigee, Kong API Gateway
+   └─ API Documentation & Design [VERY LOW]: Postman, OpenAPI/Swagger, WSDL
+   └─ XML Processing [VERY LOW]: XSLT, XPath
+   └─ API Protocols [VERY LOW]: Apollo GraphQL, Apollo Federation
+   └─ Streaming Protocols [VERY LOW]: RTSP
+   └─ Columnar & Binary Data Formats [VERY LOW]: Apache Avro, Protocol Buffers (Protobuf)
+
+XV. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira, Broadcom Rally, Bugzilla
+   └─ IDEs & Code Editors [LOW]: Visual Studio, IntelliJ IDEA, Visual Studio Code, Eclipse
+   └─ Design Tools [VERY LOW]: Figma, Sketch
+   └─ Office & Productivity [VERY LOW]: Microsoft 365/Office 365, Google Workspace, Microsoft Excel
+
+XVI. Angular Ecosystem
+   └─ Angular State Management [VERY LOW]: NgRx
+
+KNOWLEDGE CATEGORIES:
+   • Architecture Styles [VERY HIGH]
+   • Development Process - Agile Methodologies [HIGH]
+   • CS Fundamentals [HIGH]
+   • CI/CD Practices [HIGH]
+   • programming_general [HIGH]
+   • System Design Practices [HIGH]
+   • architecture_general [HIGH]
+   • Development Process - Practices [HIGH]
+   • api_general [HIGH]
+   • REST API Practices [MID]
+   • Programming Paradigms [MID]
+   • Testing Levels [MID]
+   • devops_general [MID]
+   • Development Process - Lifecycle [MID]
+   • SRE Practices [MID]
+   • Testing Practices [MID]
+   • Security Practices [MID]
+   • ai_ml_general [MID]
+   • Non-REST API Protocols [MID]
+   • Resilience Patterns [MID]
+   • DB Design [MID]
+   • frontend_general [MID]
+   • Architecture Patterns [MID]
+   • DB Operations [LOW]
+   • Observability Practices [LOW]
+   • Frontend Rendering Concepts [LOW]
+   • UI/UX Practices [LOW]
+   • Code Principles [LOW]
+   • Deployment Strategies [LOW]
+   • security_general [LOW]
+   • Messaging & Integration Patterns [LOW]
+   • DB Programming [LOW]
+   • testing_general [LOW]
+   • Concurrency Concepts [LOW]
+   • Performance & Load Testing [LOW]
+   • infrastructure_general [LOW]
+   • Mobile Development Practices [LOW]
+   • Testing Types [LOW]
+   • Specialized Testing [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Scaling Strategies [LOW]
+   • Frontend Architecture Patterns [LOW]
+   • Resilience & Availability [LOW]
+   • Mobile Architecture Patterns [LOW]
+   • Data Pipeline Concepts [LOW]
+   • Encryption & Cryptography [LOW]
+   • Frontend Performance & Rendering [LOW]
+   • Quality Engineering [LOW]
+   • Cloud Deployment Models [LOW]
+   • Microservices Patterns [LOW]
+   • Data Analysis Practices [VERY LOW]
+   • LLM Practices [VERY LOW]
+   • ML Paradigms [VERY LOW]
+   • Accessibility [VERY LOW]
+   • Compliance Standards [VERY LOW]
+   • Operational Frameworks [VERY LOW]
+   • NLP Techniques [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • Stack Archetypes [VERY LOW]
+   • MLOps Practices [VERY LOW]
+   • analytics_general [VERY LOW]
+   • Statistical & Mathematical Foundations [VERY LOW]
+   • Data Quality & Governance [VERY LOW]
+   • Data Visualization Practices [VERY LOW]
+   • Behavioral Design Patterns [VERY LOW]
+   • Memory & Systems Programming [VERY LOW]
+   • Internationalization & Localization [VERY LOW]
+   • Creational Design Patterns [VERY LOW]
+   • Structural Design Patterns [VERY LOW]
+   • ML Techniques [VERY LOW]
+   • etl_general [VERY LOW]
+   • Storage & Network Concepts [VERY LOW]
+   • Web Security Vulnerabilities [VERY LOW]
+   • Computer Vision Techniques [VERY LOW]
+   • DL Architectures [VERY LOW]
+   • AI Governance [VERY LOW]
+
+
+╔==============================================================================╗
+║                            STAFF LEVEL (8+ years)                            ║
+╚==============================================================================╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+I. Programming Languages
+   └─ Web Languages [HIGH]: JavaScript, TypeScript, ECMAScript, PHP
+   └─ JVM Languages [HIGH]: Java, Kotlin, Scala
+   └─ Microsoft Ecosystem Languages [HIGH]: C#
+   └─ Python [HIGH]: Python
+   └─ Shell & Scripting Languages [LOW]: Unix Shell, Bash, Ruby
+   └─ Systems Languages [LOW]: C/C++, Rust
+   └─ Golang [LOW]: Go
+   └─ Functional Languages [VERY LOW]: Haskell
+   └─ Apple Ecosystem Languages [VERY LOW]: Objective-C, Swift
+   └─ Domain-Specific Languages [VERY LOW]: APL
+
+II. Databases
+   └─ Relational Databases [HIGH]: Microsoft SQL Server, PostgreSQL, Oracle Database, MySQL, IBM Db2, SQLite
+   └─ SQL Dialects [HIGH]: SQL, T-SQL, PL/SQL, PL/pgSQL
+   └─ NoSQL Document Databases [MID]: MongoDB/MongoDB Atlas, Amazon DynamoDB, Azure Cosmos DB, Amazon DocumentDB
+   └─ Cloud-Native Relational Databases [MID]: Azure SQL Database, Amazon Aurora, Amazon RDS, Google Cloud SQL
+   └─ Search Engines [LOW]: Elasticsearch, Apache Lucene, Apache Solr
+   └─ NoSQL Key-Value Stores [LOW]: Redis, Memcached
+   └─ NoSQL Wide-Column Stores [LOW]: Apache Cassandra, ScyllaDB
+   └─ In-Memory Data Grids [VERY LOW]: Hazelcast
+
+III. Containerization & Orchestration
+   └─ Kubernetes Distribution & Managed Services [HIGH]: Kubernetes, Red Hat OpenShift, Amazon EKS, Google Kubernetes Engine, Azure Kubernetes Service
+   └─ Container Runtimes [HIGH]: Docker
+   └─ Container Orchestration - Non-K8s [LOW]: Amazon ECS
+   └─ PaaS Platforms [VERY LOW]: VMware Tanzu Application Service/Cloud Foundry
+   └─ Kubernetes Tooling [VERY LOW]: Helm
+
+IV. CI/CD
+   └─ CI/CD Platforms [HIGH]: Jenkins, GitHub Actions, JetBrains TeamCity, Azure DevOps, Bamboo, Azure Pipelines, GitLab CI/CD, Google Cloud Build, AWS CodePipeline, Tekton, Harness, Travis CI
+   └─ Deployment Tools [LOW]: Octopus Deploy, Spinnaker
+   └─ GitOps Tools [VERY LOW]: Argo CD
+
+V. Java Ecosystem
+   └─ Java Microservice Frameworks [HIGH]: Spring Boot, Micronaut
+   └─ Spring Modules [MID]: Spring/Spring Core/Spring Framework, Spring Security, Spring Data/Spring Data JPA, Spring Cloud
+   └─ Java Enterprise Specs & APIs [LOW]: JEE/J2EE, JAX-RS
+   └─ Java Build Tools [LOW]: Maven, Gradle
+   └─ Java Testing Frameworks [LOW]: JUnit, Spock, TestNG, JBehave
+   └─ Java ORM & Persistence [LOW]: Hibernate, JPA, JDBC
+   └─ Java Web Frameworks [LOW]: Spring MVC, Apache Struts
+   └─ Java Document & Reporting Libraries [VERY LOW]: JasperReports
+   └─ Java Mocking Libraries [VERY LOW]: Mockito
+   └─ Java Core Libraries [VERY LOW]: Java SDK, Java Collections Framework
+   └─ Java Concurrency & Reactive [VERY LOW]: RxJava
+
+VI. Frontend Frameworks & Libraries
+   └─ Web Fundamentals [HIGH]: CSS/CSS3, HTML/HTML5, DOM, AJAX
+   └─ Legacy Frontend [LOW]: jQuery, Knockout.js
+   └─ UI Component Libraries [LOW]: Bootstrap, Tailwind CSS, DaisyUI
+   └─ CSS Preprocessors [LOW]: Sass/SCSS, Less
+   └─ Other Frontend Frameworks [VERY LOW]: Ember.js
+   └─ Micro Frontend Tools [VERY LOW]: Module Federation
+
+VII. JavaScript & Node.js Ecosystem
+   └─ JavaScript Runtimes [HIGH]: Node.js
+   └─ JavaScript Testing Frameworks [LOW]: Jest, Karma, Jasmine, Mocha
+   └─ Node.js Frameworks [LOW]: NestJS, Express.js
+   └─ JavaScript Build Tools [LOW]: Webpack, Vite, Babel
+   └─ JavaScript Package Managers [LOW]: npm, Yarn
+   └─ JavaScript Task Runners [VERY LOW]: Grunt, Gulp
+   └─ JavaScript Test Utilities [VERY LOW]: Chai
+
+VIII. Version Control
+   └─ Git Platforms & Tools [HIGH]: Git, GitHub, Bitbucket, GitLab
+   └─ Legacy VCS [VERY LOW]: Apache Subversion
+
+IX. Cloud Platforms
+   └─ aws_platform_services [MID]: AWS Lambda (Serverless Compute), Amazon EC2 (Compute), Amazon S3 (Object Storage), AWS Fargate (Serverless Containers), Amazon ALB (Application Load Balancer), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), Amazon Route 53 (DNS), AWS Transfer Family (File Transfer), Security Groups (Network Security Groups), AWS Elastic Beanstalk (PaaS), Amazon VPC (Virtual Network)
+   └─ azure_platform_services [LOW]: Azure App Service (PaaS), Azure Functions (Serverless Compute), Azure Storage (General Storage), Service Fabric (Microservices Platform), Azure Virtual Network (Virtual Network), Azure Data Lake Storage (Analytical Storage), Azure Application Gateway (Load Balancer & WAF), Azure Blob Storage (Object Storage)
+   └─ gcp_platform_services [VERY LOW]: Google Cloud Run (Serverless Containers), Google Cloud Functions (Serverless Compute)
+
+X. .NET Ecosystem
+   └─ .NET Web Frameworks [MID]: ASP.NET/ASP.NET Core, ASP.NET MVC, ASP.NET Web API, ASP.NET Web Forms
+   └─ .NET ORM [LOW]: Entity Framework/EF Core, NHibernate
+   └─ .NET Desktop Frameworks [VERY LOW]: WPF
+   └─ .NET Testing Frameworks [VERY LOW]: NUnit, MSTest
+
+XI. Messaging & Event Streaming
+   └─ Event Streaming Platforms [MID]: Apache Kafka
+   └─ Cloud Messaging Services [LOW]: Azure Service Bus, Azure Event Hubs, Amazon SQS, Google Cloud Pub/Sub, Amazon Kinesis, Amazon SNS, Azure Event Grid, Amazon EventBridge
+   └─ Message Brokers [LOW]: RabbitMQ, Apache ActiveMQ/Apache Artemis, Microsoft Message Queuing
+
+XII. Monitoring & Observability
+   └─ Log Analytics Platforms [MID]: Splunk/SPL, Observe, Kibana
+   └─ Metrics & Monitoring - Open Source [MID]: Prometheus/PromQL, Grafana
+   └─ APM [LOW]: Cisco AppDynamics, Dynatrace, Azure Application Insights
+   └─ Metrics & Monitoring - Cloud Native [LOW]: Amazon CloudWatch, Google Cloud Operations Suite
+   └─ Metrics & Monitoring - Commercial [LOW]: Datadog, New Relic
+   └─ Distributed Tracing [VERY LOW]: Jaeger, OpenTelemetry
+
+XIII. Infrastructure as Code
+   └─ Multi-Cloud Provisioning [MID]: Terraform
+   └─ Cloud Provisioning - AWS [LOW]: AWS CloudFormation
+   └─ Cloud Provisioning - Azure [VERY LOW]: Bicep, Azure Resource Manager Templates
+   └─ Configuration Management [VERY LOW]: Chef
+
+XIV. React Ecosystem
+   └─ React Meta-Frameworks [LOW]: Next.js
+   └─ React Testing [LOW]: Enzyme, React Testing Library
+   └─ React State Management [VERY LOW]: Redux/Redux Toolkit, MobX
+
+XV. Systems & Infrastructure
+   └─ Unix Systems [LOW]: Linux, Unix
+   └─ Web Servers [LOW]: Microsoft IIS, Apache HTTP Server, NGINX
+   └─ Windows Internals [LOW]: Windows Services
+   └─ Application Protocols [LOW]: HTTP/HTTPS, DNS
+   └─ Windows Platforms [VERY LOW]: Microsoft Windows
+   └─ Storage Systems [VERY LOW]: SAN, NAS
+   └─ Other Operating Systems [VERY LOW]: macOS
+   └─ Linux Distributions [VERY LOW]: Ubuntu, CentOS
+
+XVI. Testing Frameworks & Tools
+   └─ Code Quality - SonarSource [LOW]: SonarQube
+   └─ Web UI Automation - Open Source [LOW]: Selenium, Cypress, Puppeteer, Playwright, WebdriverIO
+   └─ Mobile Automation [LOW]: Appium
+   └─ BDD Frameworks [VERY LOW]: Cucumber
+
+XVII. API Development & Integration
+   └─ API Gateways [LOW]: Amazon API Gateway, Azure API Management, Ocelot
+   └─ API Documentation & Design [LOW]: OpenAPI/Swagger, Postman, Bruno, RAML
+   └─ Text & Document Data Formats [LOW]: JSON, YAML, XML
+   └─ API Protocols [VERY LOW]: Apollo GraphQL, OData
+
+XVIII. LLM & AI Application Development
+   └─ AI Coding Assistants [LOW]: GitHub Copilot, Cline, Cursor
+   └─ Enterprise AI Platforms [LOW]: Amazon Bedrock, Azure AI Services, Microsoft Copilot
+   └─ LLM Providers & APIs [LOW]: OpenAI GPT/ChatGPT/GPT-4/Codex/OpenAI API, Anthropic Claude/Claude, Gemini
+   └─ Autonomous Agents [VERY LOW]: AutoGPT, Google Agent Development Kit
+   └─ LLM Protocols [VERY LOW]: Model Context Protocol
+   └─ LLM Application Frameworks [VERY LOW]: CrewAI, LangChain, Microsoft AutoGen
+   └─ Vector Databases [VERY LOW]: Weaviate, Pinecone
+
+XIX. Project Management & Collaboration
+   └─ Issue Tracking [LOW]: Jira
+   └─ IDEs & Code Editors [LOW]: IntelliJ IDEA, Visual Studio, Visual Studio Code, Eclipse
+   └─ Design Tools [VERY LOW]: Figma
+   └─ Office & Productivity [VERY LOW]: Microsoft 365/Office 365, Outlook, Microsoft Word, Microsoft PowerPoint, Microsoft Excel
+
+KNOWLEDGE CATEGORIES:
+   • Development Process - Agile Methodologies [VERY HIGH]
+   • Architecture Styles [VERY HIGH]
+   • CI/CD Practices [HIGH]
+   • programming_general [HIGH]
+   • System Design Practices [HIGH]
+   • CS Fundamentals [HIGH]
+   • api_general [HIGH]
+   • REST API Practices [HIGH]
+   • architecture_general [HIGH]
+   • Development Process - Practices [HIGH]
+   • Non-REST API Protocols [HIGH]
+   • devops_general [MID]
+   • Resilience Patterns [MID]
+   • Testing Practices [MID]
+   • ai_ml_general [MID]
+   • Programming Paradigms [MID]
+   • SRE Practices [MID]
+   • Testing Levels [MID]
+   • Development Process - Lifecycle [MID]
+   • DB Design [MID]
+   • Observability Practices [MID]
+   • Architecture Patterns [MID]
+   • Messaging & Integration Patterns [MID]
+   • Security Practices [MID]
+   • DB Operations [MID]
+   • security_general [LOW]
+   • Operational Frameworks [LOW]
+   • LLM Practices [LOW]
+   • Code Principles [LOW]
+   • UI/UX Practices [LOW]
+   • frontend_general [LOW]
+   • Data Analysis Practices [LOW]
+   • Resilience & Availability [LOW]
+   • infrastructure_general [LOW]
+   • Frontend Rendering Concepts [LOW]
+   • testing_general [LOW]
+   • Scaling Strategies [LOW]
+   • DB Programming [LOW]
+   • Concurrency Concepts [LOW]
+   • Deployment Strategies [LOW]
+   • Performance & Load Testing [LOW]
+   • Specialized Testing [LOW]
+   • Data Pipeline Concepts [LOW]
+   • Testing Types [LOW]
+   • Mobile Development Practices [LOW]
+   • Authentication & Authorization Concepts [LOW]
+   • Microservices Patterns [LOW]
+   • Frontend Architecture Patterns [LOW]
+   • etl_general [LOW]
+   • Compliance Standards [LOW]
+   • Encryption & Cryptography [LOW]
+   • analytics_general [LOW]
+   • Frontend Performance & Rendering [LOW]
+   • Accessibility [LOW]
+   • Mobile Architecture Patterns [VERY LOW]
+   • Data Quality & Governance [VERY LOW]
+   • NLP Techniques [VERY LOW]
+   • Analytics Types [VERY LOW]
+   • Internationalization & Localization [VERY LOW]
+   • Statistical & Mathematical Foundations [VERY LOW]
+   • Data Visualization Practices [VERY LOW]
+   • Web Security Vulnerabilities [VERY LOW]
+   • Creational Design Patterns [VERY LOW]
+   • MLOps Practices [VERY LOW]
+   • Cloud Deployment Models [VERY LOW]
+   • AI Governance [VERY LOW]
+   • Quality Engineering [VERY LOW]
+   • ML Techniques [VERY LOW]
+   • Computer Vision Techniques [VERY LOW]
+   • Stack Archetypes [VERY LOW]
+   • Structural Design Patterns [VERY LOW]
+
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core Backend Ecosystem Distribution:
+                         ENTRY    JUNIOR    MID    SENIOR    STAFF
+Java / Spring               55.8%   39.9%   36.6%   50.0%   46.1%
+.NET                         7.0%   19.2%   26.2%   27.1%   37.1%
+Backend-Agnostic            11.6%   21.7%   19.5%    8.5%    6.7%
+JavaScript / Node           20.9%   10.1%   11.1%   10.4%    7.3%
+Python                       4.7%    9.1%    6.6%    4.0%    2.8%
+
+Auxiliary Skill Clusters:
+                         ENTRY    JUNIOR    MID    SENIOR    STAFF
+DevOps / CI/CD              25.6%   67.2%   73.8%   69.5%   77.5%
+Cloud & Containers          27.9%   61.6%   60.3%   72.1%   79.8%
+Frontend General            88.4%   65.2%   65.9%   60.9%   50.6%
+React                       76.7%   50.5%   53.4%   64.3%   61.8%
+Testing & QA                 9.3%   42.9%   46.7%   48.5%   53.9%
+Angular                      9.3%   42.4%   37.8%   42.3%   42.7%
+Messaging & Events             0%    8.6%   18.1%   24.1%   33.7%
+AI / LLM                    16.3%   23.2%   14.5%   14.6%   22.5%
+Mobile                       4.7%   13.6%    7.9%    5.6%    9.0%
+Vue                            0%    7.6%    6.9%    6.7%    3.9%
+
+
+================================================================================
+SKILL CATEGORY HEATMAP - PREVALENCE ACROSS SENIORITY LEVELS
+================================================================================
+
+CATEGORY                                   ENTRY     JUNIOR      MID     SENIOR     STAFF
+---------------------------------------------------------------------------------------------
+Programming Languages                       VERY HIGH  VERY HIGH  VERY HIGH  VERY HIGH       HIGH
+Databases                                   VERY HIGH       HIGH       HIGH       HIGH       HIGH
+React Ecosystem                                   LOW        LOW        LOW        LOW        LOW
+Frontend Frameworks & Libraries             VERY HIGH       HIGH       HIGH       HIGH       HIGH
+JavaScript & Node.js Ecosystem              VERY HIGH        MID       HIGH       HIGH       HIGH
+Cloud Platforms                                   LOW        LOW        LOW        LOW        MID
+Version Control                                   MID       HIGH       HIGH       HIGH       HIGH
+Python Ecosystem                                  LOW        LOW     ABSENT     ABSENT     ABSENT
+Containerization & Orchestration               ABSENT        MID        MID       HIGH       HIGH
+Java Ecosystem                                 ABSENT        MID        MID       HIGH       HIGH
+.NET Ecosystem                                 ABSENT        MID        MID        MID        MID
+CI/CD                                          ABSENT        MID        MID       HIGH       HIGH
+Project Management & Collaboration             ABSENT        LOW        LOW        LOW        LOW
+Angular Ecosystem                              ABSENT     ABSENT   VERY LOW   VERY LOW     ABSENT
+Messaging & Event Streaming                    ABSENT     ABSENT        LOW        MID        MID
+Systems & Infrastructure                       ABSENT     ABSENT        LOW        LOW        LOW
+Testing Frameworks & Tools                     ABSENT     ABSENT        LOW     ABSENT        LOW
+API Development & Integration                  ABSENT     ABSENT     ABSENT        LOW        LOW
+Monitoring & Observability                     ABSENT     ABSENT     ABSENT     ABSENT        MID
+Infrastructure as Code                         ABSENT     ABSENT     ABSENT     ABSENT        MID
+LLM & AI Application Development               ABSENT     ABSENT     ABSENT     ABSENT        LOW
+
+Note: Prevalence bands represent the highest band achieved by any subcategory
+within that top-level category at each seniority level.

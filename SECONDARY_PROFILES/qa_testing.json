@@ -1,0 +1,158 @@
+{
+  "primary_profile": "QA & Testing",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["Testing Practices", "testing_general", "Development Process - Agile Methodologies", "CI/CD Practices", "Testing Types", "CS Fundamentals", "Specialized Testing", "Testing Levels", "SRE Practices", "Performance & Load Testing", "programming_general", "Development Process - Lifecycle", "devops_general", "Development Process - Practices", "ai_ml_general", "Programming Paradigms", "System Design Practices", "Architecture Styles"],
+    "Programming Languages": ["JVM Languages", "Python"],
+    "Systems & Infrastructure": ["Unix Systems"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "qa_automation",
+        "name": "Test Automation Engineer",
+        "description": "Roles focused on automated functional testing — web UI automation (Selenium, Playwright, Cypress), API testing (REST Assured, Postman), BDD frameworks (Cucumber, Robot Framework). The dominant QA profile.",
+        "defining_categories": [
+          {
+            "category": "Testing Frameworks & Tools",
+            "subcategories": ["Web UI Automation - Open Source", "Web UI Automation - Commercial", "API Testing Tools", "BDD Frameworks", "Cloud Testing Platforms"]
+          }
+        ],
+        "defining_skills_hint": ["Selenium", "Playwright", "Cypress", "REST Assured", "Postman", "Cucumber", "Robot Framework", "TestNG", "JUnit", "BrowserStack", "Gherkin", "WebdriverIO", "SoapUI", "Karate"]
+      },
+      {
+        "id": "qa_performance",
+        "name": "Performance Test Engineer",
+        "description": "Roles focused on load testing, stress testing, and performance engineering — JMeter, Gatling, k6, LoadRunner, Locust. Distinctively strong in observability and system architecture understanding.",
+        "defining_categories": [
+          {
+            "category": "Testing Frameworks & Tools",
+            "subcategories": ["Performance Testing - Open Source", "Performance Testing - Commercial"]
+          }
+        ],
+        "defining_knowledge": ["Performance & Load Testing"],
+        "defining_skills_hint": ["Apache JMeter", "Gatling", "k6", "Locust", "LoadRunner", "Performance Testing", "Load Testing", "Stress Testing", "Performance Engineering"],
+        "additional_categories": {
+          "Knowledge": ["REST API Practices", "Observability Practices"]
+        }
+      },
+      {
+        "id": "qa_mobile",
+        "name": "Mobile QA Engineer",
+        "description": "Roles focused on mobile application testing — Appium, Espresso, XCTest, device farms, cross-device testing",
+        "defining_categories": [
+          {
+            "category": "Testing Frameworks & Tools",
+            "subcategories": ["Mobile Automation"]
+          },
+          {
+            "category": "Mobile Development",
+            "subcategories": ["Android Testing Frameworks", "iOS Testing Frameworks", "Mobile Testing & Debugging Tools", "_general"]
+          }
+        ],
+        "defining_skills_hint": ["Appium", "Espresso", "Mobile Testing", "Cross-Device Testing", "iOS", "Android"]
+      },
+      {
+        "id": "qa_manual",
+        "name": "Manual / Functional QA",
+        "description": "Roles centered on manual testing, test case design, exploratory testing, test management — minimal or no automation tooling. Focus on STLC, requirements analysis, defect tracking.",
+        "defining_knowledge": ["Testing Types", "Testing Practices", "Specialized Testing", "Quality Engineering"],
+        "defining_categories": [
+          {
+            "category": "Testing Frameworks & Tools",
+            "subcategories": ["Test Management Platforms"]
+          },
+          {
+            "category": "Project Management & Collaboration",
+            "subcategories": ["Issue Tracking"]
+          }
+        ],
+        "exclusions_hint": "Low presence of automation tools (Selenium, Playwright, JMeter, Appium)",
+        "defining_skills_hint": ["Manual Testing", "Test Case Design", "Functional Testing", "Regression Testing", "Exploratory Testing", "UAT", "STLC", "Defect Tracking", "TestRail", "Zephyr", "Xray", "Jira", "ISTQB"]
+      },
+      {
+        "id": "qa_embedded",
+        "name": "Embedded / Systems QA",
+        "description": "QA roles for embedded systems, IoT, hardware-adjacent testing, safety-critical systems. Distinctively emphasizes software validation and high availability.",
+        "defining_categories": [
+          { "category": "Embedded & IoT", "subcategories": null },
+          {
+            "category": "Testing Frameworks & Tools",
+            "subcategories": ["Embedded/Safety-Critical Testing"]
+          },
+          {
+            "category": "Systems & Infrastructure",
+            "subcategories": null
+          }
+        ],
+        "note": "~4% of postings. Different testing paradigms, hardware dependencies, safety standards.",
+        "additional_categories": {
+          "Knowledge": ["Quality Engineering", "Resilience & Availability"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_cicd",
+        "name": "CI/CD Integration",
+        "description": "Jenkins, GitHub Actions, GitLab CI — test automation integrated into pipelines",
+        "defining_categories": [
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Version Control", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cloud_containers",
+        "name": "Cloud & Container Infrastructure",
+        "description": "AWS/Azure/GCP, Docker, Kubernetes — testing in cloud/containerized environments",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_database",
+        "name": "Database Testing",
+        "description": "SQL, database testing, data validation",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_security_testing",
+        "name": "Security Testing",
+        "description": "Security testing practices — penetration testing awareness, vulnerability scanning",
+        "defining_knowledge": ["Specialized Testing"],
+        "defining_skills_hint": ["Security Testing"]
+      },
+      {
+        "id": "aux_monitoring",
+        "name": "Monitoring & Observability",
+        "description": "Grafana, APM tools — QA roles with production monitoring overlap",
+        "defining_categories": [
+          { "category": "Monitoring & Observability", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_domain_healthcare",
+        "name": "Healthcare / Regulated Domain",
+        "description": "Healthcare, life sciences — QA in regulated environments with compliance requirements",
+        "defining_categories": [
+          { "category": "Healthcare & Life Sciences IT", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If Performance Testing tools/knowledge dominate (JMeter, Gatling, k6, LoadRunner, performance engineering) -> qa_performance.",
+    "step_2": "If Mobile automation tools dominate (Appium, Espresso, mobile testing) -> qa_mobile.",
+    "step_3": "If Embedded & IoT or Systems & Infrastructure dominate with testing -> qa_embedded.",
+    "step_4": "If web UI automation tools present (Selenium, Playwright, Cypress) or API testing tools (REST Assured, Postman) -> qa_automation.",
+    "step_5": "If no significant automation tooling and emphasis on manual testing, test management, STLC -> qa_manual.",
+    "step_6": "Tag auxiliary profiles independently.",
+    "note": "Performance testing vs functional automation is the strongest non-interchangeability signal. A JMeter specialist doesn't do Selenium work and vice versa. Mobile QA (Appium) is platform-specific. Manual QA is a fundamentally different role from automation engineers."
+  },
+  "ignored": {
+    "Knowledge": ["REST API Practices", "Observability Practices", "api_general", "architecture_general", "Resilience Patterns", "Non-REST API Protocols", "Data Pipeline Concepts", "UI/UX Practices", "Data Analysis Practices", "Data Visualization Practices", "Quality Engineering", "infrastructure_general", "Security Practices", "Messaging & Integration Patterns", "Authentication & Authorization Concepts", "Deployment Strategies", "security_general", "Scaling Strategies", "Concurrency Concepts", "Architecture Patterns", "Resilience & Availability", "frontend_general", "Code Principles", "DB Programming", "DB Operations", "Memory & Systems Programming", "Data Quality & Governance"],
+    "note": "QA profiles have a strongly testing-centric knowledge baseline (18 subcategories) — the widest testing-specific footprint of any profile. Performance testing (qa_performance) has the most distinctive enrichment with Observability Practices at 30% and REST API Practices at 12%, reflecting the need to understand system behavior under load. Embedded QA distinctively needs Quality Engineering (12%) and Resilience & Availability (10%) for safety-critical validation. Python is universal across all 5 profiles (14-62%), while JVM Languages dominates automation/performance/mobile (43-57%) but drops for manual (6%) and embedded (10%)."
+  }
+}

@@ -1,0 +1,194 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Data Analytics & BI",
+  "secondary_profile_distributions": {
+    "dabi_powerbi": "58.2%",
+    "dabi_other_bi_platform": "23.3%",
+    "dabi_db_analyst": "10.1%",
+    "dabi_oracle_bi": "5.3%",
+    "dabi_cloud_analytics": "3.2%"
+  },
+  "auxiliary_skillset_distributions": {
+    "aux_etl_integration": "47.1%",
+    "aux_programming": "32.8%",
+    "aux_devops": "24.9%",
+    "aux_data_governance": "17.5%"
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Databases": {
+        "_count": "58.7%",
+        "SQL Dialects": "52.9%",
+        "_general": "21.7%",
+        "Relational Databases": "21.2%"
+      },
+      "Data Warehouses & Lakehouse": {
+        "_count": "21.2%",
+        "Cloud Data Warehouses": "21.2%"
+      },
+      "Cloud Platforms": {
+        "_count": "20.6%",
+        "_general": "20.6%"
+      },
+      "Project Management & Collaboration": {
+        "_count": "15.3%",
+        "Office & Productivity": "15.3%"
+      }
+    },
+    "knowledge": {
+      "Data Visualization Practices": "50.8%",
+      "DB Design": "49.2%",
+      "CS Fundamentals": "39.7%",
+      "Data Analysis Practices": "33.3%",
+      "Data Pipeline Concepts": "29.6%",
+      "Data Quality & Governance": "29.6%",
+      "Development Process - Agile Methodologies": "28.0%",
+      "SRE Practices": "18.5%",
+      "DB Operations": "18.5%",
+      "programming_general": "16.9%",
+      "Development Process - Lifecycle": "14.3%",
+      "Analytics Types": "13.8%",
+      "DB Programming": "11.1%",
+      "Development Process - Practices": "9.5%"
+    }
+  },
+  "core": [
+    {
+      "id": "dabi_powerbi",
+      "defining_categories": {
+        "Business Intelligence & Visualization": {
+          "_count": "100.0%",
+          "Enterprise BI Platforms": "93.6%",
+          "BI Query Languages": "50.0%",
+          "Microsoft BI Stack": "44.5%"
+        },
+        "ETL & Data Integration": {
+          "_count": "33.6%",
+          "Low-Code ETL": "33.6%"
+        },
+        "Low-Code/No-Code Platforms": {
+          "_count": "7.3%",
+          "Microsoft Power Platform": "7.3%"
+        },
+        "Databases": {
+          "_count": "5.5%",
+          "Analytical Databases": "5.5%"
+        },
+        "Programming Languages": {
+          "_count": "4.5%",
+          "Microsoft Ecosystem Languages": "4.5%"
+        }
+      }
+    },
+    {
+      "id": "dabi_oracle_bi",
+      "defining_categories": {
+        "Business Intelligence & Visualization": {
+          "_count": "100.0%",
+          "Oracle BI Stack": "100.0%"
+        },
+        "Enterprise Integration": {
+          "_count": "10.0%",
+          "Integration Platforms": "10.0%"
+        }
+      }
+    },
+    {
+      "id": "dabi_cloud_analytics",
+      "defining_categories": {
+        "Data Warehouses & Lakehouse": {
+          "_count": "100.0%",
+          "Cloud Data Warehouses": "100.0%"
+        }
+      }
+    },
+    {
+      "id": "dabi_db_analyst",
+      "defining_categories": {
+        "Databases": {
+          "_count": "42.1%",
+          "SQL Dialects": "26.3%",
+          "Relational Databases": "15.8%"
+        }
+      },
+      "defining_knowledge": {
+        "api_general": "21.1%"
+      }
+    },
+    {
+      "id": "dabi_other_bi_platform",
+      "defining_categories": {
+        "Business Intelligence & Visualization": {
+          "_count": "63.6%",
+          "Enterprise BI Platforms": "50.0%",
+          "Planning & Analytics Platforms": "6.8%",
+          "SAP BI Stack": "4.5%",
+          "Qlik Ecosystem": "4.5%",
+          "Google BI": "4.5%"
+        }
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_etl_integration",
+      "defining_categories": {
+        "ETL & Data Integration": {
+          "_count": "56.2%",
+          "_general": "42.7%",
+          "ETL Platforms": "21.3%"
+        },
+        "Workflow Orchestration": {
+          "_count": "3.4%",
+          "Data Pipeline Orchestration": "3.4%"
+        }
+      }
+    },
+    {
+      "id": "aux_programming",
+      "defining_categories": {
+        "Programming Languages": {
+          "_count": "77.4%",
+          "Python": "56.5%",
+          "Statistical & Scientific Languages": "29.0%",
+          "Web Languages": "22.6%"
+        },
+        "Python Ecosystem": {
+          "_count": "6.5%",
+          "Python Data Science Libraries": "6.5%",
+          "Python Visualization": "3.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_data_governance",
+      "defining_categories": {},
+      "defining_knowledge": {
+        "Data Quality & Governance": "90.9%",
+        "DB Design": "60.6%"
+      }
+    },
+    {
+      "id": "aux_devops",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "46.8%",
+          "Git Platforms & Tools": "34.0%",
+          "_general": "23.4%",
+          "Legacy VCS": "2.1%"
+        },
+        "CI/CD": {
+          "_count": "19.1%",
+          "CI/CD Platforms": "19.1%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "8.5%",
+          "Container Runtimes": "4.3%",
+          "Kubernetes Distribution & Managed Services": "4.3%",
+          "_general": "2.1%",
+          "PaaS Platforms": "2.1%"
+        }
+      }
+    }
+  ]
+}

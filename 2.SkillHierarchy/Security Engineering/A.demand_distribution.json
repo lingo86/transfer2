@@ -1,0 +1,311 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Security Engineering",
+  "core_distribution": {
+    "aggregate": {
+      "sec_iam_identity": "31.4%",
+      "sec_cloud_devsecops": "27.8%",
+      "sec_appsec": "24.0%",
+      "sec_infra_network": "16.3%"
+    },
+    "ENTRY LEVEL": {
+      "sec_appsec": "50.0%",
+      "sec_infra_network": "20.0%",
+      "sec_iam_identity": "10.0%"
+    },
+    "JUNIOR LEVEL": {
+      "sec_appsec": "32.5%",
+      "sec_cloud_devsecops": "30.0%",
+      "sec_infra_network": "27.5%",
+      "sec_iam_identity": "10.0%"
+    },
+    "MID LEVEL": {
+      "sec_iam_identity": "39.4%",
+      "sec_appsec": "25.3%",
+      "sec_cloud_devsecops": "20.6%",
+      "sec_infra_network": "14.7%"
+    },
+    "SENIOR LEVEL": {
+      "sec_cloud_devsecops": "34.4%",
+      "sec_iam_identity": "29.9%",
+      "sec_appsec": "22.1%",
+      "sec_infra_network": "13.6%"
+    },
+    "STAFF LEVEL": {
+      "sec_cloud_devsecops": "37.2%",
+      "sec_iam_identity": "30.2%",
+      "sec_infra_network": "20.9%",
+      "sec_appsec": "11.6%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_app_development": "61.2%",
+      "aux_monitoring": "33.6%",
+      "aux_databases": "30.7%",
+      "aux_cryptography": "22.1%",
+      "aux_compliance": "21.8%"
+    },
+    "ENTRY LEVEL": {
+      "aux_compliance": "40.0%",
+      "aux_monitoring": "20.0%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_app_development": "47.5%",
+      "aux_compliance": "40.0%",
+      "aux_monitoring": "22.5%",
+      "aux_cryptography": "20.0%",
+      "aux_databases": "15.0%"
+    },
+    "MID LEVEL": {
+      "aux_app_development": "64.7%",
+      "aux_monitoring": "34.1%",
+      "aux_databases": "30.6%",
+      "aux_cryptography": "24.1%",
+      "aux_compliance": "19.4%"
+    },
+    "SENIOR LEVEL": {
+      "aux_app_development": "63.0%",
+      "aux_monitoring": "38.3%",
+      "aux_databases": "35.7%",
+      "aux_cryptography": "25.3%",
+      "aux_compliance": "21.4%"
+    },
+    "STAFF LEVEL": {
+      "aux_app_development": "67.4%",
+      "aux_databases": "34.9%",
+      "aux_monitoring": "27.9%",
+      "aux_compliance": "11.6%",
+      "aux_cryptography": "9.3%"
+    }
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Programming Languages": {
+        "_count": "70.0%",
+        "Python": "48.7%",
+        "JVM Languages": "39.1%",
+        "Systems Languages": "22.8%",
+        "Golang": "21.6%",
+        "Web Languages": "21.1%",
+        "Shell & Scripting Languages": "18.2%"
+      }
+    },
+    "knowledge": {
+      "security_general": "42.0%",
+      "CI/CD Practices": "30.7%",
+      "Security Practices": "29.7%",
+      "CS Fundamentals": "27.8%",
+      "SRE Practices": "25.7%",
+      "System Design Practices": "24.5%",
+      "Architecture Styles": "22.5%",
+      "Development Process - Agile Methodologies": "22.3%",
+      "Authentication & Authorization Concepts": "21.3%",
+      "devops_general": "16.3%",
+      "ai_ml_general": "16.3%",
+      "Observability Practices": "15.6%",
+      "api_general": "15.3%",
+      "REST API Practices": "14.9%",
+      "Development Process - Lifecycle": "14.6%",
+      "programming_general": "14.4%",
+      "Development Process - Practices": "13.4%",
+      "Programming Paradigms": "11.0%",
+      "Testing Practices": "10.6%",
+      "architecture_general": "8.4%",
+      "Resilience Patterns": "7.2%",
+      "testing_general": "6.5%"
+    }
+  },
+  "core": [
+    {
+      "id": "sec_iam_identity",
+      "defining_categories": {
+        "Authentication & Authorization": {
+          "_count": "94.7%",
+          "Protocols & Standards": "71.8%",
+          "Identity Providers": "55.0%",
+          "Privileged Access": "10.7%"
+        }
+      },
+      "defining_knowledge": {
+        "Authentication & Authorization Concepts": "46.6%"
+      }
+    },
+    {
+      "id": "sec_infra_network",
+      "defining_categories": {
+        "Security Tools & Practices": {
+          "_count": "67.6%",
+          "_general": "48.5%",
+          "Network Security": "36.8%",
+          "Penetration Testing": "13.2%",
+          "Encryption & PKI": "4.4%"
+        },
+        "Systems & Infrastructure": {
+          "_count": "64.7%",
+          "_general": "33.8%",
+          "Unix Systems": "23.5%",
+          "Application Protocols": "19.1%",
+          "Linux Internals": "7.4%",
+          "Windows Platforms": "7.4%",
+          "Network Analysis": "7.4%",
+          "Load Balancers": "4.4%",
+          "Linux Distributions": "2.9%",
+          "Other Operating Systems": "2.9%",
+          "Windows Internals": "1.5%",
+          "Virtualization": "1.5%"
+        },
+        "Networking & Telecom": {
+          "_count": "52.9%",
+          "_general": "30.9%",
+          "Network Overlay & Segmentation": "26.5%",
+          "Transport Protocols": "19.1%",
+          "Routing Protocols": "19.1%",
+          "Network Security & Tunneling": "19.1%",
+          "Network Hardware": "7.4%",
+          "Network Management Protocols": "1.5%",
+          "Network Testing": "1.5%"
+        }
+      }
+    },
+    {
+      "id": "sec_appsec",
+      "defining_categories": {
+        "Security Tools & Practices": {
+          "_count": "20.0%",
+          "SAST/DAST": "20.0%"
+        }
+      },
+      "defining_knowledge": {
+        "Security Practices": "58.0%",
+        "Compliance Standards": "31.0%",
+        "Specialized Testing": "29.0%",
+        "Performance & Load Testing": "15.0%"
+      }
+    },
+    {
+      "id": "sec_cloud_devsecops",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "86.2%",
+          "_general": "85.3%",
+          "aws_platform_services": "12.1%",
+          "azure_platform_services": "6.0%",
+          "gcp_platform_services": "1.7%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "75.0%",
+          "Kubernetes Distribution & Managed Services": "67.2%",
+          "Container Runtimes": "50.0%",
+          "_general": "40.5%",
+          "Kubernetes Tooling": "2.6%",
+          "Kubernetes Policy Engines": "1.7%",
+          "Kubernetes Certifications": "1.7%",
+          "Container Orchestration - Non-K8s": "1.7%",
+          "Service Mesh": "1.7%",
+          "PaaS Platforms": "0.9%"
+        },
+        "Infrastructure as Code": {
+          "_count": "42.2%",
+          "Multi-Cloud Provisioning": "40.5%",
+          "Configuration Management": "20.7%",
+          "Cloud Provisioning - AWS": "10.3%"
+        }
+      },
+      "defining_knowledge": {
+        "Operational Frameworks": "18.1%"
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_cryptography",
+      "defining_categories": {},
+      "defining_knowledge": {
+        "Encryption & Cryptography": "81.5%"
+      }
+    },
+    {
+      "id": "aux_compliance",
+      "defining_categories": {},
+      "defining_knowledge": {
+        "Compliance Standards": "70.3%"
+      }
+    },
+    {
+      "id": "aux_monitoring",
+      "defining_categories": {
+        "Monitoring & Observability": {
+          "_count": "41.4%",
+          "Log Analytics Platforms": "24.3%",
+          "Metrics & Monitoring - Commercial": "16.4%",
+          "Metrics & Monitoring - Open Source": "15.7%",
+          "APM": "12.9%",
+          "_general": "5.0%",
+          "Incident Management": "4.3%",
+          "Metrics & Monitoring - Cloud Native": "3.6%",
+          "Log Collection & Shipping": "2.1%",
+          "Distributed Tracing": "0.7%"
+        }
+      }
+    },
+    {
+      "id": "aux_app_development",
+      "defining_categories": {
+        "Java Ecosystem": {
+          "_count": "22.4%",
+          "Spring Modules": "9.0%",
+          "Java Microservice Frameworks": "7.5%",
+          "Java ORM & Persistence": "7.5%",
+          "Java Build Tools": "7.5%",
+          "Java Testing Frameworks": "4.7%",
+          "Java Enterprise Specs & APIs": "3.9%",
+          "Java Web Frameworks": "1.6%",
+          "Java Mocking Libraries": "0.8%",
+          "Java Application Servers": "0.8%",
+          "_general": "0.4%",
+          "Java Core Libraries": "0.4%"
+        },
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "19.2%",
+          "JavaScript Runtimes": "14.5%",
+          "JavaScript Package Managers": "2.0%",
+          "Node.js Frameworks": "1.6%",
+          "JavaScript Testing Frameworks": "1.6%",
+          "JavaScript Build Tools": "0.4%"
+        },
+        "React Ecosystem": {
+          "_count": "17.6%",
+          "_general": "17.6%",
+          "React Meta-Frameworks": "0.4%"
+        },
+        ".NET Ecosystem": {
+          "_count": "15.3%",
+          "_general": "12.5%",
+          ".NET Web Frameworks": "2.7%",
+          ".NET Desktop Frameworks": "0.4%",
+          ".NET ORM": "0.4%"
+        }
+      }
+    },
+    {
+      "id": "aux_databases",
+      "defining_categories": {
+        "Databases": {
+          "_count": "90.6%",
+          "SQL Dialects": "47.7%",
+          "_general": "42.2%",
+          "Relational Databases": "40.6%",
+          "NoSQL Document Databases": "14.1%",
+          "NoSQL Key-Value Stores": "14.1%",
+          "Search Engines": "11.7%",
+          "NoSQL Wide-Column Stores": "7.0%",
+          "Analytical Databases": "1.6%",
+          "Time Series Databases": "0.8%",
+          "NewSQL Databases": "0.8%",
+          "Enterprise Databases": "0.8%"
+        }
+      }
+    }
+  ]
+}

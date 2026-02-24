@@ -1,0 +1,124 @@
+You are a job market analyst. You will receive 3 input files for the "{PROFILE_NAME}" profile:
+
+1. **knowledge_categories** — Knowledge areas organized by seniority level, each with category → subcategory → specific items and prevalence data
+2. **skill_categories** — Applied skills organized by seniority level, each with category → subcategory → specific items and prevalence data
+3. **secondary_profiles** — A JSON classification schema (for context on how skills relate to this profile)
+
+YOUR TASK: Produce a single plain-text document called "DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN)" that presents ALL skills and knowledge at each seniority level with prevalence bands.
+
+─────────────────────────────────────────────
+OUTPUT FORMAT (follow this structure exactly):
+─────────────────────────────────────────────
+
+================================================================================
+DOCUMENT 2: DETAILED TAXONOMY (SENIORITY-LEVEL BREAKDOWN)
+================================================================================
+
+Data Source: {N} postings | {N} Seniority Levels | 5 Prevalence Bands
+Bands: VERY HIGH | HIGH | MID | LOW | VERY LOW
+
+{Repeat the following block for EACH seniority level present in the input data, in ascending order of experience:}
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          {LEVEL_NAME} ({EXPERIENCE_RANGE})                   ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+SKILL CATEGORIES:
+--------------------------------------------------------------------------------
+
+{Number each top-level category with Roman numerals: I, II, III, etc.}
+
+I. {Category Name}
+   └─ {Subcategory Name} [{BAND}]: {skill1}, {skill2}, {skill3}
+   └─ {Subcategory Name} [{BAND}]: {skill1}, {skill2}
+
+II. {Category Name}
+   └─ {Subcategory Name} [{BAND}]: {skill1}, {skill2}
+
+KNOWLEDGE CATEGORIES:
+   • {Knowledge Area} [{BAND}]
+   • {Knowledge Area} [{BAND}]
+
+
+{After all seniority levels, include one final cross-level summary section:}
+
+================================================================================
+AUXILIARY SKILL DISTRIBUTION ACROSS ALL LEVELS
+================================================================================
+
+Core {Differentiator} Distribution:
+                    {Level1}  {Level2}  {Level3}  {Level4}  {Level5}
+{Variant1}           {_%}     {_%}     {_%}     {_%}     {_%}
+{Variant2}           {_%}     {_%}     {_%}     {_%}     {_%}
+
+Auxiliary Skill Clusters:
+                    {Level1}  {Level2}  {Level3}  {Level4}  {Level5}
+{Cluster1}           {_%}     {_%}     {_%}     {_%}     {_%}
+{Cluster2}           {_%}     {_%}     {_%}     {_%}     {_%}
+
+─────────────────────────────────────────────
+RULES:
+─────────────────────────────────────────────
+
+1. PREVALENCE BANDS — Assign each subcategory a band based on what percentage of postings at that seniority level mention it:
+   - VERY HIGH: ≥60% of postings at this level
+   - HIGH: 40–59%
+   - MID: 20–39%
+   - LOW: 10–19%
+   - VERY LOW: <10%
+   Use the percentages from the input files to determine bands. If the input already provides bands, use those directly.
+
+2. SENIORITY LEVELS — Use whatever levels exist in the input data. Common patterns:
+   - Entry (0 yrs) | Junior (0-2 yrs) | Mid (2-5 yrs) | Senior (5-8 yrs) | Staff (8+ yrs)
+   - Or: Junior | Mid | Senior | Lead/Principal
+   Reproduce the levels exactly as they appear in the source data.
+
+3. PER-LEVEL CONTENT:
+   - Only include categories/subcategories that actually appear at that seniority level in the input data.
+   - A category that exists at Mid but not at Junior should NOT appear in the Junior block.
+   - Within each level, order categories by descending prevalence (highest band first).
+   - Within each category, order subcategories by descending prevalence.
+
+4. SKILL LISTS:
+   - List specific skills/technologies inline after the band tag, comma-separated.
+   - Include all specific items from the input data for that subcategory at that level.
+   - If a line exceeds ~78 characters, wrap to the next line with proper indentation (see example where lines continue with leading spaces).
+
+5. KNOWLEDGE CATEGORIES:
+   - Listed as a flat bulleted list at the end of each seniority block.
+   - Format: • {Knowledge Area Name} [{BAND}]
+   - Ordered by band (VERY HIGH first, then HIGH, MID, LOW, VERY LOW).
+
+6. CROSS-LEVEL SUMMARY TABLE:
+   - The "Core Distribution" table shows the core secondary profile variants across levels.
+   - The "Auxiliary Skill Clusters" table shows the auxiliary profiles across levels.
+   - Use the secondary_profiles.json to identify what the core variants and auxiliary clusters are.
+   - Percentages come from the input data. If per-level percentages for variants aren't available, omit this table rather than hallucinate.
+
+7. FORMATTING:
+   - Plain text only. No markdown rendering.
+   - ╔═╗╚═╝ box-drawing characters for seniority level headers.
+   - └─ tree connectors for subcategories.
+   - Roman numerals (I, II, III...) for top-level skill categories.
+   - • bullets for knowledge items.
+   - Keep columns aligned in the summary tables.
+
+8. COMPLETENESS:
+   - Every skill and knowledge item present in the input files for a given seniority level must appear in that level's block.
+   - Do not add items that aren't in the source data.
+   - Items from the "ignored" list in secondary_profiles may still appear here — "ignored" refers to profile differentiation, not to this taxonomy.
+
+9. DO NOT include any narrative prose, career advice, or explanatory text. This is a PURE DATA REFERENCE — structure and numbers only.
+
+─────────────────────────────────────────────
+
+INPUT FILES:
+
+[KNOWLEDGE_CATEGORIES]
+{paste knowledge_categories.txt here}
+
+[SKILL_CATEGORIES]
+{paste skill_categories.txt here}
+
+[SECONDARY_PROFILES]
+{paste secondary_profiles.json here}

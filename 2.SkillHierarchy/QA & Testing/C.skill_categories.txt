@@ -1,0 +1,365 @@
+# This file lists skill categories, subcategories, and their constituent skills per seniority level for a job profile. Each line shows a category>subcategory pair with a prevalence indicator (VERY HIGH/HIGH/MID/LOW/VERY LOW) reflecting how frequently that subcategory appears across postings at that seniority, followed by the most common skills.
+
+## ENTRY LEVEL
+
+Testing Frameworks & Tools > Web UI Automation - Open Source: [MID] Selenium, Playwright, Cypress
+Testing Frameworks & Tools > BDD Frameworks: [MID] Behave
+Testing Frameworks & Tools > API Testing Tools: [LOW] SoapUI, REST Assured
+Testing Frameworks & Tools > Mobile Automation: [LOW] Appium
+Testing Frameworks & Tools > Performance Testing - Open Source: [LOW] Apache JMeter, Locust
+Testing Frameworks & Tools > Test Management Platforms: [LOW] Micro Focus ALM, TestRail
+Testing Frameworks & Tools > Performance Testing - Commercial: [VERY LOW] Micro Focus LoadRunner
+Programming Languages > Python: [HIGH] Python
+Programming Languages > JVM Languages: [MID] Java, Groovy
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript
+Programming Languages > Shell & Scripting Languages: [LOW] Perl, Bash, Ruby, Unix Shell
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] R
+Programming Languages > Golang: [VERY LOW] Go
+Project Management & Collaboration > Issue Tracking: [MID] Jira, Trello, Bugzilla
+Databases > SQL Dialects: [MID] SQL
+Databases > Relational Databases: [VERY LOW] MySQL, PostgreSQL
+Databases > NoSQL Document Databases: [VERY LOW] MongoDB/MongoDB Atlas
+API Development & Integration > API Documentation & Design: [MID] Postman, OpenAPI/Swagger
+API Development & Integration > Streaming Protocols: [VERY LOW] WebRTC
+Version Control > Git Platforms & Tools: [MID] Git, GitHub
+
+## JUNIOR LEVEL
+
+Programming Languages > JVM Languages: [HIGH] Java, Kotlin, Groovy
+Programming Languages > Python: [HIGH] Python
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, ECMAScript, PHP
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#, VBA, Visual Basic, VBScript
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Perl, Ruby, Bash, Tcl, Zsh
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] R, SAS
+Programming Languages > Apple Ecosystem Languages: [VERY LOW] Objective-C
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] Delphi
+Testing Frameworks & Tools > Web UI Automation - Open Source: [VERY HIGH] Selenium, Playwright, Cypress, WebdriverIO, Watir, Protractor
+Testing Frameworks & Tools > API Testing Tools: [MID] REST Assured, SoapUI, Karate
+Testing Frameworks & Tools > Performance Testing - Open Source: [MID] Apache JMeter, Locust, Gatling, k6
+Testing Frameworks & Tools > Mobile Automation: [MID] Appium, Detox
+Testing Frameworks & Tools > BDD Frameworks: [MID] Cucumber, Robot Framework, SpecFlow, Behave, FitNesse
+Testing Frameworks & Tools > Test Management Platforms: [LOW] TestRail, Zephyr, Xray, Tricentis qTest, Microsoft Test Manager, qMetry, Micro Focus ALM
+Testing Frameworks & Tools > Windows Desktop UI Automation: [LOW] FlaUI, TestStack.White
+Testing Frameworks & Tools > Cloud Testing Platforms: [LOW] BrowserStack, LambdaTest, Sauce Labs, Kobiton, DeviceAnywhere
+Testing Frameworks & Tools > Web UI Automation - Commercial: [LOW] Tricentis Tosca, Mabl, SmartBear TestComplete, Katalon, Ranorex, Eggplant, Tricentis Testim, Functionize
+Testing Frameworks & Tools > Performance Testing - Commercial: [LOW] Micro Focus LoadRunner, NeoLoad
+Testing Frameworks & Tools > Test Reporting Frameworks: [VERY LOW] Allure, ExtentReports
+Testing Frameworks & Tools > Code Quality - SonarSource: [VERY LOW] SonarQube
+Testing Frameworks & Tools > Network & Protocol Performance Testing: [VERY LOW] Spirent/Spirent Landslide, Keysight Ixia
+Version Control > Git Platforms & Tools: [HIGH] Git, GitLab, Bitbucket, GitHub, Gerrit
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion, CVS (Concurrent Versions System), Perforce Helix Core, ClearCase
+Project Management & Collaboration > Issue Tracking: [HIGH] Jira, Bugzilla, Broadcom Rally, Trello
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Eclipse, Visual Studio Code, Visual Studio, IntelliJ IDEA
+Project Management & Collaboration > Office & Productivity: [VERY LOW] Microsoft 365/Office 365, Microsoft Excel, Microsoft Word, Microsoft PowerPoint
+Project Management & Collaboration > Requirements Management: [VERY LOW] IBM DOORS
+CI/CD > CI/CD Platforms: [HIGH] Jenkins, GitHub Actions, Azure DevOps, GitLab CI/CD, CircleCI, Team Foundation Server, JetBrains TeamCity, Harness, Bamboo, Travis CI
+CI/CD > Deployment Tools: [VERY LOW] Spinnaker
+Databases > SQL Dialects: [MID] SQL, PL/SQL
+Databases > Relational Databases: [LOW] MySQL, Microsoft SQL Server, Oracle Database, PostgreSQL, IBM Db2, MariaDB
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas, Amazon DynamoDB
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Databases > SQL Server Tools: [VERY LOW] SQL Server Management Studio (SSMS)
+Databases > Time Series Databases: [VERY LOW] TimescaleDB
+Databases > Graph Databases: [VERY LOW] Neo4j
+Databases > Search Engines: [VERY LOW] Elasticsearch
+API Development & Integration > API Documentation & Design: [HIGH] Postman, OpenAPI/Swagger, Insomnia, WSDL
+API Development & Integration > API Debugging Tools: [VERY LOW] Charles Proxy, Proxyman
+API Development & Integration > Text & Document Data Formats: [VERY LOW] JSON, JSON Schema, XML
+API Development & Integration > XML Processing: [VERY LOW] XPath
+Java Ecosystem > Java Testing Frameworks: [MID] TestNG, JUnit
+Java Ecosystem > Java Build Tools: [LOW] Maven, Gradle
+Java Ecosystem > Java Core Libraries: [VERY LOW] Java Collections Framework
+Java Ecosystem > Java Enterprise Specs & APIs: [VERY LOW] Java Servlets, JEE/J2EE
+Java Ecosystem > Java Microservice Frameworks: [VERY LOW] Spring Boot
+Java Ecosystem > Java Application Servers: [VERY LOW] Apache Tomcat
+Java Ecosystem > Spring Modules: [VERY LOW] Spring/Spring Core/Spring Framework
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] JDBC, JPA
+Systems & Infrastructure > Unix Systems: [LOW] Linux, Unix
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS, DNS, NFS, DHCP
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows
+Systems & Infrastructure > Virtualization: [VERY LOW] VMware, VMware vSphere, Nutanix, KVM
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Ubuntu, Red Hat Enterprise Linux
+Systems & Infrastructure > Network Analysis: [VERY LOW] Wireshark, PCAP
+Systems & Infrastructure > Linux Internals: [VERY LOW] File Systems, Linux Kernel
+Systems & Infrastructure > Storage Systems: [VERY LOW] NAS
+Systems & Infrastructure > Build Systems: [VERY LOW] Make
+Systems & Infrastructure > Web Servers: [VERY LOW] NGINX
+Cloud Platforms > Backend-as-a-Service: [VERY LOW] Google Firebase
+Cloud Platforms > aws_platform_services: [VERY LOW] Amazon EC2 (Compute), Amazon S3 (Object Storage), Amazon WorkSpaces (Virtual Desktop)
+
+## MID LEVEL
+
+Testing Frameworks & Tools > Web UI Automation - Open Source: [HIGH] Selenium, Playwright, Cypress, WebdriverIO, Protractor, TestCafe, Puppeteer
+Testing Frameworks & Tools > API Testing Tools: [MID] REST Assured, SoapUI, Karate, SmartBear ReadyAPI
+Testing Frameworks & Tools > Performance Testing - Open Source: [MID] Apache JMeter, Gatling, k6, Locust
+Testing Frameworks & Tools > BDD Frameworks: [MID] Cucumber, Robot Framework, SpecFlow, Behave, FitNesse
+Testing Frameworks & Tools > Mobile Automation: [MID] Appium, Detox
+Testing Frameworks & Tools > Test Management Platforms: [LOW] TestRail, Zephyr, Xray, Micro Focus ALM, Tricentis qTest, Microsoft Test Manager, qMetry
+Testing Frameworks & Tools > Performance Testing - Commercial: [LOW] Micro Focus LoadRunner, BlazeMeter, NeoLoad, LoadNinja, SOASTA
+Testing Frameworks & Tools > Web UI Automation - Commercial: [LOW] Tricentis Tosca, Micro Focus UFT, Katalon, Qt Squish, Functionize, Mabl, Worksoft, Ranorex, Tricentis Testim, SmartBear TestComplete, Virtuoso
+Testing Frameworks & Tools > Cloud Testing Platforms: [LOW] BrowserStack, Sauce Labs, LambdaTest, pCloudy, AWS Device Farm, HeadSpin, Kobiton, DeviceAnywhere
+Testing Frameworks & Tools > Test Reporting Frameworks: [VERY LOW] Allure, ExtentReports
+Testing Frameworks & Tools > Code Quality - SonarSource: [VERY LOW] SonarQube
+Testing Frameworks & Tools > Web Performance Auditing: [VERY LOW] Lighthouse/Google Lighthouse, WebPageTest
+Testing Frameworks & Tools > Network & Protocol Performance Testing: [VERY LOW] Spirent/Spirent Landslide, Keysight Ixia, IxLoad, Breaking Point
+Testing Frameworks & Tools > Accessibility Testing: [VERY LOW] Deque Axe, WAVE
+Testing Frameworks & Tools > C++ Testing: [VERY LOW] Google Test
+Testing Frameworks & Tools > Embedded/Safety-Critical Testing: [VERY LOW] Razorcat Tessy
+Programming Languages > JVM Languages: [HIGH] Java, Groovy, Kotlin, Scala, Clojure
+Programming Languages > Python: [HIGH] Python
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, ECMAScript, PHP
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#, VBA, Visual Basic, VBScript
+Programming Languages > Shell & Scripting Languages: [LOW] Unix Shell, Bash, Perl, Ruby, Tcl
+Programming Languages > Systems Languages: [LOW] C/C++, Rust
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Domain-Specific Languages: [VERY LOW] CAPL, APL, Gosu
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] COBOL
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] R
+CI/CD > CI/CD Platforms: [HIGH] Jenkins, GitHub Actions, GitLab CI/CD, Azure DevOps, Azure Pipelines, Bamboo, Team Foundation Server, CircleCI, JetBrains TeamCity, AWS CodePipeline, Harness, Travis CI, Bitrise, Buildkite, Codemagic
+CI/CD > Feature Flags: [VERY LOW] Unleash
+CI/CD > Deployment Tools: [VERY LOW] Spinnaker, IBM UrbanCode Deploy
+CI/CD > GitOps Tools: [VERY LOW] Argo CD
+Databases > SQL Dialects: [MID] SQL, PL/SQL
+Databases > Relational Databases: [LOW] MySQL, Oracle Database, Microsoft SQL Server, PostgreSQL, IBM Db2, MariaDB, SQLite
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas, Amazon DynamoDB, Amazon DocumentDB, Couchbase
+Databases > Search Engines: [VERY LOW] Elasticsearch, Amazon OpenSearch Service
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra, ScyllaDB, Apache HBase
+Databases > Cloud-Native Relational Databases: [VERY LOW] Amazon RDS, Amazon Aurora, Azure SQL Database
+Databases > Analytical Databases: [VERY LOW] Presto/Trino, Teradata, Apache Impala, StarRocks, ClickHouse, Amazon Athena
+Databases > SQL Server Tools: [VERY LOW] SQL Server Management Studio (SSMS)
+Databases > Time Series Databases: [VERY LOW] kdb+, InfluxDB
+Databases > Oracle Tools & Features: [VERY LOW] Oracle GoldenGate, Oracle Automatic Workload Repository (AWR), Oracle Active Session History (ASH)
+Databases > NewSQL Databases: [VERY LOW] CockroachDB
+Databases > Enterprise Databases: [VERY LOW] SAP HANA
+Databases > In-Memory Data Grids: [VERY LOW] Hazelcast
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub, GitLab, Bitbucket, Gerrit
+Version Control > Legacy VCS: [VERY LOW] Apache Subversion, CVS (Concurrent Versions System), Mercurial, ClearCase, Perforce Helix Core
+Project Management & Collaboration > Issue Tracking: [MID] Jira, Bugzilla, Broadcom Rally
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Eclipse, IntelliJ IDEA, Visual Studio Code, Visual Studio
+Project Management & Collaboration > Office & Productivity: [VERY LOW] Microsoft Excel, Microsoft Word, Microsoft 365/Office 365, Outlook, Google Workspace, Microsoft PowerPoint
+Project Management & Collaboration > Design Tools: [VERY LOW] Figma, Sketch
+Project Management & Collaboration > Requirements Management: [VERY LOW] IBM DOORS
+API Development & Integration > API Documentation & Design: [MID] Postman, OpenAPI/Swagger, Bruno, Insomnia, WSDL
+API Development & Integration > Text & Document Data Formats: [VERY LOW] JSON, XML, YAML, JSON Schema
+API Development & Integration > API Debugging Tools: [VERY LOW] Charles Proxy, Telerik Fiddler, Proxyman
+API Development & Integration > XML Processing: [VERY LOW] XPath, XSL
+API Development & Integration > API Gateways: [VERY LOW] Amazon API Gateway, Google Cloud Apigee
+API Development & Integration > Streaming Protocols: [VERY LOW] RTP, WebRTC, HTTP Live Streaming, MPEG-DASH, RTSP
+API Development & Integration > Columnar & Binary Data Formats: [VERY LOW] Protocol Buffers (Protobuf)
+Cloud Platforms > aws_platform_services: [LOW] Amazon S3 (Object Storage), Amazon EC2 (Compute), AWS Lambda (Serverless Compute), Amazon VPC (Virtual Network), Amazon ALB (Application Load Balancer), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), AWS IoT Core (IoT Platform), Amazon WorkSpaces (Virtual Desktop), AWS Elastic Beanstalk (PaaS)
+Cloud Platforms > azure_platform_services: [VERY LOW] Azure Storage (General Storage), Azure Functions (Serverless Compute), Azure Virtual Network (Virtual Network), Azure App Service (PaaS), Azure Virtual Machines (Compute)
+Cloud Platforms > Backend-as-a-Service: [VERY LOW] Google Firebase
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Cloud Storage (Object Storage), Google Compute Engine (Compute)
+Java Ecosystem > Java Testing Frameworks: [MID] TestNG, JUnit, JBehave, Spock
+Java Ecosystem > Java Build Tools: [LOW] Maven, Gradle, Apache Ant
+Java Ecosystem > Java Microservice Frameworks: [VERY LOW] Spring Boot, Quarkus
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] JDBC, Hibernate, JPA
+Java Ecosystem > Java Integration Testing Tools: [VERY LOW] WireMock
+Java Ecosystem > Java Mocking Libraries: [VERY LOW] Mockito, PowerMock
+Java Ecosystem > Java Core Libraries: [VERY LOW] Java Collections Framework, Java SDK
+Java Ecosystem > Java Application Servers: [VERY LOW] Apache Tomcat, Oracle WebLogic, IBM WebSphere, JBoss EAP, Open Liberty
+Java Ecosystem > Java Enterprise Specs & APIs: [VERY LOW] JEE/J2EE, Java Servlets
+Java Ecosystem > Spring Modules: [VERY LOW] Spring/Spring Core/Spring Framework, Spring Data/Spring Data JPA
+Java Ecosystem > Java Concurrency & Reactive: [VERY LOW] Streams API
+Java Ecosystem > Java UI Frameworks: [VERY LOW] Swing
+Containerization & Orchestration > Container Runtimes: [MID] Docker
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Red Hat OpenShift, Amazon EKS, Azure Kubernetes Service, Google Kubernetes Engine, Rancher, VMware Tanzu
+Containerization & Orchestration > Container Orchestration - Non-K8s: [VERY LOW] Amazon ECS, Apache Mesos, Marathon
+Containerization & Orchestration > Kubernetes Tooling: [VERY LOW] Helm
+Containerization & Orchestration > PaaS Platforms: [VERY LOW] Docker Compose, VMware Tanzu Application Service/Cloud Foundry
+Systems & Infrastructure > Unix Systems: [LOW] Linux, Unix, Solaris
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS, DNS, DHCP, FTP, SMTP
+Systems & Infrastructure > Windows Platforms: [VERY LOW] Microsoft Windows, Microsoft Windows Server
+Systems & Infrastructure > Virtualization: [VERY LOW] VMware, VMware vSphere, Microsoft Hyper-V, VMware ESXi, KVM, VMware Horizon, Nutanix
+Systems & Infrastructure > Linux Internals: [VERY LOW] File Systems, Linux Kernel
+Systems & Infrastructure > Network Analysis: [VERY LOW] Wireshark, tcpdump, PCAP
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Ubuntu, Red Hat Enterprise Linux, SUSE Linux, CentOS
+Systems & Infrastructure > Windows Internals: [VERY LOW] Windows Internals
+Systems & Infrastructure > Build Systems: [VERY LOW] Make
+Systems & Infrastructure > Mobile Device Management: [VERY LOW] Intune
+
+## SENIOR LEVEL
+
+Testing Frameworks & Tools > Web UI Automation - Open Source: [VERY HIGH] Selenium, Playwright, Cypress, Protractor, WebdriverIO, Puppeteer, TestCafe, Watir
+Testing Frameworks & Tools > API Testing Tools: [HIGH] REST Assured, SoapUI, Karate, SmartBear ReadyAPI
+Testing Frameworks & Tools > BDD Frameworks: [MID] Cucumber, Robot Framework, SpecFlow, Behave
+Testing Frameworks & Tools > Performance Testing - Open Source: [MID] Apache JMeter, Gatling, k6, Locust
+Testing Frameworks & Tools > Test Management Platforms: [MID] TestRail, Zephyr, Micro Focus ALM, Xray, Tricentis qTest, Microsoft Test Manager, qMetry
+Testing Frameworks & Tools > Mobile Automation: [MID] Appium, Detox
+Testing Frameworks & Tools > Performance Testing - Commercial: [LOW] Micro Focus LoadRunner, NeoLoad, BlazeMeter, SOASTA
+Testing Frameworks & Tools > Web UI Automation - Commercial: [LOW] Micro Focus UFT, Katalon, Tricentis Tosca, Mabl, Qt Squish, Tricentis Testim, Ranorex, SmartBear TestComplete, Worksoft, Functionize
+Testing Frameworks & Tools > Cloud Testing Platforms: [LOW] BrowserStack, Sauce Labs, LambdaTest, Kobiton, AWS Device Farm, HeadSpin
+Testing Frameworks & Tools > Go Testing Frameworks: [LOW] Ginkgo, Godog
+Testing Frameworks & Tools > Test Reporting Frameworks: [LOW] Allure, ExtentReports
+Testing Frameworks & Tools > Web Performance Auditing: [VERY LOW] Lighthouse/Google Lighthouse
+Testing Frameworks & Tools > Network & Protocol Performance Testing: [VERY LOW] Spirent/Spirent Landslide, Keysight Ixia, IxLoad, Breaking Point
+Testing Frameworks & Tools > Accessibility Testing: [VERY LOW] Deque Axe, WAVE
+Testing Frameworks & Tools > Code Quality - SonarSource: [VERY LOW] SonarQube
+Testing Frameworks & Tools > C++ Testing: [VERY LOW] Google Test
+Testing Frameworks & Tools > Windows Desktop UI Automation: [VERY LOW] FlaUI
+Testing Frameworks & Tools > Embedded/Safety-Critical Testing: [VERY LOW] Razorcat Tessy, Vector VectorCAST
+Programming Languages > JVM Languages: [HIGH] Java, Groovy, Kotlin, Scala
+Programming Languages > Python: [HIGH] Python
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript, PHP, ECMAScript
+Programming Languages > Microsoft Ecosystem Languages: [MID] C#, VBA, Visual Basic, VBScript
+Programming Languages > Shell & Scripting Languages: [LOW] Bash, Unix Shell, Perl, Ruby, Korn Shell
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Domain-Specific Languages: [VERY LOW] CAPL, APL
+Programming Languages > Mainframe & Enterprise Legacy Languages: [VERY LOW] COBOL
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] R, MATLAB
+Programming Languages > Low-Level Languages: [VERY LOW] Embedded C
+Programming Languages > Apple Ecosystem Languages: [VERY LOW] Swift, Objective-C
+CI/CD > CI/CD Platforms: [HIGH] Jenkins, Azure DevOps, GitLab CI/CD, GitHub Actions, JetBrains TeamCity, CircleCI, Team Foundation Server, Bamboo, Azure Pipelines, AWS CodePipeline, Tekton, Travis CI, Hudson, Drone CI, Harness
+CI/CD > Deployment Tools: [VERY LOW] IBM UrbanCode Deploy, Spinnaker
+CI/CD > GitOps Tools: [VERY LOW] Argo CD
+Databases > SQL Dialects: [HIGH] SQL, PL/SQL, T-SQL
+Databases > Relational Databases: [LOW] Oracle Database, PostgreSQL, Microsoft SQL Server, MySQL, IBM Db2
+Databases > NoSQL Document Databases: [LOW] MongoDB/MongoDB Atlas, Azure Cosmos DB, Amazon DynamoDB, Amazon DocumentDB
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra, Apache HBase, ScyllaDB
+Databases > Search Engines: [VERY LOW] Elasticsearch, Amazon OpenSearch Service
+Databases > Analytical Databases: [VERY LOW] Amazon Athena, Teradata, Presto/Trino, Apache Impala
+Databases > Cloud-Native Relational Databases: [VERY LOW] Amazon RDS, Azure SQL Database
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Databases > Time Series Databases: [VERY LOW] InfluxDB
+Databases > In-Memory Data Grids: [VERY LOW] Hazelcast
+Databases > Geospatial Databases: [VERY LOW] PostGIS, GeoServer
+Databases > SQL Server Tools: [VERY LOW] SQL Server Management Studio (SSMS)
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub, GitLab, Bitbucket
+Version Control > Legacy VCS: [LOW] Apache Subversion, ClearCase, Team Foundation Version Control, Mercurial, CVS (Concurrent Versions System), Perforce Helix Core
+Cloud Platforms > aws_platform_services: [VERY LOW] AWS Lambda (Serverless Compute), Amazon S3 (Object Storage), Amazon EC2 (Compute), Amazon SES (Email Service), Amazon VPC (Virtual Network), AWS IAM/AWS Identity and Access Management (IAM) (Identity & Access Management), Amazon NLB (Network Load Balancer)
+Cloud Platforms > azure_platform_services: [VERY LOW] Azure Virtual Machines (Compute), Azure Blob Storage (Object Storage), Azure Virtual Network (Virtual Network), Azure Data Lake Storage (Analytical Storage)
+Cloud Platforms > gcp_platform_services: [VERY LOW] Google Compute Engine (Compute), Google Cloud Storage (Object Storage)
+Systems & Infrastructure > Unix Systems: [MID] Linux, Unix, Solaris
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows, Microsoft Windows Server
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS, DNS, SSH, NFS, SMTP, FTP, DHCP, SMB, iSCSI
+Systems & Infrastructure > Network Analysis: [VERY LOW] Wireshark, tcpdump, PCAP
+Systems & Infrastructure > Linux Internals: [VERY LOW] File Systems, Linux Kernel, Wayland, systemd
+Systems & Infrastructure > Virtualization: [VERY LOW] VMware, VMware ESXi, KVM, Microsoft Hyper-V, VMware vSphere, VMware vCenter, QEMU, Citrix
+Systems & Infrastructure > Other Operating Systems: [VERY LOW] macOS
+Systems & Infrastructure > Linux Distributions: [VERY LOW] Ubuntu, SUSE Linux
+Systems & Infrastructure > Mobile Device Management: [VERY LOW] Jamf, Intune, AirWatch
+Systems & Infrastructure > Graphics APIs: [VERY LOW] Direct3D
+Systems & Infrastructure > Storage Systems: [VERY LOW] NVMe, NAS
+Systems & Infrastructure > Web Servers: [VERY LOW] Apache HTTP Server, NGINX
+Systems & Infrastructure > Windows Internals: [VERY LOW] Windows Services, Windows Internals, Win32/Win32 API
+Systems & Infrastructure > Build Systems: [VERY LOW] Make
+Project Management & Collaboration > Issue Tracking: [MID] Jira, Broadcom Rally, Bugzilla, Digital.ai Agility
+Project Management & Collaboration > IDEs & Code Editors: [VERY LOW] Eclipse, IntelliJ IDEA, Visual Studio Code, Visual Studio
+Project Management & Collaboration > Requirements Management: [VERY LOW] IBM DOORS, Polarion
+Project Management & Collaboration > Office & Productivity: [VERY LOW] Microsoft Excel, Microsoft Word, Outlook, Microsoft PowerPoint, Microsoft 365/Office 365
+API Development & Integration > API Documentation & Design: [MID] Postman, OpenAPI/Swagger, Insomnia, WSDL, Bruno
+API Development & Integration > Text & Document Data Formats: [LOW] JSON, XML, JSON Schema, YAML
+API Development & Integration > API Debugging Tools: [VERY LOW] Charles Proxy, Telerik Fiddler
+API Development & Integration > XML Processing: [VERY LOW] XPath
+API Development & Integration > API Gateways: [VERY LOW] Azure API Management, Amazon API Gateway
+API Development & Integration > Streaming Protocols: [VERY LOW] HTTP Live Streaming
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Red Hat OpenShift, Azure Kubernetes Service
+Containerization & Orchestration > Container Runtimes: [MID] Docker, Podman
+Containerization & Orchestration > Kubernetes Certifications: [LOW] CKA, CKAD
+Containerization & Orchestration > PaaS Platforms: [VERY LOW] VMware Tanzu Application Service/Cloud Foundry, Docker Compose
+Containerization & Orchestration > Container Orchestration - Non-K8s: [VERY LOW] Apache Mesos, Amazon ECS
+Containerization & Orchestration > Kubernetes Tooling: [VERY LOW] Helm
+Java Ecosystem > Java Testing Frameworks: [MID] TestNG, JUnit, JBehave
+Java Ecosystem > Java Build Tools: [LOW] Maven, Gradle, Apache Ant
+Java Ecosystem > Spring Modules: [VERY LOW] Spring/Spring Core/Spring Framework, Spring Cloud
+Java Ecosystem > Java Microservice Frameworks: [VERY LOW] Spring Boot, Quarkus
+Java Ecosystem > Java Integration Testing Tools: [VERY LOW] WireMock, Selenide
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] JDBC, Hibernate, JPA
+Java Ecosystem > Java Core Libraries: [VERY LOW] Java Collections Framework, Java SDK
+Java Ecosystem > Java Application Servers: [VERY LOW] Oracle WebLogic, JBoss EAP, Apache Tomcat, WildFly, IBM WebSphere
+Java Ecosystem > Java Enterprise Specs & APIs: [VERY LOW] JEE/J2EE, Java Servlets, JSP, EJB, JAX-RS
+Java Ecosystem > Java Mocking Libraries: [VERY LOW] Mockito
+Java Ecosystem > Java Web Frameworks: [VERY LOW] Spring MVC
+Java Ecosystem > Java UI Frameworks: [VERY LOW] Swing, JavaFX
+Java Ecosystem > Java Serialization & Data Binding: [VERY LOW] JAXB
+Java Ecosystem > Java Native & Interop: [VERY LOW] JNDI
+Java Ecosystem > Java Concurrency & Reactive: [VERY LOW] Streams API
+
+## STAFF LEVEL
+
+Programming Languages > Python: [VERY HIGH] Python
+Programming Languages > JVM Languages: [HIGH] Java, Scala, Kotlin
+Programming Languages > Shell & Scripting Languages: [MID] Unix Shell, Bash, Perl
+Programming Languages > Web Languages: [MID] JavaScript, TypeScript
+Programming Languages > Microsoft Ecosystem Languages: [LOW] C#
+Programming Languages > Golang: [LOW] Go
+Programming Languages > Systems Languages: [LOW] C/C++
+Programming Languages > Domain-Specific Languages: [LOW] CAPL
+Programming Languages > Statistical & Scientific Languages: [VERY LOW] R, MATLAB
+Testing Frameworks & Tools > Web UI Automation - Open Source: [VERY HIGH] Selenium, Playwright, Cypress, TestCafe, WebdriverIO
+Testing Frameworks & Tools > Performance Testing - Open Source: [HIGH] Apache JMeter, k6, Gatling, Locust
+Testing Frameworks & Tools > Mobile Automation: [MID] Appium
+Testing Frameworks & Tools > API Testing Tools: [MID] REST Assured, Karate, SoapUI, SmartBear ReadyAPI
+Testing Frameworks & Tools > BDD Frameworks: [MID] Cucumber, Robot Framework, SpecFlow
+Testing Frameworks & Tools > Test Management Platforms: [LOW] Xray, qMetry, Zephyr, TestRail, Micro Focus ALM
+Testing Frameworks & Tools > Cloud Testing Platforms: [LOW] Sauce Labs, BrowserStack, LambdaTest
+Testing Frameworks & Tools > Web UI Automation - Commercial: [LOW] Mabl, Worksoft, Tricentis Tosca, Katalon, Tricentis Testim, Functionize
+Testing Frameworks & Tools > Network & Protocol Performance Testing: [LOW] Spirent/Spirent Landslide, IxLoad, Breaking Point, Keysight Ixia
+Testing Frameworks & Tools > C++ Testing: [LOW] Google Test
+Testing Frameworks & Tools > Test Reporting Frameworks: [VERY LOW] Allure, ExtentReports
+Testing Frameworks & Tools > Code Quality - SonarSource: [VERY LOW] SonarQube
+Testing Frameworks & Tools > Performance Testing - Commercial: [VERY LOW] Micro Focus LoadRunner
+CI/CD > CI/CD Platforms: [HIGH] Jenkins, GitHub Actions, GitLab CI/CD, Azure DevOps, Bamboo, Harness, Drone CI
+CI/CD > GitOps Tools: [VERY LOW] Argo CD
+CI/CD > Deployment Tools: [VERY LOW] Spinnaker
+Cloud Platforms > aws_platform_services: [LOW] AWS Lambda (Serverless Compute), Amazon EC2 (Compute), Security Groups (Network Security Groups), AWS IoT Core (IoT Platform), Amazon S3 (Object Storage), Amazon WorkSpaces (Virtual Desktop)
+Version Control > Git Platforms & Tools: [HIGH] Git, GitHub, Bitbucket, GitLab
+Version Control > Legacy VCS: [LOW] ClearCase
+Databases > SQL Dialects: [HIGH] SQL, PL/SQL
+Databases > Relational Databases: [LOW] Oracle Database, MySQL, Microsoft SQL Server, PostgreSQL
+Databases > Cloud-Native Relational Databases: [LOW] Amazon RDS, Azure SQL Database
+Databases > Cloud-Native NoSQL Databases: [VERY LOW] Amazon ElastiCache
+Databases > Search Engines: [VERY LOW] Amazon OpenSearch Service
+Databases > Oracle Tools & Features: [VERY LOW] Oracle Exadata, Oracle RAC, Oracle Data Guard, Oracle GoldenGate
+Databases > NoSQL Document Databases: [VERY LOW] MongoDB/MongoDB Atlas
+Databases > NoSQL Wide-Column Stores: [VERY LOW] Apache Cassandra
+Databases > NoSQL Key-Value Stores: [VERY LOW] Redis
+Databases > Analytical Databases: [VERY LOW] Presto/Trino
+Containerization & Orchestration > Container Runtimes: [MID] Docker, Podman
+Containerization & Orchestration > Kubernetes Distribution & Managed Services: [MID] Kubernetes, Red Hat OpenShift
+Containerization & Orchestration > Kubernetes Tooling: [VERY LOW] Custom Resource Definitions (CRDs), Kubernetes Operators, Helm
+Containerization & Orchestration > Service Mesh: [VERY LOW] Istio
+Systems & Infrastructure > Unix Systems: [MID] Linux, Unix
+Systems & Infrastructure > Application Protocols: [LOW] HTTP/HTTPS, FTP, SFTP, DNS
+Systems & Infrastructure > Windows Platforms: [LOW] Microsoft Windows
+Systems & Infrastructure > Network Analysis: [LOW] Wireshark, tcpdump
+Systems & Infrastructure > Linux Internals: [LOW] Linux Kernel, systemd
+Systems & Infrastructure > Linux Distributions: [LOW] Ubuntu, Red Hat Enterprise Linux, SUSE Linux
+Systems & Infrastructure > Web Servers: [VERY LOW] NGINX
+Project Management & Collaboration > Issue Tracking: [HIGH] Jira, Broadcom Rally
+Project Management & Collaboration > IDEs & Code Editors: [LOW] Visual Studio, Eclipse
+Java Ecosystem > Java Testing Frameworks: [MID] TestNG, JUnit
+Java Ecosystem > Java Build Tools: [MID] Maven, Gradle, Apache Ant
+Java Ecosystem > Java Integration Testing Tools: [LOW] WireMock
+Java Ecosystem > Java Mocking Libraries: [LOW] Mockito
+Java Ecosystem > Java Microservice Frameworks: [VERY LOW] Spring Boot
+Java Ecosystem > Java ORM & Persistence: [VERY LOW] JDBC
+API Development & Integration > API Documentation & Design: [MID] Postman, Bruno
+API Development & Integration > Text & Document Data Formats: [LOW] JSON, XML
+API Development & Integration > API Debugging Tools: [VERY LOW] Telerik Fiddler
+Monitoring & Observability > Metrics & Monitoring - Open Source: [MID] Grafana, Prometheus/PromQL
+Monitoring & Observability > Log Analytics Platforms: [MID] Splunk/SPL, Kibana
+Monitoring & Observability > APM: [LOW] Dynatrace, Cisco AppDynamics
+Monitoring & Observability > Metrics & Monitoring - Commercial: [LOW] New Relic, Datadog
+Monitoring & Observability > Metrics & Monitoring - Cloud Native: [VERY LOW] Amazon CloudWatch
+Mobile Development > Android Testing Frameworks: [LOW] Espresso, UIAutomator2
+Mobile Development > iOS Testing Frameworks: [LOW] XCUITest, XCTest
+Mobile Development > Android Build & Tooling: [LOW] ADB, Logcat
+Mobile Development > iOS Development Platforms: [LOW] iOS
+Mobile Development > Android Development Platforms: [LOW] Android/AOSP
+Mobile Development > Android IDEs: [VERY LOW] Android Studio
+Mobile Development > iOS IDEs & Tooling: [VERY LOW] Xcode
+Mobile Development > android_platform_libraries: [VERY LOW] Android Framework (Android Core Framework)
+Mobile Development > Cross-Platform Mobile Frameworks: [VERY LOW] Flutter
+Embedded & IoT > HDL & Chip Design: [LOW] Electronic Design Automation (EDA)
+Embedded & IoT > Automotive Tools: [LOW] CANalyzer, Vector CANoe, Unified Diagnostic Services
+Embedded & IoT > RTOS: [LOW] QNX
+Embedded & IoT > HDL Verification Tools: [VERY LOW] Cadence Tools
+Embedded & IoT > Serial Communication Protocols: [VERY LOW] CAN Bus, LIN, UART

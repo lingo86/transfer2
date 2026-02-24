@@ -1,0 +1,210 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Generalist Software Engineer",
+  "secondary_profile_distributions": {
+    "gen_process_knowledge": "45.7%",
+    "gen_appdev_leaning": "21.5%",
+    "gen_infra_leaning": "19.0%",
+    "gen_mobile_leaning": "10.8%"
+  },
+  "auxiliary_skillset_distributions": {
+    "aux_testing": "61.6%",
+    "aux_ai_ml": "19.3%",
+    "aux_project_mgmt": "19.0%",
+    "aux_version_control": "13.4%"
+  },
+  "primary_additional_categories": {
+    "knowledge": {
+      "Development Process - Lifecycle": "56.0%",
+      "programming_general": "55.2%",
+      "System Design Practices": "50.1%",
+      "CS Fundamentals": "39.7%",
+      "Testing Practices": "38.2%",
+      "SRE Practices": "37.6%",
+      "CI/CD Practices": "36.3%",
+      "Development Process - Agile Methodologies": "27.2%",
+      "Observability Practices": "26.1%",
+      "Data Visualization Practices": "25.3%",
+      "infrastructure_general": "23.6%",
+      "architecture_general": "21.5%",
+      "Development Process - Practices": "20.6%",
+      "Resilience Patterns": "11.7%",
+      "devops_general": "11.0%",
+      "security_general": "10.6%",
+      "Deployment Strategies": "8.6%"
+    }
+  },
+  "core": [
+    {
+      "id": "gen_process_knowledge",
+      "defining_categories": {},
+      "defining_knowledge": {
+        "Development Process - Lifecycle": "73.7%",
+        "programming_general": "58.3%",
+        "System Design Practices": "53.7%",
+        "SRE Practices": "47.6%",
+        "Testing Practices": "46.6%",
+        "CI/CD Practices": "40.0%",
+        "Quality Engineering": "36.6%"
+      }
+    },
+    {
+      "id": "gen_infra_leaning",
+      "defining_categories": {
+        "Systems & Infrastructure": {
+          "_count": "58.8%",
+          "_general": "52.9%",
+          "Unix Systems": "4.7%",
+          "Windows Platforms": "3.5%",
+          "Other Operating Systems": "1.2%",
+          "Build Systems": "0.6%"
+        },
+        "Databases": {
+          "_count": "28.8%",
+          "_general": "22.4%",
+          "SQL Dialects": "11.8%",
+          "Relational Databases": "4.7%",
+          "NoSQL Document Databases": "2.9%",
+          "NoSQL Wide-Column Stores": "1.2%",
+          "NoSQL Key-Value Stores": "0.6%",
+          "Search Engines": "0.6%"
+        },
+        "Cloud Platforms": {
+          "_count": "22.9%",
+          "_general": "22.9%",
+          "azure_platform_services": "1.2%",
+          "aws_platform_services": "0.6%"
+        },
+        "Networking & Telecom": {
+          "_count": "9.4%",
+          "_general": "7.6%",
+          "Voice & Contact Center": "1.2%",
+          "Transport Protocols": "0.6%"
+        }
+      },
+      "defining_knowledge": {
+        "Quality Engineering": "34.7%"
+      }
+    },
+    {
+      "id": "gen_appdev_leaning",
+      "defining_categories": {
+        ".NET Ecosystem": {
+          "_count": "31.6%",
+          "_general": "22.8%",
+          ".NET Desktop Frameworks": "15.0%",
+          ".NET Testing Frameworks": "6.2%",
+          ".NET Web Frameworks": "2.1%",
+          ".NET ORM": "2.1%"
+        },
+        "Java Ecosystem": {
+          "_count": "14.0%",
+          "Java Microservice Frameworks": "4.7%",
+          "Java Build Tools": "4.7%",
+          "Java Core Libraries": "2.1%",
+          "Java Enterprise Specs & APIs": "1.6%",
+          "Spring Modules": "1.6%",
+          "Java Testing Frameworks": "1.6%",
+          "_general": "1.0%",
+          "Java Web Frameworks": "1.0%",
+          "Java ORM & Persistence": "0.5%",
+          "Java Mocking Libraries": "0.5%"
+        },
+        "React Ecosystem": {
+          "_count": "9.3%",
+          "_general": "9.3%"
+        },
+        "Frontend Frameworks & Libraries": {
+          "_count": "9.3%",
+          "Other Frontend Frameworks": "4.7%",
+          "Web Fundamentals": "4.1%",
+          "_general": "1.0%",
+          "CSS Preprocessors": "1.0%",
+          "3D & Graphics": "0.5%"
+        },
+        "Angular Ecosystem": {
+          "_count": "7.8%",
+          "_general": "7.8%",
+          "Angular State Management": "1.0%"
+        },
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "3.6%",
+          "JavaScript Runtimes": "3.1%",
+          "JavaScript Testing Frameworks": "0.5%"
+        }
+      },
+      "defining_knowledge": {
+        "Architecture Styles": "26.4%",
+        "Programming Paradigms": "21.8%",
+        "Testing Levels": "21.2%",
+        "api_general": "14.5%"
+      }
+    },
+    {
+      "id": "gen_mobile_leaning",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "72.2%",
+          "_general": "72.2%"
+        }
+      },
+      "defining_knowledge": {
+        "UI/UX Practices": "41.2%",
+        "NLP Techniques": "40.2%",
+        "Specialized Testing": "27.8%",
+        "Data Analysis Practices": "17.5%"
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_version_control",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "75.8%",
+          "Git Platforms & Tools": "67.5%",
+          "_general": "36.7%",
+          "Legacy VCS": "8.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_project_mgmt",
+      "defining_categories": {
+        "Project Management & Collaboration": {
+          "_count": "32.4%",
+          "Issue Tracking": "15.9%",
+          "_general": "15.3%",
+          "Office & Productivity": "7.1%",
+          "IDEs & Code Editors": "3.5%",
+          "Requirements Management": "1.2%",
+          "Design Tools": "0.6%"
+        }
+      }
+    },
+    {
+      "id": "aux_testing",
+      "defining_categories": {
+        "Testing Frameworks & Tools": {
+          "_count": "3.3%",
+          "Web UI Automation - Open Source": "2.0%",
+          "Code Quality - SonarSource": "0.9%",
+          "Code Quality - Static Analysis": "0.5%",
+          "_general": "0.4%",
+          "Web UI Automation - Commercial": "0.4%",
+          "Mobile Automation": "0.4%",
+          "BDD Frameworks": "0.4%",
+          "API Testing Tools": "0.2%",
+          "Performance Testing - Commercial": "0.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_ai_ml",
+      "defining_categories": {},
+      "defining_knowledge": {
+        "ai_ml_general": "86.1%"
+      }
+    }
+  ]
+}

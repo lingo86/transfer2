@@ -1,0 +1,161 @@
+{
+  "primary_profile": "Fullstack Development",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["CS Fundamentals", "Architecture Styles", "Development Process - Agile Methodologies", "CI/CD Practices", "programming_general", "Development Process - Practices", "api_general", "System Design Practices", "REST API Practices", "architecture_general", "devops_general", "Programming Paradigms", "Testing Levels", "SRE Practices", "Development Process - Lifecycle", "Testing Practices", "ai_ml_general", "Resilience Patterns", "frontend_general", "Non-REST API Protocols", "DB Design", "UI/UX Practices", "Observability Practices", "DB Operations", "Security Practices", "Architecture Patterns", "security_general", "testing_general", "Deployment Strategies", "Frontend Rendering Concepts"],
+    "Programming Languages": ["Web Languages", "Python"],
+    "Databases": ["Relational Databases", "SQL Dialects", "_general", "NoSQL Document Databases"],
+    "JavaScript & Node.js Ecosystem": ["JavaScript Runtimes"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "fs_java",
+        "name": "Java / Spring Fullstack",
+        "description": "Fullstack roles with Java/Spring backend — frontend is typically React, Angular, or JSP/Thymeleaf",
+        "defining_categories": [
+          { "category": "Java Ecosystem", "subcategories": null }
+        ],
+        "defining_skills_hint": ["Java", "Spring Boot", "Spring", "Hibernate", "Maven", "JUnit"]
+      },
+      {
+        "id": "fs_dotnet",
+        "name": "C# / .NET Fullstack",
+        "description": "Fullstack roles with .NET backend — frontend leans Angular or React, often Azure-heavy",
+        "defining_categories": [
+          { "category": ".NET Ecosystem", "subcategories": null }
+        ],
+        "defining_skills_hint": ["C#", ".NET", "ASP.NET Core", "Entity Framework", "Azure", "SQL Server"],
+        "additional_categories": {
+          "Knowledge": ["DB Programming", "Code Principles"]
+        }
+      },
+      {
+        "id": "fs_javascript",
+        "name": "JavaScript / Node.js Fullstack",
+        "description": "Full JavaScript stack — Node.js backend with React (MERN) or Angular (MEAN) frontend. Single language across the stack.",
+        "defining_categories": [
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null }
+        ],
+        "defining_skills_hint": ["Node.js", "Express", "TypeScript", "JavaScript", "MongoDB", "NestJS"],
+        "additional_categories": {
+          "Knowledge": ["Frontend Architecture Patterns"]
+        }
+      },
+      {
+        "id": "fs_python",
+        "name": "Python Fullstack",
+        "description": "Fullstack roles with Python backend (Django/Flask/FastAPI) paired with a frontend framework",
+        "defining_categories": [
+          { "category": "Python Ecosystem", "subcategories": ["Python Web Frameworks"] }
+        ],
+        "defining_skills_hint": ["Python", "Django", "Flask", "FastAPI"]
+      },
+      {
+        "id": "fs_backend_agnostic",
+        "name": "Backend-Agnostic Fullstack",
+        "description": "Fullstack roles where no single backend ecosystem dominates top categories — emphasis on databases, cloud, and general architecture with frontend skills",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null },
+          { "category": "Cloud Platforms", "subcategories": null }
+        ],
+        "exclusions": ["Java Ecosystem", ".NET Ecosystem", "JavaScript & Node.js Ecosystem", "Python Ecosystem"]
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_react",
+        "name": "React Frontend",
+        "description": "React as the frontend layer",
+        "defining_categories": [
+          { "category": "React Ecosystem", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_angular",
+        "name": "Angular Frontend",
+        "description": "Angular as the frontend layer",
+        "defining_categories": [
+          { "category": "Angular Ecosystem", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_vue",
+        "name": "Vue Frontend",
+        "description": "Vue as the frontend layer",
+        "defining_categories": [
+          { "category": "Vue Ecosystem", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_frontend_general",
+        "name": "Frontend General / Multi-Framework",
+        "description": "General frontend skills (HTML/CSS/JS) or no specific framework dominance",
+        "defining_categories": [
+          { "category": "Frontend Frameworks & Libraries", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_messaging",
+        "name": "Messaging & Event-Driven",
+        "description": "Kafka, RabbitMQ — event-driven backend architecture",
+        "defining_categories": [
+          { "category": "Messaging & Event Streaming", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_cloud_containers",
+        "name": "Cloud & Container Infrastructure",
+        "description": "AWS/Azure/GCP, Docker, Kubernetes, Terraform",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null },
+          { "category": "Infrastructure as Code", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_devops_cicd",
+        "name": "DevOps / CI/CD / Observability",
+        "description": "Version control, CI/CD, monitoring",
+        "defining_categories": [
+          { "category": "Version Control", "subcategories": null },
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Monitoring & Observability", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_mobile",
+        "name": "Mobile / Cross-Platform",
+        "description": "React Native, Flutter — fullstack extending to mobile",
+        "defining_categories": [
+          { "category": "Mobile Development", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_testing",
+        "name": "Testing & QA",
+        "description": "Testing frameworks and practices beyond unit testing",
+        "defining_categories": [
+          { "category": "Testing Frameworks & Tools", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_ai_llm",
+        "name": "AI / LLM Integration",
+        "description": "Fullstack roles incorporating AI/LLM features",
+        "defining_categories": [
+          { "category": "LLM & AI Application Development", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "Assign ONE core profile based on the dominant backend ecosystem (same logic as Backend Development — near-zero overlap confirms mutual exclusivity).",
+    "step_2": "Tag frontend framework as auxiliary (React, Angular, Vue, or general). A posting gets exactly one frontend auxiliary unless it genuinely lists multiple frameworks.",
+    "step_3": "Tag remaining auxiliary profiles independently.",
+    "note": "The core profile is the BACKEND ecosystem. Frontend framework is auxiliary because: (a) within each backend ecosystem, multiple frontends appear (e.g., .NET pairs with both Angular and React), and (b) switching frontend frameworks is easier than switching backend ecosystems. Natural pairings exist (Node+React, .NET+Angular) but are not exclusive."
+  },
+  "ignored": {
+    "Knowledge": ["Messaging & Integration Patterns", "Scaling Strategies", "Code Principles", "Concurrency Concepts", "Mobile Development Practices", "Resilience & Availability", "Testing Types", "infrastructure_general", "Specialized Testing", "DB Programming", "Frontend Architecture Patterns", "Authentication & Authorization Concepts", "Data Pipeline Concepts", "Compliance Standards", "Encryption & Cryptography", "LLM Practices", "Data Analysis Practices", "Mobile Architecture Patterns", "Frontend Performance & Rendering", "Microservices Patterns", "Quality Engineering", "Accessibility", "Operational Frameworks", "Data Visualization Practices", "ML Paradigms", "Structural Design Patterns", "Behavioral Design Patterns", "Stack Archetypes", "Cloud Deployment Models", "Internationalization & Localization", "Data Quality & Governance", "analytics_general"],
+    "note": "Fullstack profiles share extremely wide knowledge baseline (30 Knowledge + 7 non-K subcategories) because they inherently span both backend and frontend domains. Profile differentiation comes from backend ecosystem choice, not knowledge domain specialization. .NET uniquely emphasizes DB Programming (stored procedures, T-SQL) and Code Principles (SOLID/DI). JS fullstack uniquely emphasizes Frontend Architecture Patterns (SSR/SSG/Micro Frontends)."
+  }
+}

@@ -1,0 +1,110 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Data Engineering",
+  "core_distribution": {
+    "aggregate": {
+      "de_data_platform": "90.9%",
+      "de_database_centric": "9.1%"
+    },
+    "ENTRY LEVEL": {
+      "de_data_platform": "81.2%",
+      "de_database_centric": "18.8%"
+    },
+    "JUNIOR LEVEL": {
+      "de_data_platform": "79.8%",
+      "de_database_centric": "20.2%"
+    },
+    "MID LEVEL": {
+      "de_data_platform": "91.6%",
+      "de_database_centric": "8.4%"
+    },
+    "SENIOR LEVEL": {
+      "de_data_platform": "91.3%",
+      "de_database_centric": "8.7%"
+    },
+    "STAFF LEVEL": {
+      "de_data_platform": "92.4%",
+      "de_database_centric": "7.6%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_cloud_infra": "76.5%",
+      "aux_etl_orchestration": "61.2%",
+      "aux_batch_processing": "53.6%",
+      "aux_devops_cicd": "47.7%",
+      "aux_cloud_dwh": "45.3%",
+      "aux_app_development": "37.2%",
+      "aux_streaming": "35.3%",
+      "aux_nosql": "26.3%",
+      "aux_ml_ai": "23.0%",
+      "aux_data_governance": "21.9%",
+      "aux_bi_reporting": "17.9%"
+    },
+    "ENTRY LEVEL": {
+      "aux_cloud_infra": "75.0%",
+      "aux_batch_processing": "50.0%",
+      "aux_cloud_dwh": "43.8%",
+      "aux_app_development": "43.8%",
+      "aux_etl_orchestration": "37.5%",
+      "aux_nosql": "37.5%",
+      "aux_streaming": "31.2%",
+      "aux_devops_cicd": "18.8%",
+      "aux_data_governance": "18.8%",
+      "aux_bi_reporting": "6.2%",
+      "aux_ml_ai": "6.2%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_cloud_infra": "86.9%",
+      "aux_etl_orchestration": "61.6%",
+      "aux_cloud_dwh": "48.5%",
+      "aux_batch_processing": "44.4%",
+      "aux_devops_cicd": "42.4%",
+      "aux_streaming": "40.4%",
+      "aux_app_development": "37.4%",
+      "aux_ml_ai": "26.3%",
+      "aux_data_governance": "23.2%",
+      "aux_nosql": "22.2%",
+      "aux_bi_reporting": "20.2%"
+    },
+    "MID LEVEL": {
+      "aux_cloud_infra": "73.1%",
+      "aux_etl_orchestration": "61.8%",
+      "aux_batch_processing": "48.7%",
+      "aux_devops_cicd": "45.6%",
+      "aux_cloud_dwh": "43.4%",
+      "aux_app_development": "34.7%",
+      "aux_streaming": "30.7%",
+      "aux_nosql": "23.8%",
+      "aux_ml_ai": "22.5%",
+      "aux_data_governance": "20.7%",
+      "aux_bi_reporting": "18.9%"
+    },
+    "SENIOR LEVEL": {
+      "aux_cloud_infra": "78.2%",
+      "aux_etl_orchestration": "61.6%",
+      "aux_batch_processing": "59.4%",
+      "aux_devops_cicd": "50.0%",
+      "aux_cloud_dwh": "48.5%",
+      "aux_streaming": "38.1%",
+      "aux_app_development": "37.9%",
+      "aux_nosql": "28.1%",
+      "aux_data_governance": "22.9%",
+      "aux_ml_ai": "21.5%",
+      "aux_bi_reporting": "16.5%"
+    },
+    "STAFF LEVEL": {
+      "aux_cloud_infra": "87.3%",
+      "aux_batch_processing": "67.8%",
+      "aux_devops_cicd": "60.2%",
+      "aux_etl_orchestration": "57.6%",
+      "aux_streaming": "54.2%",
+      "aux_app_development": "54.2%",
+      "aux_cloud_dwh": "39.8%",
+      "aux_nosql": "39.0%",
+      "aux_ml_ai": "35.6%",
+      "aux_data_governance": "25.4%",
+      "aux_bi_reporting": "16.9%"
+    }
+  }
+}

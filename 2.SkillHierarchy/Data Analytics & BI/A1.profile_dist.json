@@ -1,0 +1,74 @@
+// Core and auxiliary secondary profile distribution by seniority. Shows what % of postings map to each secondary profile ID. Items below 0.1% excluded.
+{
+  "primary_profile": "Data Analytics & BI",
+  "core_distribution": {
+    "aggregate": {
+      "dabi_powerbi": "58.2%",
+      "dabi_other_bi_platform": "23.3%",
+      "dabi_db_analyst": "10.1%",
+      "dabi_oracle_bi": "5.3%",
+      "dabi_cloud_analytics": "3.2%"
+    },
+    "ENTRY LEVEL": {
+      "dabi_db_analyst": "66.7%",
+      "dabi_other_bi_platform": "33.3%"
+    },
+    "JUNIOR LEVEL": {
+      "dabi_other_bi_platform": "50.0%",
+      "dabi_powerbi": "33.3%",
+      "dabi_db_analyst": "16.7%"
+    },
+    "MID LEVEL": {
+      "dabi_powerbi": "58.3%",
+      "dabi_other_bi_platform": "24.4%",
+      "dabi_db_analyst": "7.1%",
+      "dabi_oracle_bi": "6.3%",
+      "dabi_cloud_analytics": "3.9%"
+    },
+    "SENIOR LEVEL": {
+      "dabi_powerbi": "64.7%",
+      "dabi_other_bi_platform": "17.6%",
+      "dabi_db_analyst": "11.8%",
+      "dabi_oracle_bi": "3.9%",
+      "dabi_cloud_analytics": "2.0%"
+    },
+    "STAFF LEVEL": {
+      "dabi_powerbi": "50.0%",
+      "dabi_db_analyst": "50.0%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_etl_integration": "47.1%",
+      "aux_programming": "32.8%",
+      "aux_devops": "24.9%",
+      "aux_data_governance": "17.5%"
+    },
+    "ENTRY LEVEL": {
+      "aux_programming": "100.0%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_programming": "50.0%",
+      "aux_etl_integration": "16.7%",
+      "aux_data_governance": "16.7%"
+    },
+    "MID LEVEL": {
+      "aux_etl_integration": "48.0%",
+      "aux_programming": "27.6%",
+      "aux_devops": "24.4%",
+      "aux_data_governance": "15.0%"
+    },
+    "SENIOR LEVEL": {
+      "aux_etl_integration": "49.0%",
+      "aux_programming": "37.3%",
+      "aux_devops": "29.4%",
+      "aux_data_governance": "23.5%"
+    },
+    "STAFF LEVEL": {
+      "aux_etl_integration": "100.0%",
+      "aux_programming": "100.0%",
+      "aux_data_governance": "50.0%",
+      "aux_devops": "50.0%"
+    }
+  }
+}

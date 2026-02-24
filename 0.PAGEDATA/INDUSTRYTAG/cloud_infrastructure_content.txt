@@ -1,0 +1,379 @@
+================================================================================
+        /industries/cloud-infrastructure — Cloud Infrastructure
+  Cloud computing, hosting, CDN, and infrastructure-as-a-service providers
+================================================================================
+
+WHAT IS CLOUD INFRASTRUCTURE?
+
+This is the industry that runs the internet. Cloud Infrastructure covers
+companies that provide cloud computing platforms, hosting services, content
+delivery networks (CDNs), and infrastructure-as-a-service (IaaS). Think
+AWS, Google Cloud, Microsoft Azure, Oracle Cloud, Cloudflare, Akamai, and
+DigitalOcean. In India, this means the engineering centers of these global
+cloud giants, plus a handful of Indian companies building cloud-adjacent
+infrastructure.
+
+When every other industry says "we're on the cloud," these are the
+companies that ARE the cloud. The engineers here build the compute,
+storage, networking, and orchestration layers that everyone else rents.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION I: INDUSTRY POSITIONING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Cloud Infrastructure is the most infrastructure-heavy and highest-paying
+industry in the Indian engineering market. Three roles tell the story:
+Backend (~16%), DevOps (~15%), and Systems & Embedded (~14%) — together,
+these account for ~45% of all hiring. No other industry has this kind of
+balance across deep infrastructure profiles. Enterprise Platforms at ~12%
+adds cloud platform management work. AI/LLM at ~8% is above market
+average, reflecting the AI infrastructure buildout happening across every
+cloud provider.
+
+But the defining feature of Cloud Infrastructure isn't the role mix — it's
+the employer concentration. MNC Tech (~58%) and MAANG (~33%) together
+control over 90% of all hiring. That's not a typo. Nine out of ten cloud
+infrastructure roles in India are at companies like AWS, Google Cloud,
+Microsoft Azure, Oracle, Cisco, VMware, and Dell. Startups, SMEs, WITCH,
+MNC Non-Tech, and GCCs are collectively under 10%. This is the most
+employer-concentrated industry we track.
+
+The salary data is equally striking. Bangalore's median of ~₹55L is a
+massive premium over the market-wide ₹32L — a ~72% markup. Hyderabad at
+~₹58L is even higher. These aren't outliers: cloud infrastructure pays
+more because the engineering bar is higher and the work is genuinely
+harder. Demand is steady, with MAANG's share notably increasing in recent
+months while MNC Tech's share has eased from earlier highs.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION II: WHO'S HIRING — EMPLOYER LANDSCAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MNC TECH  ·  ~58% of Cloud Infrastructure hiring                  │
+│  Oracle, Cisco, VMware, Dell, Nutanix, NetApp, Broadcom            │
+│                                                                      │
+│  Enterprise Platforms ~18%  ·  DevOps ~16%  ·  Systems ~14%        │
+│  Backend ~13%  ·  Fullstack ~9%  ·  Data Engineering ~7%           │
+│                                                                      │
+│  The dominant employer, and the role mix reveals what India's MNC   │
+│  Tech cloud offices actually do: Enterprise Platforms at ~18%       │
+│  means managing cloud orchestration (vSphere, OpenStack, Oracle    │
+│  Cloud console). DevOps at ~16% is cloud-native infrastructure     │
+│  automation. Systems at ~14% is hypervisor, kernel, and storage    │
+│  driver work. QA at ~5% is present — even cloud platforms need     │
+│  testing. This class was consistently the top employer earlier but │
+│  MAANG has been gaining ground significantly in recent months.     │
+│  AI/LLM at ~6% reflects cloud providers racing to add AI services │
+│  to their platforms.                                               │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  MAANG  ·  ~33% of Cloud Infrastructure hiring                     │
+│  AWS (Amazon), Google Cloud, Microsoft Azure, Apple, Meta          │
+│                                                                      │
+│  Backend ~21%  ·  Systems ~13%  ·  AI/LLM ~13%  ·  DevOps ~12%    │
+│  Domain-Specific ~9%  ·  Generalist SWE ~6%                       │
+│                                                                      │
+│  MAANG's cloud presence at ~33% is extraordinary — their market-   │
+│  wide share is just ~5%. That's a 7x overweight. This is where     │
+│  AWS, GCP, and Azure build their cloud products. Backend at ~21%   │
+│  means cloud service APIs and distributed systems. AI/LLM at ~13% │
+│  reflects the massive AI infrastructure buildout (GPU clusters,    │
+│  ML training services, inference platforms). Domain-Specific at    │
+│  ~9% includes networking protocols, storage systems, and cloud-    │
+│  specific tooling. Generalist SWE at ~6% is MAANG's classic hire- │
+│  strong-engineers-first approach. QA at just ~2% — MAANG tests    │
+│  cloud at the infrastructure level, not through dedicated QA       │
+│  teams. This class has been surging in recent months, dominating   │
+│  the most recent hiring waves.                                     │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  ESTABLISHED SME + SOONICORN  ·  ~8% combined                      │
+│                                                                      │
+│  SMEs (~5%): Systems-heavy at ~22%, with strong backend (~19%),    │
+│  DevOps (~14%), and a notable security share at ~9% — the highest  │
+│  security concentration of any class. These are Indian infra       │
+│  product companies and cloud-adjacent tooling firms. Their share   │
+│  has been growing in recent months.                                │
+│                                                                      │
+│  Soonicorns (~3%): DevOps-led at ~20%, with systems (~19%) and    │
+│  backend (~18%). QA at ~11% is high, suggesting scaling product    │
+│  companies needing infrastructure testing. Data Engineering at ~9% │
+│  is also notable.                                                  │
+│                                                                      │
+│  Everything else — Unicorns, Funded Startups, GCC, Lala, MNC      │
+│  Non-Tech, Early Startups — is under 1% each. WITCH is completely │
+│  absent. Cloud infrastructure is built by cloud companies, period. │
+│  There is no services layer in this industry.                      │
+└──────────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION III: ROLE DEMAND — WHAT THEY'RE HIRING FOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BACKEND DEVELOPMENT  ·  ~16%
+
+Below the market-wide ~19%, but still the #1 profile. Backend in cloud
+infrastructure means building distributed systems, cloud service APIs,
+control planes, and data storage services. MAANG leads at ~21%. At entry
+level, backend is a massive ~43% — nearly half of all entry roles. At
+staff level, it's ~15%. This is a genuine career track from entry to
+principal engineer. The work demands strong distributed systems knowledge:
+consensus algorithms, replication, sharding, and fault tolerance. Java,
+Go, and C++ are the dominant languages.
+
+DEVOPS & PLATFORM ENGINEERING  ·  ~15%
+
+Nearly double the market-wide ~8%. This is the industry's bread and butter:
+building and managing the infrastructure that other companies rent.
+MNC Tech (~16%), MAANG (~12%), and Soonicorns (~20%) all hire heavily.
+At junior level, DevOps is the #1 profile at ~20%. At staff level, it's
+~18%. The career trajectory is clear and deep. DevOps here is not "set up
+a CI/CD pipeline" — it's building cloud-scale automation, container
+orchestration platforms, and infrastructure-as-code at massive scale.
+Kubernetes, Terraform, and cloud-native networking are table stakes.
+
+SYSTEMS & EMBEDDED ENGINEERING  ·  ~14%
+
+Well above market-wide ~9%. This is the role that makes cloud
+infrastructure different from every other industry. Systems engineers
+here write hypervisor code, kernel modules, storage drivers, network
+stack optimizations, and hardware-software interfaces. MNC Tech (~14%),
+MAANG (~13%), SMEs (~22%), and Soonicorns (~19%) all hire systems
+engineers. At staff level, Systems is the #1 profile at ~26% — the
+highest staff-level concentration for any role in this industry. If
+you can write C/C++, understand OS internals, and reason about hardware-
+software co-design, this is an elite career path with a very long runway.
+
+ENTERPRISE PLATFORMS  ·  ~12%
+
+Above market-wide ~10%. Concentrated heavily in MNC Tech (~18%) and
+present at senior level (~13%). In cloud infrastructure, "Enterprise
+Platforms" means cloud console management, orchestration layer
+configuration (vSphere, OpenStack, cloud service dashboards), and
+platform tooling. It's closer to cloud platform engineering than
+traditional SAP/Salesforce work. At junior level, it's just ~5%, meaning
+this isn't an entry role — you grow into it.
+
+AI & LLM APPLICATIONS  ·  ~8%
+
+Above market-wide ~7%. MAANG leads at ~13%, reflecting the AI
+infrastructure buildout — GPU cluster management, ML training services,
+and inference platform development. At entry level, AI/LLM is ~18%, the
+#2 entry profile. At staff level, it's ~12%. Cloud providers are building
+the AI services layer that everyone else consumes. This demand will only
+grow. The work is infrastructure-grade AI, not application-level — think
+"build the ML training service" not "fine-tune a chatbot."
+
+FULLSTACK DEVELOPMENT  ·  ~8%
+
+Below market-wide ~14%. Cloud infrastructure doesn't need many fullstack
+engineers — the products are APIs and infrastructure, not web apps.
+MNC Tech (~9%) and MAANG (~7%) hire some for cloud console UIs and
+internal dashboards. At junior level, fullstack is just ~5%. This is
+not the industry for fullstack engineers.
+
+DATA ENGINEERING  ·  ~6%
+
+Right at market average (~6%). MNC Tech (~7%), MAANG (~5%), and
+Soonicorns (~9%) are the main employers. Building data pipelines and
+storage services at cloud scale is genuine engineering. At senior level,
+Data Engineering is ~9%.
+
+DOMAIN-SPECIFIC DEVELOPMENT  ·  ~5%
+
+Right at market average. Concentrated in MAANG (~9%) and GCC (~29%, tiny
+sample). This is cloud-specific protocol work: networking stacks, storage
+protocols, and infrastructure-specific tooling. A niche but deep track.
+
+NOTABLE GAPS
+
+QA & Testing at ~5% is well below market-wide ~9%. Cloud infrastructure
+tests through automated integration and canary deployments, not dedicated
+QA teams. At senior level, QA is ~5%; at staff, just ~3%.
+
+Frontend at ~3% is minimal. Cloud consoles exist but aren't the priority.
+
+Mobile at ~3% is negligible. Cloud infrastructure is server-side.
+
+Data Science at ~1% is thin. The ML work here is engineering (AI/LLM),
+not research (Data Science).
+
+Security Engineering at ~2% is above market-wide ~1% — cloud security
+is real. SMEs (~9%) and Soonicorns (~2%) are the main employers.
+
+Data Analytics at ~0.1% is essentially zero.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION IV: SENIORITY STRUCTURE — WHO HAS A CHANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Mid-Level:     ~55%  — Right at market average (~52%). The bulk of
+                         hiring across all three core profiles (backend,
+                         DevOps, systems).
+
+  Senior-Level:  ~32%  — Right at market average (~33%). Strong demand
+                         for experienced systems and DevOps engineers.
+
+  Junior-Level:   ~7%  — Right at market average (~8%). DevOps at ~20%
+                         is the #1 junior profile, followed by backend
+                         (~16%) and systems (~14%).
+
+  Staff-Level:    ~5%  — Just below market-wide ~6%. Staff roles are
+                         elite: systems (~26%), DevOps (~18%), and
+                         backend (~15%) dominate. AI/LLM at ~12% at
+                         staff confirms technical leadership forming.
+
+  Entry-Level:    ~2%  — Right at market average. But the composition
+                         is remarkable: backend at ~43% dominates, with
+                         AI/LLM at ~18% and Generalist SWE at ~12%.
+
+WHAT THIS MEANS FOR FRESHERS
+
+Cloud Infrastructure has an average fresher share, but an above-average
+difficulty bar. The ~7% junior and ~2% entry-level shares are in line
+with the market, but remember: 90% of the employers are MNC Tech and
+MAANG. You're competing against tier 1 college graduates for roles at
+Oracle, Cisco, Google, and Amazon.
+
+The junior role mix is DevOps-led (~20%), which is unusual — most
+industries lead with backend or fullstack at junior level. This means
+cloud infrastructure companies want juniors who already understand Linux,
+networking, containers, and automation. Backend at ~16% and systems at
+~14% follow — both demand strong fundamentals in DSA, OS concepts, and
+distributed systems basics.
+
+At entry level, backend at ~43% is by far the dominant profile, followed
+by AI/LLM (~18%) and Generalist SWE (~12%). The Generalist SWE share
+reflects MAANG's pattern of hiring strong engineers and assigning them
+to cloud teams.
+
+Your most realistic entry path: MNC Tech (Oracle, Cisco, VMware) is more
+accessible than MAANG for tier 2/3 freshers. Target DevOps or systems
+roles at these companies — their Enterprise Platforms and DevOps hiring
+at ~16% each provides the largest pool of junior-accessible positions.
+MAANG cloud roles are exceptionally competitive and typically require
+competitive programming profiles or systems expertise from college.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION V: WHERE THE JOBS ARE — CITY CONCENTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Bangalore:   ~70% of Cloud Infrastructure postings
+               Median salary ~₹55L. Range ₹8L–₹195L.
+               Above the market-wide Bangalore concentration of ~65%.
+               The median of ₹55L is the standout number — a 72%
+               premium over the market-wide Bangalore median of ₹32L.
+               This is the highest city median of any industry we've
+               analyzed. The floor of ₹8L (vs ₹4L market-wide) means
+               even junior roles pay above-market. The ceiling of ₹195L
+               reflects staff-level MAANG cloud compensation. AWS,
+               Google Cloud, Oracle, Cisco, and VMware all have massive
+               Bangalore engineering centers.
+
+  Hyderabad:   ~15% of Cloud Infrastructure postings
+               Median salary ~₹58L. Range ₹14L–₹176L.
+               Even higher median than Bangalore — the highest of any
+               city in this industry. This isn't a data anomaly:
+               Hyderabad hosts major cloud engineering offices (Microsoft,
+               Amazon, Oracle) and the hiring here skews senior. The
+               floor of ₹14L is the highest floor of any city in any
+               industry — there are essentially no junior-level postings
+               in Hyderabad cloud infra. Nearly double its market-wide
+               share of ~9%.
+
+  Pune:        ~7% of Cloud Infrastructure postings
+               Median salary ~₹50L. Range ₹14L–₹94L.
+               Below market share (~8%) but the salary premium is
+               massive — ₹50L vs Pune's market-wide ₹29L. Oracle and
+               other MNC Tech companies have Pune cloud operations.
+               The ₹14L floor again confirms minimal junior hiring.
+
+  Delhi NCR:   ~5% of Cloud Infrastructure postings
+               Median salary ~₹52L. Range ₹14L–₹185L.
+               Below market share (~6%). But the salary is strong: ₹52L
+               median vs Delhi's market-wide ₹31L. The ceiling of ₹185L
+               — second only to Bangalore — suggests some very senior
+               MAANG or MNC Tech positions in the NCR. A legitimate
+               option, though volume is thin.
+
+  Chennai:     ~2% of Cloud Infrastructure postings
+               Median salary ~₹55L. Range ₹6L–₹89L.
+               Tiny volume but the ₹55L median matches Bangalore. This
+               is likely a handful of senior roles at one or two
+               companies skewing the data. Not a hub you'd target.
+
+  Mumbai:      Under 1%. Median ~₹27L. Cloud infrastructure is not
+               built in Mumbai.
+
+NOTE ON SALARY PREMIUMS: Cloud Infrastructure pays dramatically more than
+every other industry we've analyzed. Every major city shows a 50-100%
+premium over market-wide medians. This reflects the difficulty bar (systems
+and distributed computing expertise), the employer profile (MAANG + top MNC
+Tech), and the critical nature of the work. But these medians are blended
+across seniority — a junior cloud infra role in Bangalore likely pays
+₹15-25L, not ₹55L. The premium narrows at junior level but widens
+dramatically at senior and staff.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION VI: BREAKING IN — FRESHER STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. THIS IS A HIGH-REWARD, HIGH-BAR INDUSTRY. BE REALISTIC.
+   Cloud Infrastructure pays the best salary premiums in the market, but
+   90% of employers are MNC Tech and MAANG. The hiring bar is set by
+   Oracle, Cisco, Amazon, and Google — not by startups willing to take a
+   chance on potential. If you're from a tier 2/3 college, you need to
+   bring demonstrable systems knowledge, not just DSA and web dev skills.
+
+2. LEARN DEVOPS — IT'S YOUR MOST REALISTIC ENTRY POINT.
+   DevOps is the #1 junior profile at ~20%. Learn Linux administration,
+   Docker/Kubernetes, Terraform, and cloud networking (VPC, subnets,
+   load balancers). Get a cloud certification (AWS Solutions Architect or
+   GCP Associate Cloud Engineer). These are the credentials that MNC Tech
+   companies use to filter junior candidates. DevOps is also the role
+   where tier 2/3 candidates have the best shot against tier 1 grads.
+
+3. SYSTEMS ENGINEERING IS THE ELITE PATH — IF YOU HAVE THE FOUNDATION.
+   Systems at ~14% is the #1 staff profile at ~26%. If your college gave
+   you strong OS internals, C/C++, and computer architecture, this is the
+   highest-ceiling career track in Indian tech. Aim for MNC Tech (VMware,
+   Nutanix, Dell) for kernel and hypervisor work, or MAANG for distributed
+   storage and compute. But be honest: if your OS and systems fundamentals
+   are weak, this isn't a track you can bluff your way into.
+
+4. TARGET MNC TECH AS YOUR FIRST EMPLOYER.
+   Oracle, Cisco, VMware, Dell, Nutanix — these companies are ~58% of the
+   industry and are more accessible than MAANG. Their Enterprise Platforms
+   and DevOps hiring provides the largest junior-accessible pool. The pay
+   is already well above market — you don't need to be at Google to earn
+   a cloud infrastructure premium.
+
+5. BANGALORE IS ESSENTIAL. HYDERABAD IS A DISTANT SECOND.
+   ~70% of roles are in Bangalore. Hyderabad at ~15% is the only other
+   city with meaningful scale, but it skews very senior (₹14L salary
+   floor). For a fresher, Bangalore is the only viable target. Every
+   major cloud company has its India engineering center there.
+
+6. THE MID-CAREER PLAY: BECOME A DISTRIBUTED SYSTEMS SPECIALIST.
+   After 2-3 years of DevOps or backend work at an MNC Tech company,
+   deepen into distributed systems: consensus protocols, distributed
+   storage, container orchestration internals. This positions you for
+   the MAANG cloud teams, where staff-level roles go to engineers who
+   can design systems at planetary scale. Staff roles in cloud infra
+   concentrate in systems (~26%), DevOps (~18%), and backend (~15%).
+
+7. AI INFRASTRUCTURE IS THE GROWTH FRONTIER.
+   AI/LLM at ~8% is above market average, and at entry level it's ~18%.
+   Cloud providers are building GPU compute services, ML training
+   platforms, and inference infrastructure. If you combine cloud/systems
+   fundamentals with AI infrastructure knowledge (GPU scheduling, model
+   serving, distributed training), you'll be positioned for the fastest-
+   growing segment of this already high-paying industry. MAANG hires
+   AI/LLM at ~13% of their cloud roles — that number will only grow.
+
+================================================================================
+                              END OF CONTENT
+================================================================================

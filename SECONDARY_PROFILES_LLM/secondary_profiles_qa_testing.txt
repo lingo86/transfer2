@@ -1,0 +1,27 @@
+================================================================================
+SECONDARY PROFILES: QA & Testing
+================================================================================
+
+Differentiator: TESTING SPECIALIZATION
+
+Core variants:
+  Test Automation Engineer — Selenium, Playwright, Cypress, REST Assured, Cucumber, BDD
+  Performance Test Engineer — JMeter, Gatling, k6, LoadRunner, load/stress testing
+  Mobile QA Engineer       — Appium, Espresso, XCTest, device farms
+  Manual / Functional QA   — Test case design, exploratory testing, STLC, defect tracking
+  Embedded / Systems QA    — Embedded/IoT testing, safety-critical, hardware-adjacent
+
+Auxiliary tags (layered on any variant):
+  CI/CD Integration       — Jenkins, GitHub Actions (tests in pipelines)
+  Cloud & Containers      — AWS, Azure, GCP, Docker, Kubernetes
+  Database Testing        — SQL, data validation
+  Security Testing        — Penetration testing, vulnerability scanning
+  Monitoring & Observability — Grafana, APM tools
+  Healthcare / Regulated  — Compliance-driven QA environments
+
+Shared baseline (across all variants and tags):
+  Languages: Java, Python
+  Infrastructure: Unix systems
+  Knowledge: Test Practices, Agile, CI/CD, Testing Types, CS Fundamentals,
+    Specialized Testing, Testing Levels, SRE, Performance Testing,
+    SDLC, DevOps, Architecture Styles

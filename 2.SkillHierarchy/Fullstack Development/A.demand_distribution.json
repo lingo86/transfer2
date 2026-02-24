@@ -1,0 +1,471 @@
+// Percentage-based skill demand breakdowns per core and auxiliary secondary profile. Each category and subcategory shows what % of postings mention it. Items below 0.1% excluded.
+{
+  "primary_profile": "Fullstack Development",
+  "core_distribution": {
+    "aggregate": {
+      "fs_java": "41.8%",
+      "fs_dotnet": "25.1%",
+      "fs_backend_agnostic": "18.3%",
+      "fs_javascript": "9.3%",
+      "fs_python": "5.5%"
+    },
+    "ENTRY LEVEL": {
+      "fs_java": "53.1%",
+      "fs_backend_agnostic": "15.6%",
+      "fs_javascript": "14.1%",
+      "fs_dotnet": "9.4%",
+      "fs_python": "7.8%"
+    },
+    "JUNIOR LEVEL": {
+      "fs_java": "37.9%",
+      "fs_backend_agnostic": "25.3%",
+      "fs_dotnet": "17.9%",
+      "fs_python": "10.5%",
+      "fs_javascript": "8.4%"
+    },
+    "MID LEVEL": {
+      "fs_java": "36.7%",
+      "fs_dotnet": "24.5%",
+      "fs_backend_agnostic": "22.9%",
+      "fs_javascript": "9.7%",
+      "fs_python": "6.1%"
+    },
+    "SENIOR LEVEL": {
+      "fs_java": "49.8%",
+      "fs_dotnet": "26.3%",
+      "fs_backend_agnostic": "11.1%",
+      "fs_javascript": "8.9%",
+      "fs_python": "3.9%"
+    },
+    "STAFF LEVEL": {
+      "fs_java": "44.8%",
+      "fs_dotnet": "35.6%",
+      "fs_backend_agnostic": "9.6%",
+      "fs_javascript": "7.5%",
+      "fs_python": "2.5%"
+    }
+  },
+  "auxiliary_distribution": {
+    "aggregate": {
+      "aux_devops_cicd": "71.7%",
+      "aux_cloud_containers": "64.0%",
+      "aux_frontend_general": "62.7%",
+      "aux_react": "58.4%",
+      "aux_testing": "45.5%",
+      "aux_angular": "39.0%",
+      "aux_messaging": "18.7%",
+      "aux_ai_llm": "16.0%",
+      "aux_mobile": "7.2%",
+      "aux_vue": "7.0%"
+    },
+    "ENTRY LEVEL": {
+      "aux_frontend_general": "84.4%",
+      "aux_react": "78.1%",
+      "aux_cloud_containers": "40.6%",
+      "aux_devops_cicd": "35.9%",
+      "aux_ai_llm": "17.2%",
+      "aux_angular": "14.1%",
+      "aux_testing": "9.4%",
+      "aux_mobile": "6.2%",
+      "aux_vue": "4.7%"
+    },
+    "JUNIOR LEVEL": {
+      "aux_frontend_general": "67.7%",
+      "aux_devops_cicd": "67.0%",
+      "aux_cloud_containers": "60.7%",
+      "aux_react": "54.7%",
+      "aux_angular": "41.1%",
+      "aux_testing": "40.7%",
+      "aux_ai_llm": "22.5%",
+      "aux_mobile": "14.4%",
+      "aux_messaging": "9.5%",
+      "aux_vue": "8.4%"
+    },
+    "MID LEVEL": {
+      "aux_devops_cicd": "74.0%",
+      "aux_frontend_general": "64.0%",
+      "aux_cloud_containers": "58.7%",
+      "aux_react": "53.5%",
+      "aux_testing": "44.6%",
+      "aux_angular": "37.0%",
+      "aux_messaging": "16.1%",
+      "aux_ai_llm": "14.6%",
+      "aux_vue": "7.2%",
+      "aux_mobile": "7.1%"
+    },
+    "SENIOR LEVEL": {
+      "aux_cloud_containers": "71.6%",
+      "aux_devops_cicd": "69.3%",
+      "aux_react": "65.2%",
+      "aux_frontend_general": "60.6%",
+      "aux_testing": "47.7%",
+      "aux_angular": "42.1%",
+      "aux_messaging": "23.1%",
+      "aux_ai_llm": "15.8%",
+      "aux_vue": "6.7%",
+      "aux_mobile": "5.9%"
+    },
+    "STAFF LEVEL": {
+      "aux_cloud_containers": "80.8%",
+      "aux_devops_cicd": "79.1%",
+      "aux_react": "64.9%",
+      "aux_testing": "55.2%",
+      "aux_frontend_general": "51.5%",
+      "aux_angular": "43.5%",
+      "aux_messaging": "32.2%",
+      "aux_ai_llm": "24.3%",
+      "aux_mobile": "8.4%",
+      "aux_vue": "5.0%"
+    }
+  },
+  "primary_additional_categories": {
+    "categories": {
+      "Databases": {
+        "_count": "70.7%",
+        "Relational Databases": "41.3%",
+        "_general": "35.2%",
+        "SQL Dialects": "31.4%",
+        "NoSQL Document Databases": "20.5%"
+      },
+      "Programming Languages": {
+        "_count": "65.6%",
+        "Web Languages": "58.1%",
+        "Python": "23.1%"
+      },
+      "JavaScript & Node.js Ecosystem": {
+        "_count": "26.0%",
+        "JavaScript Runtimes": "26.0%"
+      }
+    },
+    "knowledge": {
+      "CS Fundamentals": "49.7%",
+      "Development Process - Agile Methodologies": "48.1%",
+      "Architecture Styles": "39.1%",
+      "CI/CD Practices": "35.7%",
+      "programming_general": "35.6%",
+      "Development Process - Practices": "33.4%",
+      "api_general": "28.9%",
+      "REST API Practices": "26.2%",
+      "System Design Practices": "24.2%",
+      "architecture_general": "23.2%",
+      "devops_general": "19.0%",
+      "Testing Levels": "18.7%",
+      "Programming Paradigms": "17.0%",
+      "SRE Practices": "16.8%",
+      "Development Process - Lifecycle": "15.0%",
+      "frontend_general": "13.2%",
+      "ai_ml_general": "12.5%",
+      "Testing Practices": "12.4%",
+      "UI/UX Practices": "12.2%",
+      "Non-REST API Protocols": "12.2%",
+      "Resilience Patterns": "11.8%",
+      "DB Operations": "10.7%",
+      "DB Design": "9.9%",
+      "Security Practices": "9.8%",
+      "Observability Practices": "9.3%",
+      "Frontend Rendering Concepts": "8.8%",
+      "Architecture Patterns": "7.6%",
+      "security_general": "6.3%",
+      "testing_general": "5.5%",
+      "Deployment Strategies": "5.4%"
+    }
+  },
+  "core": [
+    {
+      "id": "fs_java",
+      "defining_categories": {
+        "Java Ecosystem": {
+          "_count": "74.3%",
+          "Java Microservice Frameworks": "53.9%",
+          "Spring Modules": "27.2%",
+          "Java ORM & Persistence": "16.8%",
+          "Java Build Tools": "15.2%",
+          "Java Enterprise Specs & APIs": "15.1%",
+          "Java Testing Frameworks": "14.2%",
+          "Java Web Frameworks": "6.9%",
+          "_general": "6.1%",
+          "Java Application Servers": "4.4%",
+          "Java Mocking Libraries": "4.2%",
+          "Java Core Libraries": "2.9%",
+          "Java Template Engines": "0.5%",
+          "Java UI Frameworks": "0.3%",
+          "Java Serialization & Data Binding": "0.3%",
+          "Java DI & Component Frameworks": "0.3%",
+          "Java Logging Frameworks": "0.2%",
+          "Java Document & Reporting Libraries": "0.2%",
+          "Java Concurrency & Reactive": "0.2%",
+          "Java Integration Testing Tools": "0.1%"
+        }
+      }
+    },
+    {
+      "id": "fs_dotnet",
+      "defining_categories": {
+        ".NET Ecosystem": {
+          "_count": "95.0%",
+          "_general": "75.5%",
+          ".NET Web Frameworks": "59.2%",
+          ".NET ORM": "25.1%",
+          ".NET Testing Frameworks": "13.7%",
+          ".NET Desktop Frameworks": "4.4%",
+          ".NET Build Tools": "1.2%"
+        }
+      },
+      "defining_knowledge": {
+        "DB Programming": "12.8%",
+        "Code Principles": "11.8%"
+      }
+    },
+    {
+      "id": "fs_javascript",
+      "defining_categories": {
+        "JavaScript & Node.js Ecosystem": {
+          "_count": "97.4%",
+          "JavaScript Runtimes": "92.7%",
+          "Node.js Frameworks": "46.4%",
+          "JavaScript Testing Frameworks": "15.5%",
+          "JavaScript Build Tools": "10.8%",
+          "JavaScript Package Managers": "4.2%",
+          "JavaScript Task Runners": "3.7%",
+          "JavaScript ORMs": "3.0%",
+          "JavaScript Test Utilities": "2.3%",
+          "JavaScript Monorepo Tools": "2.1%",
+          "_general": "1.2%"
+        }
+      },
+      "defining_knowledge": {
+        "Frontend Architecture Patterns": "7.5%"
+      }
+    },
+    {
+      "id": "fs_python",
+      "defining_categories": {
+        "Python Ecosystem": {
+          "_count": "78.7%",
+          "Python Web Frameworks": "78.7%"
+        }
+      }
+    },
+    {
+      "id": "fs_backend_agnostic",
+      "defining_categories": {
+        "Databases": {
+          "_count": "45.1%",
+          "_general": "25.4%",
+          "Relational Databases": "19.7%",
+          "SQL Dialects": "18.4%",
+          "NoSQL Document Databases": "12.2%",
+          "NoSQL Key-Value Stores": "4.4%",
+          "Cloud-Native Relational Databases": "2.5%",
+          "Search Engines": "1.7%",
+          "Analytical Databases": "1.2%",
+          "NoSQL Wide-Column Stores": "1.1%",
+          "Graph Databases": "0.4%",
+          "Cloud-Native NoSQL Databases": "0.4%",
+          "Time Series Databases": "0.1%",
+          "NewSQL Databases": "0.1%"
+        },
+        "Cloud Platforms": {
+          "_count": "36.8%",
+          "_general": "35.2%",
+          "aws_platform_services": "5.9%",
+          "Jamstack Hosting Platforms": "0.8%",
+          "azure_platform_services": "0.6%",
+          "Backend-as-a-Service": "0.6%",
+          "gcp_platform_services": "0.2%"
+        }
+      }
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "aux_react",
+      "defining_categories": {
+        "React Ecosystem": {
+          "_count": "99.7%",
+          "_general": "98.7%",
+          "React Meta-Frameworks": "9.7%",
+          "React State Management": "5.4%",
+          "React Testing": "4.1%",
+          "React Data Fetching": "0.8%",
+          "React Redux Middleware": "0.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_angular",
+      "defining_categories": {
+        "Angular Ecosystem": {
+          "_count": "99.8%",
+          "_general": "99.6%",
+          "Angular State Management": "1.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_vue",
+      "defining_categories": {
+        "Vue Ecosystem": {
+          "_count": "100.0%",
+          "_general": "100.0%",
+          "Vue State Management": "2.5%"
+        }
+      }
+    },
+    {
+      "id": "aux_frontend_general",
+      "defining_categories": {
+        "Frontend Frameworks & Libraries": {
+          "_count": "67.5%",
+          "Web Fundamentals": "60.2%",
+          "Legacy Frontend": "11.0%",
+          "UI Component Libraries": "9.9%",
+          "CSS Preprocessors": "4.0%",
+          "_general": "3.2%",
+          "Other Frontend Frameworks": "2.1%",
+          "Charting Libraries": "1.0%",
+          "CSS-in-JS Solutions": "0.7%",
+          "Micro Frontend Tools": "0.4%",
+          "Animation Libraries": "0.2%",
+          "3D & Graphics": "0.2%",
+          "Mapping Libraries": "0.1%",
+          "Template Engines": "0.1%"
+        }
+      }
+    },
+    {
+      "id": "aux_messaging",
+      "defining_categories": {
+        "Messaging & Event Streaming": {
+          "_count": "72.9%",
+          "Event Streaming Platforms": "51.6%",
+          "Cloud Messaging Services": "24.5%",
+          "Message Brokers": "23.9%",
+          "_general": "1.1%",
+          "Kafka ecosystem tools": "0.7%",
+          "Messaging Protocols": "0.5%"
+        }
+      }
+    },
+    {
+      "id": "aux_cloud_containers",
+      "defining_categories": {
+        "Cloud Platforms": {
+          "_count": "85.7%",
+          "_general": "80.6%",
+          "aws_platform_services": "11.9%",
+          "azure_platform_services": "6.8%",
+          "Backend-as-a-Service": "1.2%",
+          "gcp_platform_services": "1.2%",
+          "Jamstack Hosting Platforms": "0.5%"
+        },
+        "Containerization & Orchestration": {
+          "_count": "49.5%",
+          "Container Runtimes": "37.3%",
+          "Kubernetes Distribution & Managed Services": "33.7%",
+          "_general": "17.1%",
+          "Container Orchestration - Non-K8s": "3.4%",
+          "Kubernetes Tooling": "2.5%",
+          "PaaS Platforms": "1.3%",
+          "Service Mesh": "0.2%"
+        },
+        "Infrastructure as Code": {
+          "_count": "10.3%",
+          "Multi-Cloud Provisioning": "7.6%",
+          "Cloud Provisioning - AWS": "3.2%",
+          "Configuration Management": "1.5%",
+          "Cloud Provisioning - Azure": "0.5%",
+          "_general": "0.4%"
+        }
+      }
+    },
+    {
+      "id": "aux_devops_cicd",
+      "defining_categories": {
+        "Version Control": {
+          "_count": "55.1%",
+          "Git Platforms & Tools": "53.3%",
+          "_general": "14.5%",
+          "Legacy VCS": "3.1%"
+        },
+        "CI/CD": {
+          "_count": "30.7%",
+          "CI/CD Platforms": "30.3%",
+          "Deployment Tools": "1.4%",
+          "GitOps Tools": "0.6%",
+          "Feature Flags": "0.2%"
+        },
+        "Monitoring & Observability": {
+          "_count": "9.2%",
+          "Log Analytics Platforms": "3.2%",
+          "Metrics & Monitoring - Open Source": "2.9%",
+          "Metrics & Monitoring - Cloud Native": "2.9%",
+          "APM": "2.5%",
+          "Metrics & Monitoring - Commercial": "1.7%",
+          "_general": "1.5%",
+          "Distributed Tracing": "0.7%",
+          "Log Collection & Shipping": "0.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_mobile",
+      "defining_categories": {
+        "Mobile Development": {
+          "_count": "81.6%",
+          "_general": "38.9%",
+          "Cross-Platform Mobile Frameworks": "36.1%",
+          "iOS Development Platforms": "16.0%",
+          "Android Development Platforms": "13.3%",
+          "Android IDEs": "4.8%",
+          "iOS IDEs & Tooling": "3.6%",
+          "android_platform_libraries": "3.0%",
+          "iOS UI Frameworks": "2.7%",
+          "ios_platform_frameworks": "1.8%",
+          "Android UI & Layout": "1.2%",
+          "iOS Dependency Managers": "1.2%",
+          "Mobile Testing & Debugging Tools": "0.9%",
+          "Android Testing Frameworks": "0.3%",
+          "Mobile CI/CD": "0.3%"
+        }
+      }
+    },
+    {
+      "id": "aux_testing",
+      "defining_categories": {
+        "Testing Frameworks & Tools": {
+          "_count": "21.4%",
+          "Web UI Automation - Open Source": "11.9%",
+          "Code Quality - SonarSource": "6.3%",
+          "_general": "2.8%",
+          "API Testing Tools": "2.1%",
+          "BDD Frameworks": "1.9%",
+          "Performance Testing - Commercial": "1.4%",
+          "Performance Testing - Open Source": "0.8%",
+          "Web Performance Auditing": "0.7%",
+          "Mobile Automation": "0.5%",
+          "Web UI Automation - Commercial": "0.3%",
+          "Code Quality - Static Analysis": "0.2%"
+        }
+      }
+    },
+    {
+      "id": "aux_ai_llm",
+      "defining_categories": {
+        "LLM & AI Application Development": {
+          "_count": "45.1%",
+          "AI Coding Assistants": "21.5%",
+          "LLM Providers & APIs": "14.9%",
+          "_general": "13.9%",
+          "Enterprise AI Platforms": "8.8%",
+          "LLM Application Frameworks": "4.5%",
+          "LLM Protocols": "1.0%",
+          "Conversational AI Platforms": "0.7%",
+          "Vector Databases": "0.5%",
+          "LLM Serving & Inference": "0.4%",
+          "Autonomous Agents": "0.4%"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "primary_profile": "Data Engineering",
+  "primary_profile_additional_categories": {
+    "Knowledge": ["Data Pipeline Concepts", "CS Fundamentals", "System Design Practices", "Development Process - Agile Methodologies", "DB Design", "Data Quality & Governance", "CI/CD Practices", "SRE Practices", "devops_general", "programming_general", "DB Operations", "Architecture Styles", "Development Process - Practices", "Observability Practices", "ai_ml_general", "Resilience Patterns", "Development Process - Lifecycle", "Messaging & Integration Patterns", "api_general", "architecture_general", "Data Analysis Practices", "REST API Practices", "Testing Levels", "Analytics Types", "etl_general", "Security Practices", "Data Visualization Practices", "Concurrency Concepts", "Testing Practices", "Programming Paradigms", "DB Programming", "Scaling Strategies", "Resilience & Availability", "security_general", "Non-REST API Protocols"],
+    "Programming Languages": ["Python", "JVM Languages", "Web Languages", "Microsoft Ecosystem Languages", "Shell & Scripting Languages", "Systems Languages", "Golang"],
+    "Databases": ["SQL Dialects", "_general", "Relational Databases", "Analytical Databases", "Cloud-Native Relational Databases"],
+    "Systems & Infrastructure": ["Unix Systems", "_general"],
+    "Project Management & Collaboration": ["Issue Tracking", "_general"],
+    "API Development & Integration": ["Columnar & Binary Data Formats"],
+    "Python Ecosystem": ["Python Web Frameworks"],
+    "Workflow Orchestration": ["Enterprise Job Schedulers"]
+  },
+  "secondary_profiles": {
+    "core": [
+      {
+        "id": "de_data_platform",
+        "name": "Data Platform / Pipeline Engineering",
+        "description": "The dominant DE profile — builds and manages data pipelines, warehouses, and processing infrastructure. Picks from a common toolbox of batch processing, streaming, cloud DWH, ETL, and orchestration based on the specific stack.",
+        "defining_categories": [
+          { "category": "Big Data Processing", "subcategories": null },
+          { "category": "Data Warehouses & Lakehouse", "subcategories": null },
+          { "category": "ETL & Data Integration", "subcategories": null },
+          { "category": "Messaging & Event Streaming", "subcategories": null },
+          { "category": "Workflow Orchestration", "subcategories": ["Data Pipeline Orchestration"] }
+        ],
+        "min_categories": 1,
+        "note": "Most DE postings fall here. The specific mix of BDP/DWH/ETL/Streaming varies by role but does not define fundamentally different profiles."
+      },
+      {
+        "id": "de_database_centric",
+        "name": "Database-Centric DE",
+        "description": "DE roles focused primarily on databases and cloud platforms without significant big data, DWH, ETL, or streaming tooling — closer to a DBA or database developer than a pipeline engineer",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": null },
+          { "category": "Cloud Platforms", "subcategories": null }
+        ],
+        "exclusions": ["Big Data Processing", "Data Warehouses & Lakehouse", "ETL & Data Integration", "Messaging & Event Streaming"],
+        "additional_categories": {
+          "Knowledge": ["testing_general", "frontend_general"],
+          "Python Ecosystem": ["Python Data Science Libraries"]
+        }
+      }
+    ],
+    "auxiliary": [
+      {
+        "id": "aux_batch_processing",
+        "name": "Batch Processing (Spark/Hadoop)",
+        "description": "Distributed batch processing with Spark, Hadoop, Hive",
+        "defining_categories": [
+          { "category": "Big Data Processing", "subcategories": ["Batch Processing Frameworks", "Managed Batch Processing Services", "_general"] }
+        ]
+      },
+      {
+        "id": "aux_streaming",
+        "name": "Streaming / Real-Time",
+        "description": "Event streaming and stream processing — Kafka, Flink, Kinesis",
+        "defining_categories": [
+          { "category": "Messaging & Event Streaming", "subcategories": null },
+          { "category": "Big Data Processing", "subcategories": ["Stream Processing Frameworks", "Managed Stream Processing Services"] }
+        ]
+      },
+      {
+        "id": "aux_cloud_dwh",
+        "name": "Cloud Data Warehouse / Lakehouse",
+        "description": "Snowflake, Databricks, BigQuery, Redshift, Delta Lake, Iceberg",
+        "defining_categories": [
+          { "category": "Data Warehouses & Lakehouse", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_etl_orchestration",
+        "name": "ETL Platforms & Orchestration",
+        "description": "Dedicated ETL tools and pipeline orchestration — ADF, Glue, Informatica, Airflow",
+        "defining_categories": [
+          { "category": "ETL & Data Integration", "subcategories": null },
+          { "category": "Workflow Orchestration", "subcategories": ["Data Pipeline Orchestration"] }
+        ]
+      },
+      {
+        "id": "aux_cloud_infra",
+        "name": "Cloud Platform & Infrastructure",
+        "description": "Cloud services, containers, Kubernetes, IaC",
+        "defining_categories": [
+          { "category": "Cloud Platforms", "subcategories": null },
+          { "category": "Containerization & Orchestration", "subcategories": null },
+          { "category": "Infrastructure as Code", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_nosql",
+        "name": "NoSQL / Polyglot Persistence",
+        "description": "MongoDB, Cassandra, DynamoDB, Redis, Elasticsearch",
+        "defining_categories": [
+          { "category": "Databases", "subcategories": ["NoSQL Document Databases", "NoSQL Wide-Column Stores", "NoSQL Key-Value Stores", "Search Engines"] }
+        ]
+      },
+      {
+        "id": "aux_bi_reporting",
+        "name": "BI / Reporting Layer",
+        "description": "BI tools — role extends into reporting/visualization",
+        "defining_categories": [
+          { "category": "Business Intelligence & Visualization", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_devops_cicd",
+        "name": "DevOps / CI/CD",
+        "description": "Version control, CI/CD, monitoring",
+        "defining_categories": [
+          { "category": "Version Control", "subcategories": null },
+          { "category": "CI/CD", "subcategories": null },
+          { "category": "Monitoring & Observability", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_ml_ai",
+        "name": "ML / AI Adjacent",
+        "description": "ML infra, MLOps, LLM tooling — DE supporting data science/ML teams",
+        "defining_categories": [
+          { "category": "Deep Learning & ML Frameworks", "subcategories": null },
+          { "category": "MLOps & ML Infrastructure", "subcategories": null },
+          { "category": "LLM & AI Application Development", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_data_governance",
+        "name": "Data Governance & Quality",
+        "description": "Data catalog, lineage, quality frameworks",
+        "defining_categories": [
+          { "category": "Data Governance & Catalog", "subcategories": null }
+        ]
+      },
+      {
+        "id": "aux_app_development",
+        "name": "Application Development Overlap",
+        "description": "Java/Spring, .NET, React/Angular, Node.js — hybrid DE + app dev roles",
+        "defining_categories": [
+          { "category": "Java Ecosystem", "subcategories": null },
+          { "category": ".NET Ecosystem", "subcategories": null },
+          { "category": "React Ecosystem", "subcategories": null },
+          { "category": "Angular Ecosystem", "subcategories": null },
+          { "category": "JavaScript & Node.js Ecosystem", "subcategories": null }
+        ]
+      }
+    ]
+  },
+  "classification_logic": {
+    "step_1": "If posting has ANY of [Big Data Processing, Data Warehouses & Lakehouse, ETL & Data Integration, Messaging & Event Streaming] -> assign de_data_platform. Otherwise -> assign de_database_centric.",
+    "step_2": "Tag all matching auxiliary profiles independently. A typical data_platform posting will have 2-4 auxiliaries from [batch, streaming, cloud_dwh, etl_orchestration, cloud_infra]."
+  },
+  "ignored": {
+    "Knowledge": ["Architecture Patterns", "infrastructure_general", "Deployment Strategies", "MLOps Practices", "Performance & Load Testing", "ML Techniques", "NLP Techniques", "Encryption & Cryptography", "Testing Types", "Statistical & Mathematical Foundations", "Authentication & Authorization Concepts", "analytics_general", "Memory & Systems Programming", "LLM Practices", "Cloud Deployment Models", "Code Principles", "Compliance Standards", "UI/UX Practices"],
+    "note": "Subcategories below 5% in both profiles or with insufficient total counts to be meaningful"
+  }
+}
